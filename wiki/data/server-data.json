@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.0.0",
-    "chronicle": "Chronicles // 14",
+    "version": "2.1.0",
+    "chronicle": "Chronicles // 15",
     "lastUpdated": "2026-12-19",
     "language": "id-ID",
     "server": {
@@ -28,7 +28,7 @@
         {
           "id": "minecraft:the_nether",
           "label": "The Nether",
-          "desc": "Dimensi api & Netherite dengan Incendium Legacy."
+          "desc": "Dimensi api & Netherite (Incendium Legacy) dengan penguatan mob alami 3x."
         },
         {
           "id": "minecraft:the_end",
@@ -40,7 +40,7 @@
     "links": {
       "linktree": "https://linktr.ee/amorfatimc",
       "vote": "https://minecraft-mp.com/server-s368381",
-      "instagram": "@2.9holoclub",
+      "instagram": "@amorfati_mc",
       "wikiUrl": "https://romerouelle.github.io/amorfati.github.io/wiki/"
     }
   },
@@ -463,8 +463,8 @@
       },
       {
         "feature": "Harga Gacha Key",
-        "normal": "$30k – $500k",
-        "vip": "Diskon 10% ($27k – $450k)",
+        "normal": "$20k – $100k",
+        "vip": "Diskon 10% ($18k – $90k)",
         "mechanism": "DeluxeMenus VIP check (%luckperms_in_group_vip%)",
         "status": "AVAILABLE"
       },
@@ -494,9 +494,9 @@
       {
         "id": "wave",
         "name": "Wave Crate",
-        "priceNormal": "$30,000",
-        "priceVip": "$27,000",
-        "note": "Tier pemula dengan perlengkapan awal, mineral penting, dan peluang Trinket resistensi dasar. Probabilitas exact per roll dikelola internal server dan tidak dipublikasikan.",
+        "priceNormal": "$20,000",
+        "priceVip": "$18,000",
+        "note": "Tier entry-level ($20,000) dengan perlengkapan awal, mineral seimbang, dan Trinket resistensi dasar. Probabilitas exact per roll dikelola internal server dan tidak dipublikasikan.",
         "categories": {
           "swords": [
             "Candy Cane Sword (4.0 Dmg | 1.6/s — Sweet Blessing)",
@@ -511,43 +511,43 @@
             "Adhesive Bandage (Bleed Resistance +25%)"
           ],
           "materials": [
-            "Diamond x4",
-            "Emerald x12",
-            "Gold Ingot x16",
-            "Lapis Lazuli x32",
-            "Amethyst Shard x12",
-            "Copper Ingot x32"
+            "Diamond x3",
+            "Emerald x8",
+            "Gold Ingot x12",
+            "Lapis Lazuli x24",
+            "Amethyst Shard x8",
+            "Copper Ingot x24"
           ],
           "utility": [
             "Golden Apple x2",
-            "Bottle o' Enchanting x12",
-            "Name Tag x2",
+            "Bottle o' Enchanting x10",
+            "Name Tag x1",
             "Saddle x1",
-            "Ender Pearl x6",
+            "Ender Pearl x4",
             "Spyglass x1",
             "Trial Key x1"
           ],
           "common": [
-            "Iron Ingot x12",
-            "Coal x32",
-            "Steak x24",
-            "Torch x64",
-            "Oak Log x32"
+            "Iron Ingot x10",
+            "Coal x24",
+            "Steak x16",
+            "Torch x48",
+            "Oak Log x24"
           ],
           "stats": [
-            "Balance +$6,000",
-            "Jackpot +$18,000",
-            "+450 MINING EXP",
-            "+25 Rank Points"
+            "Balance +$4,000",
+            "Jackpot +$12,000",
+            "+350 MINING EXP",
+            "+20 Rank Points"
           ]
         }
       },
       {
         "id": "amber",
         "name": "Amber Crate",
-        "priceNormal": "$50,000",
-        "priceVip": "$45,000",
-        "note": "Tier menengah awal berfokus pada senjata Poison/Crit cepat, Ancient Debris, serta Totem langka.",
+        "priceNormal": "$40,000",
+        "priceVip": "$36,000",
+        "note": "Tier menengah awal ($40,000) berfokus pada senjata Poison/Crit cepat, Ancient Debris, serta Totem langka.",
         "categories": {
           "swords": [
             "Gold Broadsword (6.0 Dmg | 1.6/s — Golden Fortune)",
@@ -562,43 +562,43 @@
             "Band of Force (Knockback +35%)"
           ],
           "materials": [
-            "Diamond x8",
-            "Ancient Debris x2",
+            "Diamond x6",
+            "Ancient Debris x1",
             "Nautilus Shell x2",
-            "Emerald Block x3",
-            "Quartz Block x16",
-            "Breeze Rod x6"
+            "Emerald Block x2",
+            "Quartz Block x12",
+            "Breeze Rod x4"
           ],
           "utility": [
-            "Golden Apple x4",
-            "Bottle o' Enchanting x20",
-            "Blaze Rod x8",
-            "Ender Pearl x10",
-            "Obsidian x16",
-            "Trial Key x2",
+            "Golden Apple x3",
+            "Bottle o' Enchanting x16",
+            "Blaze Rod x6",
+            "Ender Pearl x8",
+            "Obsidian x12",
+            "Trial Key x1",
             "Totem of Undying x1"
           ],
           "common": [
-            "Iron Block x4",
-            "Golden Carrot x24",
-            "Slime Ball x16",
-            "Redstone Block x6",
-            "Scaffolding x48"
+            "Iron Block x3",
+            "Golden Carrot x16",
+            "Slime Ball x12",
+            "Redstone Block x4",
+            "Scaffolding x32"
           ],
           "stats": [
-            "Balance +$12,000",
-            "Jackpot +$35,000",
-            "+900 SMITHING EXP",
-            "+50 Rank Points"
+            "Balance +$9,000",
+            "Jackpot +$28,000",
+            "+750 SMITHING EXP",
+            "+45 Rank Points"
           ]
         }
       },
       {
         "id": "echo",
         "name": "Echo Crate",
-        "priceNormal": "$100,000",
-        "priceVip": "$90,000",
-        "note": "Tier petualang lanjutan dengan pedang mobilitas/serangan jarak menengah, Ominous Trial Key, dan Netherite Scrap.",
+        "priceNormal": "$60,000",
+        "priceVip": "$54,000",
+        "note": "Tier petualang lanjutan ($60,000) dengan pedang mobilitas/serangan jarak menengah, Ominous Trial Key, dan Netherite Scrap.",
         "categories": {
           "swords": [
             "Enchanted Sword (6.5 Dmg | 1.6/s — Arcane Wave)",
@@ -613,43 +613,43 @@
             "Ring of Deflection (Projectile Resistance +15%)"
           ],
           "materials": [
-            "Diamond x16",
-            "Netherite Scrap x3",
-            "Echo Shard x6",
+            "Diamond x10",
+            "Netherite Scrap x2",
+            "Echo Shard x5",
             "Heart of the Sea x1",
             "Sculk Catalyst x1",
             "Netherite Upgrade Template x1"
           ],
           "utility": [
-            "Golden Apple x6",
-            "Bottle o' Enchanting x32",
-            "Wind Charge x32",
+            "Golden Apple x5",
+            "Bottle o' Enchanting x24",
+            "Wind Charge x24",
             "Ominous Trial Key x1",
             "Shulker Shell x2",
             "Totem of Undying x1",
             "Trident x1"
           ],
           "common": [
-            "Obsidian x24",
-            "Prismarine Crystals x32",
-            "Golden Carrot x32",
+            "Obsidian x20",
+            "Prismarine Crystals x24",
+            "Golden Carrot x24",
             "Ghast Tear x4",
-            "Ender Pearl x16"
+            "Ender Pearl x12"
           ],
           "stats": [
-            "Balance +$25,000",
-            "Jackpot +$75,000",
-            "+1,800 LIGHT_WEAPONS EXP",
-            "+100 Rank Points"
+            "Balance +$15,000",
+            "Jackpot +$48,000",
+            "+1,200 LIGHT_WEAPONS EXP",
+            "+75 Rank Points"
           ]
         }
       },
       {
         "id": "lumina",
         "name": "Lumina Crate",
-        "priceNormal": "$300,000",
-        "priceVip": "$270,000",
-        "note": "Tier tinggi berisi pedang AoE & teleportasi taktis, Netherite Ingot, Beacon, dan Trinket armor penetration.",
+        "priceNormal": "$80,000",
+        "priceVip": "$72,000",
+        "note": "Tier tinggi ($80,000) berisi pedang AoE & teleportasi taktis, Netherite Ingot, Beacon, dan Trinket armor penetration.",
         "categories": {
           "swords": [
             "Lazarus (7.0 Dmg | 1.6/s — Second Chance)",
@@ -664,43 +664,43 @@
             "Paladin's Bane (Armor Penetration +30%)"
           ],
           "materials": [
-            "Diamond Block x4",
+            "Diamond Block x2",
             "Netherite Ingot x1",
-            "Ancient Debris x6",
+            "Ancient Debris x3",
             "Nether Star x1",
-            "Netherite Upgrade Template x2",
-            "Heart of the Sea x2"
+            "Netherite Upgrade Template x1",
+            "Heart of the Sea x1"
           ],
           "utility": [
-            "Totem of Undying x2",
+            "Totem of Undying x1",
             "Beacon x1",
             "Enchanted Golden Apple x1",
-            "Ominous Trial Key x2",
-            "Shulker Shell x3",
+            "Ominous Trial Key x1",
+            "Shulker Shell x2",
             "End Crystal x2",
             "Ominous Bottle x2"
           ],
           "common": [
-            "Golden Apple x12",
-            "Bottle o' Enchanting x48",
-            "Crying Obsidian x24",
-            "Blaze Rod x16",
-            "Emerald Block x6"
+            "Golden Apple x8",
+            "Bottle o' Enchanting x32",
+            "Crying Obsidian x16",
+            "Blaze Rod x12",
+            "Emerald Block x4"
           ],
           "stats": [
-            "Balance +$75,000",
-            "Jackpot +$225,000",
-            "+3,500 POWER EXP",
-            "+200 Rank Points"
+            "Balance +$22,000",
+            "Jackpot +$65,000",
+            "+2,000 POWER EXP",
+            "+120 Rank Points"
           ]
         }
       },
       {
         "id": "destiny",
         "name": "Destiny Crate",
-        "priceNormal": "$500,000",
-        "priceVip": "$450,000",
-        "note": "Tier puncak (Endgame) berhadiah 7 pedang terkuat server (termasuk Omega & Katana), Fury Trinket +60% Damage, Heavy Core, dan Dragon Egg.",
+        "priceNormal": "$100,000",
+        "priceVip": "$90,000",
+        "note": "Tier puncak Endgame ($100,000) berhadiah 7 pedang terkuat server (termasuk Omega & Katana), Fury Trinket +60% Damage, Heavy Core, dan Dragon Egg.",
         "categories": {
           "swords": [
             "Blood Butcherer (9.0 Dmg | 1.4/s — Blood Explosion)",
@@ -717,32 +717,32 @@
           ],
           "materials": [
             "Netherite Ingot x2",
-            "Ancient Debris x10",
-            "Diamond Block x6",
+            "Ancient Debris x5",
+            "Diamond Block x3",
             "Heavy Core x1",
             "Nether Star x2",
-            "Netherite Upgrade Template x3"
+            "Netherite Upgrade Template x2"
           ],
           "utility": [
             "Beacon x1",
             "Dragon Egg x1",
-            "Enchanted Golden Apple x2",
-            "Totem of Undying x3",
-            "Shulker Shell x4",
+            "Enchanted Golden Apple x1",
+            "Totem of Undying x2",
+            "Shulker Shell x3",
             "Trident x1"
           ],
           "common": [
-            "Golden Apple x16",
-            "Bottle o' Enchanting x64",
-            "Emerald Block x10",
+            "Golden Apple x12",
+            "Bottle o' Enchanting x48",
+            "Emerald Block x6",
             "Ender Pearl x16",
-            "Echo Shard x12"
+            "Echo Shard x10"
           ],
           "stats": [
-            "Balance +$135,000",
-            "Jackpot +$375,000",
-            "+8,000 POWER EXP",
-            "+400 Rank Points"
+            "Balance +$30,000",
+            "Jackpot +$85,000",
+            "+3,200 POWER EXP",
+            "+180 Rank Points"
           ]
         }
       }
@@ -1252,7 +1252,7 @@
       "icon": "skull",
       "toc": [
         "Trial Chamber & 21 Custom Vault Keys",
-        "Stellarity & Dungeon Dunia",
+        "Nether 3x Mob Enhancement",
         "Ender Dragon Boss Buff (Staged)",
         "Tips Persiapan Boss"
       ],
@@ -1264,6 +1264,12 @@
             "Dunia AMORFATI diperkaya 16 datapack petualangan termasuk Terralith, Incendium, Explorify, Tidal Towns, Decubed Dungeons, Dungeons and Taverns (DnT), Stellarity, dan Tru.e-Ending.",
             "Dungeon dari Dungeons and Taverns memiliki 21 jenis Trial Key kustom unik (seperti Shrine Key, Sealing Key, Cave Chamber Key). Vault khusus DnT hanya dapat dibuka memakai custom key pasangan dungeon-nya, bukan Trial Key vanilla biasa."
           ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Nether 3x Mob Enhancement — Aktif Live (LevelledMobs)",
+          "body": "Seluruh mob alami di minecraft:the_nether (Zombified Piglin, Piglin, Piglin Brute, Hoglin, Zoglin, Blaze, Ghast, Magma Cube, Wither Skeleton, Strider, dll.) kini memiliki Max Health 3x, Melee Attack Damage 3x, Ranged Attack 3x, serta penyesuaian seimbang Movement Speed (+12%), Armor Bonus (+0.35), dan Knockback Resistance (+0.35). Loot & XP drop tetap normal."
         },
         {
           "type": "callout",
@@ -1356,7 +1362,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Gerbang Resmi Komunitas AMORFATI",
-          "body": "Semua tautan resmi — Grup WhatsApp, Server Discord, Instagram (@2.9holoclub), dan Link Pendaftaran/Info Lengkap — terpusat di linktr.ee/amorfatimc."
+          "body": "Semua tautan resmi — Grup WhatsApp, Server Discord, Instagram (@amorfati_mc), dan Link Pendaftaran/Info Lengkap — terpusat di linktr.ee/amorfatimc."
         }
       ]
     },
@@ -1435,10 +1441,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 14: Live Fixes vs Staged Next Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 15: Live Fixes vs Staged Next Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 15 (Live & Staged)",
         "Chronicles // 14 (Live & Staged)",
         "Chronicles // 13",
         "Chronicles // 12 & 11"
@@ -1448,13 +1455,23 @@
           "type": "prose",
           "heading": "Transparansi Pembaruan Server",
           "paragraphs": [
-            "Selama server aktif melayani pemain tanpa restart, setiap perbaikan berisiko rendah langsung diterapkan (Live), sementara perubahan plugin Java (JAR) dan penataan ulang paket Resource Pack disimpan teruji (Staged) untuk jendela maintenance berikutnya."
+            "Selama server aktif melayani pemain tanpa restart, setiap perbaikan berisiko rendah langsung diterapkan (Live), sementara perubahan plugin Java (JAR) dan config tanpa hot-reload disimpan teruji (Staged) untuk jendela maintenance berikutnya."
           ]
         },
         {
           "type": "cards",
           "heading": "Kronologi Pembaruan",
           "items": [
+            {
+              "title": "Chronicles // 15 — Live Sekarang",
+              "meta": "DeluxeMenus • ExcellentCrates • LevelledMobs",
+              "body": "Harga Gacha Key diperbarui ($20k Wave, $40k Amber, $60k Echo, $80k Lumina, $100k Destiny; VIP diskon 10%), 150 reward diseimbangkan bebas eksploit jual-ulang, dan mob di minecraft:the_nether diperkuat 3x (Max Health & Attack Damage)."
+            },
+            {
+              "title": "Chronicles // 15 — Staged Next Maintenance",
+              "meta": "NexoAIChat Config • AmorfatiCore JAR",
+              "body": "Pembaruan harga Gacha Key pada prompt AI Sophy (NexoAIChat/config.yml) serta halaman 8 buku panduan in-game AmorfatiCore-1.0.0.jar sudah tersimpan rapi dan akan aktif otomatis saat restart terjadwal berikutnya."
+            },
             {
               "title": "Chronicles // 14 — Live Sekarang",
               "meta": "Applied Tanpa Restart",
@@ -1492,7 +1509,7 @@
       "§6§l5. RANK LEAGUE\n§8─────────────\n§0Pangkat (§3AlonsoLeagues§0) naik otomatis lewat poin dari No Ranked hingga §6Conqueror§0.\n\n§0Cek papan §3TOP RANK §0di Lobby.\n\nGacha & misi memberi §3Rank Points §0tambahan!",
       "§6§l6. VALHALLAMMO\n§8─────────────\n§0Setiap tebasan, tambang, sihir & panen menaikkan level skill di §3/skills§0.\n\nBuka skill tree untuk memperkuat statmu.\n\n§6Info: §0Penggunaan §cElytra §0sedang nonaktif sementara.",
       "§6§l7. CARA KAYA ($)\n§8─────────────\n§0Modal awal §6$10,000§0!\n§1• §0Jual loot di §3/shop\n§1• §0Lelang gear di §3/ah\n§1• §0Buru target §3/bounty\n§1• §0Selesaikan §3Quest §0& §3Vote §0harian (§6$5k-$10k§0)!\n\nVIP dapat bonus jual §a+15%§0.",
-      "§6§l8. GACHA CRATE\n§8─────────────\n§0Beli Key di NPC §3Gacha Key Shop §0(X:48 Z:-65):\n§bWave §0$30k | §6Amber §0$50k\n§3Echo §0$100k | §dLumina §0$300k\n§cDestiny §0$500k\n\n§8VIP hemat diskon §a10%§8!\n§0Isi: /swords & Trinket.",
+      "§6§l8. GACHA CRATE\n§8─────────────\n§0Beli Key di NPC §3Gacha Key Shop §0(X:48 Z:-65):\n§bWave §0$20k | §6Amber §0$40k\n§3Echo §0$60k | §dLumina §0$80k\n§cDestiny §0$100k\n\n§8VIP hemat diskon §a10%§8!\n§0Isi: /swords & Trinket.",
       "§6§l9. QUEST MASTER\n§8─────────────\n§0NPC §3Quest Master §0di Lobby (X:15 Z:8).\n\n8 kategori misi:\n§1Daily, Weekly, Monthly,\n§0serta §3Milestones §0& §3Scrolls§0.\n\n§6Klaim manual §0saat selesai!",
       "§6§l10. BATTLE PASS\n§8─────────────\n§0Temui NPC §3Battle Pass §0di Lobby (X:26 Z:1).\n\n§1Season 1: §030 Level misi dengan reset bulanan.\n\nPemain §6VIP §0mendapat pengali XP Pass §a1.5x §0lebih cepat!",
       "§6§l11. SISTEM PARTY\n§8─────────────\n§0Main bersama regu via §3/party§0!\n\n§1Keuntungan:\n§0• Bagi EXP terdekat\n§0• Aman hadapi Dungeon\n§0• Kejar §3Top Party\n\nAjak teman petualangmu!",
