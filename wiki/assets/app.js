@@ -333,6 +333,10 @@
       activeRoute = sec.id;
       renderSectionView(sec);
     }
+    const main = $('#article-main');
+    if (window.AmorfatiMotion && main) {
+      window.AmorfatiMotion.animateArticleEnter(main);
+    }
   }
 
   function navigateTo(route, updateHash = true) {
@@ -388,6 +392,15 @@
     if (h) activeRoute = h;
 
     document.addEventListener('click', (e) => {
+      const tocLink = e.target.closest('#toc-links a[href^="#"]');
+      if (tocLink) {
+        const id = tocLink.getAttribute('href').slice(1);
+        const target = document.getElementById(id);
+        if (target && window.AmorfatiMotion) {
+          setTimeout(() => window.AmorfatiMotion.flashTarget(target), 120);
+        }
+        return;
+      }
       const routeBtn = e.target.closest('[data-route]');
       if (routeBtn) { e.preventDefault(); navigateTo(routeBtn.getAttribute('data-route')); return; }
       const crateBtn = e.target.closest('[data-crate-tab]');

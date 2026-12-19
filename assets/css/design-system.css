@@ -1,43 +1,72 @@
 /* ==========================================================================
-   AMORFATI — UNSLOPPED MARITIME EDITORIAL DESIGN SYSTEM
-   References: Original AMORFATI site (fd18765) + Chronicles visual palette
-   Fonts: IBM Plex Sans (UI/body), Cinzel (display titles >= 28px), IBM Plex Mono (IPs/commands)
+   AMORFATI — INTEGRATED DESIGN SYSTEM (design.md v1.0 + Tide-Dive Motion)
+   Colors: Deep Midnight Navy (#070D19), Amber Gold (#D8B05B/#F7E3A1), Tide Cyan (#4CC9F0)
+   Fonts: Cinzel (Display ALL CAPS), Inter (Clean Body/UI), IBM Plex Mono (IPs/Commands)
    ========================================================================== */
 
 :root {
-  --bg-page: #090c11;
-  --bg-deep: #0d1118;
-  --bg-surface: #111620;
-  --bg-raised: #181f2c;
+  /* === design.md Official Tokens === */
+  --color-gold-light: #F7E3A1;
+  --color-gold-primary: #D8B05B;
+  --color-gold-dark: #9E762E;
 
-  --border-hairline: rgba(236, 232, 223, 0.09);
-  --border-strong: rgba(236, 232, 223, 0.16);
-  --border-gold: rgba(201, 162, 75, 0.45);
+  --color-tide-cyan: #4CC9F0;
+  --color-tide-teal: #2A9D8F;
 
-  --text-primary: #ece8df;
-  --text-secondary: #a3acba;
-  --text-muted: #768092;
+  --color-bg-deep: #070D19;
+  --color-bg-navy: #0D1829;
+  --color-surface-card: rgba(11, 21, 38, 0.86);
+  --color-surface-elevated: rgba(17, 30, 52, 0.90);
 
-  --accent-gold: #c9a24b;
-  --accent-gold-hover: #dbb766;
-  --accent-gold-text: #dec075;
-  --link-sea: #72b8cc;
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #94A3B8;
 
-  --ok: #4cc38a;
-  --warn: #d4a74e;
-  --err: #e56a6a;
-  --dev: #9b8ec9;
+  --color-border-gold: rgba(216, 176, 91, 0.45);
+  --color-border-gold-subtle: rgba(216, 176, 91, 0.22);
+  --color-border-cyan: rgba(76, 201, 240, 0.45);
+  --color-border-subtle: rgba(148, 163, 184, 0.20);
 
-  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --color-buff: #4ADE80;
+  --color-debuff: #F87171;
+  --color-magic: #A78BFA;
+  --color-info: #38BDF8;
+
+  /* === Aliases for existing templates (zero breakage) === */
+  --bg-page: var(--color-bg-deep);
+  --bg-deep: var(--color-bg-navy);
+  --bg-surface: var(--color-surface-card);
+  --bg-raised: var(--color-surface-elevated);
+
+  --border-hairline: var(--color-border-subtle);
+  --border-strong: rgba(216, 176, 91, 0.28);
+  --border-gold: var(--color-border-gold);
+
+  --text-primary: var(--color-text-primary);
+  --text-secondary: var(--color-text-secondary);
+  --text-muted: #7C8CA4;
+
+  --accent-gold: var(--color-gold-primary);
+  --accent-gold-hover: #E5C270;
+  --accent-gold-text: var(--color-gold-light);
+  --link-sea: var(--color-tide-cyan);
+
+  --ok: var(--color-buff);
+  --warn: var(--color-gold-primary);
+  --err: var(--color-debuff);
+  --dev: var(--color-magic);
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-display: 'Cinzel', Georgia, 'Times New Roman', serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
 
-  --container: 1160px;
+  --container: 1180px;
   --nav-h: 64px;
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --gradient-gold-text: linear-gradient(180deg, #FFF3C4 0%, #D8B05B 55%, #9E762E 100%);
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.55);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -87,10 +116,52 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .display-title {
   margin: 0;
   font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  background: var(--gradient-gold-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.eyebrow-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
   font-weight: 500;
-  line-height: 1.08;
-  letter-spacing: -0.01em;
-  color: var(--accent-gold-text);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-tide-cyan);
+}
+.eyebrow-label::after {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: rgba(76, 201, 240, 0.55);
+}
+
+.tagline-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-tide-teal);
+}
+.tagline-rule::before,
+.tagline-rule::after {
+  content: '';
+  width: 44px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(216, 176, 91, 0.65), transparent);
 }
 
 .section-heading {
@@ -438,12 +509,45 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 
 code {
   font-family: var(--font-mono);
-  font-size: 0.86em;
-  color: var(--text-primary);
-  background: rgba(24, 31, 44, 0.9);
-  padding: 1px 6px;
+  font-size: 0.85em;
+  color: var(--color-tide-cyan);
+  background: rgba(76, 201, 240, 0.1);
+  padding: 2px 7px;
   border-radius: 4px;
-  border: 1px solid var(--border-hairline);
+  border: 1px solid rgba(76, 201, 240, 0.35);
+}
+
+kbd, .keycap {
+  font-family: var(--font-mono);
+  font-size: 0.78em;
+  color: var(--color-gold-light);
+  background: #0B1526;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid rgba(216, 176, 91, 0.5);
+}
+
+.step-badge-gold,
+.step-badge-cyan {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.step-badge-gold {
+  border: 1px solid var(--color-gold-primary);
+  color: var(--color-gold-light);
+  background: rgba(216, 176, 91, 0.12);
+}
+.step-badge-cyan {
+  border: 1px solid var(--color-tide-cyan);
+  color: var(--color-tide-cyan);
+  background: rgba(76, 201, 240, 0.12);
 }
 
 .mono-addr {

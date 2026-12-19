@@ -9,8 +9,9 @@
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/design-system.css" />
+  <link rel="stylesheet" href="../assets/css/motion.css" />
   <style>
     .upd-main { padding: 32px 0 48px; }
     .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
@@ -70,8 +71,8 @@
       <button type="button" class="filter-btn" data-cat="bugfix">Bug Fix &amp; Tech</button>
     </div>
 
-    <section class="patch-stack" id="patch-list">
-      <article class="surface-card featured-rule" data-cats="economy combat bugfix">
+    <section class="patch-stack" id="patch-list" data-reveal-stagger="65">
+      <article class="surface-card featured-rule" data-cats="economy combat bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title">Chronicles // 15 &mdash; Gacha Ekonomi &amp; The Nether 3&times;</h2>
@@ -86,7 +87,7 @@
         </ul>
       </article>
 
-      <article class="surface-card" data-cats="economy visual bugfix">
+      <article class="surface-card" data-cats="economy visual bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title">Chronicles // 15 Maintenance &mdash; Vote Key Gacha, Non-Admin Crate Fix &amp; Chronicles // 14</h2>
@@ -102,7 +103,7 @@
         </ul>
       </article>
 
-      <article class="surface-card" data-cats="visual bugfix">
+      <article class="surface-card" data-cats="visual bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title">Chronicles // 14 &mdash; TAB Rank Icons &amp; AMORFATI Wiki</h2>
@@ -116,7 +117,7 @@
         </ul>
       </article>
 
-      <article class="surface-card" data-cats="economy combat bugfix">
+      <article class="surface-card" data-cats="economy combat bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title">Chronicles // 13 &mdash; VIP Benefits, Gacha Rework &amp; Auto-Pack</h2>
@@ -130,7 +131,7 @@
         </ul>
       </article>
 
-      <article class="surface-card" data-cats="visual combat bugfix">
+      <article class="surface-card" data-cats="visual combat bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title">Chronicles // 11 &amp; 12 &mdash; Last Location, Prefix &amp; /classdisplay</h2>
@@ -148,6 +149,7 @@
 
   <div id="am-footer"></div>
   <script src="../assets/js/site-shell.js"></script>
+  <script src="../assets/js/motion.js"></script>
   <script>
     (function () {
       const btns = Array.from(document.querySelectorAll('.filter-btn'));
@@ -159,7 +161,13 @@
           const cat = b.getAttribute('data-cat');
           cards.forEach((c) => {
             const list = (c.getAttribute('data-cats') || '').split(' ');
-            c.classList.toggle('hidden-patch', cat !== 'all' && !list.includes(cat));
+            const show = cat === 'all' || list.includes(cat);
+            c.classList.toggle('hidden-patch', !show);
+            if (show && window.AmorfatiMotion && !window.AmorfatiMotion.prefersReduced()) {
+              c.classList.remove('patch-animate-in');
+              void c.offsetWidth;
+              c.classList.add('patch-animate-in');
+            }
           });
         });
       });

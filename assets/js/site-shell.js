@@ -23,11 +23,20 @@
     window.amorfatiToast._t = setTimeout(() => el.classList.remove('show'), 2500);
   };
 
-  window.amorfatiCopy = function (text, feedback) {
+  window.amorfatiCopy = function (text, feedback, triggerEl) {
+    const pulse = () => {
+      window.amorfatiToast(feedback || `Disalin: ${text}`);
+      const btn = triggerEl || document.activeElement;
+      if (btn && btn.classList && btn.matches('button, code, .cmd-pill')) {
+        btn.classList.add('is-copied');
+        clearTimeout(btn._cpT);
+        btn._cpT = setTimeout(() => btn.classList.remove('is-copied'), 900);
+      }
+    };
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => window.amorfatiToast(feedback || `Disalin: ${text}`));
+      navigator.clipboard.writeText(text).then(pulse).catch(pulse);
     } else {
-      window.amorfatiToast(feedback || text);
+      pulse();
     }
   };
 
@@ -54,6 +63,7 @@
             </button>
           </div>
         </div>
+        <div id="am-progress" class="scroll-progress-bar" aria-hidden="true"></div>
       </nav>
       <div id="am-mobile-drawer" class="mobile-nav-drawer" aria-hidden="true">
         <ul class="mobile-nav-list">${linksHtml}</ul>
@@ -72,12 +82,12 @@
   const footHost = document.getElementById('am-footer');
   if (footHost) {
     footHost.innerHTML = `
-      <footer class="site-footer">
+      <footer class="site-footer" style="border-top:1px solid rgba(216,176,91,0.32);">
         <div class="footer-grid">
           <div>
-            <strong style="color:var(--text-primary);font-weight:500;">AMORFATI — A Song of Tide and Amber</strong>
+            <strong style="color:var(--color-gold-light,#F7E3A1);font-family:var(--font-display);letter-spacing:0.08em;font-weight:600;">AMORFATI &mdash; A SONG OF TIDE AND AMBER</strong>
             <span style="margin-left:8px;">&middot; Holoclub Studios &copy; 2020–2026</span>
-            <div style="margin-top:4px;">
+            <div style="margin-top:6px;">
               Java: <code>amorfati.raznar.net</code> (1.21.11–26.4) &middot;
               Bedrock: <code>amorfatimc.raznar.net</code> Port <code>19200</code>
             </div>

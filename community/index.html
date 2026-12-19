@@ -9,8 +9,9 @@
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/design-system.css" />
+  <link rel="stylesheet" href="../assets/css/motion.css" />
   <style>
     .comm-main { padding: 36px 0 48px; display: grid; gap: 28px; }
     .comm-split {
@@ -52,7 +53,7 @@
   </header>
 
   <main class="wrap comm-main">
-    <section class="surface-card featured-rule comm-split" aria-label="Gerbang Linktree Resmi">
+    <section class="surface-card featured-rule comm-split" data-reveal="dive" aria-label="Gerbang Linktree Resmi">
       <div>
         <h2 style="margin:0 0 8px;font-family:var(--font-display);font-weight:500;font-size:1.35rem;color:var(--text-primary);">Pusat Tautan Resmi AMORFATI</h2>
         <p style="margin:0 0 16px;color:var(--text-secondary);">
@@ -69,8 +70,8 @@
       </a>
     </section>
 
-    <section class="grid-3">
-      <article class="surface-card">
+    <section class="grid-3" data-reveal-stagger="70">
+      <article class="surface-card" data-reveal="scale">
         <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Alamat Koneksi Server</h3>
         <ul class="clean-list">
           <li><strong>Java Edition:</strong> <code>amorfati.raznar.net</code> (1.21.11 – 26.4)</li>
@@ -78,13 +79,13 @@
         </ul>
       </article>
 
-      <article class="surface-card">
+      <article class="surface-card" data-reveal="scale">
         <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Instagram &amp; Sosmed</h3>
         <div class="meta-line" style="margin-bottom:8px;">@amorfati_mc</div>
         <p style="margin:0;color:var(--text-secondary);">Ikuti pembaruan Chronicles, galeri karya komunitas, serta pengumuman event musiman.</p>
       </article>
 
-      <article class="surface-card">
+      <article class="surface-card" data-reveal="scale">
         <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Hadiah Vote Harian</h3>
         <div class="meta-line" style="margin-bottom:8px;">minecraft-mp.com/server-s368381</div>
         <p style="margin:0;color:var(--text-secondary);">Setiap vote menghadiahkan 1&times; Key Gacha acak berurutan dari tier Wave hingga Destiny.</p>
@@ -113,5 +114,6 @@
 
   <div id="am-footer"></div>
   <script src="../assets/js/site-shell.js"></script>
+  <script src="../assets/js/motion.js"></script>
 </body>
 </html>

@@ -1,0 +1,593 @@
+/* ==========================================================================
+   AMORFATI — TIDE-DIVE MOTION DESIGN SYSTEM
+   Motion Reference: https://www.tiktok.com/@nafisszzz/video/7271951671914138885
+   Visual Identity: design.md (Deep Midnight Navy, Amber Gold, Tide Cyan)
+   GPU-only: transform & opacity — respects prefers-reduced-motion.
+   ========================================================================== */
+
+:root {
+  /* Calibrated from frame-by-frame inspection of ref_video.mp4 (30fps) */
+  --motion-instant: 120ms;
+  --motion-fast: 180ms;
+  --motion-base: 320ms;
+  --motion-slow: 540ms;
+  --motion-carousel: 680ms; /* Observed ~0.17s -> 1.00s smooth slide + card expand */
+  --motion-dive: 780ms;     /* Observed ~0.00s -> 0.78s hero fade/dive settle */
+
+  --ease-tide: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-dive: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-ui: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --stagger-step: 75ms;
+}
+
+/* ==========================================================================
+   1. STICKY NAVBAR DEPTH STATE & READING PROGRESS RAIL
+   ========================================================================== */
+.site-nav {
+  transition: background-color var(--motion-base) var(--ease-ui),
+              border-color var(--motion-base) var(--ease-ui),
+              box-shadow var(--motion-base) var(--ease-ui);
+}
+.site-nav.is-scrolled {
+  background: rgba(7, 13, 25, 0.94);
+  border-bottom-color: rgba(216, 176, 91, 0.28);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.38);
+}
+
+.scroll-progress-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-tide-cyan, #4CC9F0), var(--color-gold-primary, #D8B05B));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--motion-fast) var(--ease-ui);
+  will-change: transform;
+}
+.scroll-progress-bar.is-visible { opacity: 1; }
+
+/* Smooth mobile drawer */
+.mobile-nav-drawer {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(0, -10px, 0);
+  transition: opacity var(--motion-fast) var(--ease-tide),
+              transform var(--motion-base) var(--ease-tide),
+              visibility var(--motion-base);
+}
+.mobile-nav-drawer.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translate3d(0, 0, 0);
+}
+
+/* ==========================================================================
+   2. HERO OPENING ARRIVAL & PARALLAX DIVE SEAM
+   ========================================================================== */
+@keyframes am-dive-rise {
+  from { opacity: 0; transform: translate3d(0, 20px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes am-emblem-arrive {
+  from { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.94); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+.hero-arrive-1 { animation: am-emblem-arrive var(--motion-dive) var(--ease-dive) 60ms both; }
+.hero-arrive-2 { animation: am-dive-rise var(--motion-dive) var(--ease-dive) 145ms both; }
+.hero-arrive-3 { animation: am-dive-rise var(--motion-dive) var(--ease-dive) 235ms both; }
+.hero-arrive-4 { animation: am-dive-rise var(--motion-dive) var(--ease-dive) 330ms both; }
+.hero-arrive-5 { animation: am-dive-rise var(--motion-slow) var(--ease-tide) 420ms both; }
+
+/* GPU-accelerated parallax layer driven by motion.js */
+.masthead-bg[data-parallax-bg],
+.depth-bg[data-parallax-bg] {
+  transform: translate3d(0, 0, 0) scale(1.06);
+  will-change: transform;
+}
+.masthead-inner[data-parallax-hero] {
+  will-change: transform, opacity;
+}
+
+/* Subtle waterline wave seam echoing the reference surface->ocean dive */
+.waterline-seam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 54px;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+  line-height: 0;
+}
+.waterline-seam svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Ambient diagonal caustic rays (subtle tide glow inside deep ocean bands) */
+.ocean-stage {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #070D19 0%, #0A1527 45%, #070D19 100%);
+}
+.ocean-rays {
+  position: absolute;
+  inset: -12% -10% -12% -10%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    linear-gradient(118deg, transparent 22%, rgba(76, 201, 240, 0.055) 28%, transparent 34%),
+    linear-gradient(112deg, transparent 48%, rgba(216, 176, 91, 0.04) 52%, transparent 57%),
+    linear-gradient(122deg, transparent 66%, rgba(76, 201, 240, 0.045) 72%, transparent 79%);
+  opacity: 0.72;
+  animation: am-ray-drift 18s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+}
+@keyframes am-ray-drift {
+  0%   { transform: translate3d(-1.5%, -1%, 0); opacity: 0.52; }
+  100% { transform: translate3d(1.5%, 1%, 0); opacity: 0.85; }
+}
+.ocean-stage > :not(.ocean-rays):not(.depth-bg):not(.depth-scrim) {
+  position: relative;
+  z-index: 2;
+}
+
+/* Subtle slow depth-mote dots (CSS-only, ultra lightweight) */
+.ocean-motes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background-image:
+    radial-gradient(2px 2px at 14% 28%, rgba(76, 201, 240, 0.35), transparent),
+    radial-gradient(1.5px 1.5px at 32% 68%, rgba(247, 227, 161, 0.28), transparent),
+    radial-gradient(2px 2px at 64% 22%, rgba(76, 201, 240, 0.25), transparent),
+    radial-gradient(1.5px 1.5px at 78% 74%, rgba(247, 227, 161, 0.22), transparent),
+    radial-gradient(1.5px 1.5px at 88% 40%, rgba(76, 201, 240, 0.28), transparent);
+  animation: am-mote-rise 22s linear infinite;
+}
+@keyframes am-mote-rise {
+  0%   { transform: translate3d(0, 12px, 0); opacity: 0.45; }
+  50%  { opacity: 0.85; }
+  100% { transform: translate3d(0, -18px, 0); opacity: 0.45; }
+}
+
+/* ==========================================================================
+   3. SCROLL-TRIGGERED DIVE REVEALS (Progressive Enhancement)
+   Only hides elements once JS sets .am-motion-ready on <html> so no-JS stays visible.
+   ========================================================================== */
+.am-motion-ready [data-reveal] {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: opacity var(--motion-slow) var(--ease-dive),
+              transform var(--motion-slow) var(--ease-dive);
+}
+.am-motion-ready [data-reveal="dive"] {
+  transform: translate3d(0, 26px, 0);
+}
+.am-motion-ready [data-reveal="fade"] {
+  transform: translate3d(0, 12px, 0);
+}
+.am-motion-ready [data-reveal="scale"] {
+  transform: translate3d(0, 18px, 0) scale(0.975);
+}
+.am-motion-ready [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* ==========================================================================
+   4. SIGNATURE INTERACTIVE 3-CARD FOCUS CAROUSEL
+   Direct replication of carousel_detail.png (center card expands, slide track shifts)
+   ========================================================================== */
+.dive-carousel {
+  position: relative;
+  width: 100%;
+  padding: 20px 0 8px;
+}
+
+.dive-carousel-viewport {
+  overflow: hidden;
+  padding: 22px 6px 26px;
+}
+
+.dive-carousel-track {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  transition: transform var(--motion-carousel) var(--ease-dive);
+  will-change: transform;
+}
+
+.dive-card {
+  position: relative;
+  flex: 0 0 calc((100% - 40px) / 3);
+  padding: 28px 24px 24px;
+  border-radius: 10px;
+  border: 1px solid rgba(216, 176, 91, 0.24);
+  background: rgba(11, 21, 38, 0.86);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0.72;
+  transform: translate3d(0, 0, 0) scale(0.96);
+  transition: transform var(--motion-carousel) var(--ease-dive),
+              opacity var(--motion-carousel) var(--ease-dive),
+              border-color var(--motion-base) var(--ease-ui),
+              box-shadow var(--motion-base) var(--ease-ui),
+              background-color var(--motion-base) var(--ease-ui);
+  cursor: pointer;
+}
+
+.dive-card:hover {
+  opacity: 0.92;
+  border-color: rgba(216, 176, 91, 0.45);
+}
+
+.dive-card.is-active {
+  opacity: 1;
+  transform: translate3d(0, -10px, 0) scale(1.035);
+  border-color: rgba(216, 176, 91, 0.65);
+  background: rgba(17, 30, 52, 0.94);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.62), 0 0 24px rgba(216, 176, 91, 0.16);
+}
+
+/* Signature notched top/bottom hairline accent matching design.md */
+.dive-card::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border-radius: 6px;
+  border: 1px solid rgba(216, 176, 91, 0.1);
+  pointer-events: none;
+  transition: border-color var(--motion-base) var(--ease-ui);
+}
+.dive-card.is-active::before {
+  border-color: rgba(76, 201, 240, 0.28);
+}
+
+.dive-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dive-card-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid rgba(216, 176, 91, 0.55);
+  background: radial-gradient(circle at 35% 30%, rgba(247, 227, 161, 0.16), rgba(7, 13, 25, 0.92));
+  display: grid;
+  place-items: center;
+  color: var(--color-gold-light, #F7E3A1);
+  transition: transform var(--motion-carousel) var(--ease-dive), border-color var(--motion-base) var(--ease-ui);
+}
+.dive-card.is-active .dive-card-badge {
+  transform: translate3d(0, -4px, 0) scale(1.06);
+  border-color: var(--color-tide-cyan, #4CC9F0);
+  color: var(--color-tide-cyan, #4CC9F0);
+}
+.dive-card-badge svg { width: 22px; height: 22px; stroke-width: 1.65; }
+
+.dive-card-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--color-tide-cyan, #4CC9F0);
+  letter-spacing: 0.08em;
+}
+
+.dive-card-title {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.12rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-gold-light, #F7E3A1);
+}
+
+.dive-card-tag {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* Smooth vertical description expansion on active card (mirrors reference!) */
+.dive-card-expand {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows var(--motion-carousel) var(--ease-dive),
+              opacity var(--motion-base) var(--ease-tide);
+}
+.dive-card-expand > div { overflow: hidden; }
+.dive-card.is-active .dive-card-expand {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.dive-card-desc {
+  margin: 6px 0 0;
+  font-size: 0.89rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.dive-card-foot {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dive-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--color-tide-cyan, #4CC9F0);
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(76, 201, 240, 0.35);
+  background: rgba(76, 201, 240, 0.08);
+  transition: background-color var(--motion-fast) var(--ease-ui),
+              border-color var(--motion-fast) var(--ease-ui),
+              transform var(--motion-fast) var(--ease-ui);
+}
+.dive-card-link:hover {
+  background: rgba(76, 201, 240, 0.16);
+  border-color: var(--color-tide-cyan, #4CC9F0);
+  color: #fff;
+}
+
+/* Prev / Progress Bar / Next Controls (replicates reference bottom rail) */
+.dive-controls {
+  margin-top: 6px;
+  display: grid;
+  grid-template-columns: auto minmax(80px, 280px) auto;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.dive-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 4px;
+  border: 1px solid rgba(216, 176, 91, 0.45);
+  background: rgba(11, 21, 38, 0.9);
+  color: var(--color-gold-light, #F7E3A1);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--motion-fast) var(--ease-ui),
+              border-color var(--motion-fast) var(--ease-ui),
+              box-shadow var(--motion-fast) var(--ease-ui),
+              transform var(--motion-instant) var(--ease-ui);
+}
+.dive-nav-btn:hover {
+  background: rgba(216, 176, 91, 0.14);
+  border-color: var(--color-gold-primary, #D8B05B);
+  box-shadow: 0 0 18px rgba(216, 176, 91, 0.2);
+}
+.dive-nav-btn:active { transform: scale(0.97); }
+.dive-nav-btn:disabled { opacity: 0.4; cursor: default; }
+
+.dive-progress-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.dive-progress-seg {
+  flex: 1;
+  height: 3px;
+  border-radius: 99px;
+  border: none;
+  padding: 0;
+  background: rgba(148, 163, 184, 0.25);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: background-color var(--motion-fast) var(--ease-ui);
+}
+.dive-progress-seg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--color-tide-cyan, #4CC9F0), var(--color-gold-primary, #D8B05B));
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  transition: transform var(--motion-carousel) var(--ease-dive);
+}
+.dive-progress-seg.is-active::after {
+  transform: scaleX(1);
+}
+
+/* ==========================================================================
+   5. MICRO-INTERACTIONS (Buttons, Copy Pulse, Cards, Links, Headings)
+   ========================================================================== */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  transition: background-color var(--motion-fast) var(--ease-ui),
+              box-shadow var(--motion-base) var(--ease-ui),
+              transform var(--motion-instant) var(--ease-ui);
+}
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.28) 50%, transparent 70%);
+  transform: translate3d(-120%, 0, 0);
+  transition: transform 620ms var(--ease-dive);
+  pointer-events: none;
+}
+.btn-primary:hover::after { transform: translate3d(120%, 0, 0); }
+.btn-primary:hover { box-shadow: 0 0 22px rgba(216, 176, 91, 0.28); }
+
+.btn-compact,
+.cmd-pill {
+  transition: border-color var(--motion-fast) var(--ease-ui),
+              background-color var(--motion-fast) var(--ease-ui),
+              color var(--motion-fast) var(--ease-ui),
+              box-shadow var(--motion-fast) var(--ease-ui),
+              transform var(--motion-instant) var(--ease-ui);
+}
+.is-copied {
+  border-color: var(--color-tide-cyan, #4CC9F0) !important;
+  color: var(--color-tide-cyan, #4CC9F0) !important;
+  box-shadow: 0 0 0 3px rgba(76, 201, 240, 0.22) !important;
+}
+
+.surface-card,
+.dir-item {
+  transition: border-color var(--motion-base) var(--ease-ui),
+              transform var(--motion-base) var(--ease-tide),
+              background-color var(--motion-base) var(--ease-ui),
+              box-shadow var(--motion-base) var(--ease-ui);
+}
+.surface-card:hover {
+  border-color: rgba(216, 176, 91, 0.42);
+  transform: translate3d(0, -3px, 0);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+}
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.link-arrow .arr {
+  display: inline-block;
+  transition: transform var(--motion-fast) var(--ease-tide);
+}
+.link-arrow:hover .arr { transform: translate3d(4px, 0, 0); }
+
+/* Filter transition (Updates page) */
+@keyframes am-patch-in {
+  from { opacity: 0; transform: translate3d(0, 10px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.patch-animate-in {
+  animation: am-patch-in var(--motion-base) var(--ease-tide) both;
+}
+
+/* ==========================================================================
+   6. WIKI-SPECIFIC RESTRAINED MOTION
+   ========================================================================== */
+@keyframes am-article-in {
+  from { opacity: 0; transform: translate3d(0, 10px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.article-enter {
+  animation: am-article-in 260ms var(--ease-tide) both;
+}
+
+@keyframes am-heading-flash {
+  0%   { background-color: rgba(76, 201, 240, 0.22); }
+  100% { background-color: transparent; }
+}
+.heading-flash {
+  animation: am-heading-flash 1200ms var(--ease-ui) both;
+  border-radius: 4px;
+}
+
+.modal-backdrop {
+  transition: opacity var(--motion-fast) var(--ease-ui);
+}
+.modal-backdrop.open .search-dialog {
+  animation: am-modal-pop 200ms var(--ease-dive) both;
+}
+@keyframes am-modal-pop {
+  from { opacity: 0; transform: translate3d(0, -10px, 0) scale(0.98); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+/* ==========================================================================
+   7. RESPONSIVE SIMPLIFICATION (Mobile & Tablet)
+   ========================================================================== */
+@media (max-width: 960px) {
+  .dive-card {
+    flex: 0 0 calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 720px) {
+  .dive-carousel-viewport { padding: 14px 4px 18px; }
+  .dive-card {
+    flex: 0 0 100%;
+    opacity: 1;
+    transform: none;
+  }
+  .dive-card.is-active {
+    transform: none;
+  }
+  .dive-card-expand {
+    grid-template-rows: 1fr;
+    opacity: 1;
+  }
+  .dive-controls {
+    grid-template-columns: auto minmax(60px, 140px) auto;
+    gap: 10px;
+  }
+  .dive-nav-btn { padding: 0 12px; font-size: 0.8rem; }
+  .ocean-motes { display: none; }
+  .ocean-rays { opacity: 0.4; animation: none; }
+  .surface-card:hover { transform: none; }
+}
+
+/* ==========================================================================
+   8. REDUCED MOTION (Strict WCAG / Accessibility compliance)
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .ocean-rays,
+  .ocean-motes,
+  .hero-arrive-1,
+  .hero-arrive-2,
+  .hero-arrive-3,
+  .hero-arrive-4,
+  .hero-arrive-5,
+  .article-enter,
+  .patch-animate-in,
+  .heading-flash {
+    animation: none !important;
+  }
+  .am-motion-ready [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .dive-carousel-track,
+  .dive-card,
+  .dive-card-expand,
+  .dive-progress-seg::after,
+  .scroll-progress-bar,
+  .masthead-bg[data-parallax-bg],
+  .masthead-inner[data-parallax-hero] {
+    transition: none !important;
+    transform: none !important;
+  }
+  .masthead-inner[data-parallax-hero] {
+    opacity: 1 !important;
+  }
+}

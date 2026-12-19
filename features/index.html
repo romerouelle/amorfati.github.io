@@ -9,8 +9,9 @@
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/design-system.css" />
+  <link rel="stylesheet" href="../assets/css/motion.css" />
   <style>
     .feat-main { padding: 36px 0 48px; display: grid; gap: 40px; }
     .sec-title {
@@ -43,9 +44,9 @@
 
   <main class="wrap feat-main">
     <section>
-      <h2 class="sec-title">6 Pilar Ekosistem AMORFATI</h2>
-      <div class="grid-2">
-        <article class="surface-card featured-rule">
+      <h2 class="sec-title" data-reveal="fade">6 Pilar Ekosistem AMORFATI</h2>
+      <div class="grid-2" data-reveal-stagger="65">
+        <article class="surface-card featured-rule" data-reveal="dive">
           <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Akses &amp; Cross-Play</h3>
           <div class="meta-line" style="margin-bottom:10px;">Java 1.21.11–26.4 &bull; Bedrock Port 19200</div>
           <ul class="clean-list">
@@ -55,7 +56,7 @@
           </ul>
         </article>
 
-        <article class="surface-card">
+        <article class="surface-card" data-reveal="dive">
           <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">RPG, Races &amp; Combat</h3>
           <div class="meta-line" style="margin-bottom:10px;">ValhallaMMO &bull; 64 MoreSwords &bull; 10 Trinkets</div>
           <ul class="clean-list">
@@ -65,7 +66,7 @@
           </ul>
         </article>
 
-        <article class="surface-card">
+        <article class="surface-card" data-reveal="dive">
           <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">World &amp; Progression</h3>
           <div class="meta-line" style="margin-bottom:10px;">Last Location &bull; Nether 3&times; &bull; Dungeons &amp; Taverns</div>
           <ul class="clean-list">
@@ -75,7 +76,7 @@
           </ul>
         </article>
 
-        <article class="surface-card">
+        <article class="surface-card" data-reveal="dive">
           <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Economy, Gacha &amp; Vote Key</h3>
           <div class="meta-line" style="margin-bottom:10px;">Wave ($20k) – Destiny ($100k)</div>
           <ul class="clean-list">
@@ -85,7 +86,7 @@
           </ul>
         </article>
 
-        <article class="surface-card">
+        <article class="surface-card" data-reveal="dive">
           <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Social &amp; AI Interactive</h3>
           <div class="meta-line" style="margin-bottom:10px;">Party &bull; @sophy AI &bull; Leaderboard</div>
           <ul class="clean-list">
@@ -95,7 +96,7 @@
           </ul>
         </article>
 
-        <article class="surface-card">
+        <article class="surface-card" data-reveal="dive">
           <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Survival &amp; Security</h3>
           <div class="meta-line" style="margin-bottom:10px;">GriefPrevention &bull; AuthMe &bull; Anti-Xray</div>
           <ul class="clean-list">
@@ -107,26 +108,48 @@
       </div>
     </section>
 
-    <section>
-      <h2 class="sec-title">Identitas Pemain: Race, Class &amp; Party</h2>
-      <div class="grid-3">
-        <article class="surface-card">
-          <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">3 Ras Utama</h3>
-          <p style="margin:0;color:var(--text-secondary);">Human, Elf, dan Dwarf dari ValhallaRaces masing-masing membawa keunggulan serta kelemahan stat pasif yang tampil pada belowname.</p>
-        </article>
-        <article class="surface-card">
-          <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">9 Class Tempur</h3>
-          <p style="margin:0;color:var(--text-secondary);">Mencakup 3 cabang spesialisasi tempur &amp; profesi. Atur tampilannya lewat <code>/classdisplay</code>; lihat tabel lengkap di <a href="../wiki/#02-player-progression">Wiki Progression</a>.</p>
-        </article>
-        <article class="surface-card">
-          <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Regu Party Co-op</h3>
-          <p style="margin:0;color:var(--text-secondary);">Gunakan <code>/party</code> untuk berbagi EXP saat menaklukkan Dungeons &amp; Taverns, The Nether 3&times;, maupun The End.</p>
-        </article>
+    <section class="ocean-stage" style="padding:36px 24px 28px;border-radius:12px;border:1px solid rgba(216,176,91,0.25);" data-reveal="dive">
+      <div class="ocean-rays" aria-hidden="true"></div>
+      <div style="text-align:center;margin-bottom:8px;">
+        <span class="eyebrow-label">ValhallaMMO // Showcase</span>
+        <h2 class="section-heading" style="margin-top:8px;">Identitas Pemain: Race, Class &amp; Party</h2>
+      </div>
+      <div class="dive-carousel" data-dive-carousel data-initial-index="1">
+        <div class="dive-carousel-viewport">
+          <div class="dive-carousel-track" role="tablist">
+            <article class="dive-card" role="tab" tabindex="0">
+              <div class="dive-card-top"><span class="dive-card-num">RACE</span></div>
+              <h3 class="dive-card-title">3 Ras Utama</h3>
+              <div class="dive-card-tag">Human &bull; Elf &bull; Dwarf</div>
+              <div class="dive-card-expand"><div><p class="dive-card-desc">Masing-masing membawa keunggulan &amp; kelemahan pasif yang tampil langsung pada belowname pemain.</p></div></div>
+              <div class="dive-card-foot"><a href="../wiki/#02-player-progression" class="dive-card-link">Detail Ras &rsaquo;</a></div>
+            </article>
+            <article class="dive-card is-active" role="tab" tabindex="0">
+              <div class="dive-card-top"><span class="dive-card-num">CLASS</span></div>
+              <h3 class="dive-card-title">9 Class Tempur</h3>
+              <div class="dive-card-tag">Combat &bull; Crafting &bull; Gathering</div>
+              <div class="dive-card-expand"><div><p class="dive-card-desc">Tiga cabang spesialisasi RPG dari ValhallaRaces. Atur badge tampilannya di TAB &amp; chat lewat <code>/classdisplay</code>.</p></div></div>
+              <div class="dive-card-foot"><a href="../wiki/#02-player-progression" class="dive-card-link">Detail Class &rsaquo;</a></div>
+            </article>
+            <article class="dive-card" role="tab" tabindex="0">
+              <div class="dive-card-top"><span class="dive-card-num">PARTY</span></div>
+              <h3 class="dive-card-title">Sistem Regu Party</h3>
+              <div class="dive-card-tag">/party &bull; Shared EXP &bull; Top Party</div>
+              <div class="dive-card-expand"><div><p class="dive-card-desc">Bentuk kru lewat <code>/party create</code>, bagi EXP pertempuran, dan bersaing di papan peringkat Top Party Lobby.</p></div></div>
+              <div class="dive-card-foot"><a href="../wiki/#09-social-community" class="dive-card-link">Detail Party &rsaquo;</a></div>
+            </article>
+          </div>
+        </div>
+        <div class="dive-controls">
+          <button type="button" class="dive-nav-btn" data-carousel-prev>&lsaquo; Sebelumnya</button>
+          <div class="dive-progress-dots" data-carousel-dots></div>
+          <button type="button" class="dive-nav-btn" data-carousel-next>Berikutnya &rsaquo;</button>
+        </div>
       </div>
     </section>
 
     <section>
-      <h2 class="sec-title">Keuntungan Rank VIP &amp; Status Fitur Server</h2>
+      <h2 class="sec-title" data-reveal="fade">Keuntungan Rank VIP &amp; Status Fitur Server</h2>
       <div class="table-wrap" style="margin-bottom:20px;">
         <table>
           <thead>
@@ -165,6 +188,7 @@
   <div id="am-footer"></div>
 
   <script src="../assets/js/site-shell.js"></script>
+  <script src="../assets/js/motion.js"></script>
   <script src="../wiki/assets/wiki-bundle.js"></script>
   <script>
     (function () {

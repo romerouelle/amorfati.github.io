@@ -9,8 +9,9 @@
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/design-system.css" />
+  <link rel="stylesheet" href="../assets/css/motion.css" />
   <style>
     .about-main { padding: 36px 0 48px; display: grid; gap: 36px; }
     .sec-title {
@@ -27,8 +28,10 @@
 <body data-base=".." data-nav="about">
   <div id="am-header"></div>
 
-  <header class="page-header-band">
-    <div class="wrap">
+  <header class="page-header-band ocean-stage" style="padding:52px 0 44px;">
+    <div class="depth-bg" data-parallax-bg="0.16" style="background-image:url('../assets/img/old/bg-masthead.jpg');position:absolute;inset:0;background-size:cover;background-position:center;opacity:0.22;z-index:0;"></div>
+    <div class="ocean-rays" aria-hidden="true"></div>
+    <div class="wrap" style="position:relative;z-index:2;">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">Home</a>
         <span aria-hidden="true">&rsaquo;</span>
@@ -42,8 +45,8 @@
   </header>
 
   <main class="wrap about-main">
-    <section class="grid-2">
-      <article class="surface-card featured-rule">
+    <section class="grid-2" data-reveal-stagger="75">
+      <article class="surface-card featured-rule" data-reveal="dive">
         <h2 style="margin:0 0 10px;font-size:1.1rem;font-weight:600;color:var(--text-primary);">Makna &ldquo;Amor Fati&rdquo; &amp; Tema Dunia</h2>
         <p style="margin:0 0 10px;color:var(--text-secondary);">
           <strong>AMORFATI</strong> berasal dari gagasan <em>Amor Fati</em> &mdash; menerima setiap tantangan, badai, dan perjalanan sebagai bagian yang membentuk petualang. Dalam <strong>A Song of Tide and Amber</strong>, pasang surut samudra melambangkan ketangkasan menghadapi risiko, sementara relik amber melambangkan ingatan dan progres yang terus terjaga.
@@ -53,7 +56,7 @@
         </p>
       </article>
 
-      <article class="surface-card">
+      <article class="surface-card" data-reveal="dive">
         <h2 style="margin:0 0 10px;font-size:1.1rem;font-weight:600;color:var(--text-primary);">Visi Cross-Play Holoclub Studios</h2>
         <p style="margin:0 0 12px;color:var(--text-secondary);">
           Dirancang sejak awal agar pemain PC (<code>amorfati.raznar.net</code>, 1.21.11–26.4) dan pengguna perangkat seluler atau Windows Bedrock (<code>amorfatimc.raznar.net</code>, Port <code>19200</code>) menikmati dunia RPG yang setara.
@@ -75,6 +78,7 @@
   <div id="am-footer"></div>
 
   <script src="../assets/js/site-shell.js"></script>
+  <script src="../assets/js/motion.js"></script>
   <script src="../wiki/assets/wiki-bundle.js"></script>
   <script>
     (function () {
@@ -82,12 +86,13 @@
       const worlds = window.AMORFATI_WIKI_DATA?.meta?.server?.worlds;
       if (!host || !worlds) return;
       host.innerHTML = worlds.map((w) => `
-        <article class="surface-card">
+        <article class="surface-card" data-reveal="dive">
           <div class="meta-line" style="margin-bottom:4px;">${w.id}</div>
           <h3 style="margin:0 0 8px;font-size:1.05rem;font-weight:600;color:var(--text-primary);">${w.label}</h3>
           <p style="margin:0;color:var(--text-secondary);">${w.desc}</p>
         </article>
       `).join('');
+      if (window.AmorfatiMotion) window.AmorfatiMotion.initReveals(host);
     })();
   </script>
 </body>
