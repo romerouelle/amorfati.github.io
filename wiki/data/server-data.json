@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.1.0",
-    "chronicle": "Chronicles // 15",
+    "version": "2.2.0",
+    "chronicle": "Chronicles // 16",
     "lastUpdated": "2026-12-19",
     "language": "id-ID",
     "server": {
@@ -492,49 +492,49 @@
         "name": "Wave Crate",
         "priceNormal": "$20,000",
         "priceVip": "$18,000",
-        "note": "Tier entry-level ($20,000) dengan perlengkapan awal, mineral seimbang, dan Trinket resistensi dasar. Probabilitas exact per roll dikelola internal server dan tidak dipublikasikan.",
+        "note": "Tier entry-level ($20,000 | VIP $18,000) berisi 10 senjata kustom awal, 6 Trinket dasar, 4 buku Custom Enchant, 2 Armor Tidewatcher/Coralstrider, mineral pemula, Balance, Skill EXP & Rank Points.",
         "categories": {
           "swords": [
-            "Candy Cane Sword (4.0 Dmg | 1.6/s — Sweet Blessing)",
-            "Purple Clubberfish (4.0 Dmg | 1.6/s — Fish Slam)",
-            "Ash Wood Sword (4.5 Dmg | 1.6/s — Ash Burst)",
-            "Cactus Sword (5.0 Dmg | 1.6/s — Thorn Counter)",
-            "Ice Blade (5.0 Dmg | 1.6/s — Frozen Slash)",
-            "White Phaseblade (5.0 Dmg | 1.8/s — Holy Flash)"
+            "Candy Cane Sword (Dmg +4.0 | 1.60/s — Sweet Blessing)",
+            "Purple Clubberfish (Dmg +4.0 | 1.60/s — Fish Slam)",
+            "Ash Wood Sword (Dmg +4.5 | 1.60/s — Ash Burst)",
+            "Blade Grass (Dmg +4.5 | 1.80/s — Razor Leaf)",
+            "Stylish Scissors (Dmg +4.5 | 2.00/s — Tailor Cut)",
+            "Boreal Wood Sword (Dmg +5.0 | 1.60/s — Winter Wind)",
+            "Cactus Sword (Dmg +5.0 | 1.60/s — Thorn Counter)",
+            "Flymeal (Dmg +5.0 | 1.60/s — Fungal Growth)",
+            "Ice Blade (Dmg +5.0 | 1.60/s — Frozen Slash)",
+            "White Phaseblade (Dmg +5.0 | 1.80/s — Holy Flash)"
           ],
           "trinkets": [
             "Bezoar (Poison Resistance +30%)",
-            "Adhesive Bandage (Bleed Resistance +25%)"
+            "Adhesive Bandage (Bleed Resistance +25%)",
+            "Cross Necklace (Immunity Frames +4 ticks)",
+            "Band of Regeneration (Healing Bonus +25%)",
+            "Ring of Obsidian (Fire Resistance +25%)",
+            "Ring of Warding (Magic Resistance +25%)"
           ],
           "materials": [
-            "Diamond x3",
-            "Emerald x8",
-            "Gold Ingot x12",
-            "Lapis Lazuli x24",
-            "Amethyst Shard x8",
-            "Copper Ingot x24"
+            "🛡 [Armor Signature] Tidewatcher Helm (+3 Armor | +2 Toughness | +2 Max Health | Protection III • Respiration III • Aqua Affinity • Unbreaking III)",
+            "🛡 [Armor Signature] Coralstrider Boots (+3 Armor | +2 Toughness | +5% Movement Speed | Protection III • Depth Strider III • Feather Falling III • Unbreaking III)",
+            "4x Diamond",
+            "12x Amethyst Shard"
           ],
           "utility": [
-            "Golden Apple x2",
-            "Bottle o' Enchanting x10",
-            "Name Tag x1",
-            "Saddle x1",
-            "Ender Pearl x4",
-            "Spyglass x1",
-            "Trial Key x1"
+            "📖 [Auto Reel] Otomatis menarik pancing saat ikan menyambar",
+            "📖 [Harvester II] Peluang panen tanaman berlipat",
+            "📖 [Magnet II] Menarik drop item sekitar langsung ke tas",
+            "📖 [Autosmelt] Melebur ore menjadi ingot saat menambang",
+            "24x Bottle o' Enchanting"
           ],
           "common": [
-            "Iron Ingot x10",
-            "Coal x24",
-            "Steak x16",
-            "Torch x48",
-            "Oak Log x24"
+            "16x Iron Ingot",
+            "12x Gold Ingot"
           ],
           "stats": [
-            "Balance +$4,000",
-            "Jackpot +$12,000",
-            "+350 MINING EXP",
-            "+20 Rank Points"
+            "5,000 Balance",
+            "+500 Mining EXP",
+            "+25 Rank Points"
           ]
         }
       },
@@ -543,49 +543,48 @@
         "name": "Amber Crate",
         "priceNormal": "$40,000",
         "priceVip": "$36,000",
-        "note": "Tier menengah awal ($40,000) berfokus pada senjata Poison/Crit cepat, Ancient Debris, serta Totem langka.",
+        "note": "Tier petualang ($40,000 | VIP $36,000) berisi 10 senjata menengah, 7 Trinket stat tempur, 5 buku Custom Enchant, 2 Armor Ambercrest/Galebound, Quartz/Amethyst/Diamond, Balance & EXP.",
         "categories": {
           "swords": [
-            "Gold Broadsword (6.0 Dmg | 1.6/s — Golden Fortune)",
-            "Breathing Reed (5.5 Dmg | 1.8/s — Water Breathing)",
-            "Sting (5.5 Dmg | 1.8/s — Venom Sting)",
-            "Scar (5.5 Dmg | 1.8/s — Scar Mark)",
-            "Silver Shortsword (5.0 Dmg | 2.0/s — Quick Jab)",
-            "Gold Shortsword (5.0 Dmg | 2.0/s — Lucky Strike)"
+            "Exotic Scimitar (Dmg +5.0 | 2.00/s — Sand Dance)",
+            "Gold Shortsword (Dmg +5.0 | 2.00/s — Lucky Strike)",
+            "Silver Shortsword (Dmg +5.0 | 2.00/s — Quick Jab)",
+            "Bee Keeper (Dmg +5.5 | 1.80/s — Bee Swarm)",
+            "Breathing Reed (Dmg +5.5 | 1.80/s — Water Breathing)",
+            "Mandible Blade (Dmg +5.5 | 1.80/s — Insect Bite)",
+            "Scar (Dmg +5.5 | 1.80/s — Scar Mark)",
+            "Sting (Dmg +5.5 | 1.80/s — Venom Sting)",
+            "Gold Broadsword (Dmg +6.0 | 1.60/s — Golden Fortune)",
+            "Rich Mahogany Sword (Dmg +6.0 | 1.60/s — Nature's Guard)"
           ],
           "trinkets": [
             "Ring of Protection (Damage Resistance +7%)",
-            "Band of Force (Knockback +35%)"
+            "Armored Bracer (Armor +5 | Knockback Res +10%)",
+            "Band of Force (Attack Knockback +35%)",
+            "Band of Precision (Crit Chance +7% | Crit Damage +15%)",
+            "Amulet of Vitality (Max Health +4 (+2 Hearts))",
+            "Ring of Reach (Attack Reach +0.5 Blocks)",
+            "Ring of Deflection (Projectile Resistance +15%)"
           ],
           "materials": [
-            "Diamond x6",
-            "Ancient Debris x1",
-            "Nautilus Shell x2",
-            "Emerald Block x2",
-            "Quartz Block x12",
-            "Breeze Rod x4"
+            "🛡 [Armor Signature] Ambercrest Cuirass (+8 Armor | +3 Toughness | +2 Max Health | Protection IV • Unbreaking III)",
+            "🛡 [Armor Signature] Galebound Greaves (+6 Armor | +2 Toughness | +6% Movement Speed | Protection IV • Swift Sneak II • Unbreaking III)",
+            "8x Diamond",
+            "3x Emerald Block"
           ],
           "utility": [
-            "Golden Apple x3",
-            "Bottle o' Enchanting x16",
-            "Blaze Rod x6",
-            "Ender Pearl x8",
-            "Obsidian x12",
-            "Trial Key x1",
-            "Totem of Undying x1"
+            "📖 [Timber] Menebang seluruh pohon sekaligus dalam 1 tebasan",
+            "📖 [Veinminer II] Menambang urat ore sekaligus (maks 24 blok)",
+            "📖 [Frostbite II] Memperlambat pergerakan lawan saat dipukul",
+            "📖 [Venom II] Memberi efek racun mematikan pada tiap serangan",
+            "4x Golden Apple",
+            "32x Bottle o' Enchanting"
           ],
-          "common": [
-            "Iron Block x3",
-            "Golden Carrot x16",
-            "Slime Ball x12",
-            "Redstone Block x4",
-            "Scaffolding x32"
-          ],
+          "common": [],
           "stats": [
-            "Balance +$9,000",
-            "Jackpot +$28,000",
-            "+750 SMITHING EXP",
-            "+45 Rank Points"
+            "12,000 Balance",
+            "+1,000 Smithing EXP",
+            "+50 Rank Points"
           ]
         }
       },
@@ -594,49 +593,48 @@
         "name": "Echo Crate",
         "priceNormal": "$60,000",
         "priceVip": "$54,000",
-        "note": "Tier petualang lanjutan ($60,000) dengan pedang mobilitas/serangan jarak menengah, Ominous Trial Key, dan Netherite Scrap.",
+        "note": "Tier lanjutan ($60,000 | VIP $54,000) berisi 10 senjata DPS menengah-tinggi, 7 Trinket ofensif/utilitas, 4 buku Custom Enchant, 2 Armor Abyssal/Deepwalker, Echo Shard/Ancient Debris, Balance & EXP.",
         "categories": {
           "swords": [
-            "Enchanted Sword (6.5 Dmg | 1.6/s — Arcane Wave)",
-            "Blue Phaseblade (6.5 Dmg | 1.6/s — Frost Dash)",
-            "Falcon Blade (6.0 Dmg | 1.8/s — Falcon Dive)",
-            "Night Edge (7.0 Dmg | 1.6/s — Shadow Slash)",
-            "Trinity (7.0 Dmg | 1.6/s — Triple Slash)",
-            "Due Diligence (7.0 Dmg | 1.6/s — Precision Strike)"
+            "Falcon Blade (Dmg +6.0 | 1.80/s — Falcon Dive)",
+            "Green Phaseblade (Dmg +6.0 | 1.80/s — Toxic Slash)",
+            "Shadewood Sword (Dmg +6.0 | 1.80/s — Shadow Cloak)",
+            "Gladius (Dmg +6.0 | 2.00/s — Roman Discipline)",
+            "Blue Phaseblade (Dmg +6.5 | 1.60/s — Frost Dash)",
+            "Enchanted Sword (Dmg +6.5 | 1.60/s — Arcane Wave)",
+            "Tentacle Spike (Dmg +6.5 | 1.80/s — Tentacle Lash)",
+            "Tungsten Shortsword (Dmg +6.5 | 2.00/s — Steel Rush)",
+            "Bone Sword (Dmg +7.0 | 1.60/s — Bone Prison)",
+            "Due Diligence (Dmg +7.0 | 1.60/s — Precision Strike)"
           ],
           "trinkets": [
-            "Amulet of the Avenger (Damage Melee +10%)",
-            "Ring of Deflection (Projectile Resistance +15%)"
+            "Amulet of the Avenger (Melee Damage +10%)",
+            "Ring of Shattering (Armor Penetration +10%)",
+            "Transfusion (Bleed Resistance +75%)",
+            "Amulet of Adrenaline (Speed +10% | +1 Multi-Jump | Jump +35%)",
+            "Magic Quiver (Arrow Vel +10% | Save Ammo +10% | Acc +2)",
+            "Amulet of Mania (All Damage +20% (Damage Taken +35%))",
+            "Titans Glove (Attack Knockback +100%)"
           ],
           "materials": [
-            "Diamond x10",
-            "Netherite Scrap x2",
-            "Echo Shard x5",
-            "Heart of the Sea x1",
-            "Sculk Catalyst x1",
-            "Netherite Upgrade Template x1"
+            "🛡 [Armor Signature] Abyssal Tidebreaker Helm (+3 Armor | +3 Toughness | +3 Max HP | +10% Oxygen | Protection IV • Respiration III • Unbreaking III • Mending)",
+            "🛡 [Armor Signature] Deepwalker Boots (+3 Armor | +3 Toughness | +8% Movement Speed | Protection IV • Depth Strider III • Feather Falling IV • Unbreaking III)",
+            "2x Ancient Debris",
+            "2x Diamond Block"
           ],
           "utility": [
-            "Golden Apple x5",
-            "Bottle o' Enchanting x24",
-            "Wind Charge x24",
-            "Ominous Trial Key x1",
-            "Shulker Shell x2",
-            "Totem of Undying x1",
-            "Trident x1"
+            "📖 [Veinminer III] Menambang urat ore maksimal (32 blok sekaligus)",
+            "📖 [Bleed II] Melukai target dengan pendarahan berkelanjutan",
+            "📖 [Dash II] Melompat cepat menghindari atau mengejar lawan",
+            "📖 [Siphon III] Menyerap XP otomatis memulihkan HP saat bertarung",
+            "6x Golden Apple",
+            "12x Ender Pearl"
           ],
-          "common": [
-            "Obsidian x20",
-            "Prismarine Crystals x24",
-            "Golden Carrot x24",
-            "Ghast Tear x4",
-            "Ender Pearl x12"
-          ],
+          "common": [],
           "stats": [
-            "Balance +$15,000",
-            "Jackpot +$48,000",
-            "+1,200 LIGHT_WEAPONS EXP",
-            "+75 Rank Points"
+            "20,000 Balance",
+            "+1,600 Light Weapons EXP",
+            "+85 Rank Points"
           ]
         }
       },
@@ -645,49 +643,48 @@
         "name": "Lumina Crate",
         "priceNormal": "$80,000",
         "priceVip": "$72,000",
-        "note": "Tier tinggi ($80,000) berisi pedang AoE & teleportasi taktis, Netherite Ingot, Beacon, dan Trinket armor penetration.",
+        "note": "Tier elite ($80,000 | VIP $72,000) berisi 10 senjata papan atas, 8 Trinket kelas atas (Artemis, Athena, Narya, Magnus), 3 buku Custom Enchant, 2 Armor Lumina/Tempest, Netherite Material & +150 Rank Points.",
         "categories": {
           "swords": [
-            "Lazarus (7.0 Dmg | 1.6/s — Second Chance)",
-            "Starfury (8.0 Dmg | 1.4/s — Falling Star)",
-            "Volcano (8.5 Dmg | 1.4/s — Lava Eruption)",
-            "Lightbringer (7.5 Dmg | 1.6/s — Radiant Beam)",
-            "Purple Phaseblade (7.5 Dmg | 1.6/s — Void Rift)",
-            "Aetherius (7.5 Dmg | 1.6/s — Sky Leap)"
+            "Light Bane (Dmg +7.0 | 1.60/s — Holy Burst)",
+            "Night Edge (Dmg +7.0 | 1.60/s — Shadow Slash)",
+            "Trinity (Dmg +7.0 | 1.60/s — Triple Slash)",
+            "Wolf Viking Long Sword (Dmg +7.0 | 1.60/s — Berserker Howl)",
+            "Aetherius (Dmg +7.5 | 1.60/s — Sky Leap)",
+            "Lightbringer (Dmg +7.5 | 1.60/s — Radiant Beam)",
+            "Purple Phaseblade (Dmg +7.5 | 1.60/s — Void Rift)",
+            "Starfury (Dmg +8.0 | 1.40/s — Falling Star)",
+            "Soulrapier (Dmg +8.0 | 1.40/s — Soul Pierce)",
+            "Winterthorne (Dmg +8.0 | 1.60/s — Frozen Thorn)"
           ],
           "trinkets": [
             "Primordial Ring (Damage Resistance +25%)",
-            "Paladin's Bane (Armor Penetration +30%)"
+            "Paladins Bane (Armor Penetration +30%)",
+            "Narya (Fire Resistance +75%)",
+            "Ring of Magnus (Magic Resistance +75%)",
+            "Athena (Projectile Resistance +50%)",
+            "Artemis (Arrow Vel +30% | Save Ammo +30% | Acc +5)",
+            "Purity (Poison Resistance +90%)",
+            "Rebirth (Healing Bonus +75%)"
           ],
           "materials": [
-            "Diamond Block x2",
-            "Netherite Ingot x1",
-            "Ancient Debris x3",
-            "Nether Star x1",
-            "Netherite Upgrade Template x1",
-            "Heart of the Sea x1"
+            "🛡 [Armor Signature] Lumina Starforged Aegis (+8 Armor | +4 Toughness | +4 Max HP | +15% KB Res | Protection IV • Unbreaking III • Mending)",
+            "🛡 [Armor Signature] Tempest Greaves (+8 Armor | +3 Toughness | +8% Speed | +10% KB Res | Protection IV • Swift Sneak III • Unbreaking III • Mending)",
+            "1x Netherite Ingot",
+            "3x Diamond Block"
           ],
           "utility": [
-            "Totem of Undying x1",
-            "Beacon x1",
-            "Enchanted Golden Apple x1",
-            "Ominous Trial Key x1",
-            "Shulker Shell x2",
-            "End Crystal x2",
-            "Ominous Bottle x2"
+            "📖 [Healthsteal II] Mencuri HP lawan setiap serangan mengenai target",
+            "📖 [Vampiric II] Memulihkan HP saat menembakkan panah/trident",
+            "📖 [Berserk III] Memberikan buff Strength saat terkena serangan",
+            "📖 [Rejuvenation III] Regenerasi HP pasif dari zirah perang",
+            "8x Golden Apple"
           ],
-          "common": [
-            "Golden Apple x8",
-            "Bottle o' Enchanting x32",
-            "Crying Obsidian x16",
-            "Blaze Rod x12",
-            "Emerald Block x4"
-          ],
+          "common": [],
           "stats": [
-            "Balance +$22,000",
-            "Jackpot +$65,000",
-            "+2,000 POWER EXP",
-            "+120 Rank Points"
+            "30,000 Balance",
+            "+2,400 Global Power EXP",
+            "+130 Rank Points"
           ]
         }
       },
@@ -696,49 +693,48 @@
         "name": "Destiny Crate",
         "priceNormal": "$100,000",
         "priceVip": "$90,000",
-        "note": "Tier puncak Endgame ($100,000) berhadiah 7 pedang terkuat server (termasuk Omega & Katana), Fury Trinket +60% Damage, Heavy Core, dan Dragon Egg.",
+        "note": "Tier puncak ($100,000 | VIP $90,000) berisi 10 senjata terkuat (Omega, Cataclysm, Twilight), 8 Trinket dewa (Fury, Kratos, Hermes, Erinle, Juggernaut, Deathbringer), 4 buku Custom Enchant puncak, 2 Armor Destiny/Tide & Amber Crown, Netherite & +200 Rank Points.",
         "categories": {
           "swords": [
-            "Blood Butcherer (9.0 Dmg | 1.4/s — Blood Explosion)",
-            "Cataclysm (9.0 Dmg | 1.4/s — Earth Shatter)",
-            "Muramasa (8.0 Dmg | 1.6/s — Blood Oath)",
-            "Requiem (8.0 Dmg | 1.6/s — Death Symphony)",
-            "Oathbreaker (8.5 Dmg | 1.6/s — Broken Oath)",
-            "Katana (7.5 Dmg | 1.8/s — Iaido Strike)",
-            "Omega (10.0 Dmg | 1.4/s — Omega Burst)"
+            "Katana (Dmg +7.5 | 1.80/s — Iaido Strike)",
+            "Attack on Titan (Dmg +8.0 | 1.60/s — Titan Slayer)",
+            "Muramasa (Dmg +8.0 | 1.60/s — Blood Oath)",
+            "Requiem (Dmg +8.0 | 1.60/s — Death Symphony)",
+            "Twilight (Dmg +8.0 | 1.60/s — Eclipse)",
+            "Volcano (Dmg +8.5 | 1.40/s — Lava Eruption)",
+            "Oathbreaker (Dmg +8.5 | 1.60/s — Broken Oath)",
+            "Blood Butcherer (Dmg +9.0 | 1.40/s — Blood Explosion)",
+            "Cataclysm (Dmg +9.0 | 1.40/s — Earth Shatter)",
+            "Omega (Dmg +10.0 | 1.40/s — Omega Burst)"
           ],
           "trinkets": [
-            "Deathbringer (Crit Chance +15%, Crit Damage +40%)",
-            "Fury (Damage All +60%)"
+            "Kratos (Melee Damage +30%)",
+            "Deathbringer (Crit Chance +15% | Crit Damage +40%)",
+            "Gungnirs Might (Attack Reach +1.5 Blocks)",
+            "Divine Necklace (Immunity Frames +12 ticks)",
+            "Fury (All Damage +60% (Damage Taken +100%))",
+            "Juggernaut (Armor +15 | Knockback Res +40%)",
+            "Erinle (Max Health +12 (+6 Hearts))",
+            "Hermes (Speed +30% | +3 Multi-Jump | Jump +100%)"
           ],
           "materials": [
-            "Netherite Ingot x2",
-            "Ancient Debris x5",
-            "Diamond Block x3",
-            "Heavy Core x1",
-            "Nether Star x2",
-            "Netherite Upgrade Template x2"
+            "🛡 [Armor Signature] Crown of Tide and Amber (+4 Armor | +4 Toughness | +6 Max HP | +10% KB Res | Protection IV • Respiration III • Aqua Affinity • Unbreaking III • Mending)",
+            "🛡 [Armor Signature] Destiny Leviathan Aegis (+12 Armor | +4 Toughness | +6 Max HP | +15% KB Res | Protection IV • Unbreaking III • Mending)",
+            "2x Netherite Ingot",
+            "4x Ancient Debris"
           ],
           "utility": [
-            "Beacon x1",
-            "Dragon Egg x1",
-            "Enchanted Golden Apple x1",
-            "Totem of Undying x2",
-            "Shulker Shell x3",
-            "Trident x1"
+            "📖 [Last Stand III] Perisai Absorption & Resistance otomatis saat HP <= 30%",
+            "📖 [Healthsteal III] Mencuri HP maksimal setiap serangan",
+            "📖 [Chain Lightning III] Sambaran petir berantai ke banyak target sekaligus",
+            "📖 [Lifeline] Menyelamatkan dari serangan mematikan (Cooldown)",
+            "1x Enchanted Golden Apple"
           ],
-          "common": [
-            "Golden Apple x12",
-            "Bottle o' Enchanting x48",
-            "Emerald Block x6",
-            "Ender Pearl x16",
-            "Echo Shard x10"
-          ],
+          "common": [],
           "stats": [
-            "Balance +$30,000",
-            "Jackpot +$85,000",
-            "+3,200 POWER EXP",
-            "+180 Rank Points"
+            "45,000 Balance",
+            "+3,500 Global Power EXP",
+            "+200 Rank Points"
           ]
         }
       }
@@ -955,6 +951,62 @@
         "desc": "Manajemen permission, mode pemeliharaan, dan inspeksi inventori.",
         "cost": "-",
         "perm": "Operator / Admin",
+        "role": "staff"
+      },
+      {
+        "cmd": "/trinkets",
+        "desc": "Membuka menu 9 slot Trinket untuk memasang aksesori eksklusif.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (default true)",
+        "role": "player"
+      },
+      {
+        "cmd": "/sebooks",
+        "desc": "Membuka brankas buku Custom Enchantment jika inventory penuh saat menerima reward.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
+        "cmd": "/party create <nama>",
+        "desc": "Membuat Party petualangan baru (2–32 karakter, cooldown 24 jam).",
+        "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
+        "cmd": "/party shareitem <player>",
+        "desc": "Mengirim item tangan utama ke rekan party (Lv 3+: 50 blok / 150 blok / Infinite di Lv 5, cooldown 1 jam).",
+        "cost": "Gratis",
+        "perm": "Officer+ / Leader",
+        "role": "player"
+      },
+      {
+        "cmd": "/party expsharing / itemsharing",
+        "desc": "Mengaktifkan atau menonaktifkan EXP Sharing (Lv 1+) dan Item Sharing (Lv 3+) pada party.",
+        "cost": "Gratis",
+        "perm": "Inner Circle / Leader",
+        "role": "player"
+      },
+      {
+        "cmd": "/pc <pesan>",
+        "desc": "Mengirim pesan obrolan internal ke seluruh anggota Party yang sedang online.",
+        "cost": "Gratis",
+        "perm": "Semua Anggota Party",
+        "role": "player"
+      },
+      {
+        "cmd": "/givetrinket <player> <id> [jml]",
+        "desc": "Memberikan item Trinket tertentu ke pemain (juga mendukung /give <player> trinket_<id>).",
+        "cost": "Staff Only",
+        "perm": "amorfati.givetrinket",
+        "role": "staff"
+      },
+      {
+        "cmd": "/trinketcheck [player]",
+        "desc": "Memeriksa & menyinkronkan ulang atribut aktif Trinket pemain (tersedia setelah maintenance).",
+        "cost": "Staff Only",
+        "perm": "amorfati.trinketcheck",
         "role": "staff"
       }
     ],
@@ -2253,42 +2305,42 @@
       "id": "03-combat-equipment",
       "num": "03",
       "title": "Combat & Equipment",
-      "subtitle": "64 MoreSwords, Trinkets, SuperEnchants, Anvil, & Status Elytra",
+      "subtitle": "64 Senjata Kustom (/swords), 36 Trinket, Armor Signature, Enchant & Anvil",
       "status": "AVAILABLE",
       "icon": "sword",
       "toc": [
         "64 Custom Swords (/swords)",
-        "ValhallaTrinkets (Gacha Exclusive)",
+        "36 Trinkets (/trinkets) & Armor Signature",
         "Custom Enchants & Anvil Tanpa Batas",
-        "LevelTools & Status Elytra"
+        "Status Elytra"
       ],
       "blocks": [
         {
           "type": "prose",
-          "heading": "Persenjataan & Upgrade Karakter",
+          "heading": "Persenjataan, Armor Signature & Aksesori Karakter",
           "paragraphs": [
-            "Sistem pertarungan AMORFATI menggabungkan senjata kustom MoreSwords (/swords), peralatan yang naik level seiring pemakaian (LevelTools), aksesori pasif ValhallaTrinkets, serta sihir SuperEnchants + penghapusan batas 'Too Expensive!' di Anvil.",
-            "ValhallaMMO menambahkan bonus skill Light Weapons, Heavy Weapons, Archery, dan Defense saat menggunakan senjata dan armor."
+            "Sistem pertarungan AMORFATI memadukan 64 senjata kustom (/swords), 36 aksesori pasif Trinkets (/trinkets), 10 armor AMORFATI Signature bertema laut, sistem sihir Custom Enchantments, serta Anvil tanpa batas \"Too Expensive!\".",
+            "Progres skill tempur (Light Weapons, Heavy Weapons, Archery, & Defense) terus memberikan bonus pasif yang bersinergi dengan gear dan armor Signature."
           ]
         },
         {
           "type": "callout",
           "tone": "danger",
           "title": "Status Elytra: Temporarily Disabled",
-          "body": "Penggunaan Elytra saat ini DINONAKTIFKAN SEMENTARA (Temporarily Disabled) agar eksplorasi, pertempuran darat, dan nilai progresi tetap terjaga. Akses khusus hanya untuk bypass staff (amorfati.elytra.bypass)."
+          "body": "Penggunaan Elytra DINONAKTIFKAN SEMENTARA agar eksplorasi dunia, pertarungan darat, serta nilai progresi mobilitas karakter dan Trinket Hermes/Adrenaline tetap terjaga."
         },
         {
           "type": "swordsBrowser",
-          "heading": "Katalog 64 Senjata Kustom (/swords — MoreSwords)",
-          "note": "Gunakan kotak filter untuk mencari nama pedang dari MoreSwords. 31 di antaranya tersebar ke dalam 5 tier Gacha Crate berdasarkan nilai DPS & kekuatannya."
+          "heading": "Katalog 64 Senjata Kustom (/swords)",
+          "note": "Gunakan kotak pencarian untuk menelusuri seluruh 64 senjata kustom AMORFATI. 50 di antaranya tersebar di dalam 5 tier Gacha Crate sesuai kekuatan & DPS aktualnya."
         },
         {
           "type": "list",
-          "heading": "Custom Enchantments, Anvil & Trinkets",
+          "heading": "Trinkets, Armor Signature & Custom Enchantments",
           "items": [
-            "SuperEnchants & Anvil Unlimited: Plugin too-expensive-removed aktif sehingga biaya Anvil tidak lagi memblokir penggabungan enchant tingkat tinggi.",
-            "Timber & Custom Enchants: Buku SuperEnchants tersedia lewat villager (35%), chest loot dungeon (30%), serta hadiah.",
-            "ValhallaTrinkets: 10 Trinket aktif (Bezoar hingga Fury +60% All Damage) terdaftar eksklusif di pool Gacha agar crafting/loot liar tidak membocorkan keseimbangan server."
+            "36 Trinket Eksklusif (/trinkets): Seluruh 36 aksesori (Bezoar, Band of Regen, Magic Quiver, Band of Force, hingga Fury, Kratos, Hermes, Erinle, & Ring of Magnus) kini tersedia lewat Gacha Crate sesuai tier. Buka menu /trinkets atau klik kanan saat memegang item untuk memasangnya.",
+            "10 AMORFATI Signature Oceanic Armor: Set armor bertema samudera dengan tambahan Max Health, Movement Speed, Armor Toughness, Oxygen Bonus, & Knockback Resistance di luar statistik vanilla (Tidewatcher Helm & Coralstrider Boots di Wave hingga Destiny Aegis & Tide & Amber Crown di Destiny).",
+            "20 Custom Enchantment Books via Gacha (/sebooks): Buku sihir seperti Frostbite, Venom, Bleed, Dash, Siphon, Berserk, Last Stand, Chain Lightning, dan Lifeline dapat digabung di Anvil tanpa batas \"Too Expensive!\". Buku berlebih jika tas penuh otomatis tersimpan di /sebooks."
           ]
         }
       ]
@@ -2297,28 +2349,28 @@
       "id": "04-gacha-crates",
       "num": "04",
       "title": "Gacha & Crates",
-      "subtitle": "5 Tier Crate (150 Reward), Harga Key & Ketentuan Fair Play",
+      "subtitle": "5 Tier Crate (150 Reward), Custom Exclusives, Armor Signature & Fair Exploration",
       "status": "AVAILABLE",
       "icon": "sparkles",
       "toc": [
-        "Daftar Harga Gacha Key",
+        "Komposisi Hadiah Baru (150 Reward)",
         "Reward Pool Lengkap 5 Tier",
-        "Ketentuan Hadiah & Drop"
+        "Aturan Fair Exploration & Drop Rate"
       ],
       "blocks": [
         {
           "type": "prose",
-          "heading": "Sistem Gacha ExcellentCrates",
+          "heading": "Sistem Gacha Crate Chronicles // 16",
           "paragraphs": [
-            "AMORFATI menyediakan 5 tier Gacha Crate di area Lobby: Wave, Amber, Echo, Lumina, dan Destiny. Setiap tier memiliki tepat 30 pilihan hadiah terkurasi (total 150 reward aktif) berisi pedang /swords, ValhallaTrinkets, ore/mineral langka, item utilitas, dan bonus statistik.",
-            "Key dapat dibeli melalui NPC Gacha Key Shop di koordinat (48, 69, -65) maupun diperoleh dari Vote Harian (/vote) berupa 1x Key Gacha acak berpeluang menurun (Wave > Amber > Echo > Lumina > Destiny)."
+            "AMORFATI menyediakan 5 tier Gacha Crate di Lobby (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 — VIP diskon 10%). Setiap tier memiliki tepat 30 pilihan hadiah berbeda (total 150 hadiah aktif) tanpa item eksplorasi/boss unik.",
+            "Reward pool didominasi item eksklusif AMORFATI: 50 senjata /swords tersortir ketat berdasarkan DPS & skill, seluruh 36 Trinket (/trinkets), 20 Custom Enchantment Books (/sebooks), dan 10 AMORFATI Signature Oceanic Armor, dilengkapi Balance, RPG Skill EXP, League Rank Points, serta material progresi."
           ]
         },
         {
           "type": "callout",
-          "tone": "info",
-          "title": "Catatan Transparansi Drop Rate",
-          "body": "Setiap item memiliki kategori kelangkaan internal (Common hingga Legendary). Wiki tidak menampilkan persentase drop (%) karena rasio pastinya mengikuti penyeimbangan internal ExcellentCrates yang dapat disesuaikan."
+          "tone": "amber",
+          "title": "Penghapusan Item Unik Eksplorasi & Boss",
+          "body": "Dragon Egg, Heavy Core, Nether Star, Beacon, Heart of the Sea, Sculk Catalyst, Shulker Shell, Trident, Trial Key, Ominous Trial Key, Ominous Bottle, Totem of Undying, Netherite Upgrade Template, dan End Crystal TIDAK tersedia dari Gacha agar nilai eksplorasi dunia, Trial Chamber, dan Ender Dragon tetap autentik."
         },
         {
           "type": "cratesBrowser",
@@ -2500,47 +2552,204 @@
       "id": "09-social-community",
       "num": "09",
       "title": "Social & Community",
-      "subtitle": "Party System, AI Sophy (@sophy), Voice Chat Java/Bedrock & Link Komunitas",
+      "subtitle": "Sistem Party, EXP Sharing, Item Sharing, Company Aura, Voice Chat & Komunitas",
       "status": "AVAILABLE",
       "icon": "users",
       "toc": [
         "Sistem Party (/party)",
-        "Voice Chat Cross-Play",
-        "AI Sophy & Interaksi Sosial",
-        "Tautan Resmi Komunitas"
+        "Level Party & Bonus Company Aura",
+        "EXP Sharing & Item Sharing (/party shareitem)",
+        "Rank Party & Daftar Command",
+        "Voice Chat, AI Sophy & Komunitas"
       ],
       "blocks": [
         {
-          "type": "cards",
-          "heading": "Fitur Sosial & Komunikasi",
-          "items": [
-            {
-              "title": "Party System (/party)",
-              "meta": "ValhallaMMO Party",
-              "body": "Buat regu petualangan, bagikan EXP bersama party terdekat, dan pantau peringkat timmu di papan Leaderboard Top Party di Lobby."
-            },
-            {
-              "title": "Java Voice Chat",
-              "meta": "Simple Voice Chat 2.6.28",
-              "body": "Pemain Java cukup memasang mod client Simple Voice Chat versi sesuai (Fabric/Forge/NeoForge) untuk proximity voice & group chat."
-            },
-            {
-              "title": "Bedrock Voice Chat",
-              "meta": "BedrockSimpleVoice 0.4.0",
-              "body": "Server mendukung integrasi BedrockSimpleVoice agar pemain Android & PC Bedrock dapat terhubung ke sistem obrolan suara proximity & grup."
-            },
-            {
-              "title": "AI Chat @sophy & Mini-Games",
-              "meta": "NexoAIChat (Gemini) + rnChatGames",
-              "body": "Ketik @sophy <pertanyaan> di chat untuk bertanya ke asisten ramah berbahasa Indonesia Sophy. Ikuti pula kuis chat otomatis berhadiah!"
-            }
+          "type": "prose",
+          "heading": "Sistem Party & Kerja Sama Tim (/party)",
+          "paragraphs": [
+            "Fitur Party di AMORFATI memungkinkan pemain membentuk regu petualangan untuk mengumpulkan Party EXP bersama, mengaktifkan Company Aura saat bertarung berdekatan, berbagi EXP skill, hingga mengirim item langsung ke rekan satu tim.",
+            "Setiap kali kamu memperoleh Skill EXP saat minimal ada 1 anggota party dalam radius 30 blok, sebesar 0,1% dari Skill EXP tersebut otomatis menjadi Party EXP (1.000 Skill EXP = 1 Party EXP; bonus EXP dari sharing atau command tidak dihitung).",
+            "Saat berada di dekat anggota party lain (Company Radius 20 blok di Level 0–3, 30 blok di Level 4, dan 50 blok di Level 5), seluruh anggota mendapat bonus pasif per rekan terdekat (maksimal 5 anggota di Lv 0–3, 7 di Lv 4, 10 di Lv 5): bawaannya +5% Healing Bonus per rekan (maks +25% pada 5 rekan), lalu bertambah aura sesuai Level Party!"
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Progres Level Party (Level 0 – 5) & Unlock Fitur",
+          "headers": [
+            "Level",
+            "Syarat Party EXP",
+            "Kapasitas",
+            "EXP Sharing & Item Sharing",
+            "Company Aura per Rekan"
+          ],
+          "rows": [
+            [
+              "Level 0",
+              "0 EXP",
+              "5 Anggota",
+              "Party Chat aktif (/pc); Sharing belum terbuka",
+              "+5% Healing Bonus (maks +25%, radius 20 blok, cap 5)"
+            ],
+            [
+              "Level 1",
+              "500 EXP (~500k Skill EXP tim)",
+              "10 Anggota (+5)",
+              "EXP Sharing TERBUKA (80% efisiensi, radius 25 blok)",
+              "+0.1 Luck Bonus (+0.1 s.d. +0.5)"
+            ],
+            [
+              "Level 2",
+              "2.000 EXP",
+              "15 Anggota (+5)",
+              "EXP Sharing naik menjadi 100%; Rename Party terbuka",
+              "+5% Knockback Resistance (5% – 25%)"
+            ],
+            [
+              "Level 3",
+              "6.000 EXP",
+              "25 Anggota (+10)",
+              "ITEM SHARING (/party shareitem) TERBUKA: jarak 50 blok (dimensi sama); Warna Nama Party",
+              "+2% Damage Resistance (2% – 10%)"
+            ],
+            [
+              "Level 4",
+              "24.000 EXP",
+              "45 Anggota (+20)",
+              "Item Sharing jangkauan 150 blok; EXP Sharing 120%; Warna Deskripsi Party",
+              "Dig Speed Bonus & +4% Movement Speed (4% – 28%), radius 30 blok, cap 7"
+            ],
+            [
+              "Level 5",
+              "96.000 EXP",
+              "90 Slot (+45 kumulatif)",
+              "Item Sharing TAK TERBATAS (Infinite & Lintas Dimensi)",
+              "+3% Damage Dealt, +5% Crit Res, +3% Max HP per rekan (radius 50 blok, cap 10)"
+            ]
           ]
         },
         {
           "type": "callout",
-          "tone": "amber",
-          "title": "Gerbang Resmi Komunitas AMORFATI",
-          "body": "Semua tautan resmi — Grup WhatsApp, Server Discord, Instagram (@amorfati_mc), dan Link Pendaftaran/Info Lengkap — terpusat di linktr.ee/amorfatimc."
+          "tone": "info",
+          "title": "Cara Kerja Item Sharing (/party shareitem <player>)",
+          "body": "Setelah Party mencapai Level 3, pengurus yang berwenang dapat mengaktifkan fitur lewat /party itemsharing. Pegang item yang ingin diberikan di TANGAN UTAMA (Main Hand), lalu ketik /party shareitem <nama_pemain>. Item berpindah langsung ke inventory target selama dalam jangkauan level party (50 blok di Lv 3, 150 blok di Lv 4, bebas jarak & lintas dimensi di Lv 5). Cooldown Item Sharing: 1 jam per penggunaan."
+        },
+        {
+          "type": "table",
+          "heading": "Struktur Rank & Batas Cooldown Party",
+          "headers": [
+            "Rank Party",
+            "Izin Utama",
+            "Catatan Tambahan"
+          ],
+          "rows": [
+            [
+              "Rookie (Default)",
+              "Party Chat (/pc)",
+              "Rank otomatis saat pemain baru bergabung ke party"
+            ],
+            [
+              "Member",
+              "Party Chat (/pc)",
+              "Anggota reguler party; akses penuh Sharing butuh Officer+"
+            ],
+            [
+              "Trusted",
+              "Party Chat, Undang Anggota (/party invite)",
+              "Dapat membantu merekrut anggota baru"
+            ],
+            [
+              "Officer",
+              "Buka/tutup party, Undang/Kick bawahan, Item Sharing (/party shareitem)",
+              "Bisa mengirim item tangan utama langsung ke rekan party"
+            ],
+            [
+              "Inner Circle",
+              "Semua izin Officer + Toggle EXP/Item Sharing, Friendly Fire, Kelola Rank, Rename & Deskripsi",
+              "Pengelola harian party di bawah Leader"
+            ],
+            [
+              "Leader",
+              "Semua izin penuh + /party transferleader & /party disband",
+              "Cooldown: Buat Party 24 jam | Rename 24 jam (2–32 huruf) | Deskripsi 1 jam (maks 256) | Item Share 1 jam"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Daftar Command Party Resmi",
+          "headers": [
+            "Command",
+            "Fungsi",
+            "Keterangan"
+          ],
+          "rows": [
+            [
+              "/party create <nama>",
+              "Membuat party baru",
+              "Nama 2–32 karakter (huruf, angka, spasi, &); cooldown 24 jam"
+            ],
+            [
+              "/party info",
+              "Melihat profil, level, EXP, & daftar anggota party",
+              "Gratis untuk anggota party"
+            ],
+            [
+              "/party invite <player> / /party join <party>",
+              "Mengundang rekan atau bergabung ke party terbuka/undangan",
+              "Cooldown invite dicek otomatis; /party muteinvites untuk menolak invite"
+            ],
+            [
+              "/party leave / /party kick <player>",
+              "Keluar dari party atau mengeluarkan anggota berpangkat lebih rendah",
+              "Kick memerlukan rank Officer+"
+            ],
+            [
+              "/party shareitem <player>",
+              "Mengirim item di tangan utama ke rekan satu party",
+              "Wajib Party Lv 3+ & fitur aktif; jarak 50 / 150 / Infinite; cooldown 1 jam"
+            ],
+            [
+              "/party itemsharing / /party expsharing",
+              "Mengaktifkan atau menonaktifkan fitur Item/EXP Sharing pada party",
+              "Memerlukan rank Inner Circle atau Leader (EXP Sharing aktif mulai Lv 1, Item Sharing Lv 3)"
+            ],
+            [
+              "/party chat / /pc <pesan>",
+              "Mengaktifkan mode Party Chat atau mengirim pesan pribadi ke seluruh anggota party",
+              "Tersedia untuk semua rank dari Rookie hingga Leader"
+            ],
+            [
+              "/party setrank <player> <rank>",
+              "Mengatur pangkat anggota di bawah level pangkatmu",
+              "Rank tersedia: rookie, member, trusted, officer, inner_circle; /party transferleader untuk memindah Leader"
+            ]
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Voice Chat, AI Sophy & Kanal Komunitas",
+          "items": [
+            {
+              "title": "Java Voice Chat",
+              "meta": "Proximity & Group Audio",
+              "body": "Pemain Java cukup memasang mod client Simple Voice Chat versi sesuai (Fabric/Forge/NeoForge) untuk proximity voice chat & grup."
+            },
+            {
+              "title": "Bedrock Voice Chat",
+              "meta": "Android & PC Bedrock",
+              "body": "Integrasi voice chat Bedrock memungkinkan pemain Android dan PC bergabung ke proximity voice dan grup chat."
+            },
+            {
+              "title": "AI Chat @sophy & Mini-Games",
+              "meta": "Asisten Interaktif",
+              "body": "Ketik @sophy <pertanyaan> di chat untuk bertanya seputar fitur AMORFATI dalam bahasa Indonesia. Ikuti pula kuis chat otomatis berhadiah."
+            },
+            {
+              "title": "Gerbang Komunitas Resmi",
+              "meta": "linktr.ee/amorfatimc",
+              "body": "Grup WhatsApp, Server Discord, Instagram (@amorfati_mc), dan informasi terbaru tersedia di linktr.ee/amorfatimc."
+            }
+          ]
         }
       ]
     },
@@ -2610,6 +2819,11 @@
               "title": "Suara Bedrock Tidak Terdengar / Gacha Terkunci",
               "meta": "Grup Voice & Key VIP",
               "body": "Pastikan izin mikrofon aplikasi aktif dan masuk grup/room bila diperlukan pada client voice. Pembelian harga diskon VIP hanya terbuka bila akun benar-benar memiliki grup VIP aktif."
+            },
+            {
+              "title": "Efek Trinkets Belum Aktif / Multi-Jump Bedrock",
+              "meta": "Slot /trinkets & Staged Maintenance",
+              "body": "Trinket hanya aktif apabila dipasang di slot /trinkets (atau klik kanan item saat dipegang), bukan sekadar disimpan di inventory. Izin dasar (trinkets.allowtrinkets) sudah aktif langsung di server; sementara perbaikan kecepatan panah (Quiver/Artemis), Knockback Resistance (Bracer/Juggernaut), Multi-Jump Bedrock, serta re-sync otomatis pasca-relog menunggu jendela maintenance restart berikutnya."
             }
           ]
         }
@@ -2619,27 +2833,37 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 15: Live Fixes vs Staged Next Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 16: Live Changes vs Staged Next Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 16 (Live & Staged)",
         "Chronicles // 15 (Live Sekarang)",
         "Chronicles // 14 (Live Sekarang)",
-        "Chronicles // 13",
-        "Chronicles // 12 & 11"
+        "Chronicles // 13 – 11"
       ],
       "blocks": [
         {
           "type": "prose",
           "heading": "Transparansi Pembaruan Server",
           "paragraphs": [
-            "Seluruh pembaruan Chronicles // 14 & 15 termasuk reward Vote Key Gacha, perbaikan izin buka Gacha non-admin, Dual IP Java/Bedrock, dan penguatan Nether 3x telah diterapkan penuh melalui jendela restart maintenance 16:40 WIB dengan kondisi TPS 20.0 dan status maintenance NONAKTIF."
+            "Setiap pembaruan AMORFATI memisahkan perubahan yang sudah diterapkan langsung tanpa mengganggu sesi pemain aktif dengan perbaikan inti server yang dijadwalkan masuk pada jendela maintenance restart berikutnya."
           ]
         },
         {
           "type": "cards",
           "heading": "Kronologi Pembaruan",
           "items": [
+            {
+              "title": "Chronicles // 16 — Live Sekarang (Tanpa Restart)",
+              "meta": "150 Reward Gacha • Izin Trinket • Codex • Wiki Party & Item Sharing",
+              "body": "Pool Gacha Wave–Destiny direstrukturisasi penuh (150 hadiah: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor, & material/EXP/Rank Points) dengan penghapusan Dragon Egg serta 13 item unik eksplorasi/boss. Izin dasar trinkets.allowtrinkets diaktifkan global, reward XP Codex diperbaiki, dan Wiki diperbarui lengkap dengan sistem Party + Item Sharing."
+            },
+            {
+              "title": "Chronicles // 16 — Staged Next Maintenance",
+              "meta": "AmorfatiCore Build Baru (17/17 Unit Test)",
+              "body": "Menunggu restart maintenance berikutnya untuk aktif di server: perbaikan sistem Trinket (jembatan Arrow Velocity pada Quiver/Artemis, sinkronisasi Knockback Resistance, pengaman HP Ras Elf, reset cache relog/respawn/klik kanan, serta fallback Multi-Jump Bedrock pada Hermes/Adrenaline), proteksi error vector projectile deflecting, perintah /trinketcheck, dan pemetaan 100 ikon preview Crate (64 Swords + 36 Trinkets)."
+            },
             {
               "title": "Chronicles // 15 — Live Sekarang",
               "meta": "DeluxeMenus • ExcellentCrates • LevelledMobs • WorldGuard",

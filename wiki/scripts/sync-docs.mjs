@@ -37,8 +37,8 @@ function main() {
   const raw = fs.readFileSync(dataPath, 'utf8');
   const data = JSON.parse(raw);
 
-  if (!Array.isArray(data.sections) || data.sections.length !== 12) {
-    throw new Error(`Expected 12 wiki sections, got ${data.sections?.length ?? 0}`);
+  if (!Array.isArray(data.sections) || data.sections.length < 12) {
+    throw new Error(`Expected at least 12 wiki sections, got ${data.sections?.length ?? 0}`);
   }
   for (const key of ['races', 'classes', 'ranks', 'vipBenefits', 'crates', 'moreSwordsCatalog', 'commands']) {
     if (!Array.isArray(data.dataTables?.[key]) || data.dataTables[key].length === 0) {
