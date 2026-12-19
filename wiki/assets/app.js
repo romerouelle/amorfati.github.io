@@ -22,6 +22,7 @@
   let activeRoute = '01-getting-started';
   let activeCrateId = 'wave';
   let activeCmdRole = 'all';
+  let activeSkillCat = 'all';
   let searchIndex = [];
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -77,6 +78,9 @@
     }
     for (const s of data.dataTables.moreSwordsCatalog || []) {
       items.push({ route: '03-combat-equipment', category: '03 — MoreSwords', title: s, snippet: 'Senjata kustom /swords' });
+    }
+    for (const sk of data.dataTables.skills || []) {
+      items.push({ route: '02-player-progression', category: `02 — Skill (${sk.category})`, title: `${sk.name} (Max Lv.${sk.maxLv})`, snippet: `${sk.perLevel}. ${sk.whatItDoes}` });
     }
     items.push({ route: 'downloads-resourcepack', category: 'Unduhan Resmi', title: 'Resource Pack ZIP & .mcpack', snippet: 'Download AMORFATI-Java-ResourcePack.zip & Bedrock ZIP' });
     items.push({ route: 'guidebook-v2', category: 'Panduan In-Game', title: 'Player Guidebook v2.0 (18 Halaman)', snippet: 'Pratinjau isi buku Chronicles of Amorfati (/guide)' });
@@ -201,6 +205,40 @@
     }
     if (tableRef === 'classes') {
       return `<div class="table-wrap"><table><thead><tr><th>Grup</th><th>Class</th><th>Warna</th><th>Bonus Utama</th></tr></thead><tbody>${dt.classes.map((c) => `<tr><td>${esc(c.group)}</td><td><strong>${esc(c.name)}</strong><br/><span style="display:inline-block;margin-top:6px;">${renderGlyphBadge(c.icon, c.name)}</span></td><td><code>${esc(c.color)}</code></td><td>${esc(c.bonuses)}</td></tr>`).join('')}</tbody></table></div>`;
+    }
+    if (tableRef === 'skills') {
+      const all = dt.skills || [];
+      const cats = [
+        { id: 'all', label: `Semua (${all.length})` },
+        { id: 'Core', label: 'Core' },
+        { id: 'Combat', label: 'Combat' },
+        { id: 'Crafting', label: 'Crafting & Magic' },
+        { id: 'Gathering', label: 'Gathering' }
+      ];
+      const filtered = activeSkillCat === 'all' ? all : all.filter((s) => s.category === activeSkillCat);
+      return `
+        <div class="tab-row" role="group" aria-label="Filter kategori skill">
+          ${cats.map((c) => `<button type="button" class="tab-btn ${activeSkillCat === c.id ? 'active' : ''}" data-skill-cat="${esc(c.id)}">${esc(c.label)}</button>`).join('')}
+        </div>
+        <div class="card-grid" id="skill-card-grid">
+          ${filtered.map((s) => {
+            const accent = s.category === 'Combat' ? '#D8B05B'
+              : s.category === 'Crafting' ? '#A78BFA'
+              : s.category === 'Gathering' ? '#2A9D8F'
+              : '#4CC9F0';
+            return `
+            <article class="surface-card" style="border-left:3px solid ${accent};display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;">
+                <h3 class="card-title-sm" style="margin:0;">${esc(s.name)}</h3>
+                <span class="card-meta-sm">${esc(s.category)} &bull; Max Lv.${esc(s.maxLv)}</span>
+              </div>
+              <p style="margin:0;color:var(--text-secondary);font-size:0.88rem;line-height:1.5;">${esc(s.whatItDoes)}</p>
+              <div style="font-size:0.84rem;color:var(--ok);"><strong>Naik per level:</strong> ${esc(s.perLevel)}</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);"><strong>Awal (Lv.0):</strong> ${esc(s.startEffect)}</div>
+              <div style="margin-top:auto;padding-top:6px;border-top:1px solid var(--border-hairline);font-size:0.8rem;color:var(--color-tide-cyan);">${esc(s.example)}</div>
+            </article>`;
+          }).join('')}
+        </div>`;
     }
     if (tableRef === 'vipBenefits') {
       return `<div class="table-wrap"><table><thead><tr><th>Keuntungan</th><th>Pemain Biasa</th><th>Pemain VIP</th><th>Status</th></tr></thead><tbody>${dt.vipBenefits.map((v) => `<tr><td><strong>${esc(v.feature)}</strong><div class="doc-note">${esc(v.mechanism)}</div></td><td>${esc(v.normal)}</td><td><strong style="color:var(--accent-gold-text)">${esc(v.vip)}</strong></td><td>${statusBadgeHtml(v.status)}</td></tr>`).join('')}</tbody></table></div>`;
@@ -465,6 +503,8 @@
       if (crateBtn) { activeCrateId = crateBtn.getAttribute('data-crate-tab'); renderCurrentRoute(); return; }
       const cmdBtn = e.target.closest('[data-cmd-role]');
       if (cmdBtn) { activeCmdRole = cmdBtn.getAttribute('data-cmd-role'); renderCurrentRoute(); return; }
+      const skillBtn = e.target.closest('[data-skill-cat]');
+      if (skillBtn) { activeSkillCat = skillBtn.getAttribute('data-skill-cat'); renderCurrentRoute(); return; }
       const searchHit = e.target.closest('[data-search-route]');
       if (searchHit) { closeSearchModal(); navigateTo(searchHit.getAttribute('data-search-route')); }
     });

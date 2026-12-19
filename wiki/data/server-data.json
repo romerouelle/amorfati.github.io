@@ -141,115 +141,110 @@
     "races": [
       {
         "name": "Human",
-        "iconCode": "\\uE820",
-        "focus": "Adaptif & Cooldown Cepat",
+        "iconCode": "\\\\uE820",
+        "focus": "Seimbang & Cepat Berkembang",
         "buffs": [
-          "+10% Global Skill EXP (semua keahlian ValhallaMMO)",
+          "+10% Semua Skill EXP",
           "+10% Damage Resistance",
           "+20% Cooldown Reduction"
         ],
-        "drawbacks": "Tidak ada kelemahan atribut",
-        "recommendedFor": "Pemain serba bisa, hybrid combat-crafting, dan pemula."
+        "drawbacks": "Tidak ada kelemahan!",
+        "recommendedFor": "Pemain baru & all-rounder yang ingin menaikkan semua skill lebih cepat."
       },
       {
         "name": "Dwarf",
-        "iconCode": "\\uE822",
+        "iconCode": "\\\\uE822",
         "focus": "Tank, Mining & Smithing",
         "buffs": [
-          "+20% Mining, Smithing, dan Heavy Weapons EXP",
+          "+20% Mining EXP",
+          "+20% Smithing EXP",
+          "+20% Heavy Weapons EXP",
           "+40% Explosion Resistance",
           "+15% Melee Resistance",
-          "+4 Max HP (2 hati ekstra)"
+          "+4 Max HP (2 hati)"
         ],
         "drawbacks": "-15% Movement Speed",
-        "recommendedFor": "Penambang, penempa senjata, dan petarung jarak dekat tahan banting."
+        "recommendedFor": "Miner, Blacksmith, dan petarung jarak dekat bertipe tank."
       },
       {
         "name": "Elf",
-        "iconCode": "\\uE821",
-        "focus": "Lincah, Panah & Sihir",
+        "iconCode": "\\\\uE821",
+        "focus": "Lincah, Archery & Enchanting",
         "buffs": [
-          "+20% Enchanting, Archery, dan Light Weapons EXP",
+          "+20% Enchanting EXP",
+          "+20% Archery EXP",
+          "+20% Light Weapons EXP",
           "+25% Magic Resistance",
           "+50% Falling Resistance",
           "+10% Movement Speed"
         ],
-        "drawbacks": "-4 Max HP (2 hati lebih sedikit)",
-        "recommendedFor": "Pemanah, Assassin berpedang ringan, dan penyihir Enchanter."
+        "drawbacks": "-4 Max HP (2 hati)",
+        "recommendedFor": "Archer, Enchanter, dan petarung cepat berbasis mobilitas."
       }
     ],
     "classes": [
       {
         "group": "1 — Combat",
         "name": "Warrior",
-        "id": "warrior",
-        "icon": "\\uE830",
+        "icon": "\\\\uE830",
         "color": "#2563EB (Ocean Sapphire)",
-        "bonuses": "+5% Melee Damage, +10% Armor Multiplier"
+        "bonuses": "+5% Melee Damage, +10% Armor Effectiveness (tanpa debuff)"
       },
       {
         "group": "1 — Combat",
         "name": "Barbarian",
-        "id": "barbarian",
-        "icon": "\\uE831",
+        "icon": "\\\\uE831",
         "color": "#DC2626 (Crimson)",
-        "bonuses": "+10% Melee Damage, +20% Knockback Resistance"
+        "bonuses": "+10% Melee Damage, +20% Knockback Resistance (tanpa debuff)"
       },
       {
         "group": "1 — Combat",
         "name": "Ranger",
-        "id": "ranger",
-        "icon": "\\uE832",
+        "icon": "\\\\uE832",
         "color": "#16A34A (Forest Green)",
-        "bonuses": "+10% Ranged Damage, -2 Ranged Inaccuracy"
+        "bonuses": "+10% Ranged Damage, -2 Ranged Inaccuracy / lebih akurat (tanpa debuff)"
       },
       {
         "group": "2 — Crafting & Magic",
         "name": "Alchemist",
-        "id": "alchemist",
-        "icon": "\\uE833",
+        "icon": "\\\\uE833",
         "color": "#9333EA (Mystic Purple)",
-        "bonuses": "+25 Alchemy Quality, +50% Brewing Speed"
+        "bonuses": "+25 Alchemy Quality, +50% Brewing Speed (tanpa debuff)"
       },
       {
         "group": "2 — Crafting & Magic",
         "name": "Enchanter",
-        "id": "enchanter",
-        "icon": "\\uE834",
+        "icon": "\\\\uE834",
         "color": "#0EA5E9 (Arcane Cyan)",
-        "bonuses": "+25 Enchanting Quality, +20% Vanilla Enchant EXP"
+        "bonuses": "+25 Enchanting Quality, +20% Vanilla EXP dari Enchant (tanpa debuff)"
       },
       {
         "group": "2 — Crafting & Magic",
         "name": "Blacksmith",
-        "id": "blacksmith",
-        "icon": "\\uE835",
+        "icon": "\\\\uE835",
         "color": "#EA580C (Forge Orange)",
-        "bonuses": "+25 Smithing Quality, +20% Durability Bonus"
+        "bonuses": "+25 Smithing Quality, -20% Kehilangan Durability / lebih awet (tanpa debuff)"
       },
       {
         "group": "3 — Gathering",
         "name": "Miner",
-        "id": "miner",
-        "icon": "\\uE836",
+        "icon": "\\\\uE836",
         "color": "#64748B (Stone Slate)",
-        "bonuses": "+30% Mining Speed, +10% Mining Drops"
+        "bonuses": "+10% Mining Drops, +30% Mining Speed (tanpa debuff)"
       },
       {
         "group": "3 — Gathering",
         "name": "Farmer-Fisherman",
-        "id": "farmer",
-        "icon": "\\uE837",
+        "icon": "\\\\uE837",
         "color": "#10B981 (Emerald)",
-        "bonuses": "+3 Fishing Luck, +20% Fishing Speed, +30% Farming Drops"
+        "bonuses": "+3 Fishing Luck, +20% Fishing Speed, +30% Farming Drops (tanpa debuff)"
       },
       {
         "group": "3 — Gathering",
         "name": "Terraformer",
-        "id": "terraformer",
-        "icon": "\\uE838",
+        "icon": "\\\\uE838",
         "color": "#854D0E (Amber Earth)",
-        "bonuses": "+50% Woodcutting Drops, +30% Woodcutting & Digging Speed"
+        "bonuses": "+50% Woodcutting Drops, +30% Woodcutting Speed, +30% Digging Speed (tanpa debuff)"
       }
     ],
     "ranks": [
@@ -962,6 +957,134 @@
         "perm": "Operator / Admin",
         "role": "staff"
       }
+    ],
+    "skills": [
+      {
+        "name": "Power",
+        "category": "Core",
+        "maxLv": 256,
+        "whatItDoes": "Level utama yang otomatis naik saat kamu menaikkan skill lainnya. Memberikan Skill Point untuk membuka perk di pohon skill mana pun.",
+        "startEffect": "Mulai dengan 3 Skill Point, +50% Crit Damage, +2 Bleed Damage (4 dtk), serta proteksi one-shot dasar (10%).",
+        "perLevel": "+1 Skill Point per level",
+        "example": "Lv.50: 53 SP • Lv.100: 103 SP • Lv.256: 259 SP total"
+      },
+      {
+        "name": "Heavy Weapons",
+        "category": "Combat",
+        "maxLv": 100,
+        "whatItDoes": "Senjata berat (axe, greathammer, dll.) — pukulan lebih keras & efektif menembus zirah, tetapi agak lambat untuk menangkis.",
+        "startEffect": "-30% Damage & -30% Attack Speed di Lv.0",
+        "perLevel": "+0,5% Damage & +0,5% Attack Speed per level",
+        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Damage & +20% Attack Speed"
+      },
+      {
+        "name": "Light Weapons",
+        "category": "Combat",
+        "maxLv": 100,
+        "whatItDoes": "Pedang & senjata ringan — serang lebih cepat, pengurangan immunity frame musuh (+20%), dan dapat membuka parry/deflect.",
+        "startEffect": "-30% Damage & -30% Knockback di Lv.0",
+        "perLevel": "+0,5% Damage & +0,5% Attack Speed per level",
+        "example": "Lv.60: Damage normal (0%) • Lv.100: +20% Damage & +50% Attack Speed"
+      },
+      {
+        "name": "Archery",
+        "category": "Combat",
+        "maxLv": 100,
+        "whatItDoes": "Meningkatkan damage busur & akurasi tembakan jarak jauh. Salah satu skill tempur terkuat saat sudah tinggi.",
+        "startEffect": "-20% Bow Damage, +5 Inaccuracy, -30% Infinity Damage",
+        "perLevel": "+0,4% Bow Damage per level",
+        "example": "Lv.50: balik normal (0%) • Lv.100: +20% Bow Damage"
+      },
+      {
+        "name": "Heavy Armor",
+        "category": "Combat",
+        "maxLv": 100,
+        "whatItDoes": "Memaksimalkan perlindungan zirah berat (iron/diamond/netherite) untuk menahan serangan besar dengan pengorbanan mobilitas.",
+        "startEffect": "-30% Armor Multiplier, -5% Speed/piece, +3 Archery Inaccuracy",
+        "perLevel": "+0,5% Armor Multiplier per level",
+        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Armor Multiplier"
+      },
+      {
+        "name": "Light Armor",
+        "category": "Combat",
+        "maxLv": 100,
+        "whatItDoes": "Zirah ringan (leather/chain/gold) — fokus menghindar (dodge) & menjaga kelincahan gerak.",
+        "startEffect": "-30% Armor Multiplier, -2,5% Speed/piece, +2,5% Dodge/piece",
+        "perLevel": "+0,5% Armor Multiplier per level",
+        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Armor Multiplier"
+      },
+      {
+        "name": "Smithing",
+        "category": "Crafting",
+        "maxLv": 100,
+        "whatItDoes": "Menempa senjata, alat, dan zirah dengan kualitas stat & durability yang semakin jauh di atas barang vanilla.",
+        "startEffect": "Penalti EXP tempa awal: Stone/Iron/Gold/Diamond/Netherite (-50% s.d. -100%)",
+        "perLevel": "+1,5 Crafting Skill per level",
+        "example": "Lv.50: +75 Crafting Skill • Lv.100: +150 Crafting Skill"
+      },
+      {
+        "name": "Enchanting",
+        "category": "Crafting",
+        "maxLv": 100,
+        "whatItDoes": "Memperkuat Enchanting Table & Anvil sehingga mampu menembus batas level enchantment vanilla.",
+        "startEffect": "-30% Essence Multiplier, +1% Refund & +1% Amplification Chance",
+        "perLevel": "+1 Enchanting Skill & +1 Anvil Skill per level",
+        "example": "Lv.50: +50 Enchant/Anvil Skill • Lv.100: +100 Enchant/Anvil Skill"
+      },
+      {
+        "name": "Alchemy",
+        "category": "Crafting",
+        "maxLv": 100,
+        "whatItDoes": "Meracik potion/poison berkhasiat ekstrem serta membuka kemampuan transmutasi material.",
+        "startEffect": "Tidak ada penalti awal",
+        "perLevel": "+1,5 Brewing Skill per level",
+        "example": "Lv.50: +75 Brewing Skill • Lv.100: +150 Brewing Skill"
+      },
+      {
+        "name": "Mining",
+        "category": "Gathering",
+        "maxLv": 100,
+        "whatItDoes": "Meningkatkan hasil tambang ore, efektivitas blast mining, dan peluang mineral langka untuk crafting.",
+        "startEffect": "-30% Mining Drops di Lv.0",
+        "perLevel": "+1% Mining Drops & +1% Blast Mining Drops per level",
+        "example": "Lv.30: balik normal (0%) • Lv.100: +70% Mining Drops & +100% Blast Drops"
+      },
+      {
+        "name": "Woodcutting",
+        "category": "Gathering",
+        "maxLv": 100,
+        "whatItDoes": "Meningkatkan kecepatan menebang kayu serta hasil drop kayu untuk kebutuhan bangunan & crafting.",
+        "startEffect": "Tidak ada penalti awal",
+        "perLevel": "+1% Wood Drops & +0,5% Woodcutting Speed per level",
+        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed"
+      },
+      {
+        "name": "Digging",
+        "category": "Gathering",
+        "maxLv": 100,
+        "whatItDoes": "Meningkatkan hasil galian tanah/pasir/gravel, peluang harta arkeologi, dan kemampuan menyaring item langka.",
+        "startEffect": "Tidak ada penalti awal",
+        "perLevel": "+1% Digging Drops & +0,5% Digging Speed per level",
+        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed"
+      },
+      {
+        "name": "Farming",
+        "category": "Gathering",
+        "maxLv": 100,
+        "whatItDoes": "Memperbanyak hasil panen & ternak, memanen madu dengan aman, serta peluang bahan tanaman langka.",
+        "startEffect": "Tidak ada penalti awal",
+        "perLevel": "+1% Farming Drops per level",
+        "example": "Lv.50: +50% Drops • Lv.100: +100% Drops"
+      },
+      {
+        "name": "Fishing",
+        "category": "Gathering",
+        "maxLv": 100,
+        "whatItDoes": "Mempercepat pancingan, memperbanyak hasil ikan, dan menaikkan peluang harta karun tenggelam (pakai bait untuk item langka).",
+        "startEffect": "Tidak ada penalti awal",
+        "perLevel": "+2% Fishing Speed & +2% Fishing Drops per level",
+        "example": "Lv.50: +100% Speed & +100% Drops • Lv.100: +200% Speed & +200% Drops"
+      }
     ]
   },
   "sections": [
@@ -1035,22 +1158,24 @@
       "id": "02-player-progression",
       "num": "02",
       "title": "Player Progression",
-      "subtitle": "AlonsoLeagues Rank, PointRanks, ValhallaMMO, Race & Class",
+      "subtitle": "AlonsoLeagues Rank, Race, Class, dan 14 Skill Aktif ValhallaMMO",
       "status": "AVAILABLE",
       "icon": "shield",
       "toc": [
-        "Sistem Rank (AlonsoLeagues)",
-        "Sistem Race (3 Pilihan)",
-        "Sistem Class (9 Spesialisasi)",
-        "ValhallaMMO & PointRanks"
+        "Bagaimana Identitas & Progres Bekerja?",
+        "Daftar 31 Tier Rank AlonsoLeagues",
+        "3 Ras Karakter (ValhallaRaces)",
+        "9 Class Spesialisasi & Perintah /classdisplay",
+        "14 Skill Aktif ValhallaMMO & Efek Kenaikan Level"
       ],
       "blocks": [
         {
           "type": "prose",
           "heading": "Bagaimana Identitas & Progres Bekerja?",
           "paragraphs": [
-            "Setiap pemain membawa tiga pilar progres: League Rank (AlonsoLeagues berdasarkan League Points), Skill & Level (ValhallaMMO), serta kombinasi Race & Class (ValhallaRaces).",
-            "Identitasmu ditampilkan seragam di Chat, TAB List, dan Belowname dengan format [Class] [Rank Icon + Rank] [VIP] NamaPemain (ikon Rank didesain ulang bergaya Classic Pixel Square di Chronicles // 14)."
+            "Setiap pemain membawa tiga pilar progres: League Rank (AlonsoLeagues berdasarkan League Points), 14 Skill Aktif & Power Level (ValhallaMMO), serta kombinasi Race & Class (ValhallaRaces).",
+            "Saat pertama kali masuk dan mulai bergerak, pemain akan diminta memilih Race (pasif ras permanen) dan Class (1 dari 3 cabang spesialisasi). Biaya ganti Race atau Class di Lobby adalah .000 normal atau .000 khusus VIP.",
+            "Identitasmu ditampilkan seragam di Chat, TAB List, dan Belowname dengan format [Class] [Rank Icon + Rank] [VIP] NamaPemain."
           ]
         },
         {
@@ -1062,13 +1187,26 @@
         {
           "type": "table",
           "heading": "3 Ras Karakter (ValhallaRaces)",
-          "tableRef": "races"
+          "tableRef": "races",
+          "note": "Bonus EXP ras mempercepat kenaikan skill terkait (misal Dwarf cepat di Mining/Smithing/Heavy Weapons, Elf cepat di Enchanting/Archery/Light Weapons, Human +10% semua skill)."
         },
         {
           "type": "table",
           "heading": "9 Class Spesialisasi & Perintah /classdisplay",
           "tableRef": "classes",
-          "note": "ValhallaMMO memiliki 3 grup Class (Combat, Crafting/Magic, Gathering). Gunakan /classdisplay (atau /gelar) untuk memilih grup mana yang ikonnya ditampilkan di Chat & TAB."
+          "note": "Semua Class TIDAK memiliki debuff. Gunakan /classdisplay (atau /gelar) untuk memilih grup mana (Combat, Crafting/Magic, atau Gathering) yang badge-nya tampil di Chat & TAB."
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Kenapa di Lv.0 Damage & Drop Terasa Lebih Kecil?",
+          "body": "Di ValhallaMMO, beberapa skill awal seperti Mining (-30% drops), Heavy/Light Weapons (-30% damage), Heavy/Light Armor (-30% multiplier), dan Archery (-20% bow damage) sengaja dimulai dari penalti ringan agar kenaikan level terasa signifikan. Begitu melewati Lv.30–60, karaktermu melampaui batas vanilla dan jauh lebih kuat! Selain itu, pemain VIP mendapat bonus +20% ValhallaMMO EXP."
+        },
+        {
+          "type": "table",
+          "heading": "14 Skill Aktif ValhallaMMO & Efek Kenaikan Level",
+          "tableRef": "skills",
+          "note": "Data diambil langsung dari konfigurasi /plugins/ValhallaMMO/skills/*_progression.yml di server AMORFATI (catatan: Martial Arts & Trading tidak diaktifkan di server ini)."
         }
       ]
     },
