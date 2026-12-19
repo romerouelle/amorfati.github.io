@@ -11,6 +11,7 @@
     "server": {
       "ip": "amorfati.raznar.net",
       "javaVersions": "1.21.11 – 26.4",
+      "bedrockIp": "amorfatimc.raznar.net",
       "bedrockPort": 19200,
       "bedrockVersions": "Latest (Geyser + Floodgate)",
       "paperVersion": "Paper 26.3",
@@ -990,7 +991,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Alamat Koneksi Resmi AMORFATI",
-          "body": "Server Address / IP: amorfati.raznar.net — Java Edition mendukung versi 1.21.11 hingga 26.4 (ViaVersion + ViaBackwards + ViaRewind). Bedrock Edition menggunakan Port 19200 (Geyser + Floodgate)."
+          "body": "Java Edition: amorfati.raznar.net (versi 1.21.11 hingga 26.4, ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net dengan Port 19200 (Geyser + Floodgate)."
         },
         {
           "type": "cards",
@@ -1133,7 +1134,7 @@
           "heading": "Sistem Gacha ExcellentCrates",
           "paragraphs": [
             "AMORFATI menyediakan 5 tier Gacha Crate di area Lobby: Wave, Amber, Echo, Lumina, dan Destiny. Setiap tier memiliki tepat 30 pilihan hadiah terkurasi (total 150 reward aktif) berisi pedang /swords, ValhallaTrinkets, ore/mineral langka, item utilitas, dan bonus statistik.",
-            "Key dapat dibeli melalui NPC Gacha Key Shop di koordinat (48, 69, -65) maupun diperoleh sebagian dari Vote Harian (/vote)."
+            "Key dapat dibeli melalui NPC Gacha Key Shop di koordinat (48, 69, -65) maupun diperoleh dari Vote Harian (/vote) berupa 1x Key Gacha acak berpeluang menurun (Wave > Amber > Echo > Lumina > Destiny)."
           ]
         },
         {
@@ -1166,7 +1167,7 @@
           "type": "prose",
           "heading": "Ekonomi Seimbang & Anti-Inflasi",
           "paragraphs": [
-            "Setiap pemain baru menerima saldo awal $10,000. Uang diperoleh dengan menjual hasil alam di /shop (EconomyShopGUI), berdagang antarpemain lewat /ah (NexusAuctionHouse), berburu hadiah di /bounty (NotBounties), menyelesaikan Quest, serta Vote harian ($5,000–$10,000 per vote).",
+            "Setiap pemain baru menerima saldo awal $10,000. Uang diperoleh dengan menjual hasil alam di /shop (EconomyShopGUI), berdagang antarpemain lewat /ah (NexusAuctionHouse), berburu hadiah di /bounty (NotBounties), menyelesaikan Quest, serta Vote harian berhadiah 1x Key Gacha acak (Wave > Amber > Echo > Lumina > Destiny).",
             "Catatan pembaruan: NPC Admin Shop Lake Gazebo telah dilepas pada Chronicles // 13 agar estetika danau Lobby tetap alami; seluruh transaksi item terpusat di /shop dan /ah."
           ]
         },
@@ -1253,7 +1254,7 @@
       "toc": [
         "Trial Chamber & 21 Custom Vault Keys",
         "Nether 3x Mob Enhancement",
-        "Ender Dragon Boss Buff (Staged)",
+        "Ender Dragon Boss Buff (Aktif Live)",
         "Tips Persiapan Boss"
       ],
       "blocks": [
@@ -1273,9 +1274,9 @@
         },
         {
           "type": "callout",
-          "tone": "staged",
-          "title": "Pembaruan Ender Dragon Damage Buff — Staged for Next Maintenance",
-          "body": "Saat ini HP Ender Dragon sudah berada di 100.000 HP. Pada maintenance berikutnya (AmorfatiCore Chronicles // 14), damage serangan fisik Ender Dragon (1.85x), Dragon Fireball (2.25x), Dragon Breath (2.10x), serta Enrage Phase <=35% HP (+35% damage) akan aktif agar pertarungan End terasa seperti Boss MMORPG sejati!"
+          "tone": "amber",
+          "title": "Ender Dragon Damage Buff — Aktif Live",
+          "body": "HP Ender Dragon tetap 100.000 HP dengan multiplier damage resmi aktif di AmorfatiCore: serangan fisik (1.85x), Dragon Fireball (2.25x), Dragon Breath (2.10x), Enrage Phase <=35% HP (+35% damage), dan single-hit cap 36.0 agar pertarungan End terasa seperti Boss MMORPG sejati."
         },
         {
           "type": "list",
@@ -1406,7 +1407,7 @@
             {
               "title": "Tidak Bisa Masuk Server (Java / Bedrock)",
               "meta": "Koneksi & Versi",
-              "body": "Java gunakan versi 1.21.11 – 26.4 ke alamat amorfati.raznar.net. Bedrock WAJIB mengisi Port 19200 (bukan 19132). Jika AuthMe menolak /login, periksa apakah ada spasi berlebih atau hubungi Admin."
+              "body": "Java gunakan versi 1.21.11 – 26.4 ke alamat amorfati.raznar.net. Bedrock gunakan alamat amorfatimc.raznar.net dan WAJIB mengisi Port 19200 (bukan 19132). Jika AuthMe menolak /login, periksa apakah ada spasi berlebih atau hubungi Admin."
             },
             {
               "title": "Item Inventory Tidak Bisa Dipindah (Bedrock)",
@@ -1421,7 +1422,7 @@
             {
               "title": "Hologram Hilang / Pancing Bermasalah di Bedrock",
               "meta": "Sinkronisasi & Maintenance",
-              "body": "Jika hologram tidak terlihat setelah teleport, menjauh lalu dekati kembali (visibility-on-teleport sudah diaktifkan). Perbaikan Bedrock Fishing & scaling RP 9px telah dijadwalkan untuk maintenance mendatang."
+              "body": "Jika hologram tidak terlihat setelah teleport, menjauh lalu dekati kembali (visibility-on-teleport sudah diaktifkan). Perbaikan Bedrock Fishing debounce 150ms, scaling RP Square 9px v2.0.0, dan izin buka Gacha Crate non-admin di Lobby (WorldGuard region gacha_crates + spawn-protection=0) sudah aktif pasca-restart 16:40 WIB."
             },
             {
               "title": "Anvil Tanda Silang Merah (X)",
@@ -1445,8 +1446,8 @@
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
-        "Chronicles // 15 (Live & Staged)",
-        "Chronicles // 14 (Live & Staged)",
+        "Chronicles // 15 (Live Sekarang)",
+        "Chronicles // 14 (Live Sekarang)",
         "Chronicles // 13",
         "Chronicles // 12 & 11"
       ],
@@ -1455,7 +1456,7 @@
           "type": "prose",
           "heading": "Transparansi Pembaruan Server",
           "paragraphs": [
-            "Selama server aktif melayani pemain tanpa restart, setiap perbaikan berisiko rendah langsung diterapkan (Live), sementara perubahan plugin Java (JAR) dan config tanpa hot-reload disimpan teruji (Staged) untuk jendela maintenance berikutnya."
+            "Seluruh pembaruan Chronicles // 14 & 15 termasuk reward Vote Key Gacha, perbaikan izin buka Gacha non-admin, Dual IP Java/Bedrock, dan penguatan Nether 3x telah diterapkan penuh melalui jendela restart maintenance 16:40 WIB dengan kondisi TPS 20.0 dan status maintenance NONAKTIF."
           ]
         },
         {
@@ -1464,23 +1465,18 @@
           "items": [
             {
               "title": "Chronicles // 15 — Live Sekarang",
-              "meta": "DeluxeMenus • ExcellentCrates • LevelledMobs",
-              "body": "Harga Gacha Key diperbarui ($20k Wave, $40k Amber, $60k Echo, $80k Lumina, $100k Destiny; VIP diskon 10%), 150 reward diseimbangkan bebas eksploit jual-ulang, dan mob di minecraft:the_nether diperkuat 3x (Max Health & Attack Damage)."
+              "meta": "DeluxeMenus • ExcellentCrates • LevelledMobs • WorldGuard",
+              "body": "Harga Gacha Key ($20k–$100k, VIP -10%), 150 reward seimbang, Nether 3x di minecraft:the_nether, perbaikan buka Gacha Crate pemain non-admin (WorldGuard fishing gacha_crates + spawn-protection=0), serta reward Vote acak Key Gacha (Wave > Amber > Echo > Lumina > Destiny)."
             },
             {
-              "title": "Chronicles // 15 — Staged Next Maintenance",
-              "meta": "NexoAIChat Config • AmorfatiCore JAR",
-              "body": "Pembaruan harga Gacha Key pada prompt AI Sophy (NexoAIChat/config.yml) serta halaman 8 buku panduan in-game AmorfatiCore-1.0.0.jar sudah tersimpan rapi dan akan aktif otomatis saat restart terjadwal berikutnya."
+              "title": "Chronicles // 15 — Prompt & Guidebook Live",
+              "meta": "NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)",
+              "body": "Prompt AI Sophy (NexoAIChat/config.yml) serta Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar Halaman 2 & 7-8) sudah aktif memuat IP Java (amorfati.raznar.net), IP Bedrock (amorfatimc.raznar.net:19200), harga Key $20k–$100k, & Vote Key Gacha."
             },
             {
               "title": "Chronicles // 14 — Live Sekarang",
-              "meta": "Applied Tanpa Restart",
-              "body": "Perbaikan icon FakePresence statis non-progress di TAB, perbaikan ikon [VIP] di TAB (menggantikan teks [VIP] mentah menjadi ikon glyph), serta pembaruan tampilan title rank pada bagian bawah hologram Top Rank Leaderboard."
-            },
-            {
-              "title": "Chronicles // 14 — Staged Next Maintenance",
-              "meta": "Siap & Teruji",
-              "body": "AMORFATI Wiki & Guidebook v2.0.0 (18 halaman + /guide + anti-duplikasi), paket Resource Pack Square 9px Classic Pixel (v2.0.0) ramah Bedrock, tampilan title League untuk Top Rank 1–10, Ender Dragon Damage Buff + Enrage Phase, dan fix Bedrock Fishing (debounce hook + pemisahan mapping Stellarity fishing_rod)."
+              "meta": "Aktif Penuh Pasca-Restart 16:40 WIB",
+              "body": "Perbaikan icon FakePresence & [VIP] TAB, Top Rank 1–10 Title League, Guidebook 18 halaman (/guide), Resource Pack Square 9px Classic Pixel v2.0.0, Ender Dragon Damage Buff + Enrage Phase, dan Bedrock Fishing debounce 150ms."
             },
             {
               "title": "Chronicles // 13 — Selesai",
@@ -1503,12 +1499,12 @@
     "author": "AMORFATI",
     "pages": [
       "§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Selamat datang, Penjelajah!\n\nKamu tiba di pelabuhan takdir tempat lautan purba, relik amber, dan legenda RPG bersatu.\n\nBaca buku ini sebelum mengarungi §3Survival§0!",
-      "§6§l2. SERVER INFO\n§8─────────────\n§1IP: §3amorfati.raznar.net\n§1Java: §01.21.11 – 26.4\n§1Bedrock Port: §019200\n\n§0Wajib login:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Amankan akunmu selalu.",
+      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19200):\n§3amorfatimc.raznar.net\n\n§0Wajib login:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Amankan akunmu selalu.",
       "§6§l3. MULAI MAIN\n§8─────────────\n§1Lobby: §0World aman berisi NPC, Gacha & Top Board.\n\n§1Portal Survival:\n§0Masuk kolam barat untuk memulai petualangan.\n\n§1Last Location:\n§0Posisi Survivalmu selalu tersimpan otomatis!",
       "§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pilih saat join awal atau via §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 spesialisasi di 3 grup skill.\nGanti gelar:\n§3/classdisplay",
       "§6§l5. RANK LEAGUE\n§8─────────────\n§0Pangkat (§3AlonsoLeagues§0) naik otomatis lewat poin dari No Ranked hingga §6Conqueror§0.\n\n§0Cek papan §3TOP RANK §0di Lobby.\n\nGacha & misi memberi §3Rank Points §0tambahan!",
       "§6§l6. VALHALLAMMO\n§8─────────────\n§0Setiap tebasan, tambang, sihir & panen menaikkan level skill di §3/skills§0.\n\nBuka skill tree untuk memperkuat statmu.\n\n§6Info: §0Penggunaan §cElytra §0sedang nonaktif sementara.",
-      "§6§l7. CARA KAYA ($)\n§8─────────────\n§0Modal awal §6$10,000§0!\n§1• §0Jual loot di §3/shop\n§1• §0Lelang gear di §3/ah\n§1• §0Buru target §3/bounty\n§1• §0Selesaikan §3Quest §0& §3Vote §0harian (§6$5k-$10k§0)!\n\nVIP dapat bonus jual §a+15%§0.",
+      "§6§l7. CARA KAYA ($)\n§8─────────────\n§0Modal awal §6$10,000§0!\n§1• §0Jual loot di §3/shop\n§1• §0Lelang gear di §3/ah\n§1• §0Buru target §3/bounty\n§1• §0Selesaikan §3Quest §0& §3Vote §0harian (§6Key Gacha§0)!\n\nVIP dapat bonus jual §a+15%§0.",
       "§6§l8. GACHA CRATE\n§8─────────────\n§0Beli Key di NPC §3Gacha Key Shop §0(X:48 Z:-65):\n§bWave §0$20k | §6Amber §0$40k\n§3Echo §0$60k | §dLumina §0$80k\n§cDestiny §0$100k\n\n§8VIP hemat diskon §a10%§8!\n§0Isi: /swords & Trinket.",
       "§6§l9. QUEST MASTER\n§8─────────────\n§0NPC §3Quest Master §0di Lobby (X:15 Z:8).\n\n8 kategori misi:\n§1Daily, Weekly, Monthly,\n§0serta §3Milestones §0& §3Scrolls§0.\n\n§6Klaim manual §0saat selesai!",
       "§6§l10. BATTLE PASS\n§8─────────────\n§0Temui NPC §3Battle Pass §0di Lobby (X:26 Z:1).\n\n§1Season 1: §030 Level misi dengan reset bulanan.\n\nPemain §6VIP §0mendapat pengali XP Pass §a1.5x §0lebih cepat!",

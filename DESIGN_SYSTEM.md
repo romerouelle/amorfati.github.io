@@ -1,32 +1,27 @@
-# AMORFATI Design System — Master Poster Specification
+# AMORFATI Design System (Unslopped Maritime Editorial + Old Site Reference)
 
-Dokumen ini menetapkan aturan desain resmi seluruh website AMORFATI mengacu langsung pada **Master Reference Poster** (`CHRONICLES // 13 — SERVER UPDATE`) dan emblem tiga cincin emas asli AMORFATI.
+## Direction
+- **Product:** Official portal & encyclopedia for AMORFATI: A Song of Tide and Amber (Java `amorfati.raznar.net` & Bedrock `amorfatimc.raznar.net:19200`).
+- **Character:** Calm, weathered, deliberate maritime chronicle.
+- **World:** Night harbor, wooden cabin, moonlight over dark tide, lantern amber.
+- **Moments:**
+  1. Full-bleed atmospheric sailing ship masthead (`assets/img/old/bg-masthead.jpg`) fading smoothly into `#090c11` (echoing the original AMORFATI `fd18765` editorial website).
+  2. Alternating flush 50/50 & featured 60/40 showcase rows with real AMORFATI screenshots and quiet tabular Wiki/RPG tables.
+- **Signature:** Antique-gold `3px` vertical left accent rule on featured editorial panels & crisp monospaced Dual-IP copy bars.
 
-## 1. Aset Asli & Font
-- **Emblem Logo Resmi**: `assets/img/amorfati-logo.png` — diekstrak langsung dari template emblem 3 cincin emas 3D (`1636×2048` master), tanpa menggambar ulang dengan ikon vektor generik.
-- **Backdrop Utama**: `assets/img/backdrop-harbor.jpg` — potongan lanskap teluk senja/malam bersiluet kastel dan lentera amber dari aset poster asli.
-- **Medali Poster**: `assets/img/medals/medal-{vip,gacha,world,shield}.jpg` (ekstrak langsung dari poster referensi) + `12` medali RPG berbingkai emas konsisten.
-- **Typography**:
-  - **Display / Headings**: `'Cinzel', Georgia, serif` (Weight `600`, `700`, `800`, uppercase/small-caps letter-spacing `0.06em`–`0.26em`).
-  - **Body / UI Copy**: `'Plus Jakarta Sans', system-ui, sans-serif` (Size dasar `16px`, `line-height: 1.65`).
-  - **Technical / IP / Command**: `'JetBrains Mono', ui-monospace, monospace`.
+## Typography
+- **Primary UI & Body:** `IBM Plex Sans` (`400`, `500`, `600`) — sentence case, zero uppercase tracking spam.
+- **Large Display Headlines ONLY (`>= 28px`):** `Cinzel` (`500`, `600`) in solid antique gold (`#d8b460`) or pearl cream (`#ece8df`). No gradient-clipped text, no weight `700–900`.
+- **Server IPs, Ports & Commands ONLY:** `IBM Plex Mono` (`400`, `500`) with `font-variant-numeric: tabular-nums`.
 
-## 2. Color Tokens (`assets/css/design-system.css`)
-| Token | Nilai Hex / RGBA | Penggunaan |
-|---|---|---|
-| `--bg-void` | `#070d17` | Latar kanvas terdalam & header/vignette |
-| `--bg-ocean` | `#102a43` | Lapisan atmosfer samudra |
-| `--bg-card` | `rgba(15, 29, 46, 0.90)` | Permukaan kartu frosted navy poster |
-| `--gold-light` | `#fff3c2` | Sorotan atas gradien huruf & tombol primer |
-| `--gold-primary` | `#e6c067` | Garis tepi medali, sub-judul emas, CTA |
-| `--gold-mid` | `#c8a054` | Bingkai ganda luar & garis pembatas poster |
-| `--gold-deep` | `#8e6420` | Bayangan bawah gradien logam emas |
-| `--cyan-accent` | `#5ec3dc` | Subjudul sekunder (`A Song of Tide & Amber`), ikon link, kode |
-| `--pearl-text` | `#eae6df` | Teks baca utama (kontras > 12:1) |
-| `--mist-text` | `#adc0d4` | Label navigasi & catatan pelengkap (kontras > 6:1) |
-
-## 3. Komponen Inti & Layout
-- **`.poster-shell`**: Bingkai ganda garis emas tipis berjarak `7px` di sekeliling konten utama setiap halaman.
-- **`.am-card`**: Panel frosted biru dongker gelap ber-border ganda emas + lengkungan sudut halus, dilengkapi `.am-medal` (medali bundar emas `72×72px` desktop / `58×58px` mobile).
-- **`.gold-title` & `.cyan-sub`**: Huruf `Cinzel` ber-gradasi vertikal emas metalik + subjudul biru cyan sejajar referensi poster.
-- **Breakpoints**: Desktop `> 1020px`, Tablet `721–1020px`, Mobile `<= 720px` (minimal target sentuh `44×44px`, nol horizontal overflow).
+## Maritime Ink Color Ramp
+- `--bg-page`: `#090c11`
+- `--bg-deep`: `#0d1118`
+- `--bg-surface`: `#111620`
+- `--bg-raised`: `#181f2c`
+- `--border-hairline`: `rgba(236, 232, 223, 0.09)`
+- `--text-primary`: `#ece8df`
+- `--text-secondary`: `#a3acba`
+- `--text-muted`: `#768092`
+- `--accent-gold`: `#c9a24b` (hover `#dbb766`, button ink `#090c11`)
+- `--link-sea`: `#72b8cc`

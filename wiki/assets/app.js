@@ -2,20 +2,20 @@
   'use strict';
 
   const ICONS = {
-    compass: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
-    shield: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
-    sword: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/></svg>',
-    sparkles: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/></svg>',
-    coins: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/></svg>',
-    scroll: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v3h4"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/></svg>',
-    skull: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M8 20v2h8v-2"/><path d="M16 20a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20"/></svg>',
-    wheat: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/></svg>',
-    users: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>',
-    terminal: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>',
-    wrench: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
-    history: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>',
-    download: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
-    book: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>'
+    compass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
+    shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+    sword: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/></svg>',
+    sparkles: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z"/></svg>',
+    coins: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/></svg>',
+    scroll: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v3h4"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/></svg>',
+    skull: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M8 20v2h8v-2"/><path d="M16 20a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20"/></svg>',
+    wheat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/></svg>',
+    users: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>',
+    terminal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>',
+    wrench: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
+    history: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>',
+    download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>'
   };
 
   let wikiData = null;
@@ -112,10 +112,12 @@
       </li>
     `).join('');
 
+    const srv = wikiData.meta.server;
     $('#sidebar-meta').innerHTML = `
-      <div><strong>Versi Wiki:</strong> v${esc(wikiData.meta.version)} (${esc(wikiData.meta.chronicle)})</div>
-      <div><strong>Diperbarui:</strong> ${esc(wikiData.meta.lastUpdated)}</div>
-      <div><strong>Bedrock Port:</strong> <code>${esc(wikiData.meta.server.bedrockPort)}</code></div>
+      <div><strong>Java:</strong> <code>${esc(srv.ip)}</code></div>
+      <div><strong>Bedrock:</strong> <code>${esc(srv.bedrockIp || 'amorfatimc.raznar.net')}</code></div>
+      <div><strong>Port Bedrock:</strong> <code>${esc(srv.bedrockPort)}</code></div>
+      <div><strong>Wiki:</strong> v${esc(wikiData.meta.version)} (${esc(wikiData.meta.chronicle)})</div>
     `;
   }
 
@@ -124,10 +126,10 @@
     if (!el) return;
     el.innerHTML = `
       <a href="../">Home</a>
-      <span aria-hidden="true">›</span>
+      <span aria-hidden="true">&rsaquo;</span>
       <a href="#01-getting-started" data-route="01-getting-started">Wiki</a>
-      <span aria-hidden="true">›</span>
-      <span style="color:var(--gold-light)">${esc(currentLabel)}</span>
+      <span aria-hidden="true">&rsaquo;</span>
+      <span style="color:var(--text-primary)">${esc(currentLabel)}</span>
     `;
   }
 
@@ -143,7 +145,7 @@
       return `<div class="table-wrap"><table><thead><tr><th>Grup</th><th>Class</th><th>Warna</th><th>Bonus Utama</th></tr></thead><tbody>${dt.classes.map((c) => `<tr><td>${esc(c.group)}</td><td><strong>${esc(c.name)}</strong><br/><code>${esc(c.icon)}</code></td><td><code>${esc(c.color)}</code></td><td>${esc(c.bonuses)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     if (tableRef === 'vipBenefits') {
-      return `<div class="table-wrap"><table><thead><tr><th>Keuntungan</th><th>Pemain Biasa</th><th>Pemain VIP</th><th>Status</th></tr></thead><tbody>${dt.vipBenefits.map((v) => `<tr><td><strong>${esc(v.feature)}</strong><div class="doc-note">${esc(v.mechanism)}</div></td><td>${esc(v.normal)}</td><td><strong style="color:var(--gold-light)">${esc(v.vip)}</strong></td><td>${statusBadgeHtml(v.status)}</td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>Keuntungan</th><th>Pemain Biasa</th><th>Pemain VIP</th><th>Status</th></tr></thead><tbody>${dt.vipBenefits.map((v) => `<tr><td><strong>${esc(v.feature)}</strong><div class="doc-note">${esc(v.mechanism)}</div></td><td>${esc(v.normal)}</td><td><strong style="color:var(--accent-gold-text)">${esc(v.vip)}</strong></td><td>${statusBadgeHtml(v.status)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     return '';
   }
@@ -159,16 +161,16 @@
       return `<section class="doc-block"><div class="callout tone-${esc(blk.tone || 'info')}"><div class="callout-title">${esc(blk.title)}</div><div class="callout-body">${esc(blk.body)}</div></div></section>`;
     }
     if (blk.type === 'cards') {
-      return `<section class="doc-block">${headHtml}<div class="card-grid">${blk.items.map((it) => `<article class="am-card"><h3 class="am-card-title">${esc(it.title)}</h3><div class="am-card-meta">${esc(it.meta)}</div><p class="am-card-body" style="margin-top:8px">${esc(it.body)}</p></article>`).join('')}</div></section>`;
+      return `<section class="doc-block">${headHtml}<div class="card-grid">${blk.items.map((it) => `<article class="surface-card"><h3 class="card-title-sm">${esc(it.title)}</h3><div class="card-meta-sm">${esc(it.meta)}</div><p style="margin:8px 0 0;color:var(--text-secondary)">${esc(it.body)}</p></article>`).join('')}</div></section>`;
     }
     if (blk.type === 'list') {
-      return `<section class="doc-block">${headHtml}<div class="am-card"><ul class="am-list">${blk.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
+      return `<section class="doc-block">${headHtml}<div class="surface-card"><ul class="clean-list">${blk.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
     }
     if (blk.type === 'table') {
       return `<section class="doc-block">${headHtml}${renderDataTable(blk.tableRef)}${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     if (blk.type === 'swordsBrowser') {
-      return `<section class="doc-block">${headHtml}<div class="filter-bar"><input type="search" id="sword-filter" class="filter-input" placeholder="Cari dari 64 MoreSwords (katana, phaseblade, omega)..." aria-label="Filter senjata MoreSwords" /></div><div id="sword-grid" class="sword-tags"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+      return `<section class="doc-block">${headHtml}<div class="filter-bar"><input type="search" id="sword-filter" class="filter-input" placeholder="Cari dari 64 MoreSwords (katana, phaseblade, omega)" aria-label="Filter senjata MoreSwords" /></div><div id="sword-grid" class="sword-tags"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     if (blk.type === 'cratesBrowser') {
       const crates = wikiData.dataTables.crates;
@@ -179,22 +181,22 @@
           <div class="tab-row">
             ${crates.map((c) => `<button type="button" class="tab-btn ${c.id === cur.id ? 'active' : ''}" data-crate-tab="${esc(c.id)}">${esc(c.name)} (${esc(c.priceNormal)})</button>`).join('')}
           </div>
-          <div class="am-card" style="margin-bottom:14px">
-            <div class="am-card-meta">Harga Key Normal: ${esc(cur.priceNormal)} • Harga VIP (-10%): ${esc(cur.priceVip)}</div>
-            <p class="am-card-body" style="margin-top:6px">${esc(cur.note)}</p>
+          <div class="surface-card featured-rule" style="margin-bottom:16px">
+            <div class="card-meta-sm">Harga Key Normal: ${esc(cur.priceNormal)} &bull; Harga VIP (-10%): ${esc(cur.priceVip)}</div>
+            <p style="margin:6px 0 0;color:var(--text-secondary)">${esc(cur.note)}</p>
           </div>
           <div class="card-grid">
-            <article class="am-card"><h3 class="am-card-title">MoreSwords (/swords)</h3><ul class="am-list" style="margin-top:10px">${cur.categories.swords.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="am-card"><h3 class="am-card-title">ValhallaTrinkets</h3><ul class="am-list" style="margin-top:10px">${cur.categories.trinkets.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="am-card"><h3 class="am-card-title">Rare Materials & Ores</h3><ul class="am-list" style="margin-top:10px">${cur.categories.materials.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="am-card"><h3 class="am-card-title">Valuable & Utility</h3><ul class="am-list" style="margin-top:10px">${cur.categories.utility.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="am-card"><h3 class="am-card-title">Common Berguna</h3><ul class="am-list" style="margin-top:10px">${cur.categories.common.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="am-card"><h3 class="am-card-title">Stat & Balance Rewards</h3><ul class="am-list" style="margin-top:10px">${cur.categories.stats.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">MoreSwords (/swords)</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.swords.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">ValhallaTrinkets</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.trinkets.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">Rare Materials &amp; Ores</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.materials.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">Valuable &amp; Utility</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.utility.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">Common Berguna</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.common.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">Stat &amp; Balance Rewards</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.stats.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
           </div>
         </section>`;
     }
     if (blk.type === 'commandsBrowser') {
-      return `<section class="doc-block">${headHtml}<div class="filter-bar"><button type="button" class="tab-btn ${activeCmdRole === 'all' ? 'active' : ''}" data-cmd-role="all">Semua</button><button type="button" class="tab-btn ${activeCmdRole === 'player' ? 'active' : ''}" data-cmd-role="player">Pemain</button><button type="button" class="tab-btn ${activeCmdRole === 'vip' ? 'active' : ''}" data-cmd-role="vip">Khusus VIP</button><button type="button" class="tab-btn ${activeCmdRole === 'staff' ? 'active' : ''}" data-cmd-role="staff">Staff</button><input type="search" id="cmd-filter" class="filter-input" placeholder="Cari command..." aria-label="Filter command" /></div><div class="table-wrap"><table><thead><tr><th>Command</th><th>Fungsi</th><th>Biaya</th><th>Permission</th></tr></thead><tbody id="cmd-tbody"></tbody></table></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+      return `<section class="doc-block">${headHtml}<div class="filter-bar"><button type="button" class="tab-btn ${activeCmdRole === 'all' ? 'active' : ''}" data-cmd-role="all">Semua</button><button type="button" class="tab-btn ${activeCmdRole === 'player' ? 'active' : ''}" data-cmd-role="player">Pemain</button><button type="button" class="tab-btn ${activeCmdRole === 'vip' ? 'active' : ''}" data-cmd-role="vip">Khusus VIP</button><button type="button" class="tab-btn ${activeCmdRole === 'staff' ? 'active' : ''}" data-cmd-role="staff">Staff</button><input type="search" id="cmd-filter" class="filter-input" placeholder="Cari command" aria-label="Filter command" /></div><div class="table-wrap"><table><thead><tr><th>Command</th><th>Fungsi</th><th>Biaya</th><th>Permission</th></tr></thead><tbody id="cmd-tbody"></tbody></table></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     return '';
   }
@@ -232,30 +234,30 @@
     $('#toc-links').innerHTML = `<li><a href="#unduhan-pack">Paket Unduhan</a></li><li><a href="#panduan-pasang">Cara Pasang</a></li><li><a href="#changelog-rp">Changelog</a></li>`;
     $('#article-main').innerHTML = `
       <div class="section-header">
-        <div class="section-header-top"><span class="section-code">RESOURCE PACK DISTRIBUTION • v${esc(rp.version)}</span>${statusBadgeHtml('AVAILABLE')}</div>
-        <h1 class="gold-title section-title">Resource Pack Java & Bedrock (Manual ZIP)</h1>
+        <div class="section-header-top"><span class="section-code">Resource Pack v${esc(rp.version)}</span>${statusBadgeHtml('AVAILABLE')}</div>
+        <h1 class="display-title section-title">Resource Pack Java &amp; Bedrock (Manual ZIP)</h1>
         <p class="section-sub">Paket lengkap ikon Square Classic Pixel 9px ramah ponsel dan aset server resmi.</p>
       </div>
       <div class="callout tone-amber"><div class="callout-title">Kebijakan Pembaruan Manual ZIP</div><div class="callout-body">${esc(rp.autoUpdateNote)}</div></div>
       <section class="doc-block"><h2 class="doc-h2" id="unduhan-pack">Paket Unduhan Resmi (${esc(rp.updatedAt)})</h2>
         <div class="download-grid">${rp.packages.map((pkg) => `
-          <article class="am-card pack-card">
+          <article class="surface-card pack-card">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;"><span class="section-code">v${esc(pkg.version)}</span>${statusBadgeHtml(pkg.status)}</div>
-            <h3 class="am-card-title">${esc(pkg.name)}</h3>
-            <div class="am-card-meta">${esc(pkg.platform)}</div>
-            <ul class="am-list">${pkg.contents.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+            <h3 class="card-title-sm">${esc(pkg.name)}</h3>
+            <div class="card-meta-sm">${esc(pkg.platform)}</div>
+            <ul class="clean-list">${pkg.contents.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
             <div class="doc-note"><strong>Ukuran:</strong> <code>${esc(formatBytes(pkg.sizeBytes))}</code><br/><strong>SHA-256:</strong> <code style="word-break:break-all">${esc(pkg.sha256)}</code></div>
             <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;">
-              <a class="btn-gold" href="${esc(pkg.file)}" download="${esc(pkg.name)}">Unduh ZIP</a>
-              ${pkg.mcpackFile ? `<a class="btn-cyan" href="${esc(pkg.mcpackFile)}" download>Unduh .mcpack</a>` : ''}
+              <a class="btn-primary" href="${esc(pkg.file)}" download="${esc(pkg.name)}">Unduh ZIP</a>
+              ${pkg.mcpackFile ? `<a class="btn-secondary" href="${esc(pkg.mcpackFile)}" download>Unduh .mcpack</a>` : ''}
             </div>
           </article>`).join('')}</div>
       </section>
       <section class="doc-block"><h2 class="doc-h2" id="panduan-pasang">Langkah Instalasi Manual</h2>
-        <div class="card-grid">${rp.packages.map((pkg) => `<article class="am-card"><h3 class="am-card-title">Panduan ${esc(pkg.id === 'java' ? 'Java Edition' : 'Bedrock Edition')}</h3><ol style="margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:.9rem">${pkg.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></article>`).join('')}</div>
+        <div class="card-grid">${rp.packages.map((pkg) => `<article class="surface-card"><h3 class="card-title-sm">Panduan ${esc(pkg.id === 'java' ? 'Java Edition' : 'Bedrock Edition')}</h3><ol style="margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:.9rem;color:var(--text-secondary)">${pkg.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></article>`).join('')}</div>
       </section>
       <section class="doc-block"><h2 class="doc-h2" id="changelog-rp">Riwayat Versi Resource Pack</h2>
-        <div class="card-grid">${rp.changelog.map((ch) => `<article class="am-card"><h3 class="am-card-title">Versi ${esc(ch.version)}</h3><div class="am-card-meta">${esc(ch.date)}</div><ul class="am-list" style="margin-top:8px">${ch.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('')}</div>
+        <div class="card-grid">${rp.changelog.map((ch) => `<article class="surface-card"><h3 class="card-title-sm">Versi ${esc(ch.version)}</h3><div class="card-meta-sm">${esc(ch.date)}</div><ul class="clean-list" style="margin-top:8px">${ch.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('')}</div>
       </section>
     `;
   }
@@ -266,9 +268,9 @@
     $('#toc-links').innerHTML = `<li><a href="#preview-buku">18 Halaman Buku</a></li>`;
     $('#article-main').innerHTML = `
       <div class="section-header">
-        <div class="section-header-top"><span class="section-code">IN-GAME GUIDEBOOK • v${esc(gb.version)}</span>${statusBadgeHtml('STAGED')}</div>
-        <h1 class="gold-title section-title">${esc(gb.title)} — 18 Halaman</h1>
-        <p class="section-sub">Pratinjau isi buku panduan resmi dalam game (perintah <code>/guide</code> / <code>/panduan</code>).</p>
+        <div class="section-header-top"><span class="section-code">Guidebook v${esc(gb.version)}</span>${statusBadgeHtml('STAGED')}</div>
+        <h1 class="display-title section-title">${esc(gb.title)} — 18 Halaman</h1>
+        <p class="section-sub">Pratinjau isi buku panduan resmi dalam game melalui perintah /guide atau /panduan.</p>
       </div>
       <section class="doc-block"><h2 class="doc-h2" id="preview-buku">Seluruh Halaman (${gb.pages.length} Halaman)</h2>
         <div class="mc-book-grid">${gb.pages.map((p, i) => `<div class="mc-book-page"><span class="mc-page-badge">Halaman ${i + 1} / ${gb.pages.length}</span>\n${esc(stripMcFormatting(p))}</div>`).join('')}</div>
@@ -288,19 +290,19 @@
       ? tocHeadings.map((h) => `<li><a href="#${esc(slugify(h))}">${esc(h)}</a></li>`).join('')
       : '<li><a href="#top">Ringkasan</a></li>';
 
+    const srv = wikiData.meta.server;
     const heroHtml = sec.id === '01-getting-started' ? `
-      <header class="hero-poster" style="margin:0 0 24px">
-        <div class="hero-poster-bg" style="background-image:url('../assets/img/backdrop-harbor.jpg')"></div>
-        <div class="hero-poster-vignette"></div>
-        <div class="hero-poster-inner">
-          <img src="../assets/img/amorfati-logo.png" alt="AMORFATI Logo" class="hero-logo-emblem" />
-          <span class="eyebrow-kicker">${esc(wikiData.meta.chronicle)} // ENCYCLOPEDIA</span>
-          <h1 class="gold-title" style="font-size:clamp(1.85rem,4vw,2.75rem);margin:6px 0">AMORFATI WIKI</h1>
-          <p class="cyan-sub flanked-sub">The Complete Adventurer's Encyclopedia</p>
+      <header class="wiki-hero">
+        <div class="wiki-hero-bg" style="background-image:url('../assets/img/old/bg-masthead.jpg')"></div>
+        <div class="wiki-hero-scrim"></div>
+        <div class="wiki-hero-inner">
+          <div class="meta-line" style="margin-bottom:6px;">${esc(wikiData.meta.chronicle)} &middot; Ensiklopedia Resmi</div>
+          <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);margin:0 0 6px">AMORFATI WIKI</h1>
+          <p class="subhead-lead">The Complete Adventurer's Encyclopedia for Java &amp; Bedrock</p>
           <div class="hero-stats">
-            <div class="stat-chip"><span class="stat-label">Server IP</span><span class="stat-val">${esc(wikiData.meta.server.ip)}</span></div>
-            <div class="stat-chip"><span class="stat-label">Java</span><span class="stat-val">${esc(wikiData.meta.server.javaVersions)}</span></div>
-            <div class="stat-chip"><span class="stat-label">Bedrock Port</span><span class="stat-val">${esc(wikiData.meta.server.bedrockPort)}</span></div>
+            <div class="stat-chip"><span class="stat-label">Java IP (${esc(srv.javaVersions)})</span><span class="stat-val">${esc(srv.ip)}</span></div>
+            <div class="stat-chip"><span class="stat-label">Bedrock IP</span><span class="stat-val">${esc(srv.bedrockIp || 'amorfatimc.raznar.net')}</span></div>
+            <div class="stat-chip"><span class="stat-label">Bedrock Port</span><span class="stat-val">${esc(srv.bedrockPort)}</span></div>
             <div class="stat-chip"><span class="stat-label">Versi Wiki</span><span class="stat-val">v${esc(wikiData.meta.version)}</span></div>
           </div>
         </div>
@@ -309,14 +311,14 @@
     main.innerHTML = `
       ${heroHtml}
       <div class="section-header" id="top">
-        <div class="section-header-top"><span class="section-code">KATEGORI ${esc(sec.num)} / 12</span>${statusBadgeHtml(sec.status)}</div>
-        <h1 class="gold-title section-title">${esc(sec.title)}</h1>
+        <div class="section-header-top"><span class="section-code">Kategori ${esc(sec.num)} / 12</span>${statusBadgeHtml(sec.status)}</div>
+        <h1 class="display-title section-title">${esc(sec.title)}</h1>
         <p class="section-sub">${esc(sec.subtitle)}</p>
       </div>
       ${(sec.blocks || []).map(renderBlock).join('')}
       <nav class="section-pager" aria-label="Navigasi antar kategori">
-        ${prev ? `<button type="button" class="btn-cyan" data-route="${esc(prev.id)}">&larr; ${esc(prev.num)} ${esc(prev.title)}</button>` : '<span></span>'}
-        ${next ? `<button type="button" class="btn-gold" data-route="${esc(next.id)}">${esc(next.num)} ${esc(next.title)} &rarr;</button>` : `<button type="button" class="btn-gold" data-route="downloads-resourcepack">Resource Pack ZIP &rarr;</button>`}
+        ${prev ? `<button type="button" class="btn-secondary" data-route="${esc(prev.id)}">&larr; ${esc(prev.num)} ${esc(prev.title)}</button>` : '<span></span>'}
+        ${next ? `<button type="button" class="btn-primary" data-route="${esc(next.id)}">${esc(next.num)} ${esc(next.title)} &rarr;</button>` : `<button type="button" class="btn-primary" data-route="downloads-resourcepack">Resource Pack ZIP &rarr;</button>`}
       </nav>
     `;
     bindFilters();
@@ -364,7 +366,7 @@
       : searchIndex.slice(0, 10);
     box.innerHTML = hits.length
       ? hits.map((h) => `<button type="button" class="search-hit" data-search-route="${esc(h.route)}"><span class="search-hit-cat">${esc(h.category)}</span><span class="search-hit-title">${esc(h.title)}</span><span class="search-hit-snippet">${esc((h.snippet || '').slice(0, 105))}</span></button>`).join('')
-      : '<div style="padding:18px;text-align:center;color:var(--mist-text)">Tidak ada topik Wiki yang cocok.</div>';
+      : '<div style="padding:18px;text-align:center;color:var(--text-muted)">Tidak ada topik Wiki yang cocok.</div>';
   }
 
   async function loadData() {

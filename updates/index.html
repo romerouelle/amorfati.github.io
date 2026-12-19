@@ -4,38 +4,32 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Updates &amp; Patch Notes — AMORFATI</title>
-  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 15: pembaruan Live vs Staged Next Maintenance." />
+  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 15: pembaruan Live, Maintenance 16:30 WIB, Vote Key Gacha, &amp; perbaikan bug." />
   <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/design-system.css" />
   <style>
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
+    .upd-main { padding: 32px 0 48px; }
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
     .filter-btn {
-      min-height: 40px;
-      padding: 6px 14px;
+      height: 36px;
+      padding: 0 14px;
       border-radius: var(--radius-sm);
-      border: 1px solid var(--gold-border-soft);
-      background: rgba(15, 29, 46, 0.86);
-      color: var(--mist-text);
-      font-family: var(--font-display);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
       cursor: pointer;
     }
     .filter-btn.active {
-      border-color: var(--gold-primary);
-      background: linear-gradient(135deg, rgba(216, 178, 92, 0.2), rgba(15, 29, 46, 0.94));
-      color: var(--gold-light);
+      border-color: var(--border-gold);
+      background: var(--bg-raised);
+      color: var(--accent-gold-text);
     }
     .patch-stack { display: grid; gap: 16px; }
     .patch-top {
@@ -44,120 +38,113 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
+    .patch-title { margin: 0; font-size: 1.08rem; font-weight: 600; color: var(--text-primary); }
     .hidden-patch { display: none; }
   </style>
 </head>
 <body data-base=".." data-nav="updates">
   <div id="am-header"></div>
 
-  <div class="poster-shell">
-    <main class="page-main">
+  <header class="page-header-band">
+    <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">Home</a>
         <span aria-hidden="true">&rsaquo;</span>
-        <span>Updates &amp; Patch Notes</span>
+        <span style="color:var(--text-primary)">Updates &amp; Patch Notes</span>
       </nav>
+      <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);">Updates &amp; Patch Notes</h1>
+      <p class="subhead-lead" style="max-width:640px;margin-top:8px;">
+        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 15 dengan status deploy aktual server.
+      </p>
+    </div>
+  </header>
 
-      <section class="hero-poster" aria-labelledby="upd-title">
-        <div class="hero-poster-bg" style="background-image: url('../assets/img/backdrop-harbor.jpg');"></div>
-        <div class="hero-poster-vignette"></div>
-        <div class="hero-poster-inner">
-          <div class="eyebrow-kicker">CHRONICLES CHANGELOG &bull; LIVE VS STAGED</div>
-          <h1 id="upd-title" class="gold-title" style="font-size: clamp(2rem, 5vw, 3.2rem); margin-top: 6px;">
-            UPDATES &amp; PATCH NOTES
-          </h1>
-          <p class="cyan-sub flanked-sub" style="font-size: 1rem; margin-top: 6px;">
-            Riwayat Chronicles // 11 – Chronicles // 15
-          </p>
+  <main class="wrap upd-main">
+    <div class="filter-bar" role="group" aria-label="Filter kategori pembaruan">
+      <button type="button" class="filter-btn active" data-cat="all">Semua</button>
+      <button type="button" class="filter-btn" data-cat="economy">Economy</button>
+      <button type="button" class="filter-btn" data-cat="combat">Combat &amp; World</button>
+      <button type="button" class="filter-btn" data-cat="visual">Visual &amp; UI</button>
+      <button type="button" class="filter-btn" data-cat="bugfix">Bug Fix &amp; Tech</button>
+    </div>
+
+    <section class="patch-stack" id="patch-list">
+      <article class="surface-card featured-rule" data-cats="economy combat bugfix">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title">Chronicles // 15 &mdash; Gacha Ekonomi &amp; The Nether 3&times;</h2>
+            <div class="meta-line">2026-12-19 &bull; Live Reload</div>
+          </div>
+          <span class="status-badge status-available">Live Sekarang</span>
         </div>
-      </section>
+        <ul class="clean-list">
+          <li><strong>Harga Gacha Key Baru:</strong> Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 (diskon VIP 10%: $18k / $36k / $54k / $72k / $90k).</li>
+          <li><strong>150 Reward Pool Tersinkronisasi:</strong> Nilai hadiah per tier diseimbangkan bebas eksploit jual-ulang di ExcellentCrates (5 crates, 150 rewards).</li>
+          <li><strong>The Nether 3&times;:</strong> Mob alami di <code>minecraft:the_nether</code> diperkuat 3&times; Max Health dan 3&times; Melee/Ranged Attack Damage dengan mobilitas seimbang.</li>
+        </ul>
+      </article>
 
-      <div class="filter-bar" role="group" aria-label="Filter kategori pembaruan">
-        <button type="button" class="filter-btn active" data-cat="all">Semua</button>
-        <button type="button" class="filter-btn" data-cat="economy">Economy</button>
-        <button type="button" class="filter-btn" data-cat="combat">Combat &amp; World</button>
-        <button type="button" class="filter-btn" data-cat="visual">Visual &amp; UI</button>
-        <button type="button" class="filter-btn" data-cat="bugfix">Bug Fix &amp; Tech</button>
-      </div>
-
-      <section class="patch-stack" id="patch-list">
-        <article class="am-card" data-cats="economy combat bugfix">
-          <div class="patch-top">
-            <div>
-              <h2 class="am-card-title">CHRONICLES // 15 — Gacha Ekonomi &amp; Nether 3&times;</h2>
-              <div class="am-card-meta">2026-12-19 &bull; Live Reload Tanpa Restart Server</div>
-            </div>
-            <span class="status-badge status-available">Live Sekarang</span>
+      <article class="surface-card" data-cats="economy visual bugfix">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title">Chronicles // 15 Maintenance &mdash; Vote Key Gacha, Non-Admin Crate Fix &amp; Chronicles // 14</h2>
+            <div class="meta-line">2026-12-19 &bull; Aktif Pasca-Restart 16:40 WIB</div>
           </div>
-          <ul class="am-list">
-            <li><strong>Harga Gacha Key Baru:</strong> Wave <code>$20,000</code>, Amber <code>$40,000</code>, Echo <code>$60,000</code>, Lumina <code>$80,000</code>, Destiny <code>$100,000</code> (VIP diskon 10%: <code>$18k / $36k / $54k / $72k / $90k</code> — <code>DeluxeMenus</code> reload: 11 menus).</li>
-            <li><strong>150 Reward Pool Tersinkronisasi:</strong> Nilai hadiah per tier disesuaikan bersih bebas eksploit jual-ulang di <code>ExcellentCrates</code> (5 crates, 150 rewards).</li>
-            <li><strong>The Nether 3&times; Stronger:</strong> Aturan <code>LevelledMobs</code> di <code>minecraft:the_nether</code> diperbaiki &amp; ditingkatkan menjadi <strong>3&times; Max Health</strong> dan <strong>3&times; Melee/Ranged Attack Damage</strong> dengan mobilitas seimbang.</li>
-          </ul>
-        </article>
+          <span class="status-badge status-available" id="c15-maint-badge">Live Sekarang</span>
+        </div>
+        <ul class="clean-list">
+          <li><strong>Fix Buka Gacha Non-Admin:</strong> Wilayah WorldGuard <code>gacha_crates</code> di Lobby <code>fishing</code> (<code>chest-access/use/interact: ALLOW</code>) + <code>spawn-protection=0</code> membuka akses klaim crate bagi pemain non-OP.</li>
+          <li><strong>Reward Vote Key Gacha:</strong> Hadiah vote diubah menjadi 1&times; Key Gacha acak berurutan menurun (Wave 45% &gt; Amber 28% &gt; Echo 16% &gt; Lumina 8% &gt; Destiny 3%).</li>
+          <li><strong>Alamat Server &amp; AI Prompt:</strong> Guidebook Halaman 2 &amp; NexoAIChat diperbarui membedakan Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19200</code>).</li>
+          <li><strong>Bundel Chronicles // 14:</strong> Paket Square Classic Pixel 9px (v2.0.0) tanpa warning backslash, Ender Dragon Damage Buff + Enrage, serta fix Bedrock Fishing debounce 150ms.</li>
+        </ul>
+      </article>
 
-        <article class="am-card" data-cats="economy visual bugfix">
-          <div class="patch-top">
-            <div>
-              <h2 class="am-card-title">CHRONICLES // 15 — Staged Next Maintenance</h2>
-              <div class="am-card-meta">2026-12-19 &bull; Menunggu Restart Terjadwal Berikutnya</div>
-            </div>
-            <span class="status-badge status-staged">Staged (Next Maintenance)</span>
+      <article class="surface-card" data-cats="visual bugfix">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title">Chronicles // 14 &mdash; TAB Rank Icons &amp; AMORFATI Wiki</h2>
+            <div class="meta-line">Live Fixes</div>
           </div>
-          <ul class="am-list">
-            <li><strong>Prompt AI Sophy:</strong> <code>NexoAIChat/config.yml</code> di server sudah diperbarui ke tarif Gacha <code>$20k–$100k</code> (menunggu muat ulang proses server).</li>
-            <li><strong>Guidebook In-Game v2.0.0:</strong> Halaman 8 pada <code>AmorfatiCore-1.0.0.jar</code> diperbarui ke harga <code>$20k–$100k</code> &amp; siap dipasang pada jendela maintenance berikutnya.</li>
-          </ul>
-        </article>
+          <span class="status-badge status-available">Live</span>
+        </div>
+        <ul class="clean-list">
+          <li>Perbaikan ikon statis FakePlayer pada TAB, konversi teks <code>[VIP]</code> menjadi glyph VIP resmi, dan pembaruan display AlonsoLeagues pada hologram Top Rank.</li>
+          <li>Peluncuran AMORFATI Wiki v2.1.0 lengkap dengan 12 kategori, pratinjau Guidebook 18 halaman, dan tautan unduhan ZIP / <code>.mcpack</code>.</li>
+        </ul>
+      </article>
 
-        <article class="am-card" data-cats="visual bugfix">
-          <div class="patch-top">
-            <div>
-              <h2 class="am-card-title">CHRONICLES // 14 — TAB Rank Icons &amp; Encyclopedia</h2>
-              <div class="am-card-meta">Live Fixes + Staged Maintenance Bundle</div>
-            </div>
-            <span class="status-badge status-available">Live + Staged</span>
+      <article class="surface-card" data-cats="economy combat bugfix">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title">Chronicles // 13 &mdash; VIP Benefits, Gacha Rework &amp; Auto-Pack</h2>
+            <div class="meta-line">Selesai</div>
           </div>
-          <ul class="am-list">
-            <li><strong>Live Sekarang:</strong> Perbaikan ikon statis FakePlayer pada TAB, konversi teks <code>[VIP]</code> menjadi glyph VIP resmi, dan pembaruan display <em>AlonsoLeagues</em> di hologram Top Rank.</li>
-            <li><strong>Staged:</strong> Ikon Rank/Class Square 9px Classic Pixel v2.0.0 ramah Bedrock, buff damage Ender Dragon End, &amp; fix mekanik pancing Bedrock.</li>
-          </ul>
-        </article>
+          <span class="status-badge status-available">Available</span>
+        </div>
+        <ul class="clean-list">
+          <li>Benefit VIP (+20% Valhalla EXP, +15% jual, diskon Gacha, <code>/home</code> &amp; <code>/back</code>, reset Race/Class $45,000, 15 Home, 1.5x Battle Pass).</li>
+          <li>Pemulihan Crops Overworld, Ore Generator semua world, pembersihan area danau Spawn, serta peluncuran ResourcePackManager.</li>
+        </ul>
+      </article>
 
-        <article class="am-card" data-cats="economy combat bugfix">
-          <div class="patch-top">
-            <div>
-              <h2 class="am-card-title">CHRONICLES // 13 — VIP Benefits, Gacha Rework &amp; Auto-Pack</h2>
-              <div class="am-card-meta">Selesai &amp; Terpasang</div>
-            </div>
-            <span class="status-badge status-available">Selesai</span>
+      <article class="surface-card" data-cats="visual combat bugfix">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title">Chronicles // 11 &amp; 12 &mdash; Last Location, Prefix &amp; /classdisplay</h2>
+            <div class="meta-line">Selesai</div>
           </div>
-          <ul class="am-list">
-            <li>Implementasi benefit VIP (<code>+20%</code> Valhalla EXP, <code>+15%</code> jual, diskon Gacha, <code>/home</code> &amp; <code>/back</code>, reset Race/Class <code>$45,000</code>).</li>
-            <li>Restrukturisasi awal 150 hadiah Gacha bersama senjata <code>/swords</code> dan 10 <em>ValhallaTrinkets</em>.</li>
-            <li>Pemulihan Crops Overworld, Ore Generator semua world, penghapusan NPC danau lama agar spawn kembali asri, serta peluncuran <em>ResourcePackManager</em>.</li>
-          </ul>
-        </article>
-
-        <article class="am-card" data-cats="visual combat bugfix">
-          <div class="patch-top">
-            <div>
-              <h2 class="am-card-title">CHRONICLES // 11 &amp; 12 — Last Location, Prefix &amp; /classdisplay</h2>
-              <div class="am-card-meta">Selesai &amp; Berjalan Stabil</div>
-            </div>
-            <span class="status-badge status-available">Selesai</span>
-          </div>
-          <ul class="am-list">
-            <li>Sistem <strong>Survival Last Location</strong> berbasis UUID untuk pemain yang keluar melalui disconnect maupun portal Lobby.</li>
-            <li>Integrasi prefix Chat, TAB List, dan Belowname berbasis <em>AlonsoLeagues</em> + <em>ValhallaRaces</em> + <code>/classdisplay</code>.</li>
-            <li>Dukungan asisten AI <strong>Sophy</strong> (<code>@sophy</code>) dan perluasan Voice Chat lintas Java &amp; Bedrock.</li>
-          </ul>
-        </article>
-      </section>
-    </main>
-  </div>
+          <span class="status-badge status-available">Available</span>
+        </div>
+        <ul class="clean-list">
+          <li>Sistem Survival Last Location berbasis UUID untuk pemain yang keluar melalui disconnect maupun portal Lobby.</li>
+          <li>Integrasi prefix Chat, TAB List, dan Belowname berbasis AlonsoLeagues, ValhallaRaces, &amp; tombol <code>/classdisplay</code>.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
 
   <div id="am-footer"></div>
   <script src="../assets/js/site-shell.js"></script>

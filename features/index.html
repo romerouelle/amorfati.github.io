@@ -4,169 +4,130 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Features &amp; RPG Systems — AMORFATI</title>
-  <meta name="description" content="Fitur lengkap AMORFATI MMORPG Survival: Cross-Play Java/Bedrock, ValhallaMMO &amp; Races, 64 MoreSwords, Gacha $20k–$100k, VIP Benefits, Nether 3x &amp; Economy." />
+  <meta name="description" content="Sistem RPG AMORFATI: Cross-Play Java/Bedrock, ValhallaMMO, 3 Race, 9 Class, 64 MoreSwords, Gacha $20k–$100k, Vote Key, Nether 3x &amp; 7 keuntungan VIP." />
   <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/design-system.css" />
   <style>
-    .feat-sec-head {
-      margin: 30px 0 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid rgba(216, 178, 92, 0.28);
+    .feat-main { padding: 36px 0 48px; display: grid; gap: 40px; }
+    .sec-title {
       font-family: var(--font-display);
-      font-size: 1.35rem;
-      color: var(--gold-light);
+      font-weight: 500;
+      font-size: 1.4rem;
+      color: var(--text-primary);
+      margin: 0 0 16px;
+      padding-left: 12px;
+      border-left: 3px solid var(--accent-gold);
     }
   </style>
 </head>
 <body data-base=".." data-nav="features">
   <div id="am-header"></div>
 
-  <div class="poster-shell">
-    <main class="page-main">
+  <header class="page-header-band">
+    <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">Home</a>
         <span aria-hidden="true">&rsaquo;</span>
-        <span>Features</span>
+        <span style="color:var(--text-primary)">Features</span>
       </nav>
+      <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);">Fitur Utama Server</h1>
+      <p class="subhead-lead" style="max-width:640px;margin-top:8px;">
+        Sistem MMORPG lintas platform Java &amp; Bedrock dengan progres berkelanjutan dan keseimbangan ekonomi.
+      </p>
+    </div>
+  </header>
 
-      <section class="hero-poster" aria-labelledby="feat-title">
-        <div class="hero-poster-bg" style="background-image: url('../assets/img/backdrop-harbor.jpg');"></div>
-        <div class="hero-poster-vignette"></div>
-        <div class="hero-poster-inner">
-          <div class="eyebrow-kicker">AMORFATI &bull; ECOSYSTEM &amp; MECHANICS</div>
-          <h1 id="feat-title" class="gold-title" style="font-size: clamp(2rem, 5vw, 3.2rem); margin-top: 6px;">
-            FITUR UTAMA SERVER
-          </h1>
-          <p class="cyan-sub flanked-sub" style="font-size: 1rem; margin-top: 6px;">
-            6 Pilar MMORPG Cross-Play Java &amp; Bedrock
-          </p>
-        </div>
-      </section>
-
-      <h2 class="feat-sec-head">6 Pilar Dunia AMORFATI</h2>
-      <section class="am-grid-2">
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-crossplay.jpg" alt="Akses Crossplay" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">AKSES &amp; CROSS-PLAY</h3>
-              <div class="am-card-meta">Java 1.21.11–26.4 &bull; Bedrock Port 19200</div>
-            </div>
-          </div>
-          <ul class="am-list">
-            <li>Dukungan multi-versi (ViaVersion / ViaBackwards / ViaRewind) &amp; Geyser + Floodgate.</li>
-            <li>Voice Chat in-game: <em>Simple Voice Chat</em> (Java) &amp; <em>BedrockSimpleVoice</em> (Bedrock).</li>
-            <li>Resource Pack otomatis via <em>ResourcePackManager</em> + unduhan ZIP/<code>.mcpack</code> manual.</li>
+  <main class="wrap feat-main">
+    <section>
+      <h2 class="sec-title">6 Pilar Ekosistem AMORFATI</h2>
+      <div class="grid-2">
+        <article class="surface-card featured-rule">
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Akses &amp; Cross-Play</h3>
+          <div class="meta-line" style="margin-bottom:10px;">Java 1.21.11–26.4 &bull; Bedrock Port 19200</div>
+          <ul class="clean-list">
+            <li>Java: <code>amorfati.raznar.net</code> &bull; Bedrock: <code>amorfatimc.raznar.net</code> Port <code>19200</code>.</li>
+            <li>Voice Chat in-game: Simple Voice Chat (Java) dan BedrockSimpleVoice (Bedrock).</li>
+            <li>Distribusi paket Resource Pack otomatis beserta arsip ZIP &amp; <code>.mcpack</code> manual.</li>
           </ul>
         </article>
 
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-combat.jpg" alt="RPG Races Combat" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">RPG, RACES &amp; COMBAT</h3>
-              <div class="am-card-meta">ValhallaMMO &bull; 64 MoreSwords &bull; 10 Trinkets</div>
-            </div>
-          </div>
-          <ul class="am-list">
-            <li>12 pohon skill aktif/pasif di <code>/skills</code> serta tempaan custom tools &amp; armor.</li>
-            <li><strong>64 MoreSwords</strong> berkemampuan unik plus <strong>10 ValhallaTrinkets</strong> (Gauntlet).</li>
-            <li>Custom Enchantments tanpa batas anvil vanilla keras &amp; mekanik bertarung responsif.</li>
+        <article class="surface-card">
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">RPG, Races &amp; Combat</h3>
+          <div class="meta-line" style="margin-bottom:10px;">ValhallaMMO &bull; 64 MoreSwords &bull; 10 Trinkets</div>
+          <ul class="clean-list">
+            <li>12 pohon skill di <code>/skills</code> lengkap dengan sistem tempaan senjata &amp; zirah.</li>
+            <li>64 pedang unik <code>/swords</code> beserta 10 artefak pasif <em>ValhallaTrinkets</em>.</li>
+            <li>Custom Enchantments dengan penghapusan batas biaya XP Anvil terlalu mahal.</li>
           </ul>
         </article>
 
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-world.jpg" alt="World Progression" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">WORLD &amp; PROGRESSION</h3>
-              <div class="am-card-meta">Nether 3&times; &bull; Terralith &bull; Dungeons &amp; Taverns</div>
-            </div>
-          </div>
-          <ul class="am-list">
-            <li><strong>Survival Last Location:</strong> Posisi tepatmu di Survival tersimpan per UUID.</li>
-            <li><strong>The Nether 3&times;:</strong> Mob alami di <code>minecraft:the_nether</code> berstatus 3&times; Max Health &amp; Attack Damage.</li>
-            <li>Quest Master (8 kategori), Battle Pass 30 level, serta jurnal eksplorasi Codex.</li>
+        <article class="surface-card">
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">World &amp; Progression</h3>
+          <div class="meta-line" style="margin-bottom:10px;">Last Location &bull; Nether 3&times; &bull; Dungeons &amp; Taverns</div>
+          <ul class="clean-list">
+            <li>Survival Last Location menyimpan koordinat keluar pemain secara persisten per UUID.</li>
+            <li>Mob alami di <code>minecraft:the_nether</code> diperkuat 3&times; HP dan Attack Damage.</li>
+            <li>Quest Master (8 kategori), Battle Pass 30 level, serta jurnal Codex penjelajahan.</li>
           </ul>
         </article>
 
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-economy.jpg" alt="Economy Gacha" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">ECONOMY, GACHA &amp; KOMPETISI</h3>
-              <div class="am-card-meta">Wave ($20k) – Destiny ($100k)</div>
-            </div>
-          </div>
-          <ul class="am-list">
-            <li>Sistem Shop GUI (<code>/shop</code>), Lelang pemain (<code>/ah</code>), serta buruan <code>/bounty</code>.</li>
-            <li><strong>5 Crate Gacha</strong> bernilai proporsional tanpa eksploitasi jual-ulang hadiah.</li>
-            <li><strong>31 Pangkat AlonsoLeagues</strong> mulai dari <em>No Ranked</em> hingga <em>Conqueror</em>.</li>
+        <article class="surface-card">
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Economy, Gacha &amp; Vote Key</h3>
+          <div class="meta-line" style="margin-bottom:10px;">Wave ($20k) – Destiny ($100k)</div>
+          <ul class="clean-list">
+            <li>Toko server <code>/shop</code>, lelang antarpemain <code>/ah</code>, dan sistem buruan <code>/bounty</code>.</li>
+            <li>5 tier Crate (total 150 hadiah terkurasi) dan Vote harian berhadiah 1&times; Key Gacha acak (peluang berurutan Wave &gt; Amber &gt; Echo &gt; Lumina &gt; Destiny).</li>
+            <li>31 jenjang pangkat AlonsoLeagues dari <em>No Ranked</em> hingga <em>Conqueror</em>.</li>
           </ul>
         </article>
 
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-social.jpg" alt="Social Immersion" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">SOCIAL &amp; AI INTERACTIVE</h3>
-              <div class="am-card-meta">Party &bull; @sophy AI &bull; Leaderboard</div>
-            </div>
-          </div>
-          <ul class="am-list">
-            <li>Sistem <code>/party</code> untuk berbagi EXP &amp; mengejar peringkat <strong>Top Party</strong>.</li>
-            <li>Asisten AI berbahasa Indonesia <strong>Sophy</strong> (<code>@sophy</code>) &amp; Chat Mini-Games.</li>
-            <li>Hologram interaktif Top Rank, Top Balance, Top Kills, Top Party, &amp; Top Votes.</li>
+        <article class="surface-card">
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Social &amp; AI Interactive</h3>
+          <div class="meta-line" style="margin-bottom:10px;">Party &bull; @sophy AI &bull; Leaderboard</div>
+          <ul class="clean-list">
+            <li>Bermain regu dengan <code>/party</code> untuk berbagi EXP &amp; mendaki papan Top Party.</li>
+            <li>Asisten AI berbahasa Indonesia Sophy lewat <code>@sophy</code> dan mini-game chat.</li>
+            <li>Hologram Top Rank, Top Balance, Top Kills, Top Party, &amp; Top Votes di Lobby.</li>
           </ul>
         </article>
 
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-security.jpg" alt="Survival Security" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">SURVIVAL &amp; SECURITY</h3>
-              <div class="am-card-meta">GriefPrevention &bull; AuthMe &bull; Anti-Xray</div>
-            </div>
-          </div>
-          <ul class="am-list">
-            <li>Klaim lahan anti-grief di Overworld, Nether, &amp; End dengan sekop klaim.</li>
-            <li>Keamanan akun <code>/register</code> &amp; <code>/login</code> pada sesi masuk awal.</li>
-            <li>Proteksi Anti-Xray Paper Engine serta mekanik penyeimbang kematian.</li>
+        <article class="surface-card">
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Survival &amp; Security</h3>
+          <div class="meta-line" style="margin-bottom:10px;">GriefPrevention &bull; AuthMe &bull; Anti-Xray</div>
+          <ul class="clean-list">
+            <li>Sistem klaim lahan anti-grief menggunakan golden shovel di dunia Survival.</li>
+            <li>Keamanan autentikasi akun melalui perintah <code>/register</code> &amp; <code>/login</code>.</li>
+            <li>Proteksi Anti-Xray Paper serta konsekuensi kematian seimbang.</li>
           </ul>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <h2 class="feat-sec-head">Sistem Identitas: Race, Class &amp; Party</h2>
-      <section class="am-grid-3">
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-race.jpg" alt="Race" width="72" height="72" /></div>
-            <div><h3 class="am-card-title">3 RAS UTAMA</h3><div class="am-card-meta">Human &bull; Elf &bull; Dwarf</div></div>
-          </div>
-          <p class="am-card-body">Setiap ras memiliki bonus stat dan pasif unik ValhallaRaces yang tampil pada identitas belowname.</p>
+    <section>
+      <h2 class="sec-title">Identitas Pemain: Race, Class &amp; Party</h2>
+      <div class="grid-3">
+        <article class="surface-card">
+          <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">3 Ras Utama</h3>
+          <p style="margin:0;color:var(--text-secondary);">Human, Elf, dan Dwarf dari ValhallaRaces masing-masing membawa keunggulan serta kelemahan stat pasif yang tampil pada belowname.</p>
         </article>
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-class.jpg" alt="Class" width="72" height="72" /></div>
-            <div><h3 class="am-card-title">9 CLASS TEMPUR</h3><div class="am-card-meta">/classdisplay</div></div>
-          </div>
-          <p class="am-card-body">Terbagi ke dalam grup Warrior, Skirmisher/Ranger, dan Crafter/Gatherer. Lihat detail di <a href="../wiki/#02-player-progression">Wiki Progression</a>.</p>
+        <article class="surface-card">
+          <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">9 Class Tempur</h3>
+          <p style="margin:0;color:var(--text-secondary);">Mencakup 3 cabang spesialisasi tempur &amp; profesi. Atur tampilannya lewat <code>/classdisplay</code>; lihat tabel lengkap di <a href="../wiki/#02-player-progression">Wiki Progression</a>.</p>
         </article>
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-party.jpg" alt="Party" width="72" height="72" /></div>
-            <div><h3 class="am-card-title">PARTY REGU</h3><div class="am-card-meta">Co-op Dungeon</div></div>
-          </div>
-          <p class="am-card-body">Bentuk regu via <code>/party</code> untuk menaklukkan Dungeons &amp; Taverns, The Nether 3&times;, maupun The End.</p>
+        <article class="surface-card">
+          <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Regu Party Co-op</h3>
+          <p style="margin:0;color:var(--text-secondary);">Gunakan <code>/party</code> untuk berbagi EXP saat menaklukkan Dungeons &amp; Taverns, The Nether 3&times;, maupun The End.</p>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <h2 class="feat-sec-head">Keuntungan Rank VIP &amp; Status Fitur Server</h2>
-      <div class="table-wrap" style="margin-bottom:22px;">
+    <section>
+      <h2 class="sec-title">Keuntungan Rank VIP &amp; Status Fitur Server</h2>
+      <div class="table-wrap" style="margin-bottom:20px;">
         <table>
           <thead>
             <tr>
@@ -181,25 +142,25 @@
         </table>
       </div>
 
-      <section class="am-grid-3">
-        <article class="am-card">
+      <div class="grid-3">
+        <article class="surface-card">
           <span class="status-badge status-available">Available</span>
-          <h3 class="am-card-title" style="margin-top:10px;">Nether 3&times; &amp; Gacha $20k–$100k</h3>
-          <p class="am-card-body" style="margin-top:6px;">Sudah aktif live (DeluxeMenus, ExcellentCrates 150 rewards, &amp; LevelledMobs <code>minecraft:the_nether</code>).</p>
+          <h3 style="margin:10px 0 6px;font-size:1rem;font-weight:600;">Nether 3&times; &amp; Gacha $20k–$100k</h3>
+          <p style="margin:0;color:var(--text-secondary);">Harga Gacha Key, 150 hadiah Crate, dan penguatan 3&times; mob alami di <code>minecraft:the_nether</code> aktif berjalan.</p>
         </article>
-        <article class="am-card">
-          <span class="status-badge status-staged">Staged (Next Maintenance)</span>
-          <h3 class="am-card-title" style="margin-top:10px;">Ender Dragon Buff &amp; Bedrock Fix</h3>
-          <p class="am-card-body" style="margin-top:6px;">JAR &amp; config pembaruan (Ender Dragon, Square 9px Pack v2.0.0, Bedrock Fishing fix, NexoAIChat prompt) siap untuk restart terjadwal berikutnya.</p>
+        <article class="surface-card">
+          <span class="status-badge status-available">Available</span>
+          <h3 style="margin:10px 0 6px;font-size:1rem;font-weight:600;">Vote Key Gacha &amp; Chronicles // 14</h3>
+          <p style="margin:0;color:var(--text-secondary);">Reward Vote acak Key Gacha (Wave &gt; Destiny), Guidebook v2.0, Ender Dragon Damage Buff, izin Crate non-admin, &amp; fix Bedrock Fishing aktif pasca-restart 16:40 WIB.</p>
         </article>
-        <article class="am-card">
+        <article class="surface-card">
           <span class="status-badge status-disabled">Temporarily Disabled</span>
-          <h3 class="am-card-title" style="margin-top:10px;">Penggunaan Elytra</h3>
-          <p class="am-card-body" style="margin-top:6px;">Dinonaktifkan sementara untuk menjaga nilai eksplorasi &amp; kelangkaan; item pemain aman dan tidak dihapus.</p>
+          <h3 style="margin:10px 0 6px;font-size:1rem;font-weight:600;">Penggunaan Elytra</h3>
+          <p style="margin:0;color:var(--text-secondary);">Dinonaktifkan sementara untuk menjaga nilai eksplorasi darat &amp; laut; item milik pemain tetap aman tersimpan.</p>
         </article>
-      </section>
-    </main>
-  </div>
+      </div>
+    </section>
+  </main>
 
   <div id="am-footer"></div>
 
@@ -214,7 +175,7 @@
         <tr>
           <td><strong>${r.feature}</strong></td>
           <td>${r.normal}</td>
-          <td><strong style="color:var(--gold-light)">${r.vip}</strong></td>
+          <td><strong style="color:var(--accent-gold-text)">${r.vip}</strong></td>
           <td><code>${r.mechanism}</code></td>
           <td><span class="status-badge status-available">${r.status}</span></td>
         </tr>

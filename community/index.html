@@ -4,147 +4,112 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Community &amp; Official Links — AMORFATI</title>
-  <meta name="description" content="Komunitas resmi AMORFATI: Linktree (linktr.ee/amorfatimc), Instagram @amorfati_mc, Discord, Grup WhatsApp, Vote Minecraft-MP &amp; peraturan server." />
+  <meta name="description" content="Komunitas AMORFATI: Linktree linktr.ee/amorfatimc, Instagram @amorfati_mc, Discord, WhatsApp, Vote Minecraft-MP &amp; alamat server Java/Bedrock." />
   <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/design-system.css" />
   <style>
+    .comm-main { padding: 36px 0 48px; display: grid; gap: 28px; }
     .comm-split {
       display: grid;
-      grid-template-columns: 1.6fr auto;
-      gap: 24px;
+      grid-template-columns: 1.5fr auto;
+      gap: 28px;
       align-items: center;
-      margin-bottom: 24px;
     }
     .qr-card {
-      width: 176px;
       padding: 12px;
-      border: 1.5px solid var(--gold-primary);
+      border: 1px solid var(--border-strong);
       border-radius: var(--radius-sm);
-      background: rgba(7, 13, 23, 0.94);
+      background: var(--bg-deep);
       text-align: center;
     }
-    .qr-card img {
-      width: 150px;
-      height: 150px;
-      margin: 0 auto 8px;
-      border-radius: 4px;
-      background: #ffffff;
-    }
-    .qr-card span {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--gold-light);
-    }
+    .qr-card img { width: 148px; height: 148px; background: #ffffff; border-radius: 4px; margin-bottom: 8px; }
+    .qr-card span { display: block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-secondary); }
     @media (max-width: 720px) {
       .comm-split { grid-template-columns: 1fr; }
-      .qr-card { margin: 0 auto; }
+      .qr-card { justify-self: start; }
     }
   </style>
 </head>
 <body data-base=".." data-nav="community">
   <div id="am-header"></div>
 
-  <div class="poster-shell">
-    <main class="page-main">
+  <header class="page-header-band">
+    <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../">Home</a>
         <span aria-hidden="true">&rsaquo;</span>
-        <span>Community</span>
+        <span style="color:var(--text-primary)">Community</span>
       </nav>
+      <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);">Komunitas Resmi</h1>
+      <p class="subhead-lead" style="max-width:640px;margin-top:8px;">
+        Discord, Grup WhatsApp, Instagram, Vote Harian, serta saluran laporan kendala pemain AMORFATI.
+      </p>
+    </div>
+  </header>
 
-      <section class="hero-poster" aria-labelledby="comm-title">
-        <div class="hero-poster-bg" style="background-image: url('../assets/img/backdrop-harbor.jpg');"></div>
-        <div class="hero-poster-vignette"></div>
-        <div class="hero-poster-inner">
-          <div class="eyebrow-kicker">AMORFATI &bull; FELLOWSHIP OF TIDE AND AMBER</div>
-          <h1 id="comm-title" class="gold-title" style="font-size: clamp(2rem, 5vw, 3.2rem); margin-top: 6px;">
-            KOMUNITAS RESMI
-          </h1>
-          <p class="cyan-sub flanked-sub" style="font-size: 1rem; margin-top: 6px;">
-            Discord &bull; WhatsApp &bull; Instagram &bull; Vote Server
-          </p>
+  <main class="wrap comm-main">
+    <section class="surface-card featured-rule comm-split" aria-label="Gerbang Linktree Resmi">
+      <div>
+        <h2 style="margin:0 0 8px;font-family:var(--font-display);font-weight:500;font-size:1.35rem;color:var(--text-primary);">Pusat Tautan Resmi AMORFATI</h2>
+        <p style="margin:0 0 16px;color:var(--text-secondary);">
+          Seluruh undangan resmi — <strong>Server Discord AMORFATI</strong>, <strong>Grup WhatsApp Pemain</strong>, serta informasi maintenance — dikelola melalui satu tautan terverifikasi agar terhindar dari tautan palsu.
+        </p>
+        <div class="action-pair">
+          <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="btn-primary">Buka linktr.ee/amorfatimc</a>
+          <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-secondary">Vote Minecraft-MP</a>
         </div>
-      </section>
+      </div>
+      <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="qr-card">
+        <img src="../assets/img/qr-linktree.svg" alt="QR Code linktr.ee/amorfatimc" width="148" height="148" />
+        <span>linktr.ee/amorfatimc</span>
+      </a>
+    </section>
 
-      <section class="am-card comm-split" aria-label="Gerbang Linktree AMORFATI">
-        <div>
-          <h2 class="am-card-title" style="font-size:1.35rem; margin-bottom:8px;">SATU PINTU TAUTAN: LINKTREE RESMI</h2>
-          <p class="am-card-body" style="margin-bottom:14px;">
-            Semua undangan grup resmi — <strong>Server Discord AMORFATI</strong>, <strong>Grup WhatsApp Pemain</strong>,
-            serta informasi status maintenance — dikelola melalui tautan resmi berikut agar terhindar dari tautan palsu.
-          </p>
-          <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="btn-gold">Buka linktr.ee/amorfatimc</a>
-            <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-cyan">Vote di Minecraft-MP</a>
-          </div>
-        </div>
-        <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="qr-card">
-          <img src="../assets/img/qr-linktree.svg" alt="QR Code linktr.ee/amorfatimc" width="150" height="150" />
-          <span>SCAN LINKTREE RESMI</span>
-        </a>
-      </section>
+    <section class="grid-3">
+      <article class="surface-card">
+        <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Alamat Koneksi Server</h3>
+        <ul class="clean-list">
+          <li><strong>Java Edition:</strong> <code>amorfati.raznar.net</code> (1.21.11 – 26.4)</li>
+          <li><strong>Bedrock Edition:</strong> <code>amorfatimc.raznar.net</code> Port <code>19200</code></li>
+        </ul>
+      </article>
 
-      <section class="am-grid-3" style="margin-bottom:24px;">
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-social.jpg" alt="Discord &amp; WhatsApp" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">DISCORD &amp; WHATSAPP</h3>
-              <div class="am-card-meta">Via linktr.ee/amorfatimc</div>
-            </div>
-          </div>
-          <p class="am-card-body">Diskusi strategi dungeon, trading pemain, pencarian anggota <code>/party</code>, dan pengumuman maintenance real-time.</p>
-        </article>
+      <article class="surface-card">
+        <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Instagram &amp; Sosmed</h3>
+        <div class="meta-line" style="margin-bottom:8px;">@amorfati_mc</div>
+        <p style="margin:0;color:var(--text-secondary);">Ikuti pembaruan Chronicles, galeri karya komunitas, serta pengumuman event musiman.</p>
+      </article>
 
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-world.jpg" alt="Instagram AMORFATI" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">INSTAGRAM RESMI</h3>
-              <div class="am-card-meta">@amorfati_mc</div>
-            </div>
-          </div>
-          <p class="am-card-body">Poster pembaruan <em>Chronicles</em>, galeri bangunan komunitas, serta pengumuman event &amp; pemenang leaderboard musiman.</p>
-        </article>
+      <article class="surface-card">
+        <h3 style="margin:0 0 6px;font-size:1.05rem;font-weight:600;">Hadiah Vote Harian</h3>
+        <div class="meta-line" style="margin-bottom:8px;">minecraft-mp.com/server-s368381</div>
+        <p style="margin:0;color:var(--text-secondary);">Setiap vote menghadiahkan 1&times; Key Gacha acak berurutan dari tier Wave hingga Destiny.</p>
+      </article>
+    </section>
 
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="../assets/img/medals/medal-vip.jpg" alt="Vote Rewards" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">VOTE HARIAN SERVER</h3>
-              <div class="am-card-meta">minecraft-mp.com/server-s368381</div>
-            </div>
-          </div>
-          <p class="am-card-body">Dukung AMORFATI setiap hari dan dapatkan hadiah in-game (<code>$5,000–$10,000</code> + Vote Key / item pendukung).</p>
-        </article>
-      </section>
+    <section class="grid-2">
+      <article class="surface-card">
+        <h3 style="margin:0 0 10px;font-size:1.05rem;font-weight:600;">Peraturan Dasar Komunitas</h3>
+        <ul class="clean-list">
+          <li>Dilarang menggunakan cheat, X-Ray, macro ilegal, atau eksploitasi bug duplikasi item.</li>
+          <li>Dilarang merusak lahan klaim pemain lain (<em>GriefPrevention</em>) atau penipuan dagang.</li>
+          <li>Jaga ketertiban chat antara pemain PC dan Mobile di semua kanal komunitas.</li>
+        </ul>
+      </article>
 
-      <section class="am-grid-2">
-        <article class="am-card">
-          <h3 class="am-card-title" style="margin-bottom:10px;">Peraturan Dasar Komunitas</h3>
-          <ul class="am-list">
-            <li>Dilarang menggunakan cheat, X-Ray, macro ilegal, atau memanfaatkan bug duplikasi item.</li>
-            <li>Dilarang melakukan griefing pada area klaim pemain lain (<em>GriefPrevention</em>) atau penipuan dagang.</li>
-            <li>Jaga etika chat untuk kenyamanan bersama pemain PC maupun Mobile (Java &amp; Bedrock).</li>
-          </ul>
-        </article>
-
-        <article class="am-card">
-          <h3 class="am-card-title" style="margin-bottom:10px;">Laporkan Bug &amp; Troubleshooting</h3>
-          <p class="am-card-body" style="margin-bottom:12px;">
-            Menemukan kendala GUI, Resource Pack, atau koneksi? Cek dahulu daftar solusi cepat di Wiki, lalu sertakan
-            username, platform (Java/Bedrock), serta tangkapan layar saat melapor melalui Discord/WhatsApp di Linktree.
-          </p>
-          <a href="../wiki/#11-troubleshooting" class="btn-cyan">Buka Panduan Troubleshooting &rarr;</a>
-        </article>
-      </section>
-    </main>
-  </div>
+      <article class="surface-card">
+        <h3 style="margin:0 0 10px;font-size:1.05rem;font-weight:600;">Pelaporan Bug &amp; Troubleshooting</h3>
+        <p style="margin:0 0 14px;color:var(--text-secondary);">
+          Cek daftar solusi cepat pada Wiki terlebih dahulu, lalu sertakan username, platform (Java/Bedrock), serta tangkapan layar saat melapor di Discord atau WhatsApp resmi.
+        </p>
+        <a href="../wiki/#11-troubleshooting" class="btn-secondary">Buka Troubleshooting Wiki &rarr;</a>
+      </article>
+    </section>
+  </main>
 
   <div id="am-footer"></div>
   <script src="../assets/js/site-shell.js"></script>

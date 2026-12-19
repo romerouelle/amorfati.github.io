@@ -3,411 +3,325 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AMORFATI — A Song of Tide and Amber | Official Server & Wiki</title>
-  <meta name="description" content="Server Minecraft Survival RPG Cross-Play Java (1.21.11–26.4) & Bedrock (Port 19200): ValhallaMMO, AlonsoLeagues, 64 MoreSwords, Gacha Key $20k–$100k, Nether 3x & Wiki Resmi." />
+  <title>AMORFATI — A Song of Tide and Amber</title>
+  <meta name="description" content="Server Minecraft Survival RPG Cross-Play: Java amorfati.raznar.net (1.21.11–26.4) &amp; Bedrock amorfatimc.raznar.net Port 19200. ValhallaMMO, 64 MoreSwords &amp; Wiki Resmi." />
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/design-system.css" />
   <style>
-    .home-hero-desc {
-      max-width: 650px;
-      margin: 16px auto 22px;
-      font-size: 0.98rem;
-      color: var(--pearl-text);
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+    /* Hairline Dual-IP Strip right under the Masthead */
+    .ip-strip {
+      width: min(920px, calc(100% - 40px));
+      margin: -36px auto 0;
+      position: relative;
+      z-index: 4;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      overflow: hidden;
     }
-    .home-hero-badges {
+    .ip-cell {
+      padding: 18px 22px;
       display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 20px;
-    }
-    .hero-pill {
-      display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--gold-border);
-      background: rgba(11, 20, 34, 0.84);
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--gold-light);
-    }
-    .hero-cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
+      justify-content: space-between;
       gap: 12px;
     }
-    .section-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 10px;
-      margin: 34px 0 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid rgba(216, 178, 92, 0.28);
+    .ip-cell + .ip-cell { border-left: 1px solid var(--border-hairline); }
+    .ip-label { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 2px; }
+    .ip-value {
+      font-family: var(--font-mono);
+      font-size: clamp(0.8rem, 3.1vw, 0.96rem);
+      font-weight: 500;
+      color: var(--text-primary);
     }
-    .section-head h2 {
-      margin: 0;
-      font-family: var(--font-display);
-      font-size: clamp(1.25rem, 2.5vw, 1.7rem);
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      background: linear-gradient(180deg, #fff5c8 0%, #e6c067 74%, #a87b2d 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
+
+    /* Editorial About Band (Echoing fd18765 .about-section) */
+    .about-band {
+      padding: 80px 0 64px;
+      text-align: center;
+      max-width: 680px;
+      margin-inline: auto;
     }
-    .section-head p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--cyan-accent);
-      font-weight: 600;
+    .about-band p { color: var(--text-secondary); margin: 12px auto 0; }
+
+    /* Alternating Showcase Rows (Echoing fd18765 .projects-section) */
+    .showcase-band { padding: 16px 0 72px; }
+    .featured-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 32px;
     }
-    .join-box-code {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-top: 12px;
-      padding: 10px 14px;
-      border-radius: var(--radius-sm);
-      border: 1px solid rgba(94, 195, 220, 0.35);
-      background: rgba(7, 13, 23, 0.85);
-    }
-    .join-box-code code {
-      border: none;
-      background: transparent;
-      padding: 0;
-      font-size: 0.96rem;
-    }
-    .wiki-quick-link {
+    .featured-media { min-height: 290px; background: var(--bg-deep); }
+    .featured-media img { width: 100%; height: 100%; object-fit: cover; }
+    .featured-copy {
+      padding: 32px 28px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      justify-content: center;
+      border-left: 3px solid var(--accent-gold);
+    }
+    .featured-copy h2 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 1.55rem;
+      color: var(--text-primary);
+      margin: 0 0 10px;
+    }
+
+    .split-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .split-row + .split-row { border-top: none; }
+    .split-media { min-height: 280px; }
+    .split-media img { width: 100%; height: 100%; object-fit: cover; }
+    .split-copy {
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .split-copy h3 {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 1.38rem;
+      color: var(--text-primary);
+      margin: 0 0 10px;
+    }
+    .split-copy p { color: var(--text-secondary); margin: 0 0 16px; }
+
+    /* Quiet Numbered Wiki Directory (No boxy card grid) */
+    .wiki-directory { padding: 16px 0 72px; }
+    .directory-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .dir-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 36px;
+    }
+    .dir-item {
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr);
+      gap: 12px;
+      padding: 14px 4px;
+      border-bottom: 1px solid var(--border-hairline);
       color: inherit;
     }
-    .wiki-quick-link:hover .am-card-title { filter: brightness(1.12); }
-    .community-split {
-      display: grid;
-      grid-template-columns: 1.55fr auto;
-      gap: 22px;
-      align-items: center;
-    }
-    .qr-frame {
-      width: 152px;
-      padding: 10px;
-      border-radius: var(--radius-sm);
-      border: 1.5px solid var(--gold-primary);
-      background: rgba(7, 13, 23, 0.92);
-      text-align: center;
-    }
-    .qr-frame img {
-      width: 128px;
-      height: 128px;
-      margin: 0 auto 6px;
-      border-radius: 4px;
-      background: #ffffff;
-    }
-    .qr-frame span {
-      display: block;
+    .dir-item:hover .dir-title { color: var(--accent-gold-text); }
+    .dir-num {
       font-family: var(--font-mono);
-      font-size: 0.7rem;
-      color: var(--gold-light);
+      font-size: 0.82rem;
+      color: var(--accent-gold-text);
+      padding-top: 2px;
     }
-    @media (max-width: 720px) {
-      .community-split { grid-template-columns: 1fr; }
-      .qr-frame { margin: 0 auto; }
+    .dir-title { display: block; font-weight: 500; color: var(--text-primary); margin-bottom: 2px; }
+    .dir-desc { display: block; font-size: 0.86rem; color: var(--text-muted); }
+
+    /* Bottom Contact & Community Band (Echoing fd18765 .contact-section) */
+    .contact-band { padding: 16px 0 24px; }
+    .qr-thumb {
+      width: 96px;
+      height: 96px;
+      padding: 6px;
+      background: #ffffff;
+      border-radius: 4px;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 860px) {
+      .ip-strip { grid-template-columns: 1fr; margin-top: -20px; }
+      .ip-cell + .ip-cell { border-left: none; border-top: 1px solid var(--border-hairline); }
+      .featured-row, .split-row, .dir-grid { grid-template-columns: 1fr; }
+      .split-copy.order-first-mobile { order: 2; }
+      .featured-copy { border-left: none; border-top: 3px solid var(--accent-gold); padding: 24px; }
+      .split-copy { padding: 24px; }
     }
   </style>
 </head>
 <body data-base="." data-nav="home">
   <div id="am-header"></div>
 
-  <div class="poster-shell">
-    <main class="page-main">
-      <!-- HERO POSTER SECTION -->
-      <section class="hero-poster" aria-labelledby="hero-title">
-        <div class="hero-poster-bg" style="background-image: url('assets/img/backdrop-harbor.jpg');"></div>
-        <div class="hero-poster-vignette"></div>
+  <!-- Full-bleed Atmospheric Masthead (Authentic Old Site Ship Photography + Logo) -->
+  <header class="masthead-hero">
+    <div class="masthead-bg" style="background-image: url('assets/img/old/bg-masthead.jpg');"></div>
+    <div class="masthead-scrim"></div>
+    <div class="wrap masthead-inner">
+      <img src="assets/img/amorfati-logo.png" alt="Logo AMORFATI" class="masthead-emblem" width="84" height="73" />
+      <h1 class="display-title masthead-title">AMORFATI</h1>
+      <p class="masthead-sub">
+        A Song of Tide and Amber — Server Minecraft Survival RPG untuk pemain Java dan Bedrock dalam satu dunia yang berkesinambungan.
+      </p>
+      <div class="action-pair">
+        <a href="wiki/" class="btn-primary">Buka Ensiklopedia Wiki</a>
+        <a href="guide/" class="btn-secondary">Cara Bergabung</a>
+      </div>
+    </div>
+  </header>
 
-        <div class="hero-poster-inner">
-          <img src="assets/img/amorfati-logo.png" alt="Emblem Tiga Cincin Emas AMORFATI" class="hero-logo-emblem" width="136" height="118" />
-          <div class="eyebrow-kicker">CHRONICLES // 15 &bull; SEASON 2</div>
+  <!-- Official Dual Connection Addresses -->
+  <section class="ip-strip" aria-label="Alamat Koneksi Java dan Bedrock">
+    <div class="ip-cell">
+      <div>
+        <div class="ip-label">Java Edition &middot; Versi 1.21.11 – 26.4</div>
+        <div class="ip-value">amorfati.raznar.net</div>
+      </div>
+      <button type="button" class="btn-compact" onclick="window.amorfatiCopy('amorfati.raznar.net', 'IP Java disalin: amorfati.raznar.net')">Salin</button>
+    </div>
+    <div class="ip-cell">
+      <div>
+        <div class="ip-label">Bedrock Edition &middot; Android, iOS &amp; Windows</div>
+        <div class="ip-value">amorfatimc.raznar.net &middot; Port 19200</div>
+      </div>
+      <button type="button" class="btn-compact" onclick="window.amorfatiCopy('amorfatimc.raznar.net:19200', 'IP Bedrock disalin: amorfatimc.raznar.net Port 19200')">Salin</button>
+    </div>
+  </section>
 
-          <h1 id="hero-title" class="gold-title" style="font-size: clamp(2.35rem, 6.2vw, 4.1rem); margin-top: 8px;">
-            AMORFATI
-          </h1>
-          <p class="cyan-sub flanked-sub" style="font-size: clamp(0.95rem, 2.2vw, 1.28rem); margin-top: 6px; letter-spacing: 0.14em; text-transform: uppercase;">
-            A Song of Tide and Amber
-          </p>
+  <main>
+    <!-- Centered About Band -->
+    <section class="wrap about-band">
+      <h2 class="section-heading">Petualangan yang Tidak Pernah Terputus</h2>
+      <p>
+        AMORFATI dibangun oleh Holoclub Studios dengan mekanik <strong>Survival Last Location</strong>: ke mana pun langkahmu pergi sebelum keluar atau berpindah antarportal Lobby dan Survival, posisimu tetap tersimpan. Kembangkan karakter lewat pohon skill <em>ValhallaMMO</em>, pilihan Race &amp; Class, serta pangkat <em>AlonsoLeagues</em>.
+      </p>
+    </section>
 
-          <div class="home-hero-badges" style="margin-top: 18px;">
-            <span class="hero-pill">JAVA: 1.21.11 – 26.4</span>
-            <span class="hero-pill">BEDROCK PORT: 19200</span>
-            <span class="hero-pill">CROSS-PLAY MMORPG</span>
-          </div>
-
-          <p class="home-hero-desc">
-            Jelajahi dunia Survival berkelanjutan dengan sistem <strong>Last Location</strong> per UUID,
-            pohon skill <strong>ValhallaMMO</strong>, <strong>Race &amp; Class</strong>, pangkat
-            <strong>AlonsoLeagues</strong>, <strong>64 MoreSwords</strong>, serta dimensi
-            <strong>The Nether 3&times;</strong> yang menantang bagi pemain PC maupun Mobile.
-          </p>
-
-          <div class="hero-cta-row">
-            <a href="wiki/" class="btn-gold">Buka AMORFATI Wiki</a>
-            <a href="guide/" class="btn-cyan">Panduan Gabung (Java &amp; Bedrock)</a>
-            <button type="button" class="btn-cyan" onclick="window.amorfatiCopy('amorfati.raznar.net', 'IP Server disalin: amorfati.raznar.net')">
-              Salin IP Server
-            </button>
-          </div>
+    <!-- Editorial Showcase (Echoing Original Alternating Layout) -->
+    <section class="wrap showcase-band" aria-label="Ringkasan Pembaruan dan Fitur">
+      <article class="featured-row">
+        <div class="featured-media">
+          <img src="assets/img/old/demo-image-02.jpg" alt="Pemandangan hutan pinus dan menara fantasi AMORFATI di bawah awan senja" width="1080" height="600" />
         </div>
-      </section>
+        <div class="featured-copy">
+          <h2>Chronicles // 15 &mdash; Gacha &amp; The Nether 3&times;</h2>
+          <p style="color:var(--text-secondary); margin:0 0 14px;">
+            Harga Gacha Key diperbarui (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 dengan diskon VIP 10%), hadiah Vote harian berupa Key Gacha acak (Wave lebih tinggi hingga Destiny langka), dan seluruh mob di Nether kini diperkuat 3&times; HP serta Attack Damage.
+          </p>
+          <div><a href="updates/">Baca catatan pembaruan &rarr;</a></div>
+        </div>
+      </article>
 
-      <!-- QUICK JOIN CARDS -->
-      <div class="section-head">
-        <h2>Cara Bergabung ke Server</h2>
-        <p>Java PC &amp; Bedrock Android / iOS / Windows</p>
+      <div class="split-row">
+        <div class="split-media">
+          <img src="assets/img/backdrop-harbor.jpg" alt="Pelabuhan senja AMORFATI" width="900" height="560" />
+        </div>
+        <div class="split-copy">
+          <h3>Sistem RPG, Race, Class &amp; 64 Senjata</h3>
+          <p>
+            Pilih ras Human, Elf, atau Dwarf, padukan dengan 9 Class tempur melalui <code>/classdisplay</code>, dan buru 64 pedang unik beserta 10 Trinket melalui dungeon, gacha, maupun tempaan skill <code>/skills</code>.
+          </p>
+          <div><a href="features/">Lihat fitur lengkap &rarr;</a></div>
+        </div>
       </div>
 
-      <section class="am-grid-2" aria-label="Alamat Koneksi Resmi">
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal">
-              <img src="assets/img/medals/medal-java.jpg" alt="Ikon Java Edition" width="72" height="72" />
-            </div>
-            <div>
-              <h3 class="am-card-title">MINECRAFT JAVA EDITION</h3>
-              <div class="am-card-meta">Versi 1.21.11 – 26.4 &bull; Tanpa Mod Wajib</div>
-            </div>
-          </div>
-          <p class="am-card-body">
-            Tambahkan alamat server di Multiplayer tanpa port khusus. Mendukung mod opsional
-            <em>Simple Voice Chat</em> untuk obrolan suara proximity &amp; grup.
+      <div class="split-row">
+        <div class="split-copy order-first-mobile">
+          <h3>Setara untuk PC Java &amp; Mobile Bedrock</h3>
+          <p>
+            Hubungkan Java di <code>amorfati.raznar.net</code> atau Bedrock melalui <code>amorfatimc.raznar.net</code> Port <code>19200</code>. Ikon Rank dioptimalkan dengan ukuran kompak 9px, dukungan Voice Chat lintas platform, serta asisten AI Sophy via <code>@sophy</code>.
           </p>
-          <div class="join-box-code">
-            <code>amorfati.raznar.net</code>
-            <button type="button" class="btn-cyan" style="min-height:36px; padding:6px 12px; font-size:0.75rem;" onclick="window.amorfatiCopy('amorfati.raznar.net', 'IP Java disalin: amorfati.raznar.net')">
-              Salin IP Java
-            </button>
-          </div>
-        </article>
-
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal">
-              <img src="assets/img/medals/medal-bedrock-mobile.jpg" alt="Ikon Bedrock Edition" width="72" height="72" />
-            </div>
-            <div>
-              <h3 class="am-card-title">MINECRAFT BEDROCK EDITION</h3>
-              <div class="am-card-meta">Android / iOS / Windows &bull; Geyser + Floodgate</div>
-            </div>
-          </div>
-          <p class="am-card-body">
-            Masuk melalui tab <strong>Servers &rarr; Add Server</strong> dengan port resmi AMORFATI.
-            Ikon Rank &amp; UI dioptimalkan khusus agar ramah layar sentuh dan resolusi mobile.
-          </p>
-          <div class="join-box-code">
-            <code>amorfati.raznar.net &bull; Port 19200</code>
-            <button type="button" class="btn-cyan" style="min-height:36px; padding:6px 12px; font-size:0.75rem;" onclick="window.amorfatiCopy('amorfati.raznar.net:19200', 'IP & Port Bedrock disalin: amorfati.raznar.net (Port 19200)')">
-              Salin Port 19200
-            </button>
-          </div>
-        </article>
-      </section>
-
-      <!-- 2x2 POSTER HIGHLIGHTS (MATCHING MASTER POSTER LAYOUT) -->
-      <div class="section-head">
-        <h2>Sorotan Chronicles // 15 &amp; Fitur Inti</h2>
-        <p>Pembaruan Ekonomi, Dunia &amp; Pengalaman Bermain</p>
+          <div><a href="guide/">Ikuti panduan bergabung &rarr;</a></div>
+        </div>
+        <div class="split-media">
+          <img src="assets/img/old/bg-signup.jpg" alt="Interior kabin kayu hangat AMORFATI bermandikan cahaya sore" width="800" height="500" />
+        </div>
       </div>
+    </section>
 
-      <section class="am-grid-2" aria-label="4 Pilar Sorotan Poster">
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal">
-              <img src="assets/img/medals/medal-vip.jpg" alt="Medali VIP Rank Benefits" width="72" height="72" />
-            </div>
-            <div>
-              <h3 class="am-card-title">VIP RANK BENEFITS</h3>
-              <div class="am-card-meta">Multiplier &amp; Diskon Aktif</div>
-            </div>
-          </div>
-          <p class="am-card-body">
-            <code>+20%</code> ValhallaMMO EXP, <code>1.5x</code> Battle Pass XP, <code>+15%</code> harga jual
-            <code>/shop</code>, diskon <code>10%</code> Gacha Key (<code>$18k–$90k</code>), diskon <code>5%</code>
-            <code>/home</code> &amp; <code>/back</code>, hingga <code>15</code> Sethome, serta reset Race/Class
-            <code>$45,000</code>.
-          </p>
-        </article>
-
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal">
-              <img src="assets/img/medals/medal-gacha.jpg" alt="Medali Gacha Rework" width="72" height="72" />
-            </div>
-            <div>
-              <h3 class="am-card-title">GACHA REWORK $20K–$100K</h3>
-              <div class="am-card-meta">150 Reward Seimbang (Live Sekarang)</div>
-            </div>
-          </div>
-          <p class="am-card-body">
-            Harga terbaru per kunci: <strong>Wave</strong> <code>$20,000</code>, <strong>Amber</strong>
-            <code>$40,000</code>, <strong>Echo</strong> <code>$60,000</code>, <strong>Lumina</strong>
-            <code>$80,000</code>, dan <strong>Destiny</strong> <code>$100,000</code> dengan
-            <code>30</code> item unik per crate, senjata <code>/swords</code>, dan 10 <em>ValhallaTrinkets</em>.
-          </p>
-        </article>
-
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal">
-              <img src="assets/img/medals/medal-world.jpg" alt="Medali World dan Nether 3x" width="72" height="72" />
-            </div>
-            <div>
-              <h3 class="am-card-title">NETHER 3&times; &amp; WORLD FIXES</h3>
-              <div class="am-card-meta">Tantangan Endgame &amp; Survival</div>
-            </div>
-          </div>
-          <p class="am-card-body">
-            Mob alami di <code>minecraft:the_nether</code> kini <strong>3&times; lebih kuat</strong> pada Max Health
-            dan Attack Damage (Live Sekarang). Didukung pemulihan Crops Overworld, Ore Generator, Last Location
-            per UUID, dan Danau Spawn yang asri.
-          </p>
-        </article>
-
-        <article class="am-card">
-          <div class="am-card-head">
-            <div class="am-medal">
-              <img src="assets/img/medals/medal-shield.jpg" alt="Medali Auto Pack dan Visual" width="72" height="72" />
-            </div>
-            <div>
-              <h3 class="am-card-title">AUTO PACK &amp; IDENTITAS RPG</h3>
-              <div class="am-card-meta">Java &amp; Bedrock Tanpa Instalasi Manual</div>
-            </div>
-          </div>
-          <p class="am-card-body">
-            <em>ResourcePackManager</em> mengirim paket otomatis untuk ikon Rank, Class &amp; VIP di Chat dan TAB.
-            Gunakan <code>/classdisplay</code> untuk menukar tampilan Class di profil, TAB, maupun belowname.
-          </p>
-        </article>
-      </section>
-
-      <!-- WIKI PREVIEW GRID -->
-      <div class="section-head">
-        <h2>Pratinjau Ensiklopedia AMORFATI Wiki</h2>
-        <p><a href="wiki/">Lihat Semua 12 Kategori Wiki &rarr;</a></p>
-      </div>
-
-      <section class="am-grid-3" aria-label="Kategori Unggulan Wiki">
-        <a href="wiki/#02-player-progression" class="am-card wiki-quick-link">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="assets/img/medals/medal-class.jpg" alt="Race, Class dan Rank" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">PLAYER PROGRESSION</h3>
-              <div class="am-card-meta">3 Race &bull; 9 Class &bull; 31 Rank</div>
-            </div>
-          </div>
-          <p class="am-card-body">Pelajari perbedaan Human, Elf, Dwarf, skill ValhallaMMO, serta daftar lengkap 31 pangkat AlonsoLeagues.</p>
-        </a>
-
-        <a href="wiki/#03-combat-equipment" class="am-card wiki-quick-link">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="assets/img/medals/medal-combat.jpg" alt="Combat dan MoreSwords" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">COMBAT &amp; SWORDS</h3>
-              <div class="am-card-meta">64 MoreSwords &bull; 10 Trinkets</div>
-            </div>
-          </div>
-          <p class="am-card-body">Katalog lengkap Damage, Attack Speed, dan ability senjata <code>/swords</code> serta efek passive Trinkets.</p>
-        </a>
-
-        <a href="wiki/#04-gacha-crates" class="am-card wiki-quick-link">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="assets/img/medals/medal-economy.jpg" alt="Gacha dan Economy" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">GACHA &amp; ECONOMY</h3>
-              <div class="am-card-meta">Wave ($20k) – Destiny ($100k)</div>
-            </div>
-          </div>
-          <p class="am-card-body">Transparansi daftar hadiah 5 tier Gacha, harga kunci normal vs VIP (-10%), <code>/shop</code>, <code>/ah</code> &amp; Bounty.</p>
-        </a>
-
-        <a href="wiki/#07-dungeon-boss" class="am-card wiki-quick-link">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="assets/img/medals/medal-portal.jpg" alt="Dungeon, Boss dan Nether" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">DUNGEON &amp; BOSS</h3>
-              <div class="am-card-meta">Nether 3&times; &bull; 21 Vault Key</div>
-            </div>
-          </div>
-          <p class="am-card-body">Panduan menaklukkan Dungeons &amp; Taverns, Trial Vault, Incendium Nether 3&times;, dan Ender Dragon End.</p>
-        </a>
-
-        <a href="wiki/#guidebook-v2" class="am-card wiki-quick-link">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="assets/img/medals/medal-crossplay.jpg" alt="Buku Panduan Pemain" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">GUIDEBOOK &amp; VOICE CHAT</h3>
-              <div class="am-card-meta">18 Halaman In-Game + Tutorial</div>
-            </div>
-          </div>
-          <p class="am-card-body">Baca 18 halaman buku panduan <em>Chronicles of Amorfati</em> plus panduan instalasi Voice Chat &amp; Resource Pack ZIP.</p>
-        </a>
-
-        <a href="wiki/#10-commands-permissions" class="am-card wiki-quick-link">
-          <div class="am-card-head">
-            <div class="am-medal"><img src="assets/img/medals/medal-security.jpg" alt="Commands dan Keamanan" width="72" height="72" /></div>
-            <div>
-              <h3 class="am-card-title">COMMANDS &amp; RULES</h3>
-              <div class="am-card-meta">21 Perintah &bull; /sophy AI</div>
-            </div>
-          </div>
-          <p class="am-card-body">Daftar perintah esensial pemain, cara claim land aman, bertanya pada AI <code>@sophy</code>, dan pelaporan bug.</p>
-        </a>
-      </section>
-
-      <!-- COMMUNITY & LINKTREE FOOTER PANEL -->
-      <div class="section-head">
-        <h2>Gabung &amp; Akses Semua Tautan Resmi</h2>
-        <p>Linktree &bull; WhatsApp &bull; Discord &bull; Instagram &bull; Vote</p>
-      </div>
-
-      <section class="am-card community-split" aria-label="Tautan Komunitas AMORFATI">
+    <!-- Numbered Wiki Directory -->
+    <section class="wrap wiki-directory" aria-label="Daftar Kategori Wiki">
+      <div class="directory-head">
         <div>
-          <h3 class="am-card-title" style="font-size: 1.25rem; margin-bottom: 8px;">PUSAT KOMUNITAS AMORFATI</h3>
-          <p class="am-card-body" style="margin-bottom: 14px;">
-            Terhubung dengan sesama penjelajah Java &amp; Bedrock, ikuti pengumuman maintenance, laporkan kendala
-            teknis, dan dukung server lewat vote harian (<code>$5,000–$10,000</code> + Key / Hadiah Vote).
-          </p>
-          <ul class="am-list" style="margin-bottom: 16px;">
-            <li><strong>Linktree Resmi:</strong> <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener">https://linktr.ee/amorfatimc</a> (Grup WhatsApp, Discord &amp; Info Lengkap)</li>
-            <li><strong>Instagram Resmi:</strong> <code>@amorfati_mc</code></li>
-            <li><strong>Vote Minecraft-MP:</strong> <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener">https://minecraft-mp.com/server-s368381</a></li>
-          </ul>
-          <div style="display:flex; flex-wrap:wrap; gap:10px;">
-            <a href="community/" class="btn-gold">Halaman Komunitas</a>
-            <a href="updates/" class="btn-cyan">Patch Notes (Chronicles // 11–15)</a>
-            <a href="about/" class="btn-cyan">Tentang AMORFATI</a>
-          </div>
+          <h2 class="section-heading" style="margin:0;">Ensiklopedia Server</h2>
+          <p class="subhead-lead" style="font-size:0.94rem;">Semua sistem AMORFATI terdokumentasi per kategori.</p>
+        </div>
+        <a href="wiki/" class="btn-secondary">Buka Pencarian Wiki</a>
+      </div>
+
+      <div class="dir-grid">
+        <a href="wiki/#01-getting-started" class="dir-item">
+          <span class="dir-num">01</span>
+          <span><span class="dir-title">Getting Started</span><span class="dir-desc">IP Java &amp; Bedrock, login akun, NPC Lobby, serta aturan dasar</span></span>
+        </a>
+        <a href="wiki/#02-player-progression" class="dir-item">
+          <span class="dir-num">02</span>
+          <span><span class="dir-title">Player Progression</span><span class="dir-desc">3 Race, 9 Class tempur, ValhallaMMO, dan 31 pangkat AlonsoLeagues</span></span>
+        </a>
+        <a href="wiki/#03-combat-equipment" class="dir-item">
+          <span class="dir-num">03</span>
+          <span><span class="dir-title">Combat &amp; Equipment</span><span class="dir-desc">Katalog 64 MoreSwords, 10 Trinket, serta aturan enchant Anvil</span></span>
+        </a>
+        <a href="wiki/#04-gacha-crates" class="dir-item">
+          <span class="dir-num">04</span>
+          <span><span class="dir-title">Gacha &amp; Crates</span><span class="dir-desc">150 hadiah terkurasi di 5 Crate (Wave $20k hingga Destiny $100k)</span></span>
+        </a>
+        <a href="wiki/#05-economy" class="dir-item">
+          <span class="dir-num">05</span>
+          <span><span class="dir-title">Economy &amp; VIP</span><span class="dir-desc">/shop, lelang /ah, bounty, Vote Key, dan 7 keuntungan VIP</span></span>
+        </a>
+        <a href="wiki/#07-dungeon-boss" class="dir-item">
+          <span class="dir-num">07</span>
+          <span><span class="dir-title">Dungeon &amp; Boss</span><span class="dir-desc">Dungeons &amp; Taverns, 21 Vault Key, Nether 3&times;, dan Ender Dragon</span></span>
+        </a>
+        <a href="wiki/#guidebook-v2" class="dir-item">
+          <span class="dir-num">BK</span>
+          <span><span class="dir-title">Player Guidebook (18 Halaman)</span><span class="dir-desc">Pratinjau lengkap buku panduan in-game dari perintah /guide</span></span>
+        </a>
+        <a href="wiki/#downloads-resourcepack" class="dir-item">
+          <span class="dir-num">RP</span>
+          <span><span class="dir-title">Unduhan Resource Pack</span><span class="dir-desc">File ZIP Java &amp; .mcpack Bedrock versi resmi tanpa instalasi rumit</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3-Column Community & Contact Band (Echoing fd18765 .contact-section) -->
+    <section class="wrap contact-band" aria-label="Tautan Komunitas dan Dukungan Server">
+      <div class="grid-3">
+        <div class="surface-card">
+          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);">Alamat Server</h3>
+          <p style="margin:0 0 8px; color:var(--text-secondary);">Java: <code>amorfati.raznar.net</code></p>
+          <p style="margin:0; color:var(--text-secondary);">Bedrock: <code>amorfatimc.raznar.net</code> (Port <code>19200</code>)</p>
         </div>
 
-        <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="qr-frame" aria-label="Scan atau klik QR Linktree AMORFATI">
-          <img src="assets/img/qr-linktree.svg" alt="QR Code Linktree Resmi AMORFATI" width="128" height="128" />
-          <span>SCAN LINKTREE</span>
-        </a>
-      </section>
-    </main>
-  </div>
+        <div class="surface-card">
+          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);">Komunitas Resmi</h3>
+          <p style="margin:0 0 10px; color:var(--text-secondary);">
+            WhatsApp, Discord &amp; Instagram (<code>@amorfati_mc</code>) melalui <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener">linktr.ee/amorfatimc</a>.
+          </p>
+          <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" aria-label="QR Code Linktree AMORFATI">
+            <img src="assets/img/qr-linktree.svg" alt="QR Linktree AMORFATI" class="qr-thumb" width="96" height="96" />
+          </a>
+        </div>
+
+        <div class="surface-card">
+          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);">Vote Harian Server</h3>
+          <p style="margin:0 0 12px; color:var(--text-secondary);">
+            Vote tiap hari di Minecraft-MP untuk memperoleh 1&times; Key Gacha acak (Wave hingga Destiny).
+          </p>
+          <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-secondary">Buka Halaman Vote</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <div id="am-footer"></div>
   <script src="assets/js/site-shell.js"></script>
