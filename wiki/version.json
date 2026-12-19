@@ -1,0 +1,29 @@
+{
+  "wikiVersion": "2.0.0",
+  "chronicle": "Chronicles // 14",
+  "lastUpdated": "2026-12-19",
+  "guidebookVersion": "2.0.0",
+  "guidebookPages": 18,
+  "resourcePackVersion": "2.0.0",
+  "packages": [
+    {
+      "id": "java",
+      "name": "AMORFATI-Java-ResourcePack.zip",
+      "file": "downloads/AMORFATI-Java-ResourcePack.zip",
+      "version": "2.0.0",
+      "sizeBytes": 7775542,
+      "sha256": "f09c1e6965b53485e763b2941195b248250a6a2ee0e966b36fcd1e81261095da"
+    },
+    {
+      "id": "bedrock",
+      "name": "AMORFATI-Bedrock-ResourcePack.zip",
+      "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
+      "version": "2.0.0",
+      "sizeBytes": 40429,
+      "sha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845",
+      "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
+      "mcpackSizeBytes": 40429,
+      "mcpackSha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845"
+    }
+  ]
+}
