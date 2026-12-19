@@ -23,6 +23,7 @@
   let activeCrateId = 'wave';
   let activeCmdRole = 'all';
   let activeSkillCat = 'all';
+  let activeEnchCat = 'all';
   let searchIndex = [];
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -78,6 +79,9 @@
     }
     for (const s of data.dataTables.moreSwordsCatalog || []) {
       items.push({ route: '03-combat-equipment', category: '03 — MoreSwords', title: s, snippet: 'Senjata kustom /swords' });
+    }
+    for (const en of data.dataTables.customEnchants || []) {
+      items.push({ route: '13-custom-content', category: '13 — Custom Enchant', title: `${en.name} (Maks Lv.${en.maxLv})`, snippet: en.desc });
     }
     for (const sk of data.dataTables.skills || []) {
       items.push({ route: '02-player-progression', category: `02 — Skill (${sk.category})`, title: `${sk.name} (Max Lv.${sk.maxLv})`, snippet: `${sk.perLevel}. ${sk.whatItDoes}` });
@@ -265,6 +269,20 @@
     if (blk.type === 'table') {
       return `<section class="doc-block">${headHtml}${renderDataTable(blk.tableRef)}${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
+    if (blk.type === 'customWorldBrowser') {
+      const list = wikiData.dataTables.customWorldGen || [];
+      return `<section class="doc-block">${headHtml}<div class="card-grid">${list.map((w) => `<article class="surface-card" style="border-left:3px solid var(--color-tide-cyan,#4CC9F0);display:flex;flex-direction:column;gap:6px;"><div class="card-meta-sm">${esc(w.realm)} &bull; ${esc(w.kind)}</div><h3 class="card-title-sm">${esc(w.title)}</h3><p style="margin:0;color:var(--text-secondary);font-size:0.9rem;">${esc(w.desc)}</p></article>`).join('')}</div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+    }
+    if (blk.type === 'customEnchantsBrowser') {
+      const all = wikiData.dataTables.customEnchants || [];
+      const cats = ['all', 'Weapons', 'Armor & Shield', 'Tools', 'Ranged & Special', 'Volatile'];
+      const label = (c) => (c === 'all' ? `Semua (${all.length})` : c);
+      return `<section class="doc-block">${headHtml}<div class="tab-row" role="group" aria-label="Filter kategori enchant">${cats.map((c) => `<button type="button" class="tab-btn ${activeEnchCat === c ? 'active' : ''}" data-ench-cat="${esc(c)}">${esc(label(c))}</button>`).join('')}</div><div class="filter-bar"><input type="search" id="ench-filter" class="filter-input" placeholder="Cari dari 119 custom enchantment (timber, veinminer, bleed)" aria-label="Cari custom enchantment" /></div><div id="ench-grid" class="card-grid"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+    }
+    if (blk.type === 'customSystemsBrowser') {
+      const list = wikiData.dataTables.customSystems || [];
+      return `<section class="doc-block">${headHtml}<div class="card-grid">${list.map((s) => `<article class="surface-card" style="display:flex;flex-direction:column;gap:6px;"><div class="card-meta-sm">${esc(s.tag)}</div><h3 class="card-title-sm">${esc(s.title)}</h3><p style="margin:0;color:var(--text-secondary);font-size:0.9rem;">${esc(s.body)}</p></article>`).join('')}</div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+    }
     if (blk.type === 'swordsBrowser') {
       return `<section class="doc-block">${headHtml}<div class="filter-bar"><input type="search" id="sword-filter" class="filter-input" placeholder="Cari dari 64 MoreSwords (katana, phaseblade, omega)" aria-label="Filter senjata MoreSwords" /></div><div id="sword-grid" class="sword-tags"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
@@ -298,6 +316,20 @@
   }
 
   function bindFilters() {
+    const enchGrid = $('#ench-grid');
+    if (enchGrid) {
+      const renderEnchants = (q) => {
+        const term = String(q || '').trim().toLowerCase();
+        const list = (wikiData.dataTables.customEnchants || []).filter((e) => {
+          if (activeEnchCat !== 'all' && e.category !== activeEnchCat) return false;
+          return !term || e.name.toLowerCase().includes(term) || e.desc.toLowerCase().includes(term) || e.targets.toLowerCase().includes(term);
+        });
+        enchGrid.innerHTML = list.length ? list.map((e) => `<article class="surface-card" style="display:flex;flex-direction:column;gap:6px;${e.isVolatile ? 'border-left:3px solid var(--color-debuff,#F87171);' : ''}"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><h3 class="card-title-sm" style="margin:0;">${esc(e.name)}</h3><span class="card-meta-sm">Maks Lv.${esc(e.maxLv)}</span></div><p style="margin:0;color:var(--text-secondary);font-size:0.88rem;">${esc(e.desc)}</p><div class="doc-note" style="margin:0;">Untuk: ${esc(e.targets)}${e.isVolatile ? ' &bull; <strong style="color:var(--color-debuff,#F87171)">Volatile</strong>' : ''}</div></article>`).join('') : '<div class="doc-note">Tidak ada enchantment yang cocok.</div>';
+      };
+      renderEnchants('');
+      $('#ench-filter')?.addEventListener('input', (ev) => renderEnchants(ev.target.value));
+    }
+
     const grid = $('#sword-grid');
     if (grid) {
       const renderSwords = (q) => {
@@ -407,7 +439,7 @@
     main.innerHTML = `
       ${heroHtml}
       <div class="section-header" id="top">
-        <div class="section-header-top"><span class="section-code">Kategori ${esc(sec.num)} / 12</span>${statusBadgeHtml(sec.status)}</div>
+        <div class="section-header-top"><span class="section-code">Kategori ${esc(sec.num)} / ${wikiData.sections.length}</span>${statusBadgeHtml(sec.status)}</div>
         <h1 class="display-title section-title">${esc(sec.title)}</h1>
         <p class="section-sub">${esc(sec.subtitle)}</p>
       </div>
@@ -503,6 +535,8 @@
       if (crateBtn) { activeCrateId = crateBtn.getAttribute('data-crate-tab'); renderCurrentRoute(); return; }
       const cmdBtn = e.target.closest('[data-cmd-role]');
       if (cmdBtn) { activeCmdRole = cmdBtn.getAttribute('data-cmd-role'); renderCurrentRoute(); return; }
+      const enchBtn = e.target.closest('[data-ench-cat]');
+      if (enchBtn) { activeEnchCat = enchBtn.getAttribute('data-ench-cat'); renderCurrentRoute(); return; }
       const skillBtn = e.target.closest('[data-skill-cat]');
       if (skillBtn) { activeSkillCat = skillBtn.getAttribute('data-skill-cat'); renderCurrentRoute(); return; }
       const searchHit = e.target.closest('[data-search-route]');
