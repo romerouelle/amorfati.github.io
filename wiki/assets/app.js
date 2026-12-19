@@ -133,16 +133,74 @@
     `;
   }
 
+  const GLYPH_IMAGES = {
+    '\\uE800': 'rank_unranked.png',
+    '\\uE801': 'rank_admiral_4.png',
+    '\\uE802': 'rank_admiral_3.png',
+    '\\uE803': 'rank_admiral_2.png',
+    '\\uE804': 'rank_admiral_1.png',
+    '\\uE805': 'rank_archmage_5.png',
+    '\\uE806': 'rank_archmage_4.png',
+    '\\uE807': 'rank_archmage_3.png',
+    '\\uE808': 'rank_archmage_2.png',
+    '\\uE809': 'rank_archmage_1.png',
+    '\\uE80A': 'rank_master_5.png',
+    '\\uE80B': 'rank_master_4.png',
+    '\\uE80C': 'rank_master_3.png',
+    '\\uE80D': 'rank_master_2.png',
+    '\\uE80E': 'rank_master_1.png',
+    '\\uE80F': 'rank_knight_5.png',
+    '\\uE810': 'rank_knight_4.png',
+    '\\uE811': 'rank_knight_3.png',
+    '\\uE812': 'rank_knight_2.png',
+    '\\uE813': 'rank_knight_1.png',
+    '\\uE814': 'rank_chief_5.png',
+    '\\uE815': 'rank_chief_4.png',
+    '\\uE816': 'rank_chief_3.png',
+    '\\uE817': 'rank_chief_2.png',
+    '\\uE818': 'rank_chief_1.png',
+    '\\uE819': 'rank_grand_admiral_5.png',
+    '\\uE81A': 'rank_grand_admiral_4.png',
+    '\\uE81B': 'rank_grand_admiral_3.png',
+    '\\uE81C': 'rank_grand_admiral_2.png',
+    '\\uE81D': 'rank_grand_admiral_1.png',
+    '\\uE81E': 'rank_conqueror.png',
+    '\\uE820': 'race_human.png',
+    '\\uE821': 'race_elf.png',
+    '\\uE822': 'race_dwarf.png',
+    '\\uE830': 'class_warrior.png',
+    '\\uE831': 'class_barbarian.png',
+    '\\uE832': 'class_ranger.png',
+    '\\uE833': 'class_alchemist.png',
+    '\\uE834': 'class_enchanter.png',
+    '\\uE835': 'class_blacksmith.png',
+    '\\uE836': 'class_miner.png',
+    '\\uE837': 'class_farmer_fisherman.png',
+    '\\uE838': 'class_terraformer.png',
+    '\\uE839': 'class_adventurer.png',
+    '\\uE840': 'lp_vip.png',
+    '\\uE841': 'lp_admin.png'
+  };
+
+  function renderGlyphBadge(code, label) {
+    const key = String(code || '').trim();
+    const file = GLYPH_IMAGES[key];
+    if (!file) {
+      return `<code>${esc(key)}</code>`;
+    }
+    return `<span class="glyph-badge-wrap" title="Kode glyph: ${esc(key)}"><img src="../assets/img/badges/${esc(file)}" alt="Icon ${esc(label || key)}" class="glyph-badge-img" /></span>`;
+  }
+
   function renderDataTable(tableRef) {
     const dt = wikiData.dataTables;
     if (tableRef === 'ranks') {
-      return `<div class="table-wrap"><table><thead><tr><th>#</th><th>Tier AlonsoLeagues</th><th>Poin Minimal</th><th>Glyph</th></tr></thead><tbody>${dt.ranks.map((r, i) => `<tr><td>${i + 1}</td><td><strong>${esc(r.tier)}</strong></td><td><code>${Number(r.points).toLocaleString('id-ID')} pts</code></td><td><code>${esc(r.icon)}</code></td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>#</th><th>Tier AlonsoLeagues</th><th>Poin Minimal</th><th>Icon</th></tr></thead><tbody>${dt.ranks.map((r, i) => `<tr><td>${i + 1}</td><td><strong>${esc(r.tier)}</strong></td><td><code>${Number(r.points).toLocaleString('id-ID')} pts</code></td><td>${renderGlyphBadge(r.icon, r.tier)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     if (tableRef === 'races') {
-      return `<div class="table-wrap"><table><thead><tr><th>Race</th><th>Fokus</th><th>Bonus Atribut</th><th>Kelemahan</th></tr></thead><tbody>${dt.races.map((r) => `<tr><td><strong>${esc(r.name)}</strong><br/><code>${esc(r.iconCode)}</code></td><td>${esc(r.focus)}<div class="doc-note">${esc(r.recommendedFor)}</div></td><td>${r.buffs.map((b) => `• ${esc(b)}`).join('<br/>')}</td><td>${esc(r.drawbacks)}</td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>Race</th><th>Fokus</th><th>Bonus Atribut</th><th>Kelemahan</th></tr></thead><tbody>${dt.races.map((r) => `<tr><td><strong>${esc(r.name)}</strong><br/><span style="display:inline-block;margin-top:6px;">${renderGlyphBadge(r.iconCode, r.name)}</span></td><td>${esc(r.focus)}<div class="doc-note">${esc(r.recommendedFor)}</div></td><td>${r.buffs.map((b) => `• ${esc(b)}`).join('<br/>')}</td><td>${esc(r.drawbacks)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     if (tableRef === 'classes') {
-      return `<div class="table-wrap"><table><thead><tr><th>Grup</th><th>Class</th><th>Warna</th><th>Bonus Utama</th></tr></thead><tbody>${dt.classes.map((c) => `<tr><td>${esc(c.group)}</td><td><strong>${esc(c.name)}</strong><br/><code>${esc(c.icon)}</code></td><td><code>${esc(c.color)}</code></td><td>${esc(c.bonuses)}</td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>Grup</th><th>Class</th><th>Warna</th><th>Bonus Utama</th></tr></thead><tbody>${dt.classes.map((c) => `<tr><td>${esc(c.group)}</td><td><strong>${esc(c.name)}</strong><br/><span style="display:inline-block;margin-top:6px;">${renderGlyphBadge(c.icon, c.name)}</span></td><td><code>${esc(c.color)}</code></td><td>${esc(c.bonuses)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     if (tableRef === 'vipBenefits') {
       return `<div class="table-wrap"><table><thead><tr><th>Keuntungan</th><th>Pemain Biasa</th><th>Pemain VIP</th><th>Status</th></tr></thead><tbody>${dt.vipBenefits.map((v) => `<tr><td><strong>${esc(v.feature)}</strong><div class="doc-note">${esc(v.mechanism)}</div></td><td>${esc(v.normal)}</td><td><strong style="color:var(--accent-gold-text)">${esc(v.vip)}</strong></td><td>${statusBadgeHtml(v.status)}</td></tr>`).join('')}</tbody></table></div>`;
