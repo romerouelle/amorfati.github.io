@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.2.0",
-    "chronicle": "Chronicles // 16",
-    "lastUpdated": "2026-12-19",
+    "version": "2.3.0",
+    "chronicle": "Chronicles // 17",
+    "lastUpdated": "2026-12-20",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "2.0.0",
-    "updatedAt": "2026-12-19",
+    "version": "3.0.0",
+    "updatedAt": "2026-12-20",
     "autoUpdateNote": "Server menyediakan auto-download Resource Pack saat bergabung ke AMORFATI. Namun, jika Anda mengunduh paket ZIP manual di halaman ini, pembaruan versi baru tetap memerlukan unduhan ulang dan pemasangan manual dari Wiki ini.",
     "packages": [
       {
@@ -73,14 +73,15 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "2.0.0",
-        "date": "2026-12-19",
-        "sizeBytes": 7775542,
-        "sha256": "f09c1e6965b53485e763b2941195b248250a6a2ee0e966b36fcd1e81261095da",
+        "version": "3.0.0",
+        "date": "2026-12-20",
+        "sizeBytes": 8140243,
+        "sha256": "150d1219edddbe473b97d167f4a7d1bf79820fb4dfdfa24f022e1ee74e6e6f7f",
         "status": "AVAILABLE",
         "contents": [
           "46 Ikon Square Classic Pixel v2.0 (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, Admin)",
-          "Custom Font PUA Mapping (\\uE800 – \\uE841) dengan sudut kotak tajam 90 derajat",
+          "5 Set Armor 3D C17 v3 (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign — 20 tekstur & 5 helm 3D)",
+          "16 Ikon Relic Trinkets Gacha + 96 pemetaan Custom Model enchanted_book.json",
           "Bundel Aset Server Live (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
         ],
         "steps": [
@@ -96,27 +97,37 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "2.0.0",
-        "date": "2026-12-19",
-        "sizeBytes": 40429,
-        "sha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845",
+        "version": "3.0.0",
+        "date": "2026-12-20",
+        "sizeBytes": 90295,
+        "sha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb",
         "status": "AVAILABLE",
         "contents": [
           "Font Sprite glyph_E8.png 2048x2048 skala 1x native (9 px tinggi — anti kebesaran di HP)",
           "Seluruh 46 Ikon Rank, Class, Race, VIP & Admin bergaya Classic Pixel Square",
-          "Porting Model & Tekstur Item Server (MoreSwords, ValhallaMMO, Fantasy Weapons) + manifest.json v2.0.0"
+          "5 Set Armor C17 v3 (UV 64x32 + attachables) & 16 Ikon Relic Trinkets (36 entri item_texture.json) + manifest.json v3.0.0"
         ],
         "steps": [
-          "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/ (gunakan ZArchiver/Files).",
-          "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\.",
-          "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Bedrock Resource Pack.",
-          "Jika ikon lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 2.0.0."
+          "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (gunakan ZArchiver/Files).",
+          "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
+          "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
+          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.0.0."
         ],
-        "mcpackSizeBytes": 40429,
-        "mcpackSha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845"
+        "mcpackSizeBytes": 90295,
+        "mcpackSha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb"
       }
     ],
     "changelog": [
+      {
+        "version": "3.0.0",
+        "date": "2026-12-20",
+        "notes": [
+          "Menggabungkan Resource Pack v2.0.0 (46 ikon Square Classic Pixel 9px) dengan aset Chronicles // 17 v3.",
+          "Menambahkan 5 set Armor 3D C17 v3 (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign) — 20 ikon armor, 5 helm 3D Java, dan UV repaint 64x32 untuk Java & Bedrock.",
+          "Menambahkan 16 ikon Relic Trinkets Gacha serta memperluas enchanted_book.json Java menjadi 96 entri Custom Model.",
+          "Mempertahankan UUID Bedrock asli agar pembaruan ke v3.0.0 langsung menimpa v2.0.0 secara mulus."
+        ]
+      },
       {
         "version": "2.0.0",
         "date": "2026-12-19",
@@ -2803,7 +2814,7 @@
             {
               "title": "Resource Pack Tidak Muncul / Ikon Jadi Kotak",
               "meta": "Manual ZIP & Cache",
-              "body": "Pastikan opsi Server Resource Packs = Enabled di daftar server Java, atau unduh paket ZIP manual v2.0.0 di halaman Download Wiki ini dan bersihkan cache pack Bedrock."
+              "body": "Pastikan opsi Server Resource Packs = Enabled di daftar server Java, atau unduh paket ZIP manual v3.0.0 di halaman Download Wiki ini dan bersihkan cache pack Bedrock."
             },
             {
               "title": "Hologram Hilang / Pancing Bermasalah di Bedrock",
@@ -2833,14 +2844,14 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 16: Live Changes vs Staged Next Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 17: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
-        "Chronicles // 16 (Live & Staged)",
-        "Chronicles // 15 (Live Sekarang)",
-        "Chronicles // 14 (Live Sekarang)",
-        "Chronicles // 13 – 11"
+        "Chronicles // 17 (Live Sekarang)",
+        "Chronicles // 16",
+        "Chronicles // 15",
+        "Chronicles // 14 – 11"
       ],
       "blocks": [
         {
@@ -2855,14 +2866,19 @@
           "heading": "Kronologi Pembaruan",
           "items": [
             {
-              "title": "Chronicles // 16 — Live Sekarang (Tanpa Restart)",
+              "title": "Chronicles // 17 — Live Pasca-Maintenance (2026-12-20 23:40 WIB)",
+              "meta": "RP v3.0.0 • Gacha v5 • FarmProtect v1.1 • /bank & Eco (DRY_RUN)",
+              "body": "Maintenance selesai dengan 72/72 plugin aktif: Resource Pack v3.0.0 (Java & Bedrock: 46 ikon Square 9px + 5 set Armor 3D C17 v3 + 16 ikon Relic Trinkets), Gacha Crates v5 (Legendary & Epic 0,02%–0,055%, Rare 0,20%–0,30% per item, +10 item ampas, 234 rewards total), FarmProtect v1.1, sistem /bank (admin fee 24 jam & bunga 72 jam anti-gaming), Enchant Book Destroy Rate & randomize buku dunia, serta Dynamic Economy aktif dalam mode pemantauan DRY_RUN."
+            },
+            {
+              "title": "Chronicles // 16 — Live Sekarang",
               "meta": "150 Reward Gacha • Izin Trinket • Codex • Wiki Party & Item Sharing",
               "body": "Pool Gacha Wave–Destiny direstrukturisasi penuh (150 hadiah: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor, & material/EXP/Rank Points) dengan penghapusan Dragon Egg serta 13 item unik eksplorasi/boss. Izin dasar trinkets.allowtrinkets diaktifkan global, reward XP Codex diperbaiki, dan Wiki diperbarui lengkap dengan sistem Party + Item Sharing."
             },
             {
-              "title": "Chronicles // 16 — Staged Next Maintenance",
-              "meta": "AmorfatiCore Build Baru (17/17 Unit Test)",
-              "body": "Menunggu restart maintenance berikutnya untuk aktif di server: perbaikan sistem Trinket (jembatan Arrow Velocity pada Quiver/Artemis, sinkronisasi Knockback Resistance, pengaman HP Ras Elf, reset cache relog/respawn/klik kanan, serta fallback Multi-Jump Bedrock pada Hermes/Adrenaline), proteksi error vector projectile deflecting, perintah /trinketcheck, dan pemetaan 100 ikon preview Crate (64 Swords + 36 Trinkets)."
+              "title": "Chronicles // 16 — Aktif Pasca-Maintenance 23:40 WIB",
+              "meta": "AmorfatiCore Build Baru (31/31 Unit Test)",
+              "body": "Telah aktif di server: perbaikan sistem Trinket (jembatan Arrow Velocity pada Quiver/Artemis, sinkronisasi Knockback Resistance, pengaman HP Ras Elf, reset cache relog/respawn/klik kanan, serta fallback Multi-Jump Bedrock pada Hermes/Adrenaline), proteksi error vector projectile deflecting, perintah /trinketcheck, dan pemetaan 100 ikon preview Crate (64 Swords + 36 Trinkets)."
             },
             {
               "title": "Chronicles // 15 — Live Sekarang",

@@ -1,29 +1,29 @@
 {
-  "wikiVersion": "2.2.0",
-  "chronicle": "Chronicles // 16",
-  "lastUpdated": "2026-12-19",
+  "wikiVersion": "2.3.0",
+  "chronicle": "Chronicles // 17",
+  "lastUpdated": "2026-12-20",
   "guidebookVersion": "2.0.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "2.0.0",
+  "resourcePackVersion": "3.0.0",
   "packages": [
     {
       "id": "java",
       "name": "AMORFATI-Java-ResourcePack.zip",
       "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-      "version": "2.0.0",
-      "sizeBytes": 7775542,
-      "sha256": "f09c1e6965b53485e763b2941195b248250a6a2ee0e966b36fcd1e81261095da"
+      "version": "3.0.0",
+      "sizeBytes": 8140243,
+      "sha256": "150d1219edddbe473b97d167f4a7d1bf79820fb4dfdfa24f022e1ee74e6e6f7f"
     },
     {
       "id": "bedrock",
       "name": "AMORFATI-Bedrock-ResourcePack.zip",
       "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
-      "version": "2.0.0",
-      "sizeBytes": 40429,
-      "sha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845",
+      "version": "3.0.0",
+      "sizeBytes": 90295,
+      "sha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb",
       "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-      "mcpackSizeBytes": 40429,
-      "mcpackSha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845"
+      "mcpackSizeBytes": 90295,
+      "mcpackSha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb"
     }
   ]
 }

@@ -1,14 +1,18 @@
-# AMORFATI Resource Pack — Panduan Pemasangan Manual (v2.0.0)
+# AMORFATI Resource Pack — Panduan Pemasangan Manual (v3.0.0)
 **AMORFATI — A Song of Tide and Amber**  
-Diperbarui: `2026-12-19` (`Chronicles // 14`)
+Diperbarui: `2026-12-20` (`Chronicles // 17`)
 
-Paket ini berisi Resource Pack resmi AMORFATI agar seluruh **46 ikon Classic Pixel Square** (Rank AlonsoLeagues, Race, Class, VIP & Admin), font khusus, serta aset server tampil tajam tanpa menunggu unduhan otomatis server.
+Paket ini berisi Resource Pack resmi AMORFATI **v3.0.0** yang menggabungkan:
+- **46 ikon Classic Pixel Square** (Rank AlonsoLeagues, Race, Class, VIP & Admin) + font PUA `\uE800 – \uE841`
+- **5 set Armor 3D C17 v3** (`Tidewatcher`, `Ambercrest`, `Abyssal`, `Lumina`, `Destiny Sovereign` — 20 tekstur item & 5 helm 3D / UV 64×32)
+- **16 ikon Relic Trinkets** eksklusif Gacha
+- Bundel aset server (`Stellarity`, `MoreSwords`, `ValhallaMMO`, `Fantasy Weapons`) untuk Java Edition
 
 ---
 
 ## Kebijakan Update Manual ZIP
 - Server menyediakan auto-resourcepack bagi pemain yang mengizinkan download otomatis saat bergabung.
-- Untuk pemasangan manual dari ZIP ini, pembaruan versi mendatang **harus diunduh ulang dan dipasang secara manual** melalui halaman Download resmi di **AMORFATI Wiki**.
+- Untuk pemasangan manual dari ZIP/`.mcpack` ini, pembaruan versi mendatang **harus diunduh ulang dan dipasang secara manual** melalui halaman Download resmi di **AMORFATI Wiki** atau Google Drive resmi.
 
 ---
 
@@ -17,7 +21,7 @@ Paket ini berisi Resource Pack resmi AMORFATI agar seluruh **46 ikon Classic Pix
 2. Jalankan Minecraft Java Edition, masuk ke menu **Options -> Resource Packs -> Open Pack Folder**.
 3. Pindahkan file **`AMORFATI-Java-ResourcePack.zip`** ke dalam folder `resourcepacks` (**JANGAN diekstrak**).
 4. Kembali ke game, klik ikon panah pada **AMORFATI** untuk memindahkannya ke daftar **Selected** di bagian paling atas, lalu klik **Done**.
-5. **Jika ikon belum berubah / menjadi kotak**: Pastikan `pack.mcmeta` terdeteksi di daftar pack, lalu tekan `F3 + T` di dalam game untuk memuat ulang tekstur.
+5. **Jika ikon atau model belum berubah**: Pastikan `pack.mcmeta` terdeteksi di daftar pack, lalu tekan `F3 + T` di dalam game untuk memuat ulang tekstur.
 
 ---
 
@@ -25,9 +29,9 @@ Paket ini berisi Resource Pack resmi AMORFATI agar seluruh **46 ikon Classic Pix
 1. **Opsi Termudah (`.mcpack`)**: Unduh **`AMORFATI-Bedrock-ResourcePack.mcpack`** lalu ketuk/klik dua kali file tersebut dan pilih **Buka dengan Minecraft** untuk impor otomatis.
 2. **Opsi Manual (`.zip`)**:
    - **Android**: Unduh **`AMORFATI-Bedrock-ResourcePack.zip`**, ekstrak isi foldernya menggunakan ZArchiver/Files ke folder:
-     `Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v2/`
-     *(Pastikan `manifest.json` dan `font/` berada langsung di dalam folder tersebut, bukan di dalam folder ganda).*
+     `Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/`
+     *(Pastikan `manifest.json`, `font/`, `textures/`, dan `attachables/` berada langsung di dalam folder tersebut, bukan di dalam folder ganda).*
    - **Windows 10/11**: Ekstrak isi ZIP ke:
-     `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\resource_packs\AMORFATI_v2\`
-3. Buka Minecraft -> **Settings -> Global Resources -> My Packs** -> aktifkan **AMORFATI Rank Icons (Bedrock) v2.0.0**.
-4. **Tips Troubleshooting**: Jika ikon lama berukuran kebesaran masih menempel, buka **Settings -> Storage -> Cached Data**, hapus cache Resource Pack AMORFATI versi lama, lalu aktifkan kembali v2.0.0.
+     `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\resource_packs\AMORFATI_v3\`
+3. Buka Minecraft -> **Settings -> Global Resources -> My Packs** -> aktifkan **AMORFATI Resource Pack (Bedrock) v3.0.0**.
+4. **Tips Troubleshooting**: Jika ikon atau armor lama masih menempel, buka **Settings -> Storage -> Cached Data**, hapus cache Resource Pack AMORFATI versi lama, lalu aktifkan kembali v3.0.0.

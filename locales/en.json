@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official AMORFATI changelogs from Chronicles // 11 through Chronicles // 15: live releases, maintenance logs, Vote Key Gacha & bug fixes."
+      "description": "Official AMORFATI changelogs from Chronicles // 11 through Chronicles // 17: Resource Pack v3.0.0, Gacha v5, FarmProtect, /bank, and bug fixes."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Chronicles // 11 through Chronicles // 15 changelog with live deployment status.",
+    "lead": "Chronicles // 11 through Chronicles // 17 changelog with live deployment status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -301,6 +301,12 @@
     "badgeLiveNow": "Live Now",
     "badgeLive": "Live",
     "badgeAvailable": "Available",
+    "p0Title": "Chronicles // 17 — Resource Pack v3.0.0, Gacha v5, FarmProtect & /bank",
+    "p0Meta": "2026-12-20 • Live After 23:40 WIB Maintenance",
+    "p0Li1Html": "<strong>Resource Pack v3.0.0 (Java &amp; Bedrock):</strong> Combined all 46 9px Square Classic Pixel icons with 5 C17 v3 3D Armor sets (20 textures, 5 Java 3D helmets, repainted 64&times;32 UVs), 16 Relic Trinket icons, and 96 <code>enchanted_book.json</code> entries.",
+    "p0Li2Html": "<strong>Gacha Crates v5 (234 Rewards):</strong> Tightened per-item drop rates to Legendary &amp; Epic 0.02%–0.055%, Rare 0.20%–0.30%, plus 10 vanilla junk items per crate.",
+    "p0Li3Html": "<strong>AmorfatiCore &amp; FarmProtect v1.1:</strong> Farmland trample protection, upgraded <code>/bank</code> (24h admin fee &amp; 72h anti-gaming interest), Enchant Book Destroy Rate + world book randomization, and Dynamic Economy running in safe <code>DRY_RUN</code> mode.",
+    "p0Li4Html": "<strong>Trinket Engine &amp; Core Fixes:</strong> Arrow Velocity bridge, Knockback Resistance sync, Bedrock Multi-Jump fallback, projectile deflect safety guard, and <code>/trinketcheck</code> now live (72/72 plugins green).",
     "p1Title": "Chronicles // 15 — Gacha Economy & The Nether 3×",
     "p1Meta": "2026-12-19 • Live Reload",
     "p1Li1Html": "<strong>New Gacha Key Prices:</strong> Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 (10% VIP discount: $18k / $36k / $54k / $72k / $90k).",

@@ -37,7 +37,8 @@ en.statuses = {
 en.resourcePacks.autoUpdateNote = 'The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.';
 en.resourcePacks.packages[0].contents = [
   '46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)',
-  'Custom PUA font mapping (\\uE800 – \\uE841) with crisp 90-degree square frames',
+  '5 C17 v3 3D Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign — 20 textures & 5 3D helmets)',
+  '16 Gacha Relic Trinket icons + 96 enchanted_book.json Custom Model mappings',
   'Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)'
 ];
 en.resourcePacks.packages[0].steps = [
@@ -49,15 +50,25 @@ en.resourcePacks.packages[0].steps = [
 en.resourcePacks.packages[1].contents = [
   '2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)',
   'All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin',
-  'Ported server item models & textures (MoreSwords, ValhallaMMO, Fantasy Weapons) + manifest.json v2.0.0'
+  '5 C17 v3 Armor Sets (64x32 UVs + attachables) & 16 Relic Trinket icons (36 item_texture.json entries) + manifest.json v3.0.0'
 ];
 en.resourcePacks.packages[1].steps = [
-  'Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/ (using ZArchiver/Files).',
-  'Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\.',
-  'Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Bedrock Resource Pack.',
-  'If old icons persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 2.0.0.'
+  'Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).',
+  'Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.',
+  'Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).',
+  'If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.0.0.'
 ];
 en.resourcePacks.changelog = [
+  {
+    version: '3.0.0',
+    date: '2026-12-20',
+    notes: [
+      'Merged Resource Pack v2.0.0 (46 9px Square Classic Pixel icons) with Chronicles // 17 v3 assets.',
+      'Added 5 C17 v3 3D Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign) — 20 armor icons, 5 Java 3D helmets, and repainted 64x32 UVs for Java & Bedrock.',
+      'Added 16 Gacha Relic Trinket icons and expanded Java enchanted_book.json to 96 Custom Model entries.',
+      'Preserved original Bedrock UUIDs so upgrading to v3.0.0 replaces v2.0.0 cleanly.'
+    ]
+  },
   {
     version: '2.0.0',
     date: '2026-12-19',
@@ -620,7 +631,7 @@ en.sections = [
       { type: 'cards', heading: 'Common Issues & Quick Fixes', items: [
         { title: 'Cannot Join the Server (Java / Bedrock)', meta: 'Connection & Versions', body: 'Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfatimc.raznar.net and MUST set Port 19200 (not 19132). If AuthMe rejects /login, check for extra spaces or contact Staff.' },
         { title: 'Cannot Move Inventory Items (Bedrock)', meta: 'Recipe Book Guard', body: 'If items refuse to drag on touchscreens while crafting is open, close the All Recipes tab on the left first, then tap the item again.' },
-        { title: 'Missing Resource Pack / Boxy Icons', meta: 'Manual ZIP & Cache', body: 'Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v2.0.0 from the Wiki Downloads tab and clear cached Bedrock packs.' },
+        { title: 'Missing Resource Pack / Boxy Icons', meta: 'Manual ZIP & Cache', body: 'Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v3.0.0 from the Wiki Downloads tab and clear cached Bedrock packs.' },
         { title: 'Vanishing Holograms / Bedrock Fishing Issues', meta: 'Sync & Maintenance', body: 'If a hologram disappears after teleporting, step away and return (visibility-on-teleport is enabled). The 150ms Bedrock Fishing debounce, 9px v2.0.0 RP scaling, and non-admin Lobby Crate access (WorldGuard gacha_crates + spawn-protection=0) went live after the 16:40 WIB restart.' },
         { title: 'Red Cross (X) in Anvil', meta: 'Enchant Compatibility', body: 'Make sure the enchantment matches the target gear type (for example, Timber only applies to Axes). High Anvil XP caps are already lifted via too-expensive-removed.' },
         { title: 'Bedrock Voice Silent / Gacha Locked', meta: 'Voice Groups & VIP Keys', body: 'Confirm microphone permission is granted and join a voice group if required by your client. Discounted VIP key pricing only unlocks for accounts in the active VIP group.' },
@@ -630,16 +641,17 @@ en.sections = [
   },
   {
     id: '12-updates-patch-notes', num: '12', title: 'Updates & Patch Notes',
-    subtitle: 'Chronicles // 11 – 16 History: Live Changes vs Staged Next Maintenance',
+    subtitle: 'Chronicles // 11 – 17 History: Live Releases & Maintenance Logs',
     status: 'AVAILABLE', icon: 'history',
-    toc: ['Chronicles // 16 (Live & Staged)', 'Chronicles // 15 (Live Now)', 'Chronicles // 14 (Live Now)', 'Chronicles // 13 – 11'],
+    toc: ['Chronicles // 17 (Live Now)', 'Chronicles // 16', 'Chronicles // 15', 'Chronicles // 14 – 11'],
     blocks: [
       { type: 'prose', heading: 'Transparent Server Updates', paragraphs: [
         'Every AMORFATI changelog clearly separates live updates applied without disrupting online sessions from deeper core patches scheduled for the next maintenance restart.'
       ]},
       { type: 'cards', heading: 'Update Timeline', items: [
-        { title: 'Chronicles // 16 — Live Now (No Restart)', meta: '150 Gacha Rewards • Trinket Perms • Codex • Party & Item Sharing Wiki', body: 'Wave–Destiny Gacha pools overhauled (150 rewards: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor & materials/EXP/Rank Points) after removing Dragon Egg and 13 unique boss/exploration items. trinkets.allowtrinkets enabled globally, Codex XP reward fixed, and Wiki updated with full Party & Item Sharing docs.' },
-        { title: 'Chronicles // 16 — Staged Next Maintenance', meta: 'New AmorfatiCore Build (17/17 Unit Tests)', body: 'Awaiting the next maintenance restart: Trinket engine fixes (Arrow Velocity bridge for Quiver/Artemis, Knockback Resistance sync, Elf HP guard, relog/respawn/right-click cache reset & Bedrock Multi-Jump fallback for Hermes/Adrenaline), projectile deflect vector safety guard, /trinketcheck command, and 100 Crate preview icon mappings (64 Swords + 36 Trinkets).' },
+        { title: 'Chronicles // 17 — Live Post-Maintenance (2026-12-20 23:40 WIB)', meta: 'RP v3.0.0 • Gacha v5 • FarmProtect v1.1 • /bank & Eco (DRY_RUN)', body: 'Maintenance completed with 72/72 plugins active: Resource Pack v3.0.0 (Java & Bedrock: 46 9px Square icons + 5 C17 v3 3D Armor sets + 16 Relic Trinket icons), Gacha Crates v5 (Legendary & Epic 0.02%–0.055%, Rare 0.20%–0.30% per item, +10 junk items, 234 total rewards), FarmProtect v1.1, /bank upgrades (24h admin fee & 72h anti-gaming interest), Enchant Book Destroy Rate & world book randomization, and Dynamic Economy running in safe DRY_RUN monitoring mode.' },
+        { title: 'Chronicles // 16 — Live Now', meta: '150 Gacha Rewards • Trinket Perms • Codex • Party & Item Sharing Wiki', body: 'Wave–Destiny Gacha pools overhauled (150 rewards: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor & materials/EXP/Rank Points) after removing Dragon Egg and 13 unique boss/exploration items. trinkets.allowtrinkets enabled globally, Codex XP reward fixed, and Wiki updated with full Party & Item Sharing docs.' },
+        { title: 'Chronicles // 16 — Live After 23:40 WIB Maintenance', meta: 'New AmorfatiCore Build (31/31 Unit Tests)', body: 'Now active live: Trinket engine fixes (Arrow Velocity bridge for Quiver/Artemis, Knockback Resistance sync, Elf HP guard, relog/respawn/right-click cache reset & Bedrock Multi-Jump fallback for Hermes/Adrenaline), projectile deflect vector safety guard, /trinketcheck command, and 100 Crate preview icon mappings (64 Swords + 36 Trinkets).' },
         { title: 'Chronicles // 15 — Live Now', meta: 'DeluxeMenus • ExcellentCrates • LevelledMobs • WorldGuard', body: 'Updated Gacha Key prices ($20k–$100k, VIP -10%), 150 rebalanced rewards, Nether 3x in minecraft:the_nether, non-admin Crate access fix (WorldGuard fishing gacha_crates + spawn-protection=0), and random Gacha Key Vote rewards (Wave > Amber > Echo > Lumina > Destiny).' },
         { title: 'Chronicles // 15 — Live Prompt & Guidebook', meta: 'NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)', body: 'Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfatimc.raznar.net:19200), $20k–$100k Key prices & Vote Key Gacha.' },
         { title: 'Chronicles // 14 — Live Now', meta: 'Active Since 16:40 WIB Restart', body: 'Fixed FakePresence & [VIP] TAB icons, Top Rank 1–10 League titles, 18-page Guidebook (/guide), 9px Classic Pixel Square Resource Pack v2.0.0, Ender Dragon Damage Buff + Enrage Phase, and 150ms Bedrock Fishing debounce.' },

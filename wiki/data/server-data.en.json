@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.2.0",
-    "chronicle": "Chronicles // 16",
-    "lastUpdated": "2026-12-19",
+    "version": "2.3.0",
+    "chronicle": "Chronicles // 17",
+    "lastUpdated": "2026-12-20",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "2.0.0",
-    "updatedAt": "2026-12-19",
+    "version": "3.0.0",
+    "updatedAt": "2026-12-20",
     "autoUpdateNote": "The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.",
     "packages": [
       {
@@ -73,14 +73,15 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "2.0.0",
-        "date": "2026-12-19",
-        "sizeBytes": 7775542,
-        "sha256": "f09c1e6965b53485e763b2941195b248250a6a2ee0e966b36fcd1e81261095da",
+        "version": "3.0.0",
+        "date": "2026-12-20",
+        "sizeBytes": 8140243,
+        "sha256": "150d1219edddbe473b97d167f4a7d1bf79820fb4dfdfa24f022e1ee74e6e6f7f",
         "status": "AVAILABLE",
         "contents": [
           "46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)",
-          "Custom PUA font mapping (\\uE800 – \\uE841) with crisp 90-degree square frames",
+          "5 C17 v3 3D Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign — 20 textures & 5 3D helmets)",
+          "16 Gacha Relic Trinket icons + 96 enchanted_book.json Custom Model mappings",
           "Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
         ],
         "steps": [
@@ -96,27 +97,37 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "2.0.0",
-        "date": "2026-12-19",
-        "sizeBytes": 40429,
-        "sha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845",
+        "version": "3.0.0",
+        "date": "2026-12-20",
+        "sizeBytes": 90295,
+        "sha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb",
         "status": "AVAILABLE",
         "contents": [
           "2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)",
           "All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin",
-          "Ported server item models & textures (MoreSwords, ValhallaMMO, Fantasy Weapons) + manifest.json v2.0.0"
+          "5 C17 v3 Armor Sets (64x32 UVs + attachables) & 16 Relic Trinket icons (36 item_texture.json entries) + manifest.json v3.0.0"
         ],
         "steps": [
-          "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/ (using ZArchiver/Files).",
-          "Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\.",
-          "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Bedrock Resource Pack.",
-          "If old icons persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 2.0.0."
+          "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).",
+          "Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
+          "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
+          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.0.0."
         ],
-        "mcpackSizeBytes": 40429,
-        "mcpackSha256": "f5fd737d562c4accd20caaaa2d2a6406b4f34546974a8eb8ff80127082888845"
+        "mcpackSizeBytes": 90295,
+        "mcpackSha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb"
       }
     ],
     "changelog": [
+      {
+        "version": "3.0.0",
+        "date": "2026-12-20",
+        "notes": [
+          "Merged Resource Pack v2.0.0 (46 9px Square Classic Pixel icons) with Chronicles // 17 v3 assets.",
+          "Added 5 C17 v3 3D Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign) — 20 armor icons, 5 Java 3D helmets, and repainted 64x32 UVs for Java & Bedrock.",
+          "Added 16 Gacha Relic Trinket icons and expanded Java enchanted_book.json to 96 Custom Model entries.",
+          "Preserved original Bedrock UUIDs so upgrading to v3.0.0 replaces v2.0.0 cleanly."
+        ]
+      },
       {
         "version": "2.0.0",
         "date": "2026-12-19",
@@ -2803,7 +2814,7 @@
             {
               "title": "Missing Resource Pack / Boxy Icons",
               "meta": "Manual ZIP & Cache",
-              "body": "Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v2.0.0 from the Wiki Downloads tab and clear cached Bedrock packs."
+              "body": "Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v3.0.0 from the Wiki Downloads tab and clear cached Bedrock packs."
             },
             {
               "title": "Vanishing Holograms / Bedrock Fishing Issues",
@@ -2833,14 +2844,14 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Chronicles // 11 – 16 History: Live Changes vs Staged Next Maintenance",
+      "subtitle": "Chronicles // 11 – 17 History: Live Releases & Maintenance Logs",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
-        "Chronicles // 16 (Live & Staged)",
-        "Chronicles // 15 (Live Now)",
-        "Chronicles // 14 (Live Now)",
-        "Chronicles // 13 – 11"
+        "Chronicles // 17 (Live Now)",
+        "Chronicles // 16",
+        "Chronicles // 15",
+        "Chronicles // 14 – 11"
       ],
       "blocks": [
         {
@@ -2855,14 +2866,19 @@
           "heading": "Update Timeline",
           "items": [
             {
-              "title": "Chronicles // 16 — Live Now (No Restart)",
+              "title": "Chronicles // 17 — Live Post-Maintenance (2026-12-20 23:40 WIB)",
+              "meta": "RP v3.0.0 • Gacha v5 • FarmProtect v1.1 • /bank & Eco (DRY_RUN)",
+              "body": "Maintenance completed with 72/72 plugins active: Resource Pack v3.0.0 (Java & Bedrock: 46 9px Square icons + 5 C17 v3 3D Armor sets + 16 Relic Trinket icons), Gacha Crates v5 (Legendary & Epic 0.02%–0.055%, Rare 0.20%–0.30% per item, +10 junk items, 234 total rewards), FarmProtect v1.1, /bank upgrades (24h admin fee & 72h anti-gaming interest), Enchant Book Destroy Rate & world book randomization, and Dynamic Economy running in safe DRY_RUN monitoring mode."
+            },
+            {
+              "title": "Chronicles // 16 — Live Now",
               "meta": "150 Gacha Rewards • Trinket Perms • Codex • Party & Item Sharing Wiki",
               "body": "Wave–Destiny Gacha pools overhauled (150 rewards: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor & materials/EXP/Rank Points) after removing Dragon Egg and 13 unique boss/exploration items. trinkets.allowtrinkets enabled globally, Codex XP reward fixed, and Wiki updated with full Party & Item Sharing docs."
             },
             {
-              "title": "Chronicles // 16 — Staged Next Maintenance",
-              "meta": "New AmorfatiCore Build (17/17 Unit Tests)",
-              "body": "Awaiting the next maintenance restart: Trinket engine fixes (Arrow Velocity bridge for Quiver/Artemis, Knockback Resistance sync, Elf HP guard, relog/respawn/right-click cache reset & Bedrock Multi-Jump fallback for Hermes/Adrenaline), projectile deflect vector safety guard, /trinketcheck command, and 100 Crate preview icon mappings (64 Swords + 36 Trinkets)."
+              "title": "Chronicles // 16 — Live After 23:40 WIB Maintenance",
+              "meta": "New AmorfatiCore Build (31/31 Unit Tests)",
+              "body": "Now active live: Trinket engine fixes (Arrow Velocity bridge for Quiver/Artemis, Knockback Resistance sync, Elf HP guard, relog/respawn/right-click cache reset & Bedrock Multi-Jump fallback for Hermes/Adrenaline), projectile deflect vector safety guard, /trinketcheck command, and 100 Crate preview icon mappings (64 Swords + 36 Trinkets)."
             },
             {
               "title": "Chronicles // 15 — Live Now",

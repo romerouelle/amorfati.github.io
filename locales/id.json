@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 15: pembaruan Live, Maintenance 16:30 WIB, Vote Key Gacha, & perbaikan bug."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 17: Resource Pack v3.0.0, Gacha v5, FarmProtect, /bank, & perbaikan bug."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 15 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 17 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -301,6 +301,12 @@
     "badgeLiveNow": "Live Sekarang",
     "badgeLive": "Live",
     "badgeAvailable": "Available",
+    "p0Title": "Chronicles // 17 — Resource Pack v3.0.0, Gacha v5, FarmProtect & /bank",
+    "p0Meta": "2026-12-20 • Aktif Pasca-Maintenance 23:40 WIB",
+    "p0Li1Html": "<strong>Resource Pack v3.0.0 (Java &amp; Bedrock):</strong> Menggabungkan 46 ikon Square Classic Pixel 9px dengan 5 set Armor 3D C17 v3 (20 tekstur, 5 helm 3D Java, UV repaint 64&times;32), 16 ikon Relic Trinkets, dan 96 entri <code>enchanted_book.json</code>.",
+    "p0Li2Html": "<strong>Gacha Crates v5 (234 Rewards):</strong> Rate per item diperketat menjadi Legendary &amp; Epic 0,02%–0,055%, Rare 0,20%–0,30%, ditambah 10 item ampas vanilla per crate.",
+    "p0Li3Html": "<strong>AmorfatiCore &amp; FarmProtect v1.1:</strong> Lahan tanam aman dari terinjak, upgrade <code>/bank</code> (admin fee 24 jam &amp; bunga 72 jam anti-gaming), Enchant Book Destroy Rate + randomize buku dunia, serta Dynamic Economy dalam mode aman <code>DRY_RUN</code>.",
+    "p0Li4Html": "<strong>Fix Trinket &amp; Server Core:</strong> Jembatan Arrow Velocity, Knockback Resistance, Multi-Jump Bedrock, guard vector projectile deflecting, serta <code>/trinketcheck</code> resmi aktif (72/72 plugin hijau).",
     "p1Title": "Chronicles // 15 — Gacha Ekonomi & The Nether 3×",
     "p1Meta": "2026-12-19 • Live Reload",
     "p1Li1Html": "<strong>Harga Gacha Key Baru:</strong> Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 (diskon VIP 10%: $18k / $36k / $54k / $72k / $90k).",
