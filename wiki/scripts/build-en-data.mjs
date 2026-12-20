@@ -37,7 +37,7 @@ en.statuses = {
 en.resourcePacks.autoUpdateNote = 'The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.';
 en.resourcePacks.packages[0].contents = [
   '46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)',
-  '5 C17 v4 Armor Sets (icon-matched 64x32 UVs + 5 helmets displaying 2D in GUI and 3D when worn on head)',
+  '5 C17 v5 Full 3D Armor Sets (5 helmets 2D in GUI / 3D on head + 5 lightweight 3D torso/pauldron/wing attachments via /armor3d)',
   '16 Gacha Relic Trinket icons + 96 enchanted_book.json Custom Model mappings',
   'Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)'
 ];
@@ -50,15 +50,25 @@ en.resourcePacks.packages[0].steps = [
 en.resourcePacks.packages[1].contents = [
   '2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)',
   'All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin',
-  '5 C17 v4 Armor Sets (icon-matched 64x32 UVs + attachables) & 16 Relic Trinket icons (36 item_texture.json entries) + manifest.json v3.1.0'
+  '5 C17 v5 Full 3D Armor Sets (20 native bone-rigged .geo.json attachables) & 16 Relic Trinket icons + manifest.json v3.2.0'
 ];
 en.resourcePacks.packages[1].steps = [
   'Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).',
   'Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.',
   'Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).',
-  'If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.1.0.'
+  'If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.2.0.'
 ];
 en.resourcePacks.changelog = [
+  {
+    version: '3.2.0',
+    date: '2026-12-21',
+    notes: [
+      'Upgraded to C17 v5 Full 3D Armor (Java & Bedrock) matching all 5 armor icons closely: Tidewatcher, Ambercrest, Abyssal, Lumina, and Destiny Sovereign.',
+      'Java Edition: added 5 lightweight 3D torso/pauldron/wing attachments (1 ItemDisplay entity per chestplate wearer) with /armor3d <on|off|self>, automatically hidden from Bedrock viewers and 1st-person camera.',
+      'Bedrock Edition: added 20 native bone-rigged .geo.json geometries (format_version 1.12.0) covering every armor slot (head, chest, legs, feet) with native walking/punching/sneaking animation.',
+      'Closed the rear band of Destiny Sovereign Helm with a split Cyan/Gold obsidian crown plate and central gold spine crystal for a clean 360° silhouette.'
+    ]
+  },
   {
     version: '3.1.0',
     date: '2026-12-21',

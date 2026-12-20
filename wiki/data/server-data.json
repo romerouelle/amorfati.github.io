@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "3.1.0",
+    "version": "3.2.0",
     "updatedAt": "2026-12-21",
     "autoUpdateNote": "Server menyediakan auto-download Resource Pack saat bergabung ke AMORFATI. Namun, jika Anda mengunduh paket ZIP manual di halaman ini, pembaruan versi baru tetap memerlukan unduhan ulang dan pemasangan manual dari Wiki ini.",
     "packages": [
@@ -73,14 +73,14 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.1.0",
+        "version": "3.2.0",
         "date": "2026-12-21",
-        "sizeBytes": 8142450,
-        "sha256": "1cc04e132e1ca391ed42a21b090810280986ca28fa98d5bccb1cda55bfa2ac17",
+        "sizeBytes": 8151864,
+        "sha256": "99400f546498f523631af507f1d3543f8bfafb1f65c7cd532eeb229ed0e2a8af",
         "status": "AVAILABLE",
         "contents": [
           "46 Ikon Square Classic Pixel v2.0 (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, Admin)",
-          "5 Set Armor C17 v4 (UV 64x32 selaras ikon + 5 helm 2D GUI / 3D saat dipakai di kepala)",
+          "5 Set Armor Full 3D C17 v5 (5 helm 2D GUI / 3D kepala + 5 torso/pauldron/sayap 3D ringan via /armor3d)",
           "16 Ikon Relic Trinkets Gacha + 96 pemetaan Custom Model enchanted_book.json",
           "Bundel Aset Server Live (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
         ],
@@ -97,27 +97,37 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.1.0",
+        "version": "3.2.0",
         "date": "2026-12-21",
-        "sizeBytes": 90266,
-        "sha256": "371e0000a5b8f8295ee2e263f8b78b6d37429d842d3d667453559837a15271c0",
+        "sizeBytes": 111620,
+        "sha256": "07f3e3c6629fff0fd0135416817831810208c743bad1a685d2fac9728ca77789",
         "status": "AVAILABLE",
         "contents": [
           "Font Sprite glyph_E8.png 2048x2048 skala 1x native (9 px tinggi — anti kebesaran di HP)",
           "Seluruh 46 Ikon Rank, Class, Race, VIP & Admin bergaya Classic Pixel Square",
-          "5 Set Armor C17 v4 (UV 64x32 selaras ikon + attachables) & 16 Ikon Relic Trinkets (36 entri item_texture.json) + manifest.json v3.1.0"
+          "5 Set Armor Full 3D C17 v5 (20 attachables native .geo.json bone-rigged 3D) & 16 Ikon Relic Trinkets + manifest.json v3.2.0"
         ],
         "steps": [
           "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (gunakan ZArchiver/Files).",
           "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
           "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.1.0."
+          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.2.0."
         ],
-        "mcpackSizeBytes": 90266,
-        "mcpackSha256": "371e0000a5b8f8295ee2e263f8b78b6d37429d842d3d667453559837a15271c0"
+        "mcpackSizeBytes": 111620,
+        "mcpackSha256": "07f3e3c6629fff0fd0135416817831810208c743bad1a685d2fac9728ca77789"
       }
     ],
     "changelog": [
+      {
+        "version": "3.2.0",
+        "date": "2026-12-21",
+        "notes": [
+          "Upgrade ke Full 3D Armor C17 v5 (Java & Bedrock) agar bentuk armor saat dipakai akurat mengikuti ikon: Tidewatcher, Ambercrest, Abyssal, Lumina, dan Destiny Sovereign.",
+          "Java Edition: menambahkan 5 model torso/pauldron/sayap 3D ringan (1 entity ItemDisplay per pemakai chestplate) lengkap dengan perintah /armor3d <on|off|self> serta auto-hide dari pemain Bedrock dan kamera 1st-person.",
+          "Bedrock Edition: menambahkan 20 geometri native .geo.json bone-rigged (format_version 1.12.0) untuk seluruh slot armor (helm, chestplate, leggings, boots) sehingga animasi jalan/pukul/sneak berjalan alami.",
+          "Menutup bagian belakang Destiny Sovereign Helm dengan pelat mahkota terbelah Cyan/Gold & kristal punggung emas agar rapi dari sudut 360°."
+        ]
+      },
       {
         "version": "3.1.0",
         "date": "2026-12-21",
