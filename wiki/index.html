@@ -20,35 +20,35 @@
   <div class="wrap wiki-page-wrap">
     <div class="wiki-toolbar">
       <div class="wiki-toolbar-left">
-        <button type="button" id="wiki-drawer-btn" class="wiki-drawer-btn" aria-label="Buka Daftar Kategori Wiki">
+        <button type="button" id="wiki-drawer-btn" class="wiki-drawer-btn" data-i18n-aria-label="wiki.categoriesAria" aria-label="Buka Daftar Kategori Wiki">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-          Kategori
+          <span data-i18n="wiki.categoriesBtn">Kategori</span>
         </button>
         <nav id="wiki-breadcrumb" class="breadcrumb" style="margin:0" aria-label="Breadcrumb"></nav>
       </div>
 
-      <button type="button" id="search-open-btn" class="search-trigger" aria-label="Cari di Wiki">
+      <button type="button" id="search-open-btn" class="search-trigger" data-i18n-aria-label="wiki.searchBtn" aria-label="Cari di Wiki">
         <span class="search-trigger-left">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <span>Search</span>
+          <span data-i18n="wiki.searchLabel">Cari</span>
         </span>
         <span class="kbd">Ctrl+K</span>
       </button>
     </div>
 
     <div class="wiki-grid">
-      <aside id="wiki-sidebar" class="wiki-sidebar" aria-label="Daftar Kategori Ensiklopedia">
-        <div class="sidebar-group-label">Ensiklopedia</div>
+      <aside id="wiki-sidebar" class="wiki-sidebar" data-i18n-aria-label="wiki.sidebarAria" aria-label="Daftar Kategori Ensiklopedia">
+        <div class="sidebar-group-label" data-i18n="wiki.groupEncyclopedia">Ensiklopedia</div>
         <ul id="nav-sections" class="nav-list"></ul>
-        <div class="sidebar-group-label">Unduhan &amp; Panduan</div>
+        <div class="sidebar-group-label" data-i18n="wiki.groupDownloads">Unduhan &amp; Panduan</div>
         <ul id="nav-tools" class="nav-list"></ul>
         <div id="sidebar-meta" class="sidebar-meta"></div>
       </aside>
 
       <main id="article-main" class="article-main" tabindex="-1"></main>
 
-      <aside class="toc-rail" aria-label="Daftar Isi Halaman">
-        <h2 class="toc-title">Di halaman ini</h2>
+      <aside class="toc-rail" data-i18n-aria-label="wiki.tocAria" aria-label="Daftar Isi Halaman">
+        <h2 class="toc-title" data-i18n="wiki.tocTitle">Di halaman ini</h2>
         <ul id="toc-links" class="toc-links"></ul>
       </aside>
     </div>
@@ -60,16 +60,19 @@
     <div class="search-dialog">
       <div class="search-head">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input id="modal-search-input" type="search" placeholder="Search" />
+        <input id="modal-search-input" type="search" data-i18n-placeholder="wiki.searchPlaceholder" placeholder="Cari di Wiki..." />
         <button type="button" id="search-close-btn" class="kbd">ESC</button>
       </div>
       <div id="search-results" class="search-results"></div>
     </div>
   </div>
 
+  <script src="../assets/js/locales-bundle.js"></script>
+  <script src="../assets/js/i18n.js"></script>
   <script src="../assets/js/site-shell.js"></script>
   <script src="../assets/js/motion.js"></script>
   <script src="assets/wiki-bundle.js"></script>
+  <script src="assets/wiki-bundle.en.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>

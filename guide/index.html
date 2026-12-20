@@ -69,12 +69,12 @@
   <header class="page-header-band">
     <div class="wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="../">Home</a>
+        <a href="../" data-i18n="common.home">Home</a>
         <span aria-hidden="true">&rsaquo;</span>
-        <span style="color:var(--text-primary)">Guide &amp; Player Handbook</span>
+        <span style="color:var(--text-primary)" data-i18n="guide.crumb">Guide &amp; Player Handbook</span>
       </nav>
-      <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);">Guide Petualang</h1>
-      <p class="subhead-lead" style="max-width:640px;margin-top:8px;">
+      <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);" data-i18n="guide.title">Guide Petualang</h1>
+      <p class="subhead-lead" style="max-width:640px;margin-top:8px;" data-i18n-html="guide.leadHtml">
         Langkah bergabung untuk Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19200</code>), mekanik awal Lobby, Voice Chat, serta isi lengkap buku <em>Chronicles of Amorfati</em>.
       </p>
     </div>
@@ -82,97 +82,97 @@
 
   <main class="wrap guide-main">
     <section id="join-steps">
-      <h2 class="sec-title" data-reveal="fade">1. Cara Bergabung Berdasarkan Perangkat</h2>
+      <h2 class="sec-title" data-reveal="fade" data-i18n="guide.sec1Title">1. Cara Bergabung Berdasarkan Perangkat</h2>
       <div class="grid-3" data-reveal-stagger="75">
         <article class="surface-card featured-rule" id="java-pc" data-reveal="dive">
-          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Java Edition (PC)</h3>
-          <div class="meta-line" style="margin-bottom:12px;">Versi 1.21.11 – 26.4 &bull; Tanpa port</div>
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;" data-i18n="guide.javaTitle">Java Edition (PC)</h3>
+          <div class="meta-line" style="margin-bottom:12px;" data-i18n="guide.javaMeta">Versi 1.21.11 – 26.4 • Tanpa port</div>
           <ul class="clean-list">
-            <li>Buka <strong>Multiplayer &rarr; Add Server</strong>.</li>
-            <li>Alamat Server: <code>amorfati.raznar.net</code></li>
-            <li>Atur <strong>Server Resource Packs: Enabled</strong> agar ikon Rank tampil normal.</li>
-            <li>Setelah masuk Lobby, ketik <code>/register &lt;pw&gt; &lt;pw&gt;</code>.</li>
+            <li data-i18n-html="guide.javaStep1Html">Buka <strong>Multiplayer &rarr; Add Server</strong>.</li>
+            <li data-i18n-html="guide.javaStep2Html">Alamat Server: <code>amorfati.raznar.net</code></li>
+            <li data-i18n-html="guide.javaStep3Html">Atur <strong>Server Resource Packs: Enabled</strong> agar ikon Rank tampil normal.</li>
+            <li data-i18n-html="guide.javaStep4Html">Setelah masuk Lobby, ketik <code>/register &lt;pw&gt; &lt;pw&gt;</code>.</li>
           </ul>
           <div style="margin-top:14px;">
-            <button type="button" class="btn-compact" onclick="window.amorfatiCopy('amorfati.raznar.net', 'IP Java disalin: amorfati.raznar.net')">Salin IP Java</button>
+            <button type="button" class="btn-compact" data-i18n="guide.copyJava" onclick="window.amorfatiCopyKey('amorfati.raznar.net', 'toast.javaCopied', this)">Salin IP Java</button>
           </div>
         </article>
 
         <article class="surface-card" id="bedrock-android" data-reveal="dive">
-          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Bedrock (Android / iOS)</h3>
-          <div class="meta-line" style="margin-bottom:12px;">Geyser + Floodgate &bull; Port 19200</div>
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;" data-i18n="guide.bedrockMobTitle">Bedrock (Android / iOS)</h3>
+          <div class="meta-line" style="margin-bottom:12px;" data-i18n="guide.bedrockMobMeta">Geyser + Floodgate • Port 19200</div>
           <ul class="clean-list">
-            <li>Buka menu <strong>Servers &rarr; Add Server</strong>.</li>
-            <li>Alamat Server: <code>amorfatimc.raznar.net</code></li>
-            <li>Port: <code>19200</code> (ganti bawaan 19132).</li>
-            <li>Terima unduhan pack otomatis atau unduh manual <code>.mcpack</code> di <a href="../wiki/#downloads-resourcepack">Wiki Unduhan</a>.</li>
+            <li data-i18n-html="guide.bedrockMobStep1Html">Buka menu <strong>Servers &rarr; Add Server</strong>.</li>
+            <li data-i18n-html="guide.bedrockMobStep2Html">Alamat Server: <code>amorfatimc.raznar.net</code></li>
+            <li data-i18n-html="guide.bedrockMobStep3Html">Port: <code>19200</code> (ganti bawaan 19132).</li>
+            <li data-i18n-html="guide.bedrockMobStep4Html">Terima unduhan pack otomatis atau unduh manual <code>.mcpack</code> di <a href="../wiki/#downloads-resourcepack">Wiki Unduhan</a>.</li>
           </ul>
           <div style="margin-top:14px;">
-            <button type="button" class="btn-compact" onclick="window.amorfatiCopy('amorfatimc.raznar.net:19200', 'IP Bedrock disalin: amorfatimc.raznar.net Port 19200')">Salin IP Bedrock</button>
+            <button type="button" class="btn-compact" data-i18n="guide.copyBedrock" onclick="window.amorfatiCopyKey('amorfatimc.raznar.net:19200', 'toast.bedrockCopied', this)">Salin IP Bedrock</button>
           </div>
         </article>
 
         <article class="surface-card" id="bedrock-pc" data-reveal="dive">
-          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;">Bedrock (Windows 10/11)</h3>
-          <div class="meta-line" style="margin-bottom:12px;">Port 19200 &bull; Cross-Play Setara</div>
+          <h3 style="margin:0 0 4px;font-size:1.05rem;font-weight:600;" data-i18n="guide.bedrockPcTitle">Bedrock (Windows 10/11)</h3>
+          <div class="meta-line" style="margin-bottom:12px;" data-i18n="guide.bedrockPcMeta">Port 19200 • Cross-Play Setara</div>
           <ul class="clean-list">
-            <li>Gunakan alamat <code>amorfatimc.raznar.net</code> dan Port <code>19200</code>.</li>
-            <li>Akun Bedrock teridentifikasi Floodgate dengan awalan titik.</li>
-            <li>Jalankan <code>/classdisplay</code> untuk menukar tampilan Class di profil &amp; TAB.</li>
-            <li>Quest, Gacha, dan Last Location sinkron penuh dengan pemain Java.</li>
+            <li data-i18n-html="guide.bedrockPcStep1Html">Gunakan alamat <code>amorfatimc.raznar.net</code> dan Port <code>19200</code>.</li>
+            <li data-i18n="guide.bedrockPcStep2">Akun Bedrock teridentifikasi Floodgate dengan awalan titik.</li>
+            <li data-i18n-html="guide.bedrockPcStep3Html">Jalankan <code>/classdisplay</code> untuk menukar tampilan Class di profil &amp; TAB.</li>
+            <li data-i18n="guide.bedrockPcStep4">Quest, Gacha, dan Last Location sinkron penuh dengan pemain Java.</li>
           </ul>
         </article>
       </div>
     </section>
 
     <section id="first-minutes">
-      <h2 class="sec-title">2. Langkah Pertama &amp; Voice Chat</h2>
+      <h2 class="sec-title" data-i18n="guide.sec2Title">2. Langkah Pertama &amp; Voice Chat</h2>
       <div class="grid-2">
         <article class="surface-card">
-          <h3 style="margin:0 0 10px;font-size:1.05rem;font-weight:600;">5 Menit Awal di Lobby</h3>
+          <h3 style="margin:0 0 10px;font-size:1.05rem;font-weight:600;" data-i18n="guide.first5Title">5 Menit Awal di Lobby</h3>
           <ul class="clean-list">
-            <li><strong>Akun:</strong> Registrasi sekali lewat <code>/register &lt;sandi&gt; &lt;sandi&gt;</code>, selanjutnya gunakan <code>/login &lt;sandi&gt;</code>.</li>
-            <li><strong>Race &amp; Class:</strong> Dipilih setelah mulai berjalan di Lobby; ubah kapan saja via NPC Character Changer (<code>30, 65, -7</code>) seharga $50,000 ($45,000 VIP).</li>
-            <li><strong>Portal Survival:</strong> Di sisi barat plaza Lobby. Posisimu tersimpan otomatis via <strong>Last Location</strong> setiap disconnect atau kembali ke Lobby.</li>
-            <li><strong>Modal &amp; Vote:</strong> Modal awal $10,000 plus hadiah Vote harian berupa 1&times; Key Gacha acak (Wave lebih tinggi hingga Destiny).</li>
+            <li data-i18n-html="guide.first5Item1Html"><strong>Akun:</strong> Registrasi sekali lewat <code>/register &lt;sandi&gt; &lt;sandi&gt;</code>, selanjutnya gunakan <code>/login &lt;sandi&gt;</code>.</li>
+            <li data-i18n-html="guide.first5Item2Html"><strong>Race &amp; Class:</strong> Dipilih setelah mulai berjalan di Lobby; ubah kapan saja via NPC Character Changer (<code>30, 65, -7</code>) seharga $50,000 ($45,000 VIP).</li>
+            <li data-i18n-html="guide.first5Item3Html"><strong>Portal Survival:</strong> Di sisi barat plaza Lobby. Posisimu tersimpan otomatis via <strong>Last Location</strong> setiap disconnect atau kembali ke Lobby.</li>
+            <li data-i18n-html="guide.first5Item4Html"><strong>Modal &amp; Vote:</strong> Modal awal $10,000 plus hadiah Vote harian berupa 1&times; Key Gacha acak (Wave lebih tinggi hingga Destiny).</li>
           </ul>
         </article>
 
         <article class="surface-card" id="voice-chat">
-          <h3 style="margin:0 0 10px;font-size:1.05rem;font-weight:600;">Voice Chat &amp; Asisten Sophy</h3>
+          <h3 style="margin:0 0 10px;font-size:1.05rem;font-weight:600;" data-i18n="guide.voiceTitle">Voice Chat &amp; Asisten Sophy</h3>
           <ul class="clean-list">
-            <li><strong>Java PC:</strong> Pasang mod Simple Voice Chat sesuai versi loader untuk proximity &amp; group voice.</li>
-            <li><strong>Bedrock:</strong> Dukungan BedrockSimpleVoice aktif di server; aktifkan izin mikrofon &amp; bergabung ke grup suara saat bermain.</li>
-            <li><strong>AI Chat:</strong> Ketik <code>@sophy &lt;pertanyaan&gt;</code> di chat untuk bertanya seputar fitur AMORFATI dalam bahasa Indonesia.</li>
-            <li><strong>Ambil Ulang Panduan:</strong> Ketik <code>/guide</code> kapan saja untuk mendapatkan salinan terbaru buku panduan.</li>
+            <li data-i18n-html="guide.voiceItem1Html"><strong>Java PC:</strong> Pasang mod Simple Voice Chat sesuai versi loader untuk proximity &amp; group voice.</li>
+            <li data-i18n-html="guide.voiceItem2Html"><strong>Bedrock:</strong> Dukungan BedrockSimpleVoice aktif di server; aktifkan izin mikrofon &amp; bergabung ke grup suara saat bermain.</li>
+            <li data-i18n-html="guide.voiceItem3Html"><strong>AI Chat:</strong> Ketik <code>@sophy &lt;pertanyaan&gt;</code> di chat untuk bertanya seputar fitur AMORFATI dalam bahasa Indonesia.</li>
+            <li data-i18n-html="guide.voiceItem4Html"><strong>Ambil Ulang Panduan:</strong> Ketik <code>/guide</code> kapan saja untuk mendapatkan salinan terbaru buku panduan.</li>
           </ul>
         </article>
       </div>
     </section>
 
     <section id="guidebook">
-      <h2 class="sec-title">3. Buku Panduan In-Game: Chronicles of Amorfati (18 Halaman)</h2>
+      <h2 class="sec-title" data-i18n="guide.sec3Title">3. Buku Panduan In-Game: Chronicles of Amorfati (18 Halaman)</h2>
       <div id="handbook-pages" class="book-grid"></div>
     </section>
 
     <section id="faq">
-      <h2 class="sec-title">4. Pertanyaan Umum</h2>
+      <h2 class="sec-title" data-i18n="guide.sec4Title">4. Pertanyaan Umum</h2>
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary>Apa perbedaan alamat server Java dan Bedrock?</summary>
-          <p>Pemain Java Edition (1.21.11 – 26.4) masuk lewat <code>amorfati.raznar.net</code>, sedangkan pemain Bedrock Edition (Android, iOS, Windows) menggunakan <code>amorfatimc.raznar.net</code> dengan Port <code>19200</code>.</p>
+          <summary data-i18n="guide.faq1Q">Apa perbedaan alamat server Java dan Bedrock?</summary>
+          <p data-i18n-html="guide.faq1AHtml">Pemain Java Edition (1.21.11 – 26.4) masuk lewat <code>amorfati.raznar.net</code>, sedangkan pemain Bedrock Edition (Android, iOS, Windows) menggunakan <code>amorfatimc.raznar.net</code> dengan Port <code>19200</code>.</p>
         </details>
         <details class="faq-item">
-          <summary>Apa hadiah Vote harian sekarang?</summary>
-          <p>Setiap vote memberikan 1&times; Key Gacha acak dengan urutan peluang menurun dari Wave (paling sering) &rarr; Amber &rarr; Echo &rarr; Lumina &rarr; Destiny (paling langka).</p>
+          <summary data-i18n="guide.faq2Q">Apa hadiah Vote harian sekarang?</summary>
+          <p data-i18n-html="guide.faq2AHtml">Setiap vote memberikan 1&times; Key Gacha acak dengan urutan peluang menurun dari Wave (paling sering) &rarr; Amber &rarr; Echo &rarr; Lumina &rarr; Destiny (paling langka).</p>
         </details>
         <details class="faq-item">
-          <summary>Apakah posisi saya di Survival hilang jika kembali ke Lobby?</summary>
-          <p>Tidak. Sistem Last Location mencatat koordinat Survival terakhirmu (berikut pengecekan blok pijakan aman) dan mengembalikanmu saat memasuki portal Survival kembali.</p>
+          <summary data-i18n="guide.faq3Q">Apakah posisi saya di Survival hilang jika kembali ke Lobby?</summary>
+          <p data-i18n="guide.faq3A">Tidak. Sistem Last Location mencatat koordinat Survival terakhirmu (berikut pengecekan blok pijakan aman) dan mengembalikanmu saat memasuki portal Survival kembali.</p>
         </details>
         <details class="faq-item">
-          <summary>Mengapa Elytra belum bisa dipakai?</summary>
-          <p>Penggunaan Elytra sedang berstatus <em>Temporarily Disabled</em> untuk menjaga progres eksplorasi; seluruh item pemain yang sudah ada tetap aman dan tidak dihapus.</p>
+          <summary data-i18n="guide.faq4Q">Mengapa Elytra belum bisa dipakai?</summary>
+          <p data-i18n-html="guide.faq4AHtml">Penggunaan Elytra sedang berstatus <em>Temporarily Disabled</em> untuk menjaga progres eksplorasi; seluruh item pemain yang sudah ada tetap aman dan tidak dihapus.</p>
         </details>
       </div>
     </section>
@@ -180,22 +180,32 @@
 
   <div id="am-footer"></div>
 
+  <script src="../assets/js/locales-bundle.js"></script>
+  <script src="../assets/js/i18n.js"></script>
   <script src="../assets/js/site-shell.js"></script>
   <script src="../assets/js/motion.js"></script>
   <script src="../wiki/assets/wiki-bundle.js"></script>
+  <script src="../wiki/assets/wiki-bundle.en.js"></script>
   <script>
     (function () {
-      const host = document.getElementById('handbook-pages');
-      const data = window.AMORFATI_WIKI_DATA;
-      if (!host || !data?.guidebook?.pages) return;
       function stripMc(s) { return String(s || '').replace(/§[0-9a-fk-or]/gi, ''); }
       function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-      host.innerHTML = data.guidebook.pages.map((p, i) => `
-        <article class="book-card">
-          <div class="book-card-head">Halaman ${i + 1} / ${data.guidebook.pages.length}</div>
-          <div>${esc(stripMc(p))}</div>
-        </article>
-      `).join('');
+      function renderPages() {
+        const host = document.getElementById('handbook-pages');
+        const i18n = window.AmorfatiI18n;
+        const lang = i18n ? i18n.getLang() : 'id';
+        const data = (window.AMORFATI_WIKI_DATA_BY_LANG && window.AMORFATI_WIKI_DATA_BY_LANG[lang]) || window.AMORFATI_WIKI_DATA;
+        if (!host || !data?.guidebook?.pages) return;
+        const total = data.guidebook.pages.length;
+        host.innerHTML = data.guidebook.pages.map((p, i) => `
+          <article class="book-card">
+            <div class="book-card-head">${esc(i18n ? i18n.t('guide.pageLabel', { n: i + 1, total }) : `Halaman ${i + 1} / ${total}`)}</div>
+            <div>${esc(stripMc(p))}</div>
+          </article>
+        `).join('');
+      }
+      renderPages();
+      window.addEventListener('amorfati:langchange', renderPages);
     })();
   </script>
 </body>

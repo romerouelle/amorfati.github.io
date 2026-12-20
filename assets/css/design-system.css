@@ -193,7 +193,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .site-nav {
   position: sticky;
   top: 0;
-  z-index: 60;
+  z-index: 70;
   height: var(--nav-h);
   background: rgba(9, 12, 17, 0.92);
   backdrop-filter: blur(10px);
@@ -286,6 +286,77 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 }
 .nav-join-link:hover { border-color: var(--border-gold); color: var(--accent-gold-text); }
 
+/* Minimalist Bilingual Language Switcher ([globe] ID | EN) */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 36px;
+  padding: 0 6px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-surface);
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+.lang-switch-globe {
+  width: 14px;
+  height: 14px;
+  margin-right: 3px;
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+.lang-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  min-width: 28px;
+  height: 26px;
+  padding: 0 6px;
+  border-radius: 3px;
+  cursor: pointer;
+  line-height: 1;
+  transition: color 140ms var(--ease), background-color 140ms var(--ease);
+}
+.lang-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+.lang-btn.active {
+  color: var(--accent-gold-text);
+  background: var(--bg-raised);
+  box-shadow: inset 0 0 0 1px rgba(216, 176, 91, 0.42);
+}
+.lang-sep {
+  font-size: 0.7rem;
+  color: var(--border-hairline);
+  user-select: none;
+}
+.mobile-lang-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 14px 16px 0;
+  border-top: 1px solid var(--border-hairline);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+.mobile-lang-row .lang-switch {
+  height: 40px;
+}
+.mobile-lang-row .lang-btn {
+  min-width: 40px;
+  height: 30px;
+  font-size: 0.82rem;
+}
+
 .nav-burger {
   display: none;
   align-items: center;
@@ -302,10 +373,14 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .mobile-nav-drawer {
   display: none;
   position: fixed;
-  inset: var(--nav-h) 0 0 0;
-  z-index: 55;
+  top: var(--nav-h);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 65;
   padding: 20px;
-  background: var(--bg-page);
+  background-color: #070D19;
+  background: var(--bg-page, #070D19);
   border-top: 1px solid var(--border-hairline);
   overflow-y: auto;
 }

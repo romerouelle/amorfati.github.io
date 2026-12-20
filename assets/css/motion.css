@@ -51,19 +51,21 @@
 }
 .scroll-progress-bar.is-visible { opacity: 1; }
 
-/* Smooth mobile drawer */
+/* Smooth mobile drawer (solid opaque slide to prevent ghosting over hero) */
 .mobile-nav-drawer {
   display: block;
-  opacity: 0;
+  opacity: 1;
   visibility: hidden;
-  transform: translate3d(0, -10px, 0);
-  transition: opacity var(--motion-fast) var(--ease-tide),
-              transform var(--motion-base) var(--ease-tide),
+  pointer-events: none;
+  background-color: #070D19;
+  transform: translate3d(0, -100%, 0);
+  transition: transform var(--motion-base) var(--ease-tide),
               visibility var(--motion-base);
 }
 .mobile-nav-drawer.open {
   opacity: 1;
   visibility: visible;
+  pointer-events: auto;
   transform: translate3d(0, 0, 0);
 }
 

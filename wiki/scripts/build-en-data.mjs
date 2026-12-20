@@ -1,0 +1,693 @@
+#!/usr/bin/env node
+/**
+ * Generates wiki/data/server-data.en.json by cloning wiki/data/server-data.json
+ * and overlaying complete, natural English translations for every user-facing field.
+ * Preserves all numeric stats, IPs, ports, URLs, SHA-256 checksums, commands, ranks, and item IDs.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const rootDir = path.resolve(__dirname, '..');
+const srcPath = path.join(rootDir, 'data', 'server-data.json');
+const outPath = path.join(rootDir, 'data', 'server-data.en.json');
+
+const en = JSON.parse(fs.readFileSync(srcPath, 'utf8'));
+
+// Meta & Worlds
+en.meta.language = 'en-US';
+en.meta.server.worlds = [
+  { id: 'minecraft:fishing', label: 'Lobby (Harbor)', desc: 'Central hub featuring RPG NPCs, Gacha Crates, and Leaderboard boards.' },
+  { id: 'minecraft:overworld', label: 'Survival Overworld', desc: 'Main adventure realm with persistent Last Location and Terralith/T&T generation.' },
+  { id: 'minecraft:the_nether', label: 'The Nether', desc: 'Realm of fire and Netherite (Incendium Legacy) with naturally spawned mobs buffed to 3x.' },
+  { id: 'minecraft:the_end', label: 'The End', desc: 'Ender Dragon arena, Stellarity biomes, and Tru.e-Ending content.' }
+];
+
+// Statuses
+en.statuses = {
+  AVAILABLE: { label: 'Available', tone: 'available' },
+  STAGED: { label: 'Staged (Next Maintenance)', tone: 'staged' },
+  DISABLED: { label: 'Temporarily Disabled', tone: 'disabled' },
+  DEV: { label: 'Under Development', tone: 'dev' }
+};
+
+// Resource Packs
+en.resourcePacks.autoUpdateNote = 'The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.';
+en.resourcePacks.packages[0].contents = [
+  '46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)',
+  'Custom PUA font mapping (\\uE800 – \\uE841) with crisp 90-degree square frames',
+  'Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)'
+];
+en.resourcePacks.packages[0].steps = [
+  'Download AMORFATI-Java-ResourcePack.zip using the button above.',
+  'Open Minecraft Java Edition -> Options -> Resource Packs -> Open Pack Folder.',
+  'Copy or move the ZIP archive directly into your resourcepacks folder (do NOT extract it).',
+  'Enable AMORFATI Resource Pack on the Selected (right) side, place it at the top, and click Done.'
+];
+en.resourcePacks.packages[1].contents = [
+  '2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)',
+  'All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin',
+  'Ported server item models & textures (MoreSwords, ValhallaMMO, Fantasy Weapons) + manifest.json v2.0.0'
+];
+en.resourcePacks.packages[1].steps = [
+  'Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/ (using ZArchiver/Files).',
+  'Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\.',
+  'Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Bedrock Resource Pack.',
+  'If old icons persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 2.0.0.'
+];
+en.resourcePacks.changelog = [
+  {
+    version: '2.0.0',
+    date: '2026-12-19',
+    notes: [
+      'Redesigned all 46 Rank, Class, Race, VIP & Admin icons using the Classic Pixel font with sharp square borders.',
+      'Rescaled Bedrock glyph_E8.png to 9px (1x) so badges align cleanly in mobile chat and TAB without overlapping.',
+      'Distinguished Warrior (Deep Ocean Blue) vs Barbarian (Crimson Iron) alongside classic gold Conqueror styling.',
+      'Added manual download distribution for AMORFATI-Java-ResourcePack.zip, AMORFATI-Bedrock-ResourcePack.zip, .mcpack, and setup guides.'
+    ]
+  },
+  {
+    version: '1.0.2',
+    date: '2026-12-18',
+    notes: [
+      'Fixed POSIX / path separators in the Geyser Bedrock archive so Linux/Android clients validate cleanly.',
+      'Integrated automatic hosting via ResourcePackManager for Java & Bedrock.'
+    ]
+  }
+];
+
+// Races
+en.dataTables.races = [
+  {
+    name: 'Human',
+    iconCode: '\\\\uE820',
+    focus: 'Balanced & Fast Leveling',
+    buffs: ['+10% All Skill EXP', '+10% Damage Resistance', '+20% Cooldown Reduction'],
+    drawbacks: 'No drawbacks!',
+    recommendedFor: 'Newcomers and all-rounders looking to level every skill faster.'
+  },
+  {
+    name: 'Dwarf',
+    iconCode: '\\\\uE822',
+    focus: 'Tank, Mining & Smithing',
+    buffs: ['+20% Mining EXP', '+20% Smithing EXP', '+20% Heavy Weapons EXP', '+40% Explosion Resistance', '+15% Melee Resistance', '+4 Max HP (2 hearts)'],
+    drawbacks: '-15% Movement Speed',
+    recommendedFor: 'Miners, Blacksmiths, and sturdy melee tanks.'
+  },
+  {
+    name: 'Elf',
+    iconCode: '\\\\uE821',
+    focus: 'Agile, Archery & Enchanting',
+    buffs: ['+20% Enchanting EXP', '+20% Archery EXP', '+20% Light Weapons EXP', '+25% Magic Resistance', '+50% Falling Resistance', '+10% Movement Speed'],
+    drawbacks: '-4 Max HP (2 hearts)',
+    recommendedFor: 'Archers, Enchanters, and fast mobility-focused fighters.'
+  }
+];
+
+// Classes
+const classBonusesEn = {
+  Warrior: '+5% Melee Damage, +10% Armor Effectiveness (no drawbacks)',
+  Barbarian: '+10% Melee Damage, +20% Knockback Resistance (no drawbacks)',
+  Ranger: '+10% Ranged Damage, -2 Ranged Inaccuracy / tighter aim (no drawbacks)',
+  Alchemist: '+25 Alchemy Quality, +50% Brewing Speed (no drawbacks)',
+  Enchanter: '+25 Enchanting Quality, +20% Vanilla EXP from Enchanting (no drawbacks)',
+  Blacksmith: '+25 Smithing Quality, -20% Durability Loss / longer-lasting gear (no drawbacks)',
+  Miner: '+10% Mining Drops, +30% Mining Speed (no drawbacks)',
+  'Farmer-Fisherman': '+3 Fishing Luck, +20% Fishing Speed, +30% Farming Drops (no drawbacks)',
+  Terraformer: '+50% Woodcutting Drops, +30% Woodcutting Speed, +30% Digging Speed (no drawbacks)'
+};
+en.dataTables.classes.forEach((c) => {
+  if (classBonusesEn[c.name]) c.bonuses = classBonusesEn[c.name];
+});
+
+// VIP Benefits
+en.dataTables.vipBenefits = [
+  { feature: 'ValhallaMMO Progress EXP', normal: '100%', vip: '+20% (120%)', mechanism: 'LuckPerms VIP: valhalla.exp.all.20', status: 'AVAILABLE' },
+  { feature: 'Battle Pass XP (UltimateQuest)', normal: '1.0x', vip: '1.5x Boost', mechanism: 'UltimateQuest permission-boosters.vip', status: 'AVAILABLE' },
+  { feature: 'Shop Sell Prices (/shop)', normal: '100%', vip: '+15% Sell Bonus', mechanism: 'EconomyShopGUI sell-multipliers', status: 'AVAILABLE' },
+  { feature: 'Gacha Key Prices', normal: '$20k – $100k', vip: '10% Off ($18k – $90k)', mechanism: 'DeluxeMenus VIP check (%luckperms_in_group_vip%)', status: 'AVAILABLE' },
+  { feature: '/home & /back Cost', normal: '$750 & $500', vip: '5% Off ($712.50 & $475)', mechanism: 'AmorfatiCore cashback after successful teleport', status: 'AVAILABLE' },
+  { feature: 'Race / Class Reset', normal: '$50,000 each', vip: '$45,000 each', mechanism: 'Character Changer NPC (DeluxeMenus)', status: 'AVAILABLE' },
+  { feature: 'Sethome Limit (/sethome)', normal: '5 Homes', vip: '15 Homes', mechanism: 'Essentials sethome-multiple', status: 'AVAILABLE' }
+];
+
+// Crates
+const crateNotesEn = {
+  wave: 'Entry-level tier ($20,000 | VIP $18,000) featuring 10 starter custom swords, 6 core Trinkets, 4 Custom Enchantment books, 2 Tidewatcher/Coralstrider armor pieces, starter minerals, Balance, Skill EXP & Rank Points.',
+  amber: 'Adventurer tier ($40,000 | VIP $36,000) featuring 10 mid-tier swords, 7 combat Trinkets, 5 Custom Enchantment books, 2 Ambercrest/Galebound armor pieces, Quartz/Amethyst/Diamond, Balance & EXP.',
+  echo: 'Advanced tier ($60,000 | VIP $54,000) featuring 10 mid-to-high DPS swords, 7 offensive/utility Trinkets, 4 Custom Enchantment books, 2 Abyssal/Deepwalker armor pieces, Ancient Debris, Balance & EXP.',
+  lumina: 'Elite tier ($80,000 | VIP $72,000) featuring 10 top-tier swords, 8 high-end Trinkets (Artemis, Athena, Narya, Magnus), 4 Custom Enchantment books, 2 Lumina/Tempest armor pieces, Netherite materials & +130 Rank Points.',
+  destiny: 'Pinnacle tier ($100,000 | VIP $90,000) featuring the 10 strongest swords (Omega, Cataclysm, Twilight), 8 god-tier Trinkets (Fury, Kratos, Hermes, Erinle, Juggernaut, Deathbringer), 4 top Custom Enchantment books, 2 Destiny/Tide & Amber Crown armor pieces, Netherite & +200 Rank Points.'
+};
+const utilityEn = {
+  wave: [
+    '📖 [Auto Reel] Automatically reels in your rod the moment a fish bites',
+    '📖 [Harvester II] Chance to harvest extra crops at once',
+    '📖 [Magnet II] Pulls nearby item drops straight into your inventory',
+    '📖 [Autosmelt] Automatically smelts mined ores into ingots',
+    "24x Bottle o' Enchanting"
+  ],
+  amber: [
+    '📖 [Timber] Fells an entire tree trunk in a single chop',
+    '📖 [Veinminer II] Mines connected ore veins at once (up to 24 blocks)',
+    '📖 [Frostbite II] Slows targets struck by your attacks',
+    '📖 [Venom II] Inflicts deadly poison on hit',
+    '4x Golden Apple',
+    "32x Bottle o' Enchanting"
+  ],
+  echo: [
+    '📖 [Veinminer III] Mines connected ore veins at once (up to 32 blocks)',
+    '📖 [Bleed II] Inflicts lingering bleed damage on struck targets',
+    '📖 [Dash II] Lunges forward quickly to chase or evade foes',
+    '📖 [Siphon III] Absorbs collected XP into HP during combat',
+    '6x Golden Apple',
+    '12x Ender Pearl'
+  ],
+  lumina: [
+    '📖 [Healthsteal II] Drains enemy HP with every hit',
+    '📖 [Vampiric II] Restores HP when landing arrow or trident hits',
+    '📖 [Berserk III] Grants Strength when taking damage',
+    '📖 [Rejuvenation III] Passive HP regeneration from armor',
+    '8x Golden Apple'
+  ],
+  destiny: [
+    '📖 [Last Stand III] Triggers Absorption & Resistance shield at HP <= 30%',
+    '📖 [Healthsteal III] Maximum HP lifesteal on every strike',
+    '📖 [Chain Lightning III] Arcs lightning across multiple nearby enemies',
+    '📖 [Lifeline] Saves you from a fatal blow (Cooldown)',
+    '1x Enchanted Golden Apple'
+  ]
+};
+en.dataTables.crates.forEach((c) => {
+  if (crateNotesEn[c.id]) c.note = crateNotesEn[c.id];
+  if (utilityEn[c.id]) c.categories.utility = utilityEn[c.id];
+});
+
+// Commands
+const cmdEn = [
+  ['/spawn', 'Return to the active world spawn point.', 'Free', 'All Players'],
+  ['/warp lobby', 'Teleport to the AMORFATI Lobby (fishing world).', 'Free', 'All Players'],
+  ['/sethome <name>', 'Save a personal home location (max 5, VIP 15).', 'Free', 'All Players'],
+  ['/home <name>', 'Teleport to one of your saved homes.', '$750 (VIP $712.50)', 'All Players'],
+  ['/back', 'Return to your previous position before a teleport or death.', '$500 (VIP $475.00)', 'All Players'],
+  ['/bal /pay', 'Check your balance and transfer money to other players.', 'Free', 'All Players'],
+  ['/shop', 'Open the main EconomyShopGUI buy/sell market.', 'VIP +15% Sell', 'All Players'],
+  ['/ah', 'Open the NexusAuctionHouse player auction market.', 'Free', 'All Players'],
+  ['/bounty', 'Open the bounty board to place or claim rewards (NotBounties).', 'Custom stake', 'All Players'],
+  ['/skills', 'Open your ValhallaMMO skill tree, recipes, and stats.', 'Free', 'All Players'],
+  ['/party', 'Create or manage a ValhallaMMO adventure party.', 'Free', 'All Players'],
+  ['/classdisplay', 'Choose which Class badge shows in Chat/TAB (alias /gelar).', 'Free', 'All Players'],
+  ['/swords', 'Browse the catalog of 64 custom MoreSwords weapons.', 'Free (View)', 'All Players'],
+  ['/codex', 'Open the AMORFATI discovery journal and lore Codex.', 'Free', 'All Players'],
+  ['/guide', 'Claim the latest copy of the Player Guidebook (v2.0) — aliases /panduan, /wiki.', 'Free', 'All Players (Staged Maintenance)'],
+  ['/keepinv', 'Toggle your personal Keep Inventory setting on or off.', 'Free', 'All Players'],
+  ['@sophy <question>', 'Ask the Sophy AI assistant (Gemini) right inside chat.', 'Free', 'All Players'],
+  ['/sit /lay /crawl', 'Interactive sitting, lying, and crawling poses (GSit).', 'Free', 'All Players'],
+  ['Active VIP Perks', '+20% Valhalla EXP, +15% Sell, -10% Key, -5% Home/Back, $45k Reset, 1.5x BP.', 'VIP Rank', 'group.vip / amorfati.vip.*'],
+  ['/amorfati <subcmd>', 'Manage guidebook, Elytra toggle (disable/enable), dragon config & reload.', '-', 'amorfati.admin (Staff)'],
+  ['/lp /maintenance /invsee', 'Manage permissions, maintenance mode, and player inventory checks.', '-', 'Operator / Admin'],
+  ['/trinkets', 'Open the 9-slot Trinket menu to equip exclusive accessories.', 'Free', 'All Players (default true)'],
+  ['/sebooks', 'Open the Custom Enchantment book vault when your inventory is full.', 'Free', 'All Players'],
+  ['/party create <name>', 'Create a new adventure Party (2–32 chars, 24h cooldown).', 'Free', 'All Players'],
+  ['/party shareitem <player>', 'Send your main-hand item to a party mate (Lv 3+: 50 / 150 / Infinite at Lv 5, 1h CD).', 'Free', 'Officer+ / Leader'],
+  ['/party expsharing / itemsharing', 'Toggle EXP Sharing (Lv 1+) and Item Sharing (Lv 3+) for your party.', 'Free', 'Inner Circle / Leader'],
+  ['/pc <message>', 'Send a private chat message to all online party members.', 'Free', 'All Party Members'],
+  ['/givetrinket <player> <id> [amt]', 'Grant a specific Trinket to a player (also supports /give <player> trinket_<id>).', 'Staff Only', 'amorfati.givetrinket'],
+  ['/trinketcheck [player]', 'Inspect and resync a player\'s active Trinket attributes (available after maintenance).', 'Staff Only', 'amorfati.trinketcheck']
+];
+en.dataTables.commands.forEach((c, i) => {
+  if (!cmdEn[i]) return;
+  c.cmd = cmdEn[i][0];
+  c.desc = cmdEn[i][1];
+  c.cost = cmdEn[i][2];
+  c.perm = cmdEn[i][3];
+});
+
+// 14 Skills
+en.dataTables.skills = [
+  { name: 'Power', category: 'Core', maxLv: 256, whatItDoes: 'Your master level that rises automatically as you train any other skill. Grants Skill Points to unlock perks across any tree.', startEffect: 'Starts with 3 Skill Points, +50% Crit Damage, +2 Bleed Damage (4s), and basic one-shot protection (10%).', perLevel: '+1 Skill Point per level', example: 'Lv.50: 53 SP • Lv.100: 103 SP • Lv.256: 259 SP total' },
+  { name: 'Heavy Weapons', category: 'Combat', maxLv: 100, whatItDoes: 'Heavy weapons (axes, greathammers, etc.) — harder hits that shred armor, though slower to parry.', startEffect: '-30% Damage & -30% Attack Speed at Lv.0', perLevel: '+0.5% Damage & +0.5% Attack Speed per level', example: 'Lv.60: back to normal (0%) • Lv.100: +20% Damage & +20% Attack Speed' },
+  { name: 'Light Weapons', category: 'Combat', maxLv: 100, whatItDoes: 'Swords and agile blades — faster swings, shorter enemy immunity frames (+20%), and unlockable parry/deflect.', startEffect: '-30% Damage & -30% Knockback at Lv.0', perLevel: '+0.5% Damage & +0.5% Attack Speed per level', example: 'Lv.60: normal Damage (0%) • Lv.100: +20% Damage & +50% Attack Speed' },
+  { name: 'Archery', category: 'Combat', maxLv: 100, whatItDoes: 'Boosts bow damage and ranged accuracy. One of the strongest combat trees at high levels.', startEffect: '-20% Bow Damage, +5 Inaccuracy, -30% Infinity Damage', perLevel: '+0.4% Bow Damage per level', example: 'Lv.50: back to normal (0%) • Lv.100: +20% Bow Damage' },
+  { name: 'Heavy Armor', category: 'Combat', maxLv: 100, whatItDoes: 'Maximizes heavy armor defense (iron/diamond/netherite) to soak massive hits at the cost of mobility.', startEffect: '-30% Armor Multiplier, -5% Speed/piece, +3 Archery Inaccuracy', perLevel: '+0.5% Armor Multiplier per level', example: 'Lv.60: back to normal (0%) • Lv.100: +20% Armor Multiplier' },
+  { name: 'Light Armor', category: 'Combat', maxLv: 100, whatItDoes: 'Light armor (leather/chain/gold) — built around dodging attacks and keeping high movement speed.', startEffect: '-30% Armor Multiplier, -2.5% Speed/piece, +2.5% Dodge/piece', perLevel: '+0.5% Armor Multiplier per level', example: 'Lv.60: back to normal (0%) • Lv.100: +20% Armor Multiplier' },
+  { name: 'Smithing', category: 'Crafting', maxLv: 100, whatItDoes: 'Forge weapons, tools, and armor with stats and durability far surpassing vanilla gear.', startEffect: 'Early forging EXP penalty: Stone/Iron/Gold/Diamond/Netherite (-50% to -100%)', perLevel: '+1.5 Crafting Skill per level', example: 'Lv.50: +75 Crafting Skill • Lv.100: +150 Crafting Skill' },
+  { name: 'Enchanting', category: 'Crafting', maxLv: 100, whatItDoes: 'Empowers your Enchanting Table and Anvil so enchantments can exceed vanilla level caps.', startEffect: '-30% Essence Multiplier, +1% Refund & +1% Amplification Chance', perLevel: '+1 Enchanting Skill & +1 Anvil Skill per level', example: 'Lv.50: +50 Enchant/Anvil Skill • Lv.100: +100 Enchant/Anvil Skill' },
+  { name: 'Alchemy', category: 'Crafting', maxLv: 100, whatItDoes: 'Brew potent potions and poisons while unlocking material transmutation recipes.', startEffect: 'No starter penalty', perLevel: '+1.5 Brewing Skill per level', example: 'Lv.50: +75 Brewing Skill • Lv.100: +150 Brewing Skill' },
+  { name: 'Mining', category: 'Gathering', maxLv: 100, whatItDoes: 'Increases ore yields, blast-mining returns, and rare mineral chances for high-tier crafting.', startEffect: '-30% Mining Drops at Lv.0', perLevel: '+1% Mining Drops & +1% Blast Mining Drops per level', example: 'Lv.30: back to normal (0%) • Lv.100: +70% Mining Drops & +100% Blast Drops' },
+  { name: 'Woodcutting', category: 'Gathering', maxLv: 100, whatItDoes: 'Boosts chopping speed and timber yields for building and crafting.', startEffect: 'No starter penalty', perLevel: '+1% Wood Drops & +0.5% Woodcutting Speed per level', example: 'Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed' },
+  { name: 'Digging', category: 'Gathering', maxLv: 100, whatItDoes: 'Improves dirt/sand/gravel yields, archaeology treasure odds, and rare material sifting.', startEffect: 'No starter penalty', perLevel: '+1% Digging Drops & +0.5% Digging Speed per level', example: 'Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed' },
+  { name: 'Farming', category: 'Gathering', maxLv: 100, whatItDoes: 'Multiplies crop and livestock harvests, enables safe honey collection, and yields rare botanicals.', startEffect: 'No starter penalty', perLevel: '+1% Farming Drops per level', example: 'Lv.50: +50% Drops • Lv.100: +100% Drops' },
+  { name: 'Fishing', category: 'Gathering', maxLv: 100, whatItDoes: 'Speeds up catches, boosts fish hauls, and raises sunken treasure chances (pair with Valhalla bait for rare loot).', startEffect: 'No starter penalty', perLevel: '+2% Fishing Speed & +2% Fishing Drops per level', example: 'Lv.50: +100% Speed & +100% Drops • Lv.100: +200% Speed & +200% Drops' }
+];
+
+// All 119 Custom Enchants
+const enchEn = {
+  Abiding: 'Makes the item completely unbreakable.',
+  Adrenaline: 'Deals increased damage when your health is <= 2 hearts.',
+  Aftershock: 'Smash attacks trigger a second shockwave ({1 + lv} AoE damage).',
+  Airwalker: 'Grants flight inside The End dimension.',
+  Anchor: 'Increases knockback resistance.',
+  Angler: 'Increases XP gained while fishing.',
+  Aquabound: 'Breathe underwater and swim with dolphins while holding your trident.',
+  Archer: 'Increases arrow damage.',
+  ArrowStorm: 'Rains a volley of arrows down on your target.',
+  'Auto Reel': 'Automatically reels in your fishing line the instant a fish bites.',
+  Autosmelt: 'Automatically smelts mined ores directly into ingots.',
+  Backstabber: 'Deals bonus damage on the opening hit from outside combat.',
+  Bait: 'Chance to reel in double fishing catches.',
+  Berserk: 'Grants Strength when you take damage.',
+  Bleed: 'Inflicts gradual bleed damage over time.',
+  Blindness: 'Briefly blinds targets on hit.',
+  Bloodlust: 'Grants Strength, Regeneration, and Speed after defeating a player.',
+  Bloodpact: 'Attack damage +{25 + 15*(lv-1)}%, but -{lv} Max HP hearts.',
+  Bounding: 'Grants Jump Boost when you begin sprinting.',
+  Cavalier: 'Your mount receives Speed {lv} and heals {lv} hearts when ridden.',
+  'Chain Lightning': '{10 + 5*lv}% chance for lightning to arc across {1 + lv} nearby mobs.',
+  Concussion: 'Disorients targets with a heavy concussive strike.',
+  Confusion: 'Afflicts targets with dizziness and nausea.',
+  Consume: 'Restores half a hunger bar every few seconds.',
+  Coward: 'Chance to gain Speed when struck.',
+  Cubism: 'Deals bonus damage to cube-shaped mobs (Slimes/Magma Cubes).',
+  Dash: 'Quickly vaults forward or away from enemies.',
+  Decapitation: 'Small chance to drop a player head on kill.',
+  Deflecting: 'Chance to deflect incoming arrows off your armor.',
+  Disarm: 'Chance to knock an opponent\'s weapon out of their hand.',
+  Dismantle: 'Chance to damage an opponent\'s armor durability.',
+  Dodge: 'Chance to completely evade an incoming attack.',
+  Doublestrike: 'Chance to land double damage on hit.',
+  'Dragon Hunter': 'Deals bonus damage specifically against the Ender Dragon.',
+  EnderAura: 'Increases Ender Pearl drops from Endermen.',
+  Enlightened: 'Grants extra XP when breaking ores.',
+  Entangle: 'Heavily slows targets struck by your arrows.',
+  Eruption: 'Kills trigger a small blast at the target\'s location.',
+  Excavator: 'Mines or digs multiple blocks in one swing.',
+  Executioner: '+{10*lv}% damage against targets below 30% health.',
+  Famine: 'Inflicts hunger on hit.',
+  Farmer: 'Automatically replants seeds when harvesting crops.',
+  Feast: 'Chance to steal saturation and hunger from opponents.',
+  Featherweight: 'Movement speed +{5 + 10*lv}%, but -{1 + lv} Max HP hearts.',
+  Flippers: 'Increases swimming speed underwater.',
+  Fortify: 'Grants Resistance when struck.',
+  Fortress: 'Grants Absorption after successfully blocking with a shield.',
+  Freeze: 'Briefly freezes players struck by your attack.',
+  Frostbite: 'Slows struck targets down with frost.',
+  'Glass Cannon': 'Attack damage +{10 + 10*lv}%, but armor -{5 + 10*lv}%.',
+  Gravity: 'Pulls players toward you on right-click.',
+  Greenstride: 'Prevents trampling farmland, turtle eggs, and dripleaf.',
+  Growth: 'Adds extra Max HP.',
+  Harvester: 'Chance to yield extra crops when harvesting.',
+  Headshot: 'Bonus damage when an arrow strikes the target\'s head.',
+  Healthsteal: 'Drains health from your target on every strike.',
+  Heavy: 'Adds Max HP at the cost of slower movement.',
+  'Hell Hunter': 'Deals bonus damage to all mobs in the Nether.',
+  Hook: 'Pulls entities toward you when reeling in your fishing rod.',
+  "Hunter's Mark": 'Marks your target for 6s; +{5*lv}% damage against marked foes.',
+  Ignite: 'Sets targets ablaze on hit.',
+  Inflame: 'Ignites nearby mobs and players around you.',
+  Ironclad: 'Increases armor toughness.',
+  Janitor: 'Sends broken block drops straight into your inventory.',
+  'Last Stand': 'Grants Absorption & Resistance when HP <= 30% ({70 - 10*lv}s cooldown).',
+  Lavawalker: 'Walk across lava just like Frost Walker.',
+  Leap: 'Increases jump height.',
+  Lifeline: 'Survives a fatal hit with half a heart remaining.',
+  Lightning: 'Calls down lightning on hit or right-click.',
+  Lightweight: 'Faster movement speed at the cost of slightly lower HP.',
+  Magnet: 'Pulls nearby dropped items straight toward you.',
+  Martyrdom: 'Detonates on death to strike back at your killer.',
+  Mason: 'Placing blocks grants brief Haste.',
+  Missile: 'Turns fired arrows into fiery explosive bolts.',
+  Momentum: 'Full-charge hits stack +{0.5 + 0.5*lv} bonus damage (max 3 stacks).',
+  NightOwl: 'Deals bonus damage during nighttime.',
+  Ninja: 'Deals bonus damage when attacking while sneaking.',
+  Nourished: 'Eating food triggers Regeneration.',
+  Overload: 'Grants passive Absorption hearts.',
+  Packleader: 'Kills summon combat wolves for 15s (up to ceil(lv/2) wolves).',
+  Phalanx: 'Reduces incoming damage by {10 + 10*lv}% while sneaking with a spear.',
+  Pogo: 'Bounce like a slime on landing (sneak to suppress).',
+  Predator: 'Causes targets to glow for several seconds.',
+  'Quick Draw': 'Switching to this weapon grants a brief Speed burst.',
+  Quickstep: 'Automatically hops clear when struck by enemies.',
+  Rampage: 'Kill streaks stack Strength up to Strength {lv} (resets on death).',
+  Rampart: 'Blocking spawns a protective stone wall for {2 + lv}s (20s CD).',
+  Rebirth: 'Respawn with Strength and Regeneration.',
+  Recoil: 'Mace damage +{10 + 15*lv}%, reflecting 25% non-lethal damage back to you.',
+  Rejuvenation: 'Passively restores health over time.',
+  Resilience: 'Chance to shrug off hits when HP <= 2 hearts.',
+  Retaliation: 'Reflects partial damage when blocking with a shield.',
+  Shatter: '{10*lv}% chance to shatter stone and deepslate instantly.',
+  Shockwave: 'Unleashes a shockwave that knocks nearby enemies back.',
+  Siphon: 'Collecting XP restores {0.25*lv} hearts (1s cooldown).',
+  Skewer: 'Sprint attacks deal +{1 + lv} damage & Slowness II for {1 + 0.5*lv}s.',
+  SkullCrusher: 'Deals bonus damage against Skeleton-type mobs.',
+  Slaughter: 'Deals bonus damage against passive mobs.',
+  Speed: 'Increases movement speed.',
+  'Spirit Link': 'Grants Absorption hearts upon killing a target.',
+  Spotlight: 'Grants Night Vision in dark areas.',
+  Stalker: 'Grants brief invisibility and Speed after scoring a kill.',
+  Stealth: 'Hostile mobs ignore you while sneaking.',
+  Swapper: 'Swaps positions with your target on hit.',
+  Tempest: 'Strikes defeated enemies with lightning.',
+  Tiller: 'Tills a wider area of soil on right-click.',
+  Timber: 'Fells an entire tree trunk in one swing.',
+  Undertow: 'Thrown tridents pull struck targets toward you (stronger underwater).',
+  Undying: 'When a Totem saves you, gain Strength & Speed for {5 + 5*lv}s.',
+  Updraft: 'Chance to launch attackers skyward.',
+  Vampiric: 'Drains health from targets struck by arrows or melee hits.',
+  Vanish: 'Chance to turn invisible when struck.',
+  Veinminer: 'Mines an entire ore vein at once (up to 8 + 8*lv blocks, no extra durability cost).',
+  Venom: 'Poisons targets on hit.',
+  Warlord: 'Grants Absorption after scoring a mace kill.',
+  Weaken: 'Chance to inflict Weakness on hit.',
+  Windrunner: 'Grants a Speed boost when starting a sprint.',
+  Withering: 'Chance to inflict Wither on hit.',
+  XPBoost: 'Increases XP earned from slaying mobs and players.'
+};
+en.dataTables.customEnchants.forEach((e) => {
+  if (!enchEn[e.name]) throw new Error(`Missing English enchant translation for: ${e.name}`);
+  e.desc = enchEn[e.name];
+});
+
+// Custom World Gen
+en.dataTables.customWorldGen = [
+  { realm: 'Overworld', kind: 'Custom Biomes', title: 'Terralith — Expanded Biomes', desc: 'Towering peaks, deep canyons, vibrant forests, tropical archipelagos, and massive caverns crafted in vanilla style with zero client mods.' },
+  { realm: 'The Nether', kind: 'Custom Biomes & Structures', title: 'Incendium — Extreme Nether', desc: 'Completely reshapes the Nether with new biomes, perilous fortresses, sprawling castles, and naturally spawned mobs buffed to 3× HP & Attack Damage.' },
+  { realm: 'The End', kind: 'Custom Biomes & Endgame', title: 'Stellarity & True Ending', desc: 'Turns The End into a true endgame realm with mysterious landscapes, overhauled End Cities (Better End City), and an epic Ender Dragon encounter.' },
+  { realm: 'Overworld', kind: 'Dungeon & Overhaul', title: 'Dungeons & Taverns + Overhaul', desc: 'Hundreds of dungeons, traveler taverns, watchtowers, Ancient City Overhaul, and Woodland Mansion Overhaul packed with loot chests and Vaults.' },
+  { realm: 'Overworld', kind: 'Exploration Structures', title: 'Towns & Towers • Tidal Towns • Explorify', desc: 'Biome-matched villages, coastal and floating towns, hidden outposts, and ancient ruins scattered across the entire world.' },
+  { realm: 'Overworld', kind: 'Kingdoms & Dungeons', title: 'Grim Kingdoms • Trek • Decubed Dungeons • DDD', desc: 'Dark kingdoms, long-range trek ruins, trap-laden subterranean vaults, and rare landmarks suited for solo explorers or full parties.' }
+];
+
+// Custom Systems
+en.dataTables.customSystems = [
+  { tag: 'Weapon & Gear', title: '64 Custom Swords (/swords) & Trinkets', body: '64 distinct weapons with active/passive abilities paired with ValhallaTrinkets artifacts equipped via /trinkets (exclusive to Gacha Crates).' },
+  { tag: 'Tools Progression', title: 'Leveling Tools', body: 'Core tools like pickaxes gain levels as you mine natural blocks, growing more rewarding the longer you use them.' },
+  { tag: 'Companions', title: 'Leveling Pet Dogs', body: 'Your tamed wolves level up in combat up to Lv.20 (higher HP, damage & defense), can teleport across worlds via /mydog comehere, and support 9 breed, 7 personality, and 3 stat boost treats.' },
+  { tag: 'Combat & Boss', title: 'Levelled Mobs (1–100) & Nether 3×', body: 'World mobs scale dynamically from Lv.1–100. In The Nether, natural mobs hit and tank 3× harder while dropping 3× items and 5× XP. The Ender Dragon stands as a 100,000 HP enraged Boss.' },
+  { tag: 'Survival & Risk', title: 'Death Mechanics, Last Words & /keepinv', body: 'Keep your inventory and XP automatically upon death for a realm-scaled fee (Overworld ~8.33% balance, Nether 10% capped at $50,000, The End 20 + 20×level). Includes custom last words and a personal /keepinv toggle.' },
+  { tag: 'World Rules', title: 'No Build Limit & No "Too Expensive!"', body: 'Vertical build height is unlocked (No Build Limit) and the vanilla Anvil "Too Expensive!" XP cap is removed so you can build colossal towers and forge endgame gear.' },
+  { tag: 'Season & Lore', title: 'Season Progression & Codex Journal', body: 'Season 1: A Song of Tide and Amber rolls out expanding world borders and staged dimension unlocks. Track discovered lore, beasts, and regions inside the Codex.' },
+  { tag: 'Roleplay & Social', title: 'Sit, Lay, Crawl & @sophy AI', body: 'Express yourself with /sit, /lay, and automatic crawling through 1-block gaps. Enjoy cross-platform proximity Voice Chat, chat mini-games, custom player models, skin restorer, and @sophy AI.' },
+  { tag: 'Quest & Economy', title: '8 Quest Categories, Battle Pass & Bounties', body: 'Tackle 32 AMORFATI story quests, 49 general quests, daily/weekly/monthly rotations, milestones, and the Battle Pass. Post non-expiring bounties, trade on /ah, and claim land against griefers.' }
+];
+
+// All 13 Wiki Sections
+en.sections = [
+  {
+    id: '01-getting-started', num: '01', title: 'Getting Started',
+    subtitle: 'How to join, official IPs, Lobby hub, and Survival Last Location',
+    status: 'AVAILABLE', icon: 'compass',
+    toc: ['About AMORFATI', 'Java & Bedrock Connection', 'First Steps & Last Location', 'Core Server Rules'],
+    blocks: [
+      { type: 'prose', heading: 'About AMORFATI', paragraphs: [
+        'AMORFATI — A Song of Tide and Amber is a cross-play Survival RPG server (Java & Bedrock) set in a maritime fantasy world where ancient oceans, ValhallaMMO skills, playable races, combat classes, relic gacha, and player-driven trade come together.',
+        'Unlike ordinary Survival, your progress is built to endure: from your exact Survival logout position and Valhalla skill trees to AlonsoLeagues rankings and your Codex journal.'
+      ]},
+      { type: 'callout', tone: 'amber', title: 'Official AMORFATI Connection Addresses',
+        body: 'Java Edition: amorfati.raznar.net (versions 1.21.11 through 26.4 via ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net with Port 19200 (Geyser + Floodgate).' },
+      { type: 'cards', heading: 'First-Login Guide', items: [
+        { title: '1. Register & Login', meta: 'AuthMe Account Security', body: 'On your first visit, run /register <password> <password>. On future visits, use /login <password>. Never share your password with anyone.' },
+        { title: '2. Safe Lobby (World: fishing)', meta: 'NPCs & Services Hub', body: 'You spawn at the Harbor Lobby. Meet the Quest Master NPC (15, 65, 8), Battle Pass (26, 65, 1), Character Changer (30, 65, -7), and Gacha Key Shop (48, 69, -65).' },
+        { title: '3. Choose Your Race & Class', meta: 'ValhallaRaces', body: 'The Race (Human/Elf/Dwarf) and Class selection menu opens as soon as you begin moving after joining for the first time.' },
+        { title: '4. Survival Portal & Last Location', meta: 'Persistent Progress', body: 'Step into the Survival Portal pool on the west side of the Lobby plaza. Whenever you disconnect or return to the Lobby and re-enter the portal, you land right back at your last Survival coordinates!' }
+      ]},
+      { type: 'list', heading: 'Core Server Rules', items: [
+        'Cheating, X-Ray, illegal macros/auto-clickers, and item duplication exploits are strictly forbidden.',
+        'No griefing inside claimed player land (GriefPrevention) and no trade scamming.',
+        'Keep chat respectful and welcoming for both Java and Bedrock players.',
+        'Report bugs honestly to Staff so they can be patched without hurting server balance.'
+      ]}
+    ]
+  },
+  {
+    id: '02-player-progression', num: '02', title: 'Player Progression',
+    subtitle: 'AlonsoLeagues Ranks, Races, Classes, and 14 Active ValhallaMMO Skills',
+    status: 'AVAILABLE', icon: 'shield',
+    toc: ['How Identity & Progression Work', '31 AlonsoLeagues Rank Tiers', '3 Character Races (ValhallaRaces)', '9 Specialization Classes & /classdisplay', '14 Active ValhallaMMO Skills & Level-Up Effects'],
+    blocks: [
+      { type: 'prose', heading: 'How Identity & Progression Work', paragraphs: [
+        'Every adventurer develops three linked pillars: League Rank (AlonsoLeagues earned from League Points), 14 Active Skills & Power Level (ValhallaMMO), and Race + Class pairing (ValhallaRaces).',
+        'When you first join and start moving, you pick your Race (permanent racial passives) and Class (1 of 3 specialization branches). Switching Race or Class later in the Lobby costs $50,000 normally or $45,000 for VIP.',
+        'Your identity appears consistently across Chat, TAB List, and Belowname using the format [Class] [Rank Icon + Rank] [VIP] PlayerName.'
+      ]},
+      { type: 'table', heading: '31 AlonsoLeagues Rank Tiers', tableRef: 'ranks', note: 'Earn League Points through combat, quests, and Gacha rewards to climb from No Ranked (0 points) to Conqueror (1,500,000 points).' },
+      { type: 'table', heading: '3 Character Races (ValhallaRaces)', tableRef: 'races', note: 'Racial EXP bonuses speed up matching skill trees (Dwarf excels at Mining/Smithing/Heavy Weapons, Elf at Enchanting/Archery/Light Weapons, and Human gains +10% across every skill).' },
+      { type: 'table', heading: '9 Specialization Classes & /classdisplay', tableRef: 'classes', note: 'NO Class carries any debuff. Use /classdisplay (or /gelar) to choose which branch badge (Combat, Crafting/Magic, or Gathering) appears in Chat and TAB.' },
+      { type: 'callout', tone: 'amber', title: 'Why Do Damage & Drops Feel Lower at Lv.0?',
+        body: 'In ValhallaMMO, several starter skills such as Mining (-30% drops), Heavy/Light Weapons (-30% damage), Heavy/Light Armor (-30% multiplier), and Archery (-20% bow damage) begin with mild penalties so leveling feels genuinely rewarding. Once past Lv.30–60, you surpass vanilla strength! VIP members also enjoy +20% ValhallaMMO EXP.' },
+      { type: 'table', heading: '14 Active ValhallaMMO Skills & Level-Up Effects', tableRef: 'skills', note: 'Pulled directly from AMORFATI server configs under /plugins/ValhallaMMO/skills/*_progression.yml (note: Martial Arts & Trading are disabled on this server).' }
+    ]
+  },
+  {
+    id: '03-combat-equipment', num: '03', title: 'Combat & Equipment',
+    subtitle: '64 Custom Swords (/swords), 36 Trinkets, Signature Armor, Enchants & Anvil',
+    status: 'AVAILABLE', icon: 'sword',
+    toc: ['64 Custom Swords (/swords)', '36 Trinkets (/trinkets) & Signature Armor', 'Custom Enchants & Uncapped Anvil', 'Elytra Status'],
+    blocks: [
+      { type: 'prose', heading: 'Weapons, Signature Armor & Character Accessories', paragraphs: [
+        'AMORFATI combat combines 64 custom weapons (/swords), 36 passive Trinket accessories (/trinkets), 10 ocean-themed AMORFATI Signature armor pieces, Custom Enchantments, and an Anvil with the "Too Expensive!" cap removed.',
+        'Combat skills (Light Weapons, Heavy Weapons, Archery & Defense) continually add passive bonuses that stack smoothly with your gear and Signature armor sets.'
+      ]},
+      { type: 'callout', tone: 'danger', title: 'Elytra Status: Temporarily Disabled',
+        body: 'Elytra flight is TEMPORARILY DISABLED to keep world exploration, overland combat, and mobility progression (including Hermes/Adrenaline Trinkets) meaningful.' },
+      { type: 'swordsBrowser', heading: '64 Custom Swords Catalog (/swords)', note: 'Use the search bar to browse all 64 custom AMORFATI swords. 50 of them appear across the 5 Gacha Crate tiers sorted by actual DPS and strength.' },
+      { type: 'list', heading: 'Trinkets, Signature Armor & Custom Enchantments', items: [
+        '36 Exclusive Trinkets (/trinkets): All 36 accessories (Bezoar, Band of Regen, Magic Quiver, Band of Force, up to Fury, Kratos, Hermes, Erinle & Ring of Magnus) drop from matching Gacha Crate tiers. Open /trinkets or right-click while holding a trinket to equip it.',
+        '10 AMORFATI Signature Oceanic Armor Pieces: Maritime armor sets granting bonus Max Health, Movement Speed, Armor Toughness, Oxygen Bonus & Knockback Resistance beyond vanilla caps (from Tidewatcher Helm & Coralstrider Boots in Wave to Destiny Aegis & Tide & Amber Crown in Destiny).',
+        '20 Custom Enchantment Books via Gacha (/sebooks): Books such as Frostbite, Venom, Bleed, Dash, Siphon, Berserk, Last Stand, Chain Lightning, and Lifeline can be combined freely on Anvils without the "Too Expensive!" limit. Overflow books go straight to /sebooks if your inventory is full.'
+      ]}
+    ]
+  },
+  {
+    id: '04-gacha-crates', num: '04', title: 'Gacha & Crates',
+    subtitle: '5 Crate Tiers (150 Rewards), Custom Exclusives, Signature Armor & Fair Exploration',
+    status: 'AVAILABLE', icon: 'sparkles',
+    toc: ['Updated Reward Pool (150 Rewards)', 'Full 5-Tier Reward Pools', 'Fair Exploration Rules & Drop Rates'],
+    blocks: [
+      { type: 'prose', heading: 'Chronicles // 16 Gacha Crate System', paragraphs: [
+        'AMORFATI hosts 5 Gacha Crate tiers in the Lobby (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 — 10% off for VIP). Every tier features exactly 30 distinct rewards (150 total active entries) with zero unique boss/exploration items.',
+        'Pools center on AMORFATI exclusives: 50 /swords ordered strictly by DPS & skill impact, all 36 Trinkets (/trinkets), 20 Custom Enchantment Books (/sebooks), and 10 AMORFATI Signature Oceanic Armor pieces, paired with Balance, RPG Skill EXP, League Rank Points, and progression materials.'
+      ]},
+      { type: 'callout', tone: 'amber', title: 'Unique Exploration & Boss Items Removed',
+        body: 'Dragon Egg, Heavy Core, Nether Star, Beacon, Heart of the Sea, Sculk Catalyst, Shulker Shell, Trident, Trial Key, Ominous Trial Key, Ominous Bottle, Totem of Undying, Netherite Upgrade Template, and End Crystal are NOT obtainable from Gacha so world exploration, Trial Chambers, and the Ender Dragon stay meaningful.' },
+      { type: 'cratesBrowser', heading: 'Browse All 5 Crate Tiers (Click a Tier Tab)' }
+    ]
+  },
+  {
+    id: '05-economy', num: '05', title: 'Economy',
+    subtitle: 'Currency ($), /shop, /ah, Bounties, Teleport Fees & VIP Perks',
+    status: 'AVAILABLE', icon: 'coins',
+    toc: ['Currency & Income', 'Trading (/shop & /ah)', 'Teleport & Death Fees', 'VIP Benefits Table'],
+    blocks: [
+      { type: 'prose', heading: 'Balanced, Anti-Inflation Economy', paragraphs: [
+        'Every newcomer starts with $10,000. Earn money by selling resources in /shop (EconomyShopGUI), trading on /ah (NexusAuctionHouse), hunting targets via /bounty (NotBounties), completing Quests, and voting daily for 1x random Gacha Key (weighted Wave > Amber > Echo > Lumina > Destiny).',
+        'Update note: the Lake Gazebo Admin Shop NPC was removed in Chronicles // 13 to keep the Lobby lake natural; all item trading runs through /shop and /ah.'
+      ]},
+      { type: 'cards', heading: 'Fees & Core Economic Rules', items: [
+        { title: '/home ($750) & /back ($500)', meta: '5% VIP Cashback', body: 'Standard players pay $750 for /home and $500 for /back. VIP players automatically receive 5% cashback ($712.50 and $475.00 effective cost) after a successful teleport.' },
+        { title: 'Class / Race Reset ($50,000)', meta: 'NPC (30, 65, -7)', body: 'Want to switch your Class or Race without wiping skill progress? Bring $50,000 ($45,000 for VIP) to the Character Changer confirmation menu.' },
+        { title: 'Death Penalty (PayForDeath)', meta: 'Survival Risk', body: 'Dying in AMORFATI carries a measured financial penalty so dungeon encounters stay tense. Toggle /keepinv privately if you prefer keeping your gear according to server rules.' },
+        { title: 'Bounties & Auctions (/bounty • /ah)', meta: 'Player Competition', body: 'Place bounties on players in PvP realms via /bounty (the Lobby is protected from claims), and auction rare equipment directly to other players on /ah.' }
+      ]},
+      { type: 'table', heading: 'VIP Rank Perks Summary', tableRef: 'vipBenefits', note: 'Every VIP perk is verified strictly against the LuckPerms VIP group so non-VIP accounts cannot exploit discounts.' }
+    ]
+  },
+  {
+    id: '06-quest-battlepass', num: '06', title: 'Quest & Battlepass',
+    subtitle: 'UltimateQuest, Daily/Weekly/Monthly, Milestones & Season 1 Battle Pass',
+    status: 'AVAILABLE', icon: 'scroll',
+    toc: ['Quest Master NPC', 'Quest Categories & Rotations', 'Season 1 Battle Pass (30 Levels)'],
+    blocks: [
+      { type: 'prose', heading: 'Unified Quest & Battle Pass System (UltimateQuest)', paragraphs: [
+        'All quests and Battle Pass tiers run together inside UltimateQuest. Visit the Quest Master NPC in the Lobby (15, 65, 8) and the Battle Pass NPC at (26, 65, 1) to browse and claim missions.',
+        'Explore 8 quest categories (Adventure, Building, Combat, Craftsmanship, Farming, Fishing, Gathering, and Nether), 5 long-term Milestone tracks (Exploration, Farming, Forestry, Hunting, Mining), and 4 Quest Scrolls.'
+      ]},
+      { type: 'cards', heading: 'Quest Rotations & Battle Pass', items: [
+        { title: 'Daily, Weekly & Monthly Quests', meta: '3 Active Missions / Cycle', body: 'Each cycle pulls 3 random missions from the official pool with claim grace windows (Daily 1h, Weekly 24h, Monthly 72h). Claim rewards manually once completed!' },
+        { title: 'Season 1 Battle Pass', meta: '30 Levels & Monthly Reset', body: 'Climb to Level 30 by earning BP XP from quests. VIP players receive an automatic 1.5x XP boost (SVIP 2.0x).' }
+      ]}
+    ]
+  },
+  {
+    id: '07-dungeon-boss', num: '07', title: 'Dungeon & Boss',
+    subtitle: 'Dungeons and Taverns 21 Custom Keys, LevelledMobs & Ender Dragon',
+    status: 'STAGED', icon: 'skull',
+    toc: ['Trial Chambers & 21 Custom Vault Keys', 'Nether 3x Mob Enhancement', 'Ender Dragon Boss Buff (Live)', 'Boss Preparation Tips'],
+    blocks: [
+      { type: 'prose', heading: 'Structured Dungeons & Boss Encounters', paragraphs: [
+        'AMORFATI layers 16 adventure datapacks including Terralith, Incendium, Explorify, Tidal Towns, Decubed Dungeons, Dungeons and Taverns (DnT), Stellarity, and Tru.e-Ending.',
+        'Dungeons and Taverns structures feature 21 unique custom Trial Keys (such as Shrine Key, Sealing Key, and Cave Chamber Key). Special DnT Vaults only open with their matching dungeon key, never standard vanilla Trial Keys.'
+      ]},
+      { type: 'callout', tone: 'amber', title: 'Nether 3x Mob Enhancement — Live Now (LevelledMobs)',
+        body: 'All naturally spawned mobs in minecraft:the_nether (Zombified Piglin, Piglin, Piglin Brute, Hoglin, Zoglin, Blaze, Ghast, Magma Cube, Wither Skeleton, Strider, etc.) carry 3x Max Health, 3x Melee Attack Damage, 3x Ranged Attack Damage, plus tuned Movement Speed (+12%), Armor Bonus (+0.35), and Knockback Resistance (+0.35). Loot and XP drops stay balanced.' },
+      { type: 'callout', tone: 'amber', title: 'Ender Dragon Damage Buff — Live Now',
+        body: 'The Ender Dragon holds 100,000 HP with active damage multipliers in AmorfatiCore: melee hits (1.85x), Dragon Fireball (2.25x), Dragon Breath (2.10x), Enrage Phase at <=35% HP (+35% damage), and a 36.0 single-hit cap for a true MMORPG boss battle.' },
+      { type: 'list', heading: 'Ender Dragon Preparation Checklist', items: [
+        'Bring at least full Protection-enchanted Diamond/Netherite armor plus spare Totems of Undying.',
+        'Carry ranged gear (Bow + Archery skill) to destroy End Crystals and chip down the boss from safety.',
+        'Team up with /party to combine Race/Class synergies (Dwarf Tank + Ranger + Alchemist Potions) and coordinate roles.',
+        'Pack Water Buckets, Ender Pearls, and plenty of Golden Apples / Golden Carrots since Elytra are temporarily disabled.'
+      ]}
+    ]
+  },
+  {
+    id: '08-farming-gathering', num: '08', title: 'Farming & Gathering',
+    subtitle: 'Overworld Crops, SeasonFlow, Fishing & Bait, and Ore Generation',
+    status: 'AVAILABLE', icon: 'wheat',
+    toc: ['Farming & Seasons (SeasonFlow)', 'Fishing & Bait (Bedrock Fix Staged)', 'Mining & Anti-Xray'],
+    blocks: [
+      { type: 'prose', heading: 'AMORFATI Natural Resources', paragraphs: [
+        'Overworld crop growth runs normally (random_tick_speed was restored to 3 in Chronicles // 13) alongside SeasonFlow seasonal cycles and ValhallaMMO harvest bonuses. Pick Farmer-Fisherman for +30% crop drops and +3 Fishing Luck!',
+        'OreControl restrictions have been turned off so all vanilla ores and datapack structures generate cleanly in new chunks while remaining protected by Paper Anti-Xray.'
+      ]},
+      { type: 'callout', tone: 'staged', title: 'Bedrock Fishing Bug Fix — Root Cause Identified',
+        body: 'Investigation traced Bedrock multi-bobber and rod-casting issues to two causes: (1) unpredicated ResourcePackManager overrides mapping every minecraft:fishing_rod to a custom Stellarity model, and (2) double touch taps firing duplicate hooks. A 150ms debounce is ready in AmorfatiCore, with the RP mapping fix scheduled for the next maintenance window.' }
+    ]
+  },
+  {
+    id: '09-social-community', num: '09', title: 'Social & Community',
+    subtitle: 'Party System, EXP Sharing, Item Sharing, Company Aura, Voice Chat & Community',
+    status: 'AVAILABLE', icon: 'users',
+    toc: ['Party System (/party)', 'Party Levels & Company Aura Bonuses', 'EXP Sharing & Item Sharing (/party shareitem)', 'Party Ranks & Command Reference', 'Voice Chat, Sophy AI & Community'],
+    blocks: [
+      { type: 'prose', heading: 'Party System & Team Play (/party)', paragraphs: [
+        'Parties let players band together to earn Party EXP, trigger passive Company Aura bonuses while fighting side by side, share skill EXP, and beam items straight to teammates.',
+        'Whenever you gain Skill EXP with at least 1 party mate within 30 blocks, 0.1% converts into Party EXP (1,000 Skill EXP = 1 Party EXP; bonus EXP from sharing or commands does not count).',
+        'While standing close to teammates (Company Radius: 20 blocks at Lv 0–3, 30 at Lv 4, 50 at Lv 5), everyone receives a passive per-ally bonus (up to 5 allies at Lv 0–3, 7 at Lv 4, 10 at Lv 5): starting at +5% Healing Bonus per ally (+25% max with 5 allies), unlocking stronger auras at higher Party Levels!'
+      ]},
+      { type: 'table', heading: 'Party Level Progression (Level 0 – 5) & Unlocks',
+        headers: ['Level', 'Required Party EXP', 'Member Cap', 'EXP Sharing & Item Sharing', 'Company Aura per Ally'],
+        rows: [
+          ['Level 0', '0 EXP', '5 Members', 'Party Chat (/pc) enabled; Sharing locked', '+5% Healing Bonus (max +25%, 20-block radius, cap 5)'],
+          ['Level 1', '500 EXP (~500k team Skill EXP)', '10 Members (+5)', 'EXP SHARING unlocked (80% efficiency, 25-block radius)', '+0.1 Luck Bonus (+0.1 to +0.5)'],
+          ['Level 2', '2,000 EXP', '15 Members (+5)', 'EXP Sharing rises to 100%; Party Rename unlocked', '+5% Knockback Resistance (5% – 25%)'],
+          ['Level 3', '6,000 EXP', '25 Members (+10)', 'ITEM SHARING (/party shareitem) unlocked: 50 blocks (same world); Colored Party Name', '+2% Damage Resistance (2% – 10%)'],
+          ['Level 4', '24,000 EXP', '45 Members (+20)', 'Item Sharing range 150 blocks; EXP Sharing 120%; Colored Description', 'Dig Speed Bonus & +4% Movement Speed (4% – 28%), 30-block radius, cap 7'],
+          ['Level 5', '96,000 EXP', '90 Slots (+45 cumulative)', 'UNLIMITED Item Sharing (Infinite range & Cross-Dimension)', '+3% Damage Dealt, +5% Crit Res, +3% Max HP per ally (50-block radius, cap 10)']
+        ]
+      },
+      { type: 'callout', tone: 'info', title: 'How Item Sharing Works (/party shareitem <player>)',
+        body: 'Once your Party hits Level 3, authorized officers can enable it with /party itemsharing. Hold the item you want to transfer in your MAIN HAND, then run /party shareitem <player_name>. It moves straight into your teammate\'s inventory if within range (50 blocks at Lv 3, 150 at Lv 4, unlimited & cross-dimension at Lv 5). Item Sharing cooldown: 1 hour per use.' },
+      { type: 'table', heading: 'Party Rank Hierarchy & Cooldowns',
+        headers: ['Party Rank', 'Core Permissions', 'Notes'],
+        rows: [
+          ['Rookie (Default)', 'Party Chat (/pc)', 'Assigned automatically when a new player joins'],
+          ['Member', 'Party Chat (/pc)', 'Regular member; full Sharing requires Officer+'],
+          ['Trusted', 'Party Chat, Invite Members (/party invite)', 'Helps recruit new party members'],
+          ['Officer', 'Open/close party, Invite/Kick lower ranks, Item Sharing (/party shareitem)', 'Can send held items straight to teammates'],
+          ['Inner Circle', 'All Officer perms + Toggle EXP/Item Sharing, Friendly Fire, Manage Ranks, Rename & Bio', 'Day-to-day party manager below Leader'],
+          ['Leader', 'Full permissions + /party transferleader & /party disband', 'Cooldowns: Create 24h | Rename 24h (2–32 chars) | Bio 1h (max 256) | Item Share 1h']
+        ]
+      },
+      { type: 'table', heading: 'Official Party Commands',
+        headers: ['Command', 'Description', 'Notes'],
+        rows: [
+          ['/party create <name>', 'Create a new party', '2–32 characters (letters, numbers, spaces, &); 24h cooldown'],
+          ['/party info', 'View party profile, level, EXP & member roster', 'Free for party members'],
+          ['/party invite <player> / /party join <party>', 'Invite allies or join an open/invited party', 'Invite cooldown checked automatically; use /party muteinvites to block'],
+          ['/party leave / /party kick <player>', 'Leave your party or remove lower-ranked members', 'Kick requires Officer+'],
+          ['/party shareitem <player>', 'Send your main-hand item to a party mate', 'Requires Party Lv 3+ & active toggle; 50 / 150 / Infinite range; 1h cooldown'],
+          ['/party itemsharing / /party expsharing', 'Toggle Item or EXP Sharing for the party', 'Requires Inner Circle or Leader (EXP Lv 1+, Item Lv 3+)'],
+          ['/party chat / /pc <message>', 'Toggle Party Chat mode or send a private team message', 'Available to every rank from Rookie to Leader'],
+          ['/party setrank <player> <rank>', 'Promote or demote members ranked below you', 'Ranks: rookie, member, trusted, officer, inner_circle; /party transferleader moves leadership']
+        ]
+      },
+      { type: 'cards', heading: 'Voice Chat, Sophy AI & Community Channels', items: [
+        { title: 'Java Voice Chat', meta: 'Proximity & Group Audio', body: 'Java players simply install the matching Simple Voice Chat client mod (Fabric/Forge/NeoForge) for proximity and group chat.' },
+        { title: 'Bedrock Voice Chat', meta: 'Android & Windows Bedrock', body: 'Bedrock voice integration allows Android and Windows Bedrock players to join proximity voice and group rooms.' },
+        { title: 'AI Chat @sophy & Mini-Games', meta: 'Interactive Assistant', body: 'Type @sophy <question> in chat to ask about AMORFATI systems anytime. Automated chat trivia mini-games also grant rewards.' },
+        { title: 'Official Community Hub', meta: 'linktr.ee/amorfatimc', body: 'WhatsApp Group, Discord Server, Instagram (@amorfati_mc), and the latest links live at linktr.ee/amorfatimc.' }
+      ]}
+    ]
+  },
+  {
+    id: '10-commands-permissions', num: '10', title: 'Commands & Permissions',
+    subtitle: 'Full reference of player commands, costs, VIP perks & staff commands',
+    status: 'AVAILABLE', icon: 'terminal',
+    toc: ['Command Role Filter', 'Complete Command Table'],
+    blocks: [
+      { type: 'commandsBrowser', heading: 'Server Commands & Permission Reference', note: 'Technical plugin commands such as /pl, /plugins, /ver, and /about are hidden for server security.' }
+    ]
+  },
+  {
+    id: '11-troubleshooting', num: '11', title: 'Troubleshooting',
+    subtitle: 'Fixes for login issues, Geyser Bedrock, inventory, fishing, holograms & Resource Packs',
+    status: 'AVAILABLE', icon: 'wrench',
+    toc: ['Connection & Client Versions', 'Inventory & Recipe Book', 'Bedrock Fishing, Holograms & RP', 'Voice Chat & Anvil'],
+    blocks: [
+      { type: 'cards', heading: 'Common Issues & Quick Fixes', items: [
+        { title: 'Cannot Join the Server (Java / Bedrock)', meta: 'Connection & Versions', body: 'Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfatimc.raznar.net and MUST set Port 19200 (not 19132). If AuthMe rejects /login, check for extra spaces or contact Staff.' },
+        { title: 'Cannot Move Inventory Items (Bedrock)', meta: 'Recipe Book Guard', body: 'If items refuse to drag on touchscreens while crafting is open, close the All Recipes tab on the left first, then tap the item again.' },
+        { title: 'Missing Resource Pack / Boxy Icons', meta: 'Manual ZIP & Cache', body: 'Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v2.0.0 from the Wiki Downloads tab and clear cached Bedrock packs.' },
+        { title: 'Vanishing Holograms / Bedrock Fishing Issues', meta: 'Sync & Maintenance', body: 'If a hologram disappears after teleporting, step away and return (visibility-on-teleport is enabled). The 150ms Bedrock Fishing debounce, 9px v2.0.0 RP scaling, and non-admin Lobby Crate access (WorldGuard gacha_crates + spawn-protection=0) went live after the 16:40 WIB restart.' },
+        { title: 'Red Cross (X) in Anvil', meta: 'Enchant Compatibility', body: 'Make sure the enchantment matches the target gear type (for example, Timber only applies to Axes). High Anvil XP caps are already lifted via too-expensive-removed.' },
+        { title: 'Bedrock Voice Silent / Gacha Locked', meta: 'Voice Groups & VIP Keys', body: 'Confirm microphone permission is granted and join a voice group if required by your client. Discounted VIP key pricing only unlocks for accounts in the active VIP group.' },
+        { title: 'Trinket Effects Inactive / Bedrock Multi-Jump', meta: '/trinkets Slot & Staged Fix', body: 'Trinkets only activate when placed in a /trinkets slot (or right-clicked while held), not sitting loosely in your bag. Base permission (trinkets.allowtrinkets) is live; fixes for Arrow Velocity (Quiver/Artemis), Knockback Resistance (Bracer/Juggernaut), Bedrock Multi-Jump, and relog auto-sync are queued for the next maintenance restart.' }
+      ]}
+    ]
+  },
+  {
+    id: '12-updates-patch-notes', num: '12', title: 'Updates & Patch Notes',
+    subtitle: 'Chronicles // 11 – 16 History: Live Changes vs Staged Next Maintenance',
+    status: 'AVAILABLE', icon: 'history',
+    toc: ['Chronicles // 16 (Live & Staged)', 'Chronicles // 15 (Live Now)', 'Chronicles // 14 (Live Now)', 'Chronicles // 13 – 11'],
+    blocks: [
+      { type: 'prose', heading: 'Transparent Server Updates', paragraphs: [
+        'Every AMORFATI changelog clearly separates live updates applied without disrupting online sessions from deeper core patches scheduled for the next maintenance restart.'
+      ]},
+      { type: 'cards', heading: 'Update Timeline', items: [
+        { title: 'Chronicles // 16 — Live Now (No Restart)', meta: '150 Gacha Rewards • Trinket Perms • Codex • Party & Item Sharing Wiki', body: 'Wave–Destiny Gacha pools overhauled (150 rewards: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor & materials/EXP/Rank Points) after removing Dragon Egg and 13 unique boss/exploration items. trinkets.allowtrinkets enabled globally, Codex XP reward fixed, and Wiki updated with full Party & Item Sharing docs.' },
+        { title: 'Chronicles // 16 — Staged Next Maintenance', meta: 'New AmorfatiCore Build (17/17 Unit Tests)', body: 'Awaiting the next maintenance restart: Trinket engine fixes (Arrow Velocity bridge for Quiver/Artemis, Knockback Resistance sync, Elf HP guard, relog/respawn/right-click cache reset & Bedrock Multi-Jump fallback for Hermes/Adrenaline), projectile deflect vector safety guard, /trinketcheck command, and 100 Crate preview icon mappings (64 Swords + 36 Trinkets).' },
+        { title: 'Chronicles // 15 — Live Now', meta: 'DeluxeMenus • ExcellentCrates • LevelledMobs • WorldGuard', body: 'Updated Gacha Key prices ($20k–$100k, VIP -10%), 150 rebalanced rewards, Nether 3x in minecraft:the_nether, non-admin Crate access fix (WorldGuard fishing gacha_crates + spawn-protection=0), and random Gacha Key Vote rewards (Wave > Amber > Echo > Lumina > Destiny).' },
+        { title: 'Chronicles // 15 — Live Prompt & Guidebook', meta: 'NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)', body: 'Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfatimc.raznar.net:19200), $20k–$100k Key prices & Vote Key Gacha.' },
+        { title: 'Chronicles // 14 — Live Now', meta: 'Active Since 16:40 WIB Restart', body: 'Fixed FakePresence & [VIP] TAB icons, Top Rank 1–10 League titles, 18-page Guidebook (/guide), 9px Classic Pixel Square Resource Pack v2.0.0, Ender Dragon Damage Buff + Enrage Phase, and 150ms Bedrock Fishing debounce.' },
+        { title: 'Chronicles // 13 — Completed', meta: 'Economy, Gacha & Bug Fixes', body: '150 balanced Gacha rewards + 10 Trinkets, 6 strictly verified VIP perks, restored Overworld crop growth (tick speed 3), restored ore generation across all worlds, SuperEnchants NullPointer fix, and ResourcePackManager auto-hosting launch.' },
+        { title: 'Chronicles // 11 & 12 — Completed', meta: 'Identity & Last Location Foundations', body: 'Per-UUID Survival Last Location, Sophy AI (Gemini), unified Chat/TAB/Belowname prefixes, and /classdisplay selector.' }
+      ]}
+    ]
+  },
+  {
+    id: '13-custom-content', num: '13', title: 'Custom World & Enchants',
+    subtitle: 'Custom Biomes, Custom Structures, 119 Custom Enchantments & Unique AMORFATI Mechanics',
+    status: 'AVAILABLE', icon: 'sparkles',
+    toc: ['Custom Biomes & Structures', '119 Active Custom Enchantments', 'All Other Custom Features & Mechanics'],
+    blocks: [
+      { type: 'prose', heading: 'A Living World — Zero Client Mods Required', paragraphs: [
+        'Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 119 custom enchantments run natively server-side. Just join on Minecraft Java (1.21.11–26.4) or Bedrock (Port 19200) without installing bulky modpacks.',
+        'Good to know: enchantment slot capacity limits are currently disabled so you can freely stack compatible enchantments, and the vanilla Anvil "Too Expensive!" cap has been lifted.'
+      ]},
+      { type: 'customWorldBrowser', heading: 'Custom Biomes & Structures', note: 'Venture across the Overworld, The Nether (3× stronger mobs!), and The End to uncover new biomes, castles, ruins, and Vault dungeons.' },
+      { type: 'callout', tone: 'amber', title: '12 Temporarily Disabled Enchantments & Vanilla Level Bonuses',
+        body: 'To keep PvP and exploration balanced, these 12 enchantments are currently disabled: Ascend, Blastoff, Critical, Detonate, Explosive, Homing, Jetpack, Skyward, Slipstream, Soulbound, Teleport, and Thanos. Meanwhile, ValhallaMMO Enchanting lets certain vanilla enchants surpass standard caps (+1 to +2 levels at high skill).' },
+      { type: 'customEnchantsBrowser', heading: '119 Active Custom Enchantments', note: 'Obtained from Enchanting Tables, dungeon chests, Villager trades, and mob gear. Volatile-tagged enchantments grant powerful upsides alongside clear trade-offs.' },
+      { type: 'customSystemsBrowser', heading: 'All Other Custom Features & Mechanics', note: 'All mechanics above are tuned for fair parity between Java PC and Bedrock Mobile players. Note: extra custom ore drop multipliers remain disabled to keep mining organic.' }
+    ]
+  }
+];
+
+// 18 Guidebook Pages (each verified <= 255 chars and <= 14 visual lines!)
+en.guidebook.pages = [
+  '§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate\'s harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!',
+  '§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19200):\n§3amorfatimc.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.',
+  '§6§l3. FIRST STEPS\n§8─────────────\n§1Lobby: §0Safe hub for NPCs, Gacha & Boards.\n\n§1Survival Portal:\n§0Enter the west pool to begin your voyage.\n\n§1Last Location:\n§0Your Survival spot saves automatically!',
+  '§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pick on join or at §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 specs across 3 branches.\nSwap badge:\n§3/classdisplay',
+  '§6§l5. RANK LEAGUE\n§8─────────────\n§0Ranks (§3AlonsoLeagues§0) climb automatically from No Ranked to §6Conqueror§0.\n\n§0View §3TOP RANK §0in Lobby.\n\nGacha & quests grant bonus §3Rank Points§0!',
+  '§6§l6. VALHALLAMMO\n§8─────────────\n§0Every fight, mine, craft & harvest levels skills in §3/skills§0.\n\nUnlock perks to boost your stats.\n\n§6Note: §cElytra §0are temporarily disabled.',
+  '§6§l7. EARN MONEY ($)\n§8─────────────\n§0Start with §6$10,000§0!\n§1• §0Sell loot at §3/shop\n§1• §0Auction gear on §3/ah\n§1• §0Hunt via §3/bounty\n§1• §0Run §3Quests §0& §3Vote §0(§6Gacha Key§0)!\n\nVIP sells for §a+15%§0.',
+  '§6§l8. GACHA CRATES\n§8─────────────\n§0Buy Keys at §3Gacha Key Shop §0(X:48 Z:-65):\n§bWave §0$20k | §6Amber §0$40k\n§3Echo §0$60k | §dLumina §0$80k\n§cDestiny §0$100k\n\n§8VIP saves §a10%§8!\n§0Loot: /swords & Trinkets.',
+  '§6§l9. QUEST MASTER\n§8─────────────\n§0Visit §3Quest Master §0in Lobby (X:15 Z:8).\n\n8 quest categories:\n§1Daily, Weekly, Monthly,\n§0plus §3Milestones §0& §3Scrolls§0.\n\n§6Claim manually §0when done!',
+  '§6§l10. BATTLE PASS\n§8─────────────\n§0Find the §3Battle Pass §0NPC in Lobby (X:26 Z:1).\n\n§1Season 1: §030 levels, resetting monthly.\n\n§6VIP §0players earn §a1.5x §0Pass XP faster!',
+  '§6§l11. PARTY SYSTEM\n§8─────────────\n§0Team up using §3/party§0!\n\n§1Perks:\n§0• Share nearby EXP\n§0• Safer Dungeon runs\n§0• Climb §3Top Party\n\nBring your friends along!',
+  '§6§l12. VOICE CHAT\n§8─────────────\n§1Java PC:\n§0Install the §3Simple Voice Chat §0client mod.\n\n§1Bedrock:\n§3BedrockSimpleVoice §0runs server-side.\n\nEnable mic access & join a voice group.',
+  '§6§l13. HOME & BACK\n§8─────────────\n§1Set Home: §3/sethome <nm>\n§0(Max 5, VIP 15)\n\n§1Teleport Fees:\n§3/home §0: §6$750 §8(VIP $712.5)\n§3/back §0: §6$500 §8(VIP $475)\n§3/spawn §0& §3/warp lobby §0are free!',
+  '§6§l14. FARM & FISH\n§8─────────────\n§1Farming:\n§0Overworld crops follow §3SeasonFlow§0 seasons.\n\n§1Fishing & Mining:\n§0Use §2Farmer §0/ §7Miner §0for extra drops!\nRare bait uses Valhalla items.',
+  '§6§l15. DUNGEON BOSS\n§8─────────────\n§0Explore §3Dungeons & Taverns §0with 21 unique Vault Keys.\n\n§1End Boss:\n§0The §5Ender Dragon §0has §6100,000 HP§0 — bring a Party & top gear!',
+  '§6§l16. COMMANDS\n§8─────────────\n§3/bal §8- §0Balance\n§3/skills §8- §0Skill Tree\n§3/swords §8- §064 Swords\n§3/codex §8- §0World Journal\n§3/keepinv §8- §0KeepInv\n§3/guide §8- §0Guidebook\n§3@sophy §8- §0Ask Sophy AI',
+  '§6§l17. RULES\n§8─────────────\n§41. §0No cheats / X-Ray.\n§42. §0No duping / exploits.\n§43. §0No grief / scamming.\n§44. §0Respect Java & Bedrock players.\n\nReclaim this book anytime: §3/guide',
+  '§6§l18. WIKI & LINKS\n§8─────────────\n§0Full encyclopedia & manual Resource Pack ZIPs live on §3AMORFATI Wiki§0.\n\n§1Official Linktree:\n§3linktr.ee/amorfatimc\n\n§1Daily Vote:\n§3minecraft-mp.com/server-s368381'
+];
+
+fs.writeFileSync(outPath, JSON.stringify(en, null, 2) + '\n', 'utf8');
+console.log(`Generated ${outPath} (${fs.statSync(outPath).size} bytes)`);

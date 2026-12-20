@@ -171,13 +171,29 @@
 
       let active = Math.min(1, Math.max(0, parseInt(carousel.getAttribute('data-initial-index') || '1', 10)));
 
+      const trMotion = (key, vars, fallback) => {
+        const i18n = window.AmorfatiI18n;
+        if (i18n && typeof i18n.t === 'function') {
+          const v = i18n.t(key, vars);
+          if (v !== key) return v;
+        }
+        return fallback;
+      };
+
+      const updateDotLabels = () => {
+        dots.forEach((d, i) => {
+          d.setAttribute('aria-label', trMotion('common.pillarDotAria', { n: i + 1, total: cards.length }, `Pilar ${i + 1} dari ${cards.length}`));
+        });
+      };
+
       let dots = [];
       if (dotsHost) {
-        dotsHost.innerHTML = cards.map((_, i) =>
-          `<button type="button" class="dive-progress-seg" role="tab" aria-label="Pilar ${i + 1} dari ${cards.length}"></button>`
+        dotsHost.innerHTML = cards.map(() =>
+          `<button type="button" class="dive-progress-seg" role="tab"></button>`
         ).join('');
         dots = Array.from(dotsHost.querySelectorAll('.dive-progress-seg'));
         dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+        updateDotLabels();
       }
 
       const applyLayout = () => {
@@ -210,9 +226,14 @@
 
         if (statusEl) {
           const title = cards[active].querySelector('.dive-card-title')?.textContent || '';
-          statusEl.textContent = `Menampilkan ${title} (${active + 1} dari ${cards.length})`;
+          statusEl.textContent = trMotion('common.pillarStatus', { title, n: active + 1, total: cards.length }, `Menampilkan ${title} (${active + 1} dari ${cards.length})`);
         }
       };
+
+      window.addEventListener('amorfati:langchange', () => {
+        updateDotLabels();
+        applyLayout();
+      });
 
       const goTo = (idx) => {
         active = (idx + cards.length) % cards.length;

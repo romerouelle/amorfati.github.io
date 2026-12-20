@@ -27,6 +27,9 @@
   let searchIndex = [];
 
   const $ = (sel, root = document) => root.querySelector(sel);
+  const i18n = window.AmorfatiI18n;
+  const lang = () => (i18n ? i18n.getLang() : 'id');
+  const tr = (key, vars) => (i18n ? i18n.t(key, vars) : key);
 
   function esc(str) {
     return String(str ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -37,7 +40,7 @@
   }
 
   function formatBytes(bytes) {
-    if (!bytes || bytes <= 0) return 'Pending sync';
+    if (!bytes || bytes <= 0) return tr('wiki.pendingSync');
     if (bytes < 1024) return `${bytes} B`;
     if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KiB`;
     return `${(bytes / (1024 * 1024)).toFixed(2)} MiB`;
@@ -78,16 +81,16 @@
       items.push({ route: '10-commands-permissions', category: '10 — Commands', title: `${c.cmd} (${c.cost})`, snippet: c.desc });
     }
     for (const s of data.dataTables.moreSwordsCatalog || []) {
-      items.push({ route: '03-combat-equipment', category: '03 — MoreSwords', title: s, snippet: 'Senjata kustom /swords' });
+      items.push({ route: '03-combat-equipment', category: '03 — MoreSwords', title: s, snippet: tr('wiki.swordCatalogSnippet') });
     }
     for (const en of data.dataTables.customEnchants || []) {
-      items.push({ route: '13-custom-content', category: '13 — Custom Enchant', title: `${en.name} (Maks Lv.${en.maxLv})`, snippet: en.desc });
+      items.push({ route: '13-custom-content', category: '13 — Custom Enchant', title: `${en.name} (${tr('wiki.enchMaxLv', { lv: en.maxLv })})`, snippet: en.desc });
     }
     for (const sk of data.dataTables.skills || []) {
       items.push({ route: '02-player-progression', category: `02 — Skill (${sk.category})`, title: `${sk.name} (Max Lv.${sk.maxLv})`, snippet: `${sk.perLevel}. ${sk.whatItDoes}` });
     }
-    items.push({ route: 'downloads-resourcepack', category: 'Unduhan Resmi', title: 'Resource Pack ZIP & .mcpack', snippet: 'Download AMORFATI-Java-ResourcePack.zip & Bedrock ZIP' });
-    items.push({ route: 'guidebook-v2', category: 'Panduan In-Game', title: 'Player Guidebook v2.0 (18 Halaman)', snippet: 'Pratinjau isi buku Chronicles of Amorfati (/guide)' });
+    items.push({ route: 'downloads-resourcepack', category: tr('wiki.searchRpCat'), title: tr('wiki.searchRpTitle'), snippet: tr('wiki.searchRpSnippet') });
+    items.push({ route: 'guidebook-v2', category: tr('wiki.searchBookCat'), title: tr('wiki.searchBookTitle'), snippet: tr('wiki.searchBookSnippet') });
     return items;
   }
 
@@ -107,8 +110,8 @@
     `).join('');
 
     const extras = [
-      { id: 'downloads-resourcepack', num: 'RP', icon: 'download', label: 'Resource Pack ZIP' },
-      { id: 'guidebook-v2', num: 'BK', icon: 'book', label: 'Guidebook v2.0 (18 Hal)' }
+      { id: 'downloads-resourcepack', num: 'RP', icon: 'download', label: tr('wiki.extraRpLabel') },
+      { id: 'guidebook-v2', num: 'BK', icon: 'book', label: tr('wiki.extraBookLabel') }
     ];
     utilNav.innerHTML = extras.map((e) => `
       <li>
@@ -124,8 +127,8 @@
     $('#sidebar-meta').innerHTML = `
       <div><strong>Java:</strong> <code>${esc(srv.ip)}</code></div>
       <div><strong>Bedrock:</strong> <code>${esc(srv.bedrockIp || 'amorfatimc.raznar.net')}</code></div>
-      <div><strong>Port Bedrock:</strong> <code>${esc(srv.bedrockPort)}</code></div>
-      <div><strong>Wiki:</strong> v${esc(wikiData.meta.version)} (${esc(wikiData.meta.chronicle)})</div>
+      <div><strong>${esc(tr('wiki.bedrockPortLabel'))}:</strong> <code>${esc(srv.bedrockPort)}</code></div>
+      <div><strong>${esc(tr('wiki.wikiVersionLabel'))}:</strong> v${esc(wikiData.meta.version)} (${esc(wikiData.meta.chronicle)})</div>
     `;
   }
 
@@ -133,7 +136,7 @@
     const el = $('#wiki-breadcrumb');
     if (!el) return;
     el.innerHTML = `
-      <a href="../">Home</a>
+      <a href="../">${esc(tr('common.home'))}</a>
       <span aria-hidden="true">&rsaquo;</span>
       <a href="#01-getting-started" data-route="01-getting-started">Wiki</a>
       <span aria-hidden="true">&rsaquo;</span>
@@ -142,86 +145,62 @@
   }
 
   const GLYPH_IMAGES = {
-    '\\uE800': 'rank_unranked.png',
-    '\\uE801': 'rank_admiral_4.png',
-    '\\uE802': 'rank_admiral_3.png',
-    '\\uE803': 'rank_admiral_2.png',
-    '\\uE804': 'rank_admiral_1.png',
-    '\\uE805': 'rank_archmage_5.png',
-    '\\uE806': 'rank_archmage_4.png',
-    '\\uE807': 'rank_archmage_3.png',
-    '\\uE808': 'rank_archmage_2.png',
-    '\\uE809': 'rank_archmage_1.png',
-    '\\uE80A': 'rank_master_5.png',
-    '\\uE80B': 'rank_master_4.png',
-    '\\uE80C': 'rank_master_3.png',
-    '\\uE80D': 'rank_master_2.png',
-    '\\uE80E': 'rank_master_1.png',
-    '\\uE80F': 'rank_knight_5.png',
-    '\\uE810': 'rank_knight_4.png',
-    '\\uE811': 'rank_knight_3.png',
-    '\\uE812': 'rank_knight_2.png',
-    '\\uE813': 'rank_knight_1.png',
-    '\\uE814': 'rank_chief_5.png',
-    '\\uE815': 'rank_chief_4.png',
-    '\\uE816': 'rank_chief_3.png',
-    '\\uE817': 'rank_chief_2.png',
-    '\\uE818': 'rank_chief_1.png',
-    '\\uE819': 'rank_grand_admiral_5.png',
-    '\\uE81A': 'rank_grand_admiral_4.png',
-    '\\uE81B': 'rank_grand_admiral_3.png',
-    '\\uE81C': 'rank_grand_admiral_2.png',
-    '\\uE81D': 'rank_grand_admiral_1.png',
-    '\\uE81E': 'rank_conqueror.png',
-    '\\uE820': 'race_human.png',
-    '\\uE821': 'race_elf.png',
-    '\\uE822': 'race_dwarf.png',
-    '\\uE830': 'class_warrior.png',
-    '\\uE831': 'class_barbarian.png',
-    '\\uE832': 'class_ranger.png',
-    '\\uE833': 'class_alchemist.png',
-    '\\uE834': 'class_enchanter.png',
-    '\\uE835': 'class_blacksmith.png',
-    '\\uE836': 'class_miner.png',
-    '\\uE837': 'class_farmer_fisherman.png',
-    '\\uE838': 'class_terraformer.png',
-    '\\uE839': 'class_adventurer.png',
-    '\\uE840': 'lp_vip.png',
+    '\\uE800': 'rank_unranked.png', '\\uE801': 'rank_admiral_4.png', '\\uE802': 'rank_admiral_3.png',
+    '\\uE803': 'rank_admiral_2.png', '\\uE804': 'rank_admiral_1.png', '\\uE805': 'rank_archmage_5.png',
+    '\\uE806': 'rank_archmage_4.png', '\\uE807': 'rank_archmage_3.png', '\\uE808': 'rank_archmage_2.png',
+    '\\uE809': 'rank_archmage_1.png', '\\uE80A': 'rank_master_5.png', '\\uE80B': 'rank_master_4.png',
+    '\\uE80C': 'rank_master_3.png', '\\uE80D': 'rank_master_2.png', '\\uE80E': 'rank_master_1.png',
+    '\\uE80F': 'rank_knight_5.png', '\\uE810': 'rank_knight_4.png', '\\uE811': 'rank_knight_3.png',
+    '\\uE812': 'rank_knight_2.png', '\\uE813': 'rank_knight_1.png', '\\uE814': 'rank_chief_5.png',
+    '\\uE815': 'rank_chief_4.png', '\\uE816': 'rank_chief_3.png', '\\uE817': 'rank_chief_2.png',
+    '\\uE818': 'rank_chief_1.png', '\\uE819': 'rank_grand_admiral_5.png', '\\uE81A': 'rank_grand_admiral_4.png',
+    '\\uE81B': 'rank_grand_admiral_3.png', '\\uE81C': 'rank_grand_admiral_2.png', '\\uE81D': 'rank_grand_admiral_1.png',
+    '\\uE81E': 'rank_conqueror.png', '\\uE820': 'race_human.png', '\\uE821': 'race_elf.png',
+    '\\uE822': 'race_dwarf.png', '\\uE830': 'class_warrior.png', '\\uE831': 'class_barbarian.png',
+    '\\uE832': 'class_ranger.png', '\\uE833': 'class_alchemist.png', '\\uE834': 'class_enchanter.png',
+    '\\uE835': 'class_blacksmith.png', '\\uE836': 'class_miner.png', '\\uE837': 'class_farmer_fisherman.png',
+    '\\uE838': 'class_terraformer.png', '\\uE839': 'class_adventurer.png', '\\uE840': 'lp_vip.png',
     '\\uE841': 'lp_admin.png'
   };
 
   function renderGlyphBadge(code, label) {
-    const key = String(code || '').trim();
+    const key = String(code || '').trim().replace(/^\\\\/, '\\');
     const file = GLYPH_IMAGES[key];
     if (!file) {
       return `<code>${esc(key)}</code>`;
     }
-    return `<span class="glyph-badge-wrap" title="Kode glyph: ${esc(key)}"><img src="../assets/img/badges/${esc(file)}" alt="Icon ${esc(label || key)}" class="glyph-badge-img" /></span>`;
+    return `<span class="glyph-badge-wrap" title="${esc(tr('wiki.glyphTooltip', { code: key }))}"><img src="../assets/img/badges/${esc(file)}" alt="Icon ${esc(label || key)}" class="glyph-badge-img" /></span>`;
+  }
+
+  function renderGenericTable(blk) {
+    if (!blk.headers || !blk.rows) return '';
+    return `<div class="table-wrap"><table><thead><tr>${blk.headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${blk.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   }
 
   function renderDataTable(tableRef) {
     const dt = wikiData.dataTables;
+    const loc = lang() === 'en' ? 'en-US' : 'id-ID';
     if (tableRef === 'ranks') {
-      return `<div class="table-wrap"><table><thead><tr><th>#</th><th>Tier AlonsoLeagues</th><th>Poin Minimal</th><th>Icon</th></tr></thead><tbody>${dt.ranks.map((r, i) => `<tr><td>${i + 1}</td><td><strong>${esc(r.tier)}</strong></td><td><code>${Number(r.points).toLocaleString('id-ID')} pts</code></td><td>${renderGlyphBadge(r.icon, r.tier)}</td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>#</th><th>${esc(tr('wiki.thRankTier'))}</th><th>${esc(tr('wiki.thMinPoints'))}</th><th>${esc(tr('wiki.thIcon'))}</th></tr></thead><tbody>${dt.ranks.map((r, i) => `<tr><td>${i + 1}</td><td><strong>${esc(r.tier)}</strong></td><td><code>${Number(r.points).toLocaleString(loc)} pts</code></td><td>${renderGlyphBadge(r.icon, r.tier)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     if (tableRef === 'races') {
-      return `<div class="table-wrap"><table><thead><tr><th>Race</th><th>Fokus</th><th>Bonus Atribut</th><th>Kelemahan</th></tr></thead><tbody>${dt.races.map((r) => `<tr><td><strong>${esc(r.name)}</strong><br/><span style="display:inline-block;margin-top:6px;">${renderGlyphBadge(r.iconCode, r.name)}</span></td><td>${esc(r.focus)}<div class="doc-note">${esc(r.recommendedFor)}</div></td><td>${r.buffs.map((b) => `• ${esc(b)}`).join('<br/>')}</td><td>${esc(r.drawbacks)}</td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>${esc(tr('wiki.thRace'))}</th><th>${esc(tr('wiki.thFocus'))}</th><th>${esc(tr('wiki.thBuffs'))}</th><th>${esc(tr('wiki.thDrawbacks'))}</th></tr></thead><tbody>${dt.races.map((r) => `<tr><td><strong>${esc(r.name)}</strong><br/><span style="display:inline-block;margin-top:6px;">${renderGlyphBadge(r.iconCode, r.name)}</span></td><td>${esc(r.focus)}<div class="doc-note">${esc(r.recommendedFor)}</div></td><td>${r.buffs.map((b) => `• ${esc(b)}`).join('<br/>')}</td><td>${esc(r.drawbacks)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     if (tableRef === 'classes') {
-      return `<div class="table-wrap"><table><thead><tr><th>Grup</th><th>Class</th><th>Warna</th><th>Bonus Utama</th></tr></thead><tbody>${dt.classes.map((c) => `<tr><td>${esc(c.group)}</td><td><strong>${esc(c.name)}</strong><br/><span style="display:inline-block;margin-top:6px;">${renderGlyphBadge(c.icon, c.name)}</span></td><td><code>${esc(c.color)}</code></td><td>${esc(c.bonuses)}</td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>${esc(tr('wiki.thGroup'))}</th><th>${esc(tr('wiki.thClass'))}</th><th>${esc(tr('wiki.thColor'))}</th><th>${esc(tr('wiki.thMainBonus'))}</th></tr></thead><tbody>${dt.classes.map((c) => `<tr><td>${esc(c.group)}</td><td><strong>${esc(c.name)}</strong><br/><span style="display:inline-block;margin-top:6px;">${renderGlyphBadge(c.icon, c.name)}</span></td><td><code>${esc(c.color)}</code></td><td>${esc(c.bonuses)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     if (tableRef === 'skills') {
       const all = dt.skills || [];
       const cats = [
-        { id: 'all', label: `Semua (${all.length})` },
-        { id: 'Core', label: 'Core' },
-        { id: 'Combat', label: 'Combat' },
-        { id: 'Crafting', label: 'Crafting & Magic' },
-        { id: 'Gathering', label: 'Gathering' }
+        { id: 'all', label: tr('wiki.filterAll', { count: all.length }) },
+        { id: 'Core', label: tr('wiki.skillCatCore') },
+        { id: 'Combat', label: tr('wiki.skillCatCombat') },
+        { id: 'Crafting', label: tr('wiki.skillCatCrafting') },
+        { id: 'Gathering', label: tr('wiki.skillCatGathering') }
       ];
       const filtered = activeSkillCat === 'all' ? all : all.filter((s) => s.category === activeSkillCat);
       return `
-        <div class="tab-row" role="group" aria-label="Filter kategori skill">
+        <div class="tab-row" role="group" aria-label="${esc(tr('wiki.skillFilterAria'))}">
           ${cats.map((c) => `<button type="button" class="tab-btn ${activeSkillCat === c.id ? 'active' : ''}" data-skill-cat="${esc(c.id)}">${esc(c.label)}</button>`).join('')}
         </div>
         <div class="card-grid" id="skill-card-grid">
@@ -237,15 +216,15 @@
                 <span class="card-meta-sm">${esc(s.category)} &bull; Max Lv.${esc(s.maxLv)}</span>
               </div>
               <p style="margin:0;color:var(--text-secondary);font-size:0.88rem;line-height:1.5;">${esc(s.whatItDoes)}</p>
-              <div style="font-size:0.84rem;color:var(--ok);"><strong>Naik per level:</strong> ${esc(s.perLevel)}</div>
-              <div style="font-size:0.82rem;color:var(--text-muted);"><strong>Awal (Lv.0):</strong> ${esc(s.startEffect)}</div>
+              <div style="font-size:0.84rem;color:var(--ok);"><strong>${esc(tr('wiki.skillPerLevel'))}</strong> ${esc(s.perLevel)}</div>
+              <div style="font-size:0.82rem;color:var(--text-muted);"><strong>${esc(tr('wiki.skillStartEffect'))}</strong> ${esc(s.startEffect)}</div>
               <div style="margin-top:auto;padding-top:6px;border-top:1px solid var(--border-hairline);font-size:0.8rem;color:var(--color-tide-cyan);">${esc(s.example)}</div>
             </article>`;
           }).join('')}
         </div>`;
     }
     if (tableRef === 'vipBenefits') {
-      return `<div class="table-wrap"><table><thead><tr><th>Keuntungan</th><th>Pemain Biasa</th><th>Pemain VIP</th><th>Status</th></tr></thead><tbody>${dt.vipBenefits.map((v) => `<tr><td><strong>${esc(v.feature)}</strong><div class="doc-note">${esc(v.mechanism)}</div></td><td>${esc(v.normal)}</td><td><strong style="color:var(--accent-gold-text)">${esc(v.vip)}</strong></td><td>${statusBadgeHtml(v.status)}</td></tr>`).join('')}</tbody></table></div>`;
+      return `<div class="table-wrap"><table><thead><tr><th>${esc(tr('wiki.thBenefit'))}</th><th>${esc(tr('wiki.thNormal'))}</th><th>${esc(tr('wiki.thVip'))}</th><th>${esc(tr('wiki.thStatus'))}</th></tr></thead><tbody>${dt.vipBenefits.map((v) => `<tr><td><strong>${esc(v.feature)}</strong><div class="doc-note">${esc(v.mechanism)}</div></td><td>${esc(v.normal)}</td><td><strong style="color:var(--accent-gold-text)">${esc(v.vip)}</strong></td><td>${statusBadgeHtml(v.status)}</td></tr>`).join('')}</tbody></table></div>`;
     }
     return '';
   }
@@ -267,7 +246,8 @@
       return `<section class="doc-block">${headHtml}<div class="surface-card"><ul class="clean-list">${blk.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></section>`;
     }
     if (blk.type === 'table') {
-      return `<section class="doc-block">${headHtml}${renderDataTable(blk.tableRef)}${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+      const inner = blk.tableRef ? renderDataTable(blk.tableRef) : renderGenericTable(blk);
+      return `<section class="doc-block">${headHtml}${inner}${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     if (blk.type === 'customWorldBrowser') {
       const list = wikiData.dataTables.customWorldGen || [];
@@ -276,15 +256,15 @@
     if (blk.type === 'customEnchantsBrowser') {
       const all = wikiData.dataTables.customEnchants || [];
       const cats = ['all', 'Weapons', 'Armor & Shield', 'Tools', 'Ranged & Special', 'Volatile'];
-      const label = (c) => (c === 'all' ? `Semua (${all.length})` : c);
-      return `<section class="doc-block">${headHtml}<div class="tab-row" role="group" aria-label="Filter kategori enchant">${cats.map((c) => `<button type="button" class="tab-btn ${activeEnchCat === c ? 'active' : ''}" data-ench-cat="${esc(c)}">${esc(label(c))}</button>`).join('')}</div><div class="filter-bar"><input type="search" id="ench-filter" class="filter-input" placeholder="Cari dari 119 custom enchantment (timber, veinminer, bleed)" aria-label="Cari custom enchantment" /></div><div id="ench-grid" class="card-grid"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+      const label = (c) => (c === 'all' ? tr('wiki.filterAll', { count: all.length }) : c);
+      return `<section class="doc-block">${headHtml}<div class="tab-row" role="group" aria-label="${esc(tr('wiki.enchFilterAria'))}">${cats.map((c) => `<button type="button" class="tab-btn ${activeEnchCat === c ? 'active' : ''}" data-ench-cat="${esc(c)}">${esc(label(c))}</button>`).join('')}</div><div class="filter-bar"><input type="search" id="ench-filter" class="filter-input" placeholder="${esc(tr('wiki.enchSearchPlaceholder'))}" aria-label="${esc(tr('wiki.enchSearchAria'))}" /></div><div id="ench-grid" class="card-grid"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     if (blk.type === 'customSystemsBrowser') {
       const list = wikiData.dataTables.customSystems || [];
       return `<section class="doc-block">${headHtml}<div class="card-grid">${list.map((s) => `<article class="surface-card" style="display:flex;flex-direction:column;gap:6px;"><div class="card-meta-sm">${esc(s.tag)}</div><h3 class="card-title-sm">${esc(s.title)}</h3><p style="margin:0;color:var(--text-secondary);font-size:0.9rem;">${esc(s.body)}</p></article>`).join('')}</div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     if (blk.type === 'swordsBrowser') {
-      return `<section class="doc-block">${headHtml}<div class="filter-bar"><input type="search" id="sword-filter" class="filter-input" placeholder="Cari dari 64 MoreSwords (katana, phaseblade, omega)" aria-label="Filter senjata MoreSwords" /></div><div id="sword-grid" class="sword-tags"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+      return `<section class="doc-block">${headHtml}<div class="filter-bar"><input type="search" id="sword-filter" class="filter-input" placeholder="${esc(tr('wiki.swordSearchPlaceholder'))}" aria-label="${esc(tr('wiki.swordSearchAria'))}" /></div><div id="sword-grid" class="sword-tags"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     if (blk.type === 'cratesBrowser') {
       const crates = wikiData.dataTables.crates;
@@ -296,21 +276,21 @@
             ${crates.map((c) => `<button type="button" class="tab-btn ${c.id === cur.id ? 'active' : ''}" data-crate-tab="${esc(c.id)}">${esc(c.name)} (${esc(c.priceNormal)})</button>`).join('')}
           </div>
           <div class="surface-card featured-rule" style="margin-bottom:16px">
-            <div class="card-meta-sm">Harga Key Normal: ${esc(cur.priceNormal)} &bull; Harga VIP (-10%): ${esc(cur.priceVip)}</div>
+            <div class="card-meta-sm">${esc(tr('wiki.cratePriceLabel', { normal: cur.priceNormal, vip: cur.priceVip }))}</div>
             <p style="margin:6px 0 0;color:var(--text-secondary)">${esc(cur.note)}</p>
           </div>
           <div class="card-grid">
-            <article class="surface-card"><h3 class="card-title-sm">MoreSwords (/swords)</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.swords.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="surface-card"><h3 class="card-title-sm">ValhallaTrinkets</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.trinkets.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="surface-card"><h3 class="card-title-sm">Rare Materials &amp; Ores</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.materials.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="surface-card"><h3 class="card-title-sm">Valuable &amp; Utility</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.utility.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="surface-card"><h3 class="card-title-sm">Common Berguna</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.common.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
-            <article class="surface-card"><h3 class="card-title-sm">Stat &amp; Balance Rewards</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.stats.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.crateCatSwords'))}</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.swords.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.crateCatTrinkets'))}</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.trinkets.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.crateCatMaterials'))}</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.materials.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.crateCatUtility'))}</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.utility.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.crateCatCommon'))}</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.common.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
+            <article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.crateCatStats'))}</h3><ul class="clean-list" style="margin-top:10px">${cur.categories.stats.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></article>
           </div>
         </section>`;
     }
     if (blk.type === 'commandsBrowser') {
-      return `<section class="doc-block">${headHtml}<div class="filter-bar"><button type="button" class="tab-btn ${activeCmdRole === 'all' ? 'active' : ''}" data-cmd-role="all">Semua</button><button type="button" class="tab-btn ${activeCmdRole === 'player' ? 'active' : ''}" data-cmd-role="player">Pemain</button><button type="button" class="tab-btn ${activeCmdRole === 'vip' ? 'active' : ''}" data-cmd-role="vip">Khusus VIP</button><button type="button" class="tab-btn ${activeCmdRole === 'staff' ? 'active' : ''}" data-cmd-role="staff">Staff</button><input type="search" id="cmd-filter" class="filter-input" placeholder="Cari command" aria-label="Filter command" /></div><div class="table-wrap"><table><thead><tr><th>Command</th><th>Fungsi</th><th>Biaya</th><th>Permission</th></tr></thead><tbody id="cmd-tbody"></tbody></table></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+      return `<section class="doc-block">${headHtml}<div class="filter-bar"><button type="button" class="tab-btn ${activeCmdRole === 'all' ? 'active' : ''}" data-cmd-role="all">${esc(tr('wiki.filterAllSimple'))}</button><button type="button" class="tab-btn ${activeCmdRole === 'player' ? 'active' : ''}" data-cmd-role="player">${esc(tr('wiki.filterPlayer'))}</button><button type="button" class="tab-btn ${activeCmdRole === 'vip' ? 'active' : ''}" data-cmd-role="vip">${esc(tr('wiki.filterVip'))}</button><button type="button" class="tab-btn ${activeCmdRole === 'staff' ? 'active' : ''}" data-cmd-role="staff">${esc(tr('wiki.filterStaff'))}</button><input type="search" id="cmd-filter" class="filter-input" placeholder="${esc(tr('wiki.cmdSearchPlaceholder'))}" aria-label="${esc(tr('wiki.cmdSearchAria'))}" /></div><div class="table-wrap"><table><thead><tr><th>${esc(tr('wiki.thCmd'))}</th><th>${esc(tr('wiki.thFunc'))}</th><th>${esc(tr('wiki.thCost'))}</th><th>${esc(tr('wiki.thPerm'))}</th></tr></thead><tbody id="cmd-tbody"></tbody></table></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     return '';
   }
@@ -324,7 +304,7 @@
           if (activeEnchCat !== 'all' && e.category !== activeEnchCat) return false;
           return !term || e.name.toLowerCase().includes(term) || e.desc.toLowerCase().includes(term) || e.targets.toLowerCase().includes(term);
         });
-        enchGrid.innerHTML = list.length ? list.map((e) => `<article class="surface-card" style="display:flex;flex-direction:column;gap:6px;${e.isVolatile ? 'border-left:3px solid var(--color-debuff,#F87171);' : ''}"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><h3 class="card-title-sm" style="margin:0;">${esc(e.name)}</h3><span class="card-meta-sm">Maks Lv.${esc(e.maxLv)}</span></div><p style="margin:0;color:var(--text-secondary);font-size:0.88rem;">${esc(e.desc)}</p><div class="doc-note" style="margin:0;">Untuk: ${esc(e.targets)}${e.isVolatile ? ' &bull; <strong style="color:var(--color-debuff,#F87171)">Volatile</strong>' : ''}</div></article>`).join('') : '<div class="doc-note">Tidak ada enchantment yang cocok.</div>';
+        enchGrid.innerHTML = list.length ? list.map((e) => `<article class="surface-card" style="display:flex;flex-direction:column;gap:6px;${e.isVolatile ? 'border-left:3px solid var(--color-debuff,#F87171);' : ''}"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><h3 class="card-title-sm" style="margin:0;">${esc(e.name)}</h3><span class="card-meta-sm">${esc(tr('wiki.enchMaxLv', { lv: e.maxLv }))}</span></div><p style="margin:0;color:var(--text-secondary);font-size:0.88rem;">${esc(e.desc)}</p><div class="doc-note" style="margin:0;">${esc(tr('wiki.enchFor'))} ${esc(e.targets)}${e.isVolatile ? ' &bull; <strong style="color:var(--color-debuff,#F87171)">Volatile</strong>' : ''}</div></article>`).join('') : `<div class="doc-note">${esc(tr('wiki.enchEmpty'))}</div>`;
       };
       renderEnchants('');
       $('#ench-filter')?.addEventListener('input', (ev) => renderEnchants(ev.target.value));
@@ -335,7 +315,7 @@
       const renderSwords = (q) => {
         const term = String(q || '').trim().toLowerCase();
         const list = wikiData.dataTables.moreSwordsCatalog.filter((s) => !term || s.includes(term));
-        grid.innerHTML = list.length ? list.map((s) => `<div class="sword-chip">${esc(s)}</div>`).join('') : '<div class="doc-note">Tidak ada senjata yang cocok.</div>';
+        grid.innerHTML = list.length ? list.map((s) => `<div class="sword-chip">${esc(s)}</div>`).join('') : `<div class="doc-note">${esc(tr('wiki.swordEmpty'))}</div>`;
       };
       renderSwords('');
       $('#sword-filter')?.addEventListener('input', (e) => renderSwords(e.target.value));
@@ -358,50 +338,50 @@
 
   function renderDownloadsView() {
     const rp = wikiData.resourcePacks;
-    renderBreadcrumb('Resource Pack Downloads');
-    $('#toc-links').innerHTML = `<li><a href="#unduhan-pack">Paket Unduhan</a></li><li><a href="#panduan-pasang">Cara Pasang</a></li><li><a href="#changelog-rp">Changelog</a></li>`;
+    renderBreadcrumb(tr('wiki.rpCrumb'));
+    $('#toc-links').innerHTML = `<li><a href="#unduhan-pack">${esc(tr('wiki.rpToc1'))}</a></li><li><a href="#panduan-pasang">${esc(tr('wiki.rpToc2'))}</a></li><li><a href="#changelog-rp">${esc(tr('wiki.rpToc3'))}</a></li>`;
     $('#article-main').innerHTML = `
       <div class="section-header">
         <div class="section-header-top"><span class="section-code">Resource Pack v${esc(rp.version)}</span>${statusBadgeHtml('AVAILABLE')}</div>
-        <h1 class="display-title section-title">Resource Pack Java &amp; Bedrock (Manual ZIP)</h1>
-        <p class="section-sub">Paket lengkap ikon Square Classic Pixel 9px ramah ponsel dan aset server resmi.</p>
+        <h1 class="display-title section-title">${esc(tr('wiki.rpTitle'))}</h1>
+        <p class="section-sub">${esc(tr('wiki.rpSub'))}</p>
       </div>
-      <div class="callout tone-amber"><div class="callout-title">Kebijakan Pembaruan Manual ZIP</div><div class="callout-body">${esc(rp.autoUpdateNote)}</div></div>
-      <section class="doc-block"><h2 class="doc-h2" id="unduhan-pack">Paket Unduhan Resmi (${esc(rp.updatedAt)})</h2>
+      <div class="callout tone-amber"><div class="callout-title">${esc(tr('wiki.rpPolicyTitle'))}</div><div class="callout-body">${esc(rp.autoUpdateNote)}</div></div>
+      <section class="doc-block"><h2 class="doc-h2" id="unduhan-pack">${esc(tr('wiki.rpHeading1', { date: rp.updatedAt }))}</h2>
         <div class="download-grid">${rp.packages.map((pkg) => `
           <article class="surface-card pack-card">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;"><span class="section-code">v${esc(pkg.version)}</span>${statusBadgeHtml(pkg.status)}</div>
             <h3 class="card-title-sm">${esc(pkg.name)}</h3>
             <div class="card-meta-sm">${esc(pkg.platform)}</div>
             <ul class="clean-list">${pkg.contents.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
-            <div class="doc-note"><strong>Ukuran:</strong> <code>${esc(formatBytes(pkg.sizeBytes))}</code><br/><strong>SHA-256:</strong> <code style="word-break:break-all">${esc(pkg.sha256)}</code></div>
+            <div class="doc-note"><strong>${esc(tr('wiki.rpSizeLabel'))}</strong> <code>${esc(formatBytes(pkg.sizeBytes))}</code><br/><strong>SHA-256:</strong> <code style="word-break:break-all">${esc(pkg.sha256)}</code></div>
             <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;">
-              <a class="btn-primary" href="${esc(pkg.file)}" download="${esc(pkg.name)}">Unduh ZIP</a>
-              ${pkg.mcpackFile ? `<a class="btn-secondary" href="${esc(pkg.mcpackFile)}" download>Unduh .mcpack</a>` : ''}
+              <a class="btn-primary" href="${esc(pkg.file)}" download="${esc(pkg.name)}">${esc(tr('wiki.rpDownloadZip'))}</a>
+              ${pkg.mcpackFile ? `<a class="btn-secondary" href="${esc(pkg.mcpackFile)}" download>${esc(tr('wiki.rpDownloadMcpack'))}</a>` : ''}
             </div>
           </article>`).join('')}</div>
       </section>
-      <section class="doc-block"><h2 class="doc-h2" id="panduan-pasang">Langkah Instalasi Manual</h2>
-        <div class="card-grid">${rp.packages.map((pkg) => `<article class="surface-card"><h3 class="card-title-sm">Panduan ${esc(pkg.id === 'java' ? 'Java Edition' : 'Bedrock Edition')}</h3><ol style="margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:.9rem;color:var(--text-secondary)">${pkg.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></article>`).join('')}</div>
+      <section class="doc-block"><h2 class="doc-h2" id="panduan-pasang">${esc(tr('wiki.rpHeading2'))}</h2>
+        <div class="card-grid">${rp.packages.map((pkg) => `<article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.rpGuideTitle', { platform: pkg.id === 'java' ? 'Java Edition' : 'Bedrock Edition' }))}</h3><ol style="margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:.9rem;color:var(--text-secondary)">${pkg.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></article>`).join('')}</div>
       </section>
-      <section class="doc-block"><h2 class="doc-h2" id="changelog-rp">Riwayat Versi Resource Pack</h2>
-        <div class="card-grid">${rp.changelog.map((ch) => `<article class="surface-card"><h3 class="card-title-sm">Versi ${esc(ch.version)}</h3><div class="card-meta-sm">${esc(ch.date)}</div><ul class="clean-list" style="margin-top:8px">${ch.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('')}</div>
+      <section class="doc-block"><h2 class="doc-h2" id="changelog-rp">${esc(tr('wiki.rpHeading3'))}</h2>
+        <div class="card-grid">${rp.changelog.map((ch) => `<article class="surface-card"><h3 class="card-title-sm">${esc(tr('wiki.rpVersionLabel', { v: ch.version }))}</h3><div class="card-meta-sm">${esc(ch.date)}</div><ul class="clean-list" style="margin-top:8px">${ch.notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('')}</div>
       </section>
     `;
   }
 
   function renderGuidebookView() {
     const gb = wikiData.guidebook;
-    renderBreadcrumb('Player Guidebook v2.0');
-    $('#toc-links').innerHTML = `<li><a href="#preview-buku">18 Halaman Buku</a></li>`;
+    renderBreadcrumb(tr('wiki.bookCrumb'));
+    $('#toc-links').innerHTML = `<li><a href="#preview-buku">${esc(tr('wiki.bookToc1'))}</a></li>`;
     $('#article-main').innerHTML = `
       <div class="section-header">
         <div class="section-header-top"><span class="section-code">Guidebook v${esc(gb.version)}</span>${statusBadgeHtml('STAGED')}</div>
-        <h1 class="display-title section-title">${esc(gb.title)} — 18 Halaman</h1>
-        <p class="section-sub">Pratinjau isi buku panduan resmi dalam game melalui perintah /guide atau /panduan.</p>
+        <h1 class="display-title section-title">${esc(tr('wiki.bookTitle', { title: gb.title }))}</h1>
+        <p class="section-sub">${esc(tr('wiki.bookSub'))}</p>
       </div>
-      <section class="doc-block"><h2 class="doc-h2" id="preview-buku">Seluruh Halaman (${gb.pages.length} Halaman)</h2>
-        <div class="mc-book-grid">${gb.pages.map((p, i) => `<div class="mc-book-page"><span class="mc-page-badge">Halaman ${i + 1} / ${gb.pages.length}</span>\n${esc(stripMcFormatting(p))}</div>`).join('')}</div>
+      <section class="doc-block"><h2 class="doc-h2" id="preview-buku">${esc(tr('wiki.bookHeading', { count: gb.pages.length }))}</h2>
+        <div class="mc-book-grid">${gb.pages.map((p, i) => `<div class="mc-book-page"><span class="mc-page-badge">${esc(tr('wiki.bookPageBadge', { n: i + 1, total: gb.pages.length }))}</span>\n${esc(stripMcFormatting(p))}</div>`).join('')}</div>
       </section>
     `;
   }
@@ -416,7 +396,7 @@
     const tocHeadings = (sec.blocks || []).filter((b) => b.heading).map((b) => b.heading);
     $('#toc-links').innerHTML = tocHeadings.length
       ? tocHeadings.map((h) => `<li><a href="#${esc(slugify(h))}">${esc(h)}</a></li>`).join('')
-      : '<li><a href="#top">Ringkasan</a></li>';
+      : `<li><a href="#top">${esc(tr('wiki.tocOverview'))}</a></li>`;
 
     const srv = wikiData.meta.server;
     const heroHtml = sec.id === '01-getting-started' ? `
@@ -424,14 +404,14 @@
         <div class="wiki-hero-bg" style="background-image:url('../assets/img/old/bg-masthead.jpg')"></div>
         <div class="wiki-hero-scrim"></div>
         <div class="wiki-hero-inner">
-          <div class="meta-line" style="margin-bottom:6px;">${esc(wikiData.meta.chronicle)} &middot; Ensiklopedia Resmi</div>
+          <div class="meta-line" style="margin-bottom:6px;">${esc(tr('wiki.heroEyebrow', { chronicle: wikiData.meta.chronicle }))}</div>
           <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);margin:0 0 6px">AMORFATI WIKI</h1>
-          <p class="subhead-lead">The Complete Adventurer's Encyclopedia for Java &amp; Bedrock</p>
+          <p class="subhead-lead">${esc(tr('wiki.heroSub'))}</p>
           <div class="hero-stats">
-            <div class="stat-chip"><span class="stat-label">Java IP (${esc(srv.javaVersions)})</span><span class="stat-val">${esc(srv.ip)}</span></div>
-            <div class="stat-chip"><span class="stat-label">Bedrock IP</span><span class="stat-val">${esc(srv.bedrockIp || 'amorfatimc.raznar.net')}</span></div>
-            <div class="stat-chip"><span class="stat-label">Bedrock Port</span><span class="stat-val">${esc(srv.bedrockPort)}</span></div>
-            <div class="stat-chip"><span class="stat-label">Versi Wiki</span><span class="stat-val">v${esc(wikiData.meta.version)}</span></div>
+            <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.javaIpLabel', { versions: srv.javaVersions }))}</span><span class="stat-val">${esc(srv.ip)}</span></div>
+            <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.bedrockIpLabel'))}</span><span class="stat-val">${esc(srv.bedrockIp || 'amorfatimc.raznar.net')}</span></div>
+            <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.bedrockPortLabel'))}</span><span class="stat-val">${esc(srv.bedrockPort)}</span></div>
+            <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.versionChipLabel'))}</span><span class="stat-val">v${esc(wikiData.meta.version)}</span></div>
           </div>
         </div>
       </header>` : '';
@@ -439,20 +419,25 @@
     main.innerHTML = `
       ${heroHtml}
       <div class="section-header" id="top">
-        <div class="section-header-top"><span class="section-code">Kategori ${esc(sec.num)} / ${wikiData.sections.length}</span>${statusBadgeHtml(sec.status)}</div>
+        <div class="section-header-top"><span class="section-code">${esc(tr('wiki.categoryCode', { num: sec.num, total: wikiData.sections.length }))}</span>${statusBadgeHtml(sec.status)}</div>
         <h1 class="display-title section-title">${esc(sec.title)}</h1>
         <p class="section-sub">${esc(sec.subtitle)}</p>
       </div>
       ${(sec.blocks || []).map(renderBlock).join('')}
-      <nav class="section-pager" aria-label="Navigasi antar kategori">
+      <nav class="section-pager" aria-label="${esc(tr('wiki.pagerAria'))}">
         ${prev ? `<button type="button" class="btn-secondary" data-route="${esc(prev.id)}">&larr; ${esc(prev.num)} ${esc(prev.title)}</button>` : '<span></span>'}
-        ${next ? `<button type="button" class="btn-primary" data-route="${esc(next.id)}">${esc(next.num)} ${esc(next.title)} &rarr;</button>` : `<button type="button" class="btn-primary" data-route="downloads-resourcepack">Resource Pack ZIP &rarr;</button>`}
+        ${next ? `<button type="button" class="btn-primary" data-route="${esc(next.id)}">${esc(next.num)} ${esc(next.title)} &rarr;</button>` : `<button type="button" class="btn-primary" data-route="downloads-resourcepack">${esc(tr('wiki.extraRpLabel'))} &rarr;</button>`}
       </nav>
     `;
     bindFilters();
   }
 
-  function renderCurrentRoute() {
+  function renderCurrentRoute(skipAnim = false, preserveFilters = false) {
+    const prevFilters = preserveFilters ? {
+      ench: $('#ench-filter')?.value || '',
+      sword: $('#sword-filter')?.value || '',
+      cmd: $('#cmd-filter')?.value || ''
+    } : null;
     renderSidebar();
     if (activeRoute === 'downloads-resourcepack') renderDownloadsView();
     else if (activeRoute === 'guidebook-v2') renderGuidebookView();
@@ -461,8 +446,14 @@
       activeRoute = sec.id;
       renderSectionView(sec);
     }
+    if (prevFilters) {
+      for (const [sel, val] of [['#ench-filter', prevFilters.ench], ['#sword-filter', prevFilters.sword], ['#cmd-filter', prevFilters.cmd]]) {
+        const el = $(sel);
+        if (el && val) { el.value = val; el.dispatchEvent(new Event('input')); }
+      }
+    }
     const main = $('#article-main');
-    if (window.AmorfatiMotion && main) {
+    if (!skipAnim && window.AmorfatiMotion && main) {
       window.AmorfatiMotion.animateArticleEnter(main);
     }
   }
@@ -498,23 +489,38 @@
       : searchIndex.slice(0, 10);
     box.innerHTML = hits.length
       ? hits.map((h) => `<button type="button" class="search-hit" data-search-route="${esc(h.route)}"><span class="search-hit-cat">${esc(h.category)}</span><span class="search-hit-title">${esc(h.title)}</span><span class="search-hit-snippet">${esc((h.snippet || '').slice(0, 105))}</span></button>`).join('')
-      : '<div style="padding:18px;text-align:center;color:var(--text-muted)">Tidak ada topik Wiki yang cocok.</div>';
+      : `<div style="padding:18px;text-align:center;color:var(--text-muted)">${esc(tr('wiki.searchNoHits'))}</div>`;
   }
 
-  async function loadData() {
+  async function loadData(targetLang) {
+    const want = targetLang || lang();
+    const byLang = window.AMORFATI_WIKI_DATA_BY_LANG || {};
+    if (byLang[want]) return byLang[want];
+
     if (window.location.protocol !== 'file:') {
       try {
-        const res = await fetch('data/server-data.json', { cache: 'no-store' });
+        const file = want === 'en' ? 'data/server-data.en.json' : 'data/server-data.json';
+        const res = await fetch(file, { cache: 'no-store' });
         if (res.ok) return await res.json();
       } catch {}
     }
+    if (byLang.id) return byLang.id;
     if (window.AMORFATI_WIKI_DATA) return window.AMORFATI_WIKI_DATA;
     const res = await fetch('data/server-data.json');
     return await res.json();
   }
 
+  async function applyLanguageData(targetLang) {
+    wikiData = await loadData(targetLang);
+    searchIndex = buildSearchIndex(wikiData);
+    renderCurrentRoute(true, true);
+    if ($('#search-modal')?.classList.contains('open')) {
+      renderSearchResults($('#modal-search-input')?.value || '');
+    }
+  }
+
   async function init() {
-    wikiData = await loadData();
+    wikiData = await loadData(lang());
     searchIndex = buildSearchIndex(wikiData);
     const h = window.location.hash.replace(/^#/, '');
     if (h) activeRoute = h;
@@ -532,13 +538,13 @@
       const routeBtn = e.target.closest('[data-route]');
       if (routeBtn) { e.preventDefault(); navigateTo(routeBtn.getAttribute('data-route')); return; }
       const crateBtn = e.target.closest('[data-crate-tab]');
-      if (crateBtn) { activeCrateId = crateBtn.getAttribute('data-crate-tab'); renderCurrentRoute(); return; }
+      if (crateBtn) { activeCrateId = crateBtn.getAttribute('data-crate-tab'); renderCurrentRoute(true); return; }
       const cmdBtn = e.target.closest('[data-cmd-role]');
-      if (cmdBtn) { activeCmdRole = cmdBtn.getAttribute('data-cmd-role'); renderCurrentRoute(); return; }
+      if (cmdBtn) { activeCmdRole = cmdBtn.getAttribute('data-cmd-role'); renderCurrentRoute(true, true); return; }
       const enchBtn = e.target.closest('[data-ench-cat]');
-      if (enchBtn) { activeEnchCat = enchBtn.getAttribute('data-ench-cat'); renderCurrentRoute(); return; }
+      if (enchBtn) { activeEnchCat = enchBtn.getAttribute('data-ench-cat'); renderCurrentRoute(true, true); return; }
       const skillBtn = e.target.closest('[data-skill-cat]');
-      if (skillBtn) { activeSkillCat = skillBtn.getAttribute('data-skill-cat'); renderCurrentRoute(); return; }
+      if (skillBtn) { activeSkillCat = skillBtn.getAttribute('data-skill-cat'); renderCurrentRoute(true); return; }
       const searchHit = e.target.closest('[data-search-route]');
       if (searchHit) { closeSearchModal(); navigateTo(searchHit.getAttribute('data-search-route')); }
     });
@@ -560,11 +566,15 @@
       if (curHash && curHash !== activeRoute) { activeRoute = curHash; renderCurrentRoute(); }
     });
 
+    window.addEventListener('amorfati:langchange', (ev) => {
+      applyLanguageData(ev.detail.lang);
+    });
+
     renderCurrentRoute();
   }
 
   init().catch((err) => {
     const main = $('#article-main');
-    if (main) main.innerHTML = `<div class="callout tone-danger"><div class="callout-title">Gagal memuat Wiki</div><div class="callout-body">${esc(err.message)}</div></div>`;
+    if (main) main.innerHTML = `<div class="callout tone-danger"><div class="callout-title">${esc(tr('wiki.loadErrorTitle'))}</div><div class="callout-body">${esc(err.message)}</div></div>`;
   });
 })();

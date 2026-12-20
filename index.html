@@ -13,7 +13,6 @@
   <link rel="stylesheet" href="assets/css/design-system.css" />
   <link rel="stylesheet" href="assets/css/motion.css" />
   <style>
-    /* Hairline Dual-IP Strip right under the Masthead */
     .ip-strip {
       width: min(920px, calc(100% - 40px));
       margin: -36px auto 0;
@@ -41,8 +40,6 @@
       font-weight: 500;
       color: var(--text-primary);
     }
-
-    /* Editorial Narrative Band (Echoing Reference "Our Origin" Dive Reveal) */
     .about-band {
       padding: 72px 0 40px;
       text-align: center;
@@ -57,17 +54,8 @@
       color: var(--text-primary);
     }
     .narrative-accent { color: var(--color-tide-cyan); font-weight: 600; }
-
-    .carousel-band {
-      padding: 12px 0 72px;
-    }
-    .carousel-head {
-      text-align: center;
-      max-width: 620px;
-      margin: 0 auto 10px;
-    }
-
-    /* Deep Horizon Band (Echoing Reference "Oceanic Pharmacy" depth scene) */
+    .carousel-band { padding: 12px 0 72px; }
+    .carousel-head { text-align: center; max-width: 620px; margin: 0 auto 10px; }
     .horizon-cta {
       position: relative;
       overflow: hidden;
@@ -96,8 +84,6 @@
       margin-inline: auto;
       text-align: center;
     }
-
-    /* Alternating Showcase Rows (Echoing fd18765 .projects-section) */
     .showcase-band { padding: 16px 0 72px; }
     .featured-row {
       display: grid;
@@ -124,7 +110,6 @@
       color: var(--text-primary);
       margin: 0 0 10px;
     }
-
     .split-row {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -148,8 +133,6 @@
       margin: 0 0 10px;
     }
     .split-copy p { color: var(--text-secondary); margin: 0 0 16px; }
-
-    /* Quiet Numbered Wiki Directory (No boxy card grid) */
     .wiki-directory { padding: 16px 0 72px; }
     .directory-head {
       display: flex;
@@ -183,8 +166,6 @@
     }
     .dir-title { display: block; font-weight: 500; color: var(--text-primary); margin-bottom: 2px; }
     .dir-desc { display: block; font-size: 0.86rem; color: var(--text-muted); }
-
-    /* Bottom Contact & Community Band (Echoing fd18765 .contact-section) */
     .contact-band { padding: 16px 0 24px; }
     .qr-thumb {
       width: 96px;
@@ -194,7 +175,6 @@
       border-radius: 4px;
       margin-top: 12px;
     }
-
     @media (max-width: 860px) {
       .ip-strip { grid-template-columns: 1fr; margin-top: -20px; }
       .ip-cell + .ip-cell { border-left: none; border-top: 1px solid var(--border-hairline); }
@@ -208,20 +188,19 @@
 <body data-base="." data-nav="home">
   <div id="am-header"></div>
 
-  <!-- Full-bleed Atmospheric Masthead (Ocean Dive Parallax + Waterline Seam) -->
   <header class="masthead-hero">
     <div class="masthead-bg" data-parallax-bg="0.22" style="background-image: url('assets/img/old/bg-masthead.jpg');"></div>
     <div class="masthead-scrim"></div>
     <div class="wrap masthead-inner" data-parallax-hero>
-      <img src="assets/img/amorfati-logo.png" alt="Logo AMORFATI" class="masthead-emblem hero-arrive-1" width="84" height="73" />
-      <div class="tagline-rule hero-arrive-2">Season 2 &bull; Chronicles</div>
+      <img src="assets/img/amorfati-logo.png" data-i18n-alt="nav.logoAlt" alt="Logo AMORFATI" class="masthead-emblem hero-arrive-1" width="84" height="73" />
+      <div class="tagline-rule hero-arrive-2" data-i18n="home.tagline">Season 2 • Chronicles</div>
       <h1 class="display-title masthead-title hero-arrive-2">AMORFATI</h1>
-      <p class="masthead-sub hero-arrive-3">
-        A Song of Tide and Amber &mdash; Server Minecraft Survival RPG untuk pemain Java dan Bedrock dalam satu dunia yang berkesinambungan.
+      <p class="masthead-sub hero-arrive-3" data-i18n="home.subtitle">
+        A Song of Tide and Amber — Server Minecraft Survival RPG untuk pemain Java dan Bedrock dalam satu dunia yang berkesinambungan.
       </p>
       <div class="action-pair hero-arrive-4">
-        <a href="wiki/" class="btn-primary">Buka Ensiklopedia Wiki</a>
-        <a href="guide/" class="btn-secondary">Cara Bergabung</a>
+        <a href="wiki/" class="btn-primary" data-i18n="home.ctaWiki">Buka Ensiklopedia Wiki</a>
+        <a href="guide/" class="btn-secondary" data-i18n="home.ctaJoin">Cara Bergabung</a>
       </div>
     </div>
     <div class="waterline-seam" aria-hidden="true">
@@ -231,50 +210,47 @@
     </div>
   </header>
 
-  <!-- Official Dual Connection Addresses -->
-  <section class="ip-strip hero-arrive-5" aria-label="Alamat Koneksi Java dan Bedrock">
+  <section class="ip-strip hero-arrive-5" data-i18n-aria-label="home.ipAria" aria-label="Alamat Koneksi Java dan Bedrock">
     <div class="ip-cell">
       <div>
-        <div class="ip-label">Java Edition &middot; Versi 1.21.11 – 26.4</div>
+        <div class="ip-label" data-i18n="home.javaLabel">Java Edition · Versi 1.21.11 – 26.4</div>
         <div class="ip-value">amorfati.raznar.net</div>
       </div>
-      <button type="button" class="btn-compact" onclick="window.amorfatiCopy('amorfati.raznar.net', 'IP Java disalin: amorfati.raznar.net', this)">Salin</button>
+      <button type="button" class="btn-compact" data-i18n="common.copy" onclick="window.amorfatiCopyKey('amorfati.raznar.net', 'toast.javaCopied', this)">Salin</button>
     </div>
     <div class="ip-cell">
       <div>
-        <div class="ip-label">Bedrock Edition &middot; Android, iOS &amp; Windows</div>
-        <div class="ip-value">amorfatimc.raznar.net &middot; Port 19200</div>
+        <div class="ip-label" data-i18n="home.bedrockLabel">Bedrock Edition · Android, iOS &amp; Windows</div>
+        <div class="ip-value" data-i18n="home.bedrockVal">amorfatimc.raznar.net · Port 19200</div>
       </div>
-      <button type="button" class="btn-compact" onclick="window.amorfatiCopy('amorfatimc.raznar.net:19200', 'IP Bedrock disalin: amorfatimc.raznar.net Port 19200', this)">Salin</button>
+      <button type="button" class="btn-compact" data-i18n="common.copy" onclick="window.amorfatiCopyKey('amorfatimc.raznar.net:19200', 'toast.bedrockCopied', this)">Salin</button>
     </div>
   </section>
 
   <main>
-    <!-- Deep Ocean Stage: Narrative Reveal + Signature 3-Card Focus Carousel -->
     <div class="ocean-stage">
       <div class="ocean-rays" aria-hidden="true"></div>
       <div class="ocean-motes" aria-hidden="true"></div>
 
       <section class="wrap about-band" data-reveal="dive">
-        <span class="eyebrow-label">Our World</span>
-        <p class="narrative-statement">
+        <span class="eyebrow-label" data-i18n="home.ourWorld">Our World</span>
+        <p class="narrative-statement" data-i18n-html="home.narrativeHtml">
           Dibangun Holoclub Studios dengan mekanik <span class="narrative-accent">Survival Last Location</span>: ke mana pun langkahmu pergi sebelum keluar atau berpindah portal, posisimu tetap tersimpan. Kembangkan karakter lewat <em>ValhallaMMO</em>, pilihan Race &amp; Class, serta pangkat <em>AlonsoLeagues</em>.
         </p>
         <a href="about/" class="link-arrow" style="font-size:0.86rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;">
-          Selami Cerita AMORFATI <span class="arr">&raquo;</span>
+          <span data-i18n="home.diveStory">Selami Cerita AMORFATI</span> <span class="arr">&raquo;</span>
         </a>
       </section>
 
-      <!-- Signature Interactive 3-Card Focus Carousel (Replicated from reference 01->02->03) -->
-      <section class="wrap carousel-band" aria-label="Sorotan 5 Pilar Utama AMORFATI" data-reveal="dive">
+      <section class="wrap carousel-band" data-i18n-aria-label="home.pillarsAria" aria-label="Sorotan 5 Pilar Utama AMORFATI" data-reveal="dive">
         <div class="carousel-head">
-          <h2 class="section-heading">Lima Pilar Petualangan</h2>
-          <p class="subhead-lead" style="font-size:0.94rem;">Geser atau gunakan tombol navigasi untuk menjelajahi sistem inti server.</p>
+          <h2 class="section-heading" data-i18n="home.pillarsHeading">Lima Pilar Petualangan</h2>
+          <p class="subhead-lead" style="font-size:0.94rem;" data-i18n="home.pillarsSub">Geser atau gunakan tombol navigasi untuk menjelajahi sistem inti server.</p>
         </div>
 
         <div class="dive-carousel" data-dive-carousel data-initial-index="1">
           <div class="dive-carousel-viewport">
-            <div class="dive-carousel-track" role="tablist" aria-label="Pilar Fitur AMORFATI">
+            <div class="dive-carousel-track" role="tablist" data-i18n-aria-label="home.pillarsTablistAria" aria-label="Pilar Fitur AMORFATI">
               <article class="dive-card" role="tab" tabindex="0">
                 <div class="dive-card-top">
                   <div class="dive-card-badge" aria-hidden="true">
@@ -282,13 +258,13 @@
                   </div>
                   <span class="dive-card-num">01</span>
                 </div>
-                <h3 class="dive-card-title">Survival &amp; World</h3>
-                <div class="dive-card-tag">Last Location &bull; Claim &bull; Seasons</div>
+                <h3 class="dive-card-title" data-i18n="home.pillar1Title">Survival &amp; World</h3>
+                <div class="dive-card-tag" data-i18n="home.pillar1Tag">Last Location • Claim • Seasons</div>
                 <div class="dive-card-expand"><div>
-                  <p class="dive-card-desc">Posisi keluar tersimpan per UUID di dunia Survival tanpa batas tinggi bangunan. Lindungi markasmu lewat klaim GriefPrevention.</p>
+                  <p class="dive-card-desc" data-i18n="home.pillar1Desc">Posisi keluar tersimpan per UUID di dunia Survival tanpa batas tinggi bangunan. Lindungi markasmu lewat klaim GriefPrevention.</p>
                 </div></div>
                 <div class="dive-card-foot">
-                  <a href="wiki/#01-getting-started" class="dive-card-link">Pelajari <span aria-hidden="true">&rsaquo;</span></a>
+                  <a href="wiki/#01-getting-started" class="dive-card-link"><span data-i18n="home.learnMore">Pelajari</span> <span aria-hidden="true">&rsaquo;</span></a>
                 </div>
               </article>
 
@@ -299,13 +275,13 @@
                   </div>
                   <span class="dive-card-num">02</span>
                 </div>
-                <h3 class="dive-card-title">RPG, Race &amp; Class</h3>
-                <div class="dive-card-tag">ValhallaMMO &bull; 64 Swords &bull; Trinkets</div>
+                <h3 class="dive-card-title" data-i18n="home.pillar2Title">RPG, Race &amp; Class</h3>
+                <div class="dive-card-tag" data-i18n="home.pillar2Tag">ValhallaMMO • 64 Swords • Trinkets</div>
                 <div class="dive-card-expand"><div>
-                  <p class="dive-card-desc">Padukan 3 ras (Human, Elf, Dwarf), 9 Class via <code>/classdisplay</code>, 14 skill aktif ValhallaMMO, 64 senjata unik <code>/swords</code>, dan 10 artefak ValhallaTrinkets.</p>
+                  <p class="dive-card-desc" data-i18n-html="home.pillar2DescHtml">Padukan 3 ras (Human, Elf, Dwarf), 9 Class via <code>/classdisplay</code>, 14 skill aktif ValhallaMMO, 64 senjata unik <code>/swords</code>, dan 10 artefak ValhallaTrinkets.</p>
                 </div></div>
                 <div class="dive-card-foot">
-                  <a href="wiki/#02-player-progression" class="dive-card-link">Pelajari <span aria-hidden="true">&rsaquo;</span></a>
+                  <a href="wiki/#02-player-progression" class="dive-card-link"><span data-i18n="home.learnMore">Pelajari</span> <span aria-hidden="true">&rsaquo;</span></a>
                 </div>
               </article>
 
@@ -316,13 +292,13 @@
                   </div>
                   <span class="dive-card-num">03</span>
                 </div>
-                <h3 class="dive-card-title">Gacha &amp; Economy</h3>
-                <div class="dive-card-tag">Wave $20k &ndash; Destiny $100k</div>
+                <h3 class="dive-card-title" data-i18n="home.pillar3Title">Gacha &amp; Economy</h3>
+                <div class="dive-card-tag" data-i18n="home.pillar3Tag">Wave $20k – Destiny $100k</div>
                 <div class="dive-card-expand"><div>
-                  <p class="dive-card-desc">5 tier Crate berisi 150 hadiah terkurasi, diskon VIP 10%, sistem lelang <code>/ah</code>, bounty, serta hadiah Vote harian berupa Key Gacha acak.</p>
+                  <p class="dive-card-desc" data-i18n-html="home.pillar3DescHtml">5 tier Crate berisi 150 hadiah terkurasi, diskon VIP 10%, sistem lelang <code>/ah</code>, bounty, serta hadiah Vote harian berupa Key Gacha acak.</p>
                 </div></div>
                 <div class="dive-card-foot">
-                  <a href="wiki/#04-gacha-crates" class="dive-card-link">Pelajari <span aria-hidden="true">&rsaquo;</span></a>
+                  <a href="wiki/#04-gacha-crates" class="dive-card-link"><span data-i18n="home.learnMore">Pelajari</span> <span aria-hidden="true">&rsaquo;</span></a>
                 </div>
               </article>
 
@@ -333,13 +309,13 @@
                   </div>
                   <span class="dive-card-num">04</span>
                 </div>
-                <h3 class="dive-card-title">Cross-Play &amp; Voice</h3>
-                <div class="dive-card-tag">Java &amp; Bedrock Port 19200</div>
+                <h3 class="dive-card-title" data-i18n="home.pillar4Title">Cross-Play &amp; Voice</h3>
+                <div class="dive-card-tag" data-i18n="home.pillar4Tag">Java &amp; Bedrock Port 19200</div>
                 <div class="dive-card-expand"><div>
-                  <p class="dive-card-desc">Main bersama antara PC, Android, dan iOS lengkap dengan Voice Chat jarak dekat, ikon Rank 9px kompak, serta asisten AI <code>@sophy</code>.</p>
+                  <p class="dive-card-desc" data-i18n-html="home.pillar4DescHtml">Main bersama antara PC, Android, dan iOS lengkap dengan Voice Chat jarak dekat, ikon Rank 9px kompak, serta asisten AI <code>@sophy</code>.</p>
                 </div></div>
                 <div class="dive-card-foot">
-                  <a href="guide/#join-steps" class="dive-card-link">Pelajari <span aria-hidden="true">&rsaquo;</span></a>
+                  <a href="guide/#join-steps" class="dive-card-link"><span data-i18n="home.learnMore">Pelajari</span> <span aria-hidden="true">&rsaquo;</span></a>
                 </div>
               </article>
 
@@ -350,170 +326,168 @@
                   </div>
                   <span class="dive-card-num">05</span>
                 </div>
-                <h3 class="dive-card-title">Dungeon &amp; Nether 3&times;</h3>
-                <div class="dive-card-tag">21 Vault Key &bull; Ender Dragon</div>
+                <h3 class="dive-card-title" data-i18n="home.pillar5Title">Dungeon &amp; Nether 3×</h3>
+                <div class="dive-card-tag" data-i18n="home.pillar5Tag">21 Vault Key • Ender Dragon</div>
                 <div class="dive-card-expand"><div>
-                  <p class="dive-card-desc">Jelajahi Dungeons &amp; Taverns, taklukkan mob Nether 3&times; lebih kuat, dan siapkan party menghadapi Ender Dragon bermode enrage.</p>
+                  <p class="dive-card-desc" data-i18n="home.pillar5Desc">Jelajahi Dungeons &amp; Taverns, taklukkan mob Nether 3× lebih kuat, dan siapkan party menghadapi Ender Dragon bermode enrage.</p>
                 </div></div>
                 <div class="dive-card-foot">
-                  <a href="wiki/#07-dungeon-boss" class="dive-card-link">Pelajari <span aria-hidden="true">&rsaquo;</span></a>
+                  <a href="wiki/#07-dungeon-boss" class="dive-card-link"><span data-i18n="home.learnMore">Pelajari</span> <span aria-hidden="true">&rsaquo;</span></a>
                 </div>
               </article>
             </div>
           </div>
 
           <div class="dive-controls">
-            <button type="button" class="dive-nav-btn" data-carousel-prev aria-label="Pilar sebelumnya">&lsaquo; Sebelumnya</button>
-            <div class="dive-progress-dots" data-carousel-dots role="tablist" aria-label="Indikator slide"></div>
-            <button type="button" class="dive-nav-btn" data-carousel-next aria-label="Pilar berikutnya">Berikutnya &rsaquo;</button>
+            <button type="button" class="dive-nav-btn" data-carousel-prev data-i18n="common.prev" data-i18n-aria-label="common.prevAria" aria-label="Pilar sebelumnya">&lsaquo; Sebelumnya</button>
+            <div class="dive-progress-dots" data-carousel-dots role="tablist" data-i18n-aria-label="common.dotsAria" aria-label="Indikator slide"></div>
+            <button type="button" class="dive-nav-btn" data-carousel-next data-i18n="common.next" data-i18n-aria-label="common.nextAria" aria-label="Pilar berikutnya">Berikutnya &rsaquo;</button>
           </div>
           <div class="sr-only" aria-live="polite" data-carousel-status></div>
         </div>
       </section>
     </div>
 
-    <!-- Editorial Showcase (Alternating Layout with Dive Reveal) -->
-    <section class="wrap showcase-band" style="padding-top:56px;" aria-label="Ringkasan Pembaruan dan Fitur">
+    <section class="wrap showcase-band" style="padding-top:56px;" data-i18n-aria-label="home.showcaseAria" aria-label="Ringkasan Pembaruan dan Fitur">
       <article class="featured-row" data-reveal="dive">
         <div class="featured-media">
-          <img src="assets/img/old/demo-image-02.jpg" alt="Pemandangan hutan pinus dan menara fantasi AMORFATI di bawah awan senja" width="1080" height="600" />
+          <img src="assets/img/old/demo-image-02.jpg" data-i18n-alt="home.featAlt" alt="Pemandangan hutan pinus dan menara fantasi AMORFATI di bawah awan senja" width="1080" height="600" />
         </div>
         <div class="featured-copy">
           <span class="eyebrow-label" style="margin-bottom:8px;">Chronicles // 15</span>
-          <h2>Gacha &amp; The Nether 3&times;</h2>
-          <p style="color:var(--text-secondary); margin:0 0 14px;">
-            Harga Gacha Key diperbarui (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 dengan diskon VIP 10%), hadiah Vote harian berupa Key Gacha acak (Wave lebih tinggi hingga Destiny langka), dan seluruh mob di Nether kini diperkuat 3&times; HP serta Attack Damage.
+          <h2 data-i18n="home.featTitle">Gacha &amp; The Nether 3×</h2>
+          <p style="color:var(--text-secondary); margin:0 0 14px;" data-i18n="home.featBody">
+            Harga Gacha Key diperbarui (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 dengan diskon VIP 10%), hadiah Vote harian berupa Key Gacha acak (Wave lebih tinggi hingga Destiny langka), dan seluruh mob di Nether kini diperkuat 3× HP serta Attack Damage.
           </p>
-          <div><a href="updates/" class="link-arrow">Baca catatan pembaruan <span class="arr">&rarr;</span></a></div>
+          <div><a href="updates/" class="link-arrow"><span data-i18n="home.featCta">Baca catatan pembaruan</span> <span class="arr">&rarr;</span></a></div>
         </div>
       </article>
 
       <div class="split-row" data-reveal="dive">
         <div class="split-media">
-          <img src="assets/img/backdrop-harbor.jpg" alt="Pelabuhan senja AMORFATI" width="900" height="560" />
+          <img src="assets/img/backdrop-harbor.jpg" data-i18n-alt="home.split1Alt" alt="Pelabuhan senja AMORFATI" width="900" height="560" />
         </div>
         <div class="split-copy">
-          <h3>Sistem RPG, Race, Class &amp; 64 Senjata</h3>
-          <p>
+          <h3 data-i18n="home.split1Title">Sistem RPG, Race, Class &amp; 64 Senjata</h3>
+          <p data-i18n-html="home.split1BodyHtml">
             Pilih ras Human, Elf, atau Dwarf, padukan dengan 9 Class tempur melalui <code>/classdisplay</code>, dan buru 64 pedang unik beserta 10 Trinket melalui dungeon, gacha, maupun tempaan skill <code>/skills</code>.
           </p>
-          <div><a href="features/" class="link-arrow">Lihat fitur lengkap <span class="arr">&rarr;</span></a></div>
+          <div><a href="features/" class="link-arrow"><span data-i18n="home.split1Cta">Lihat fitur lengkap</span> <span class="arr">&rarr;</span></a></div>
         </div>
       </div>
 
       <div class="split-row" data-reveal="dive">
         <div class="split-copy order-first-mobile">
-          <h3>Setara untuk PC Java &amp; Mobile Bedrock</h3>
-          <p>
+          <h3 data-i18n="home.split2Title">Setara untuk PC Java &amp; Mobile Bedrock</h3>
+          <p data-i18n-html="home.split2BodyHtml">
             Hubungkan Java di <code>amorfati.raznar.net</code> atau Bedrock melalui <code>amorfatimc.raznar.net</code> Port <code>19200</code>. Ikon Rank dioptimalkan dengan ukuran kompak 9px, dukungan Voice Chat lintas platform, serta asisten AI Sophy via <code>@sophy</code>.
           </p>
-          <div><a href="guide/" class="link-arrow">Ikuti panduan bergabung <span class="arr">&rarr;</span></a></div>
+          <div><a href="guide/" class="link-arrow"><span data-i18n="home.split2Cta">Ikuti panduan bergabung</span> <span class="arr">&rarr;</span></a></div>
         </div>
         <div class="split-media">
-          <img src="assets/img/old/bg-signup.jpg" alt="Interior kabin kayu hangat AMORFATI bermandikan cahaya sore" width="800" height="500" />
+          <img src="assets/img/old/bg-signup.jpg" data-i18n-alt="home.split2Alt" alt="Interior kabin kayu hangat AMORFATI bermandikan cahaya sore" width="800" height="500" />
         </div>
       </div>
     </section>
 
-    <!-- Numbered Wiki Directory -->
-    <section class="wrap wiki-directory" aria-label="Daftar Kategori Wiki">
+    <section class="wrap wiki-directory" data-i18n-aria-label="home.dirAria" aria-label="Daftar Kategori Wiki">
       <div class="directory-head" data-reveal="fade">
         <div>
-          <h2 class="section-heading" style="margin:0;">Ensiklopedia Server</h2>
-          <p class="subhead-lead" style="font-size:0.94rem;">Semua sistem AMORFATI terdokumentasi per kategori.</p>
+          <h2 class="section-heading" style="margin:0;" data-i18n="home.dirHeading">Ensiklopedia Server</h2>
+          <p class="subhead-lead" style="font-size:0.94rem;" data-i18n="home.dirSub">Semua sistem AMORFATI terdokumentasi per kategori.</p>
         </div>
-        <a href="wiki/" class="btn-secondary">Buka Pencarian Wiki</a>
+        <a href="wiki/" class="btn-secondary" data-i18n="home.dirSearchCta">Buka Pencarian Wiki</a>
       </div>
 
       <div class="dir-grid" data-reveal-stagger="55">
         <a href="wiki/#01-getting-started" class="dir-item" data-reveal="fade">
           <span class="dir-num">01</span>
-          <span><span class="dir-title">Getting Started</span><span class="dir-desc">IP Java &amp; Bedrock, login akun, NPC Lobby, serta aturan dasar</span></span>
+          <span><span class="dir-title" data-i18n="home.dir01Title">Getting Started</span><span class="dir-desc" data-i18n="home.dir01Desc">IP Java &amp; Bedrock, login akun, NPC Lobby, serta aturan dasar</span></span>
         </a>
         <a href="wiki/#02-player-progression" class="dir-item" data-reveal="fade">
           <span class="dir-num">02</span>
-          <span><span class="dir-title">Player Progression</span><span class="dir-desc">3 Race, 9 Class tempur, ValhallaMMO, dan 31 pangkat AlonsoLeagues</span></span>
+          <span><span class="dir-title" data-i18n="home.dir02Title">Player Progression</span><span class="dir-desc" data-i18n="home.dir02Desc">3 Race, 9 Class tempur, ValhallaMMO, dan 31 pangkat AlonsoLeagues</span></span>
         </a>
         <a href="wiki/#03-combat-equipment" class="dir-item" data-reveal="fade">
           <span class="dir-num">03</span>
-          <span><span class="dir-title">Combat &amp; Equipment</span><span class="dir-desc">Katalog 64 MoreSwords, 10 Trinket, serta aturan enchant Anvil</span></span>
+          <span><span class="dir-title" data-i18n="home.dir03Title">Combat &amp; Equipment</span><span class="dir-desc" data-i18n="home.dir03Desc">Katalog 64 MoreSwords, 10 Trinket, serta aturan enchant Anvil</span></span>
         </a>
         <a href="wiki/#04-gacha-crates" class="dir-item" data-reveal="fade">
           <span class="dir-num">04</span>
-          <span><span class="dir-title">Gacha &amp; Crates</span><span class="dir-desc">150 hadiah terkurasi di 5 Crate (Wave $20k hingga Destiny $100k)</span></span>
+          <span><span class="dir-title" data-i18n="home.dir04Title">Gacha &amp; Crates</span><span class="dir-desc" data-i18n="home.dir04Desc">150 hadiah terkurasi di 5 Crate (Wave $20k hingga Destiny $100k)</span></span>
         </a>
         <a href="wiki/#05-economy" class="dir-item" data-reveal="fade">
           <span class="dir-num">05</span>
-          <span><span class="dir-title">Economy &amp; VIP</span><span class="dir-desc">/shop, lelang /ah, bounty, Vote Key, dan 7 keuntungan VIP</span></span>
+          <span><span class="dir-title" data-i18n="home.dir05Title">Economy &amp; VIP</span><span class="dir-desc" data-i18n="home.dir05Desc">/shop, lelang /ah, bounty, Vote Key, dan 7 keuntungan VIP</span></span>
         </a>
         <a href="wiki/#07-dungeon-boss" class="dir-item" data-reveal="fade">
           <span class="dir-num">07</span>
-          <span><span class="dir-title">Dungeon &amp; Boss</span><span class="dir-desc">Dungeons &amp; Taverns, 21 Vault Key, Nether 3&times;, dan Ender Dragon</span></span>
+          <span><span class="dir-title" data-i18n="home.dir07Title">Dungeon &amp; Boss</span><span class="dir-desc" data-i18n="home.dir07Desc">Dungeons &amp; Taverns, 21 Vault Key, Nether 3×, dan Ender Dragon</span></span>
         </a>
         <a href="wiki/#13-custom-content" class="dir-item" data-reveal="fade">
           <span class="dir-num">13</span>
-          <span><span class="dir-title">Custom World &amp; Enchants</span><span class="dir-desc">Custom biome &amp; struktur, 119 custom enchantment, pet naik level, dan mekanik unik</span></span>
+          <span><span class="dir-title" data-i18n="home.dir13Title">Custom World &amp; Enchants</span><span class="dir-desc" data-i18n="home.dir13Desc">Custom biome &amp; struktur, 119 custom enchantment, pet naik level, dan mekanik unik</span></span>
         </a>
         <a href="wiki/#guidebook-v2" class="dir-item" data-reveal="fade">
           <span class="dir-num">BK</span>
-          <span><span class="dir-title">Player Guidebook (18 Halaman)</span><span class="dir-desc">Pratinjau lengkap buku panduan in-game dari perintah /guide</span></span>
+          <span><span class="dir-title" data-i18n="home.dirBkTitle">Player Guidebook (18 Halaman)</span><span class="dir-desc" data-i18n="home.dirBkDesc">Pratinjau lengkap buku panduan in-game dari perintah /guide</span></span>
         </a>
         <a href="wiki/#downloads-resourcepack" class="dir-item" data-reveal="fade">
           <span class="dir-num">RP</span>
-          <span><span class="dir-title">Unduhan Resource Pack</span><span class="dir-desc">File ZIP Java &amp; .mcpack Bedrock versi resmi tanpa instalasi rumit</span></span>
+          <span><span class="dir-title" data-i18n="home.dirRpTitle">Unduhan Resource Pack</span><span class="dir-desc" data-i18n="home.dirRpDesc">File ZIP Java &amp; .mcpack Bedrock versi resmi tanpa instalasi rumit</span></span>
         </a>
       </div>
     </section>
 
-    <!-- Deep Horizon CTA Scene (Echoing Reference "Oceanic Pharmacy") -->
-    <section class="horizon-cta ocean-stage" aria-label="Siap Memulai Perjalanan">
+    <section class="horizon-cta ocean-stage" data-i18n-aria-label="home.horizonAria" aria-label="Siap Memulai Perjalanan">
       <div class="depth-bg" data-parallax-bg="0.16" style="background-image: url('assets/img/backdrop-harbor.jpg');"></div>
       <div class="depth-scrim"></div>
       <div class="ocean-rays" aria-hidden="true"></div>
       <div class="wrap horizon-inner" data-reveal="dive">
-        <span class="eyebrow-label" style="margin-bottom:10px;">Every Tide Begins</span>
-        <h2 class="display-title" style="font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px;">Mulai Pelayaranmu Sekarang</h2>
-        <p style="margin:0 auto 26px;max-width:560px;color:var(--text-secondary);">
+        <span class="eyebrow-label" style="margin-bottom:10px;" data-i18n="home.horizonEyebrow">Every Tide Begins</span>
+        <h2 class="display-title" style="font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px;" data-i18n="home.horizonTitle">Mulai Pelayaranmu Sekarang</h2>
+        <p style="margin:0 auto 26px;max-width:560px;color:var(--text-secondary);" data-i18n="home.horizonBody">
           Unduh Resource Pack resmi, pilih ras &amp; class pertamamu di Lobby, lalu taklukkan seluruh tantangan AMORFATI bersama komunitas Java dan Bedrock.
         </p>
         <div class="action-pair">
-          <a href="guide/#join-steps" class="btn-primary">Panduan Gabung Server</a>
-          <a href="wiki/#downloads-resourcepack" class="btn-secondary">Unduh Resource Pack</a>
+          <a href="guide/#join-steps" class="btn-primary" data-i18n="home.horizonCta1">Panduan Gabung Server</a>
+          <a href="wiki/#downloads-resourcepack" class="btn-secondary" data-i18n="home.horizonCta2">Unduh Resource Pack</a>
         </div>
       </div>
     </section>
 
-    <!-- 3-Column Community & Contact Band -->
-    <section class="wrap contact-band" style="padding-top:52px;" aria-label="Tautan Komunitas dan Dukungan Server">
+    <section class="wrap contact-band" style="padding-top:52px;" data-i18n-aria-label="home.contactAria" aria-label="Tautan Komunitas dan Dukungan Server">
       <div class="grid-3" data-reveal-stagger="75">
         <div class="surface-card" data-reveal="scale">
-          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);">Alamat Server</h3>
+          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);" data-i18n="home.addrTitle">Alamat Server</h3>
           <p style="margin:0 0 8px; color:var(--text-secondary);">Java: <code>amorfati.raznar.net</code></p>
           <p style="margin:0; color:var(--text-secondary);">Bedrock: <code>amorfatimc.raznar.net</code> (Port <code>19200</code>)</p>
         </div>
 
         <div class="surface-card" data-reveal="scale">
-          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);">Komunitas Resmi</h3>
-          <p style="margin:0 0 10px; color:var(--text-secondary);">
+          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);" data-i18n="home.commTitle">Komunitas Resmi</h3>
+          <p style="margin:0 0 10px; color:var(--text-secondary);" data-i18n-html="home.commBodyHtml">
             WhatsApp, Discord &amp; Instagram (<code>@amorfati_mc</code>) melalui <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener">linktr.ee/amorfatimc</a>.
           </p>
           <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" aria-label="QR Code Linktree AMORFATI">
-            <img src="assets/img/qr-linktree.svg" alt="QR Linktree AMORFATI" class="qr-thumb" width="96" height="96" />
+            <img src="assets/img/qr-linktree.svg" data-i18n-alt="home.qrAlt" alt="QR Linktree AMORFATI" class="qr-thumb" width="96" height="96" />
           </a>
         </div>
 
         <div class="surface-card" data-reveal="scale">
-          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);">Vote Harian Server</h3>
-          <p style="margin:0 0 12px; color:var(--text-secondary);">
-            Vote tiap hari di Minecraft-MP untuk memperoleh 1&times; Key Gacha acak (Wave hingga Destiny).
+          <h3 style="margin:0 0 8px; font-size:1rem; font-weight:600; color:var(--text-primary);" data-i18n="home.voteTitle">Vote Harian Server</h3>
+          <p style="margin:0 0 12px; color:var(--text-secondary);" data-i18n="home.voteBody">
+            Vote tiap hari di Minecraft-MP untuk memperoleh 1× Key Gacha acak (Wave hingga Destiny).
           </p>
-          <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-secondary">Buka Halaman Vote</a>
+          <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-secondary" data-i18n="home.voteCta">Buka Halaman Vote</a>
         </div>
       </div>
     </section>
   </main>
 
   <div id="am-footer"></div>
+  <script src="assets/js/locales-bundle.js"></script>
+  <script src="assets/js/i18n.js"></script>
   <script src="assets/js/site-shell.js"></script>
   <script src="assets/js/motion.js"></script>
 </body>
