@@ -37,7 +37,7 @@ en.statuses = {
 en.resourcePacks.autoUpdateNote = 'The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.';
 en.resourcePacks.packages[0].contents = [
   '46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)',
-  '5 C17 v3 3D Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign — 20 textures & 5 3D helmets)',
+  '5 C17 v4 Armor Sets (icon-matched 64x32 UVs + 5 helmets displaying 2D in GUI and 3D when worn on head)',
   '16 Gacha Relic Trinket icons + 96 enchanted_book.json Custom Model mappings',
   'Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)'
 ];
@@ -50,15 +50,24 @@ en.resourcePacks.packages[0].steps = [
 en.resourcePacks.packages[1].contents = [
   '2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)',
   'All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin',
-  '5 C17 v3 Armor Sets (64x32 UVs + attachables) & 16 Relic Trinket icons (36 item_texture.json entries) + manifest.json v3.0.0'
+  '5 C17 v4 Armor Sets (icon-matched 64x32 UVs + attachables) & 16 Relic Trinket icons (36 item_texture.json entries) + manifest.json v3.1.0'
 ];
 en.resourcePacks.packages[1].steps = [
   'Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).',
   'Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.',
   'Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).',
-  'If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.0.0.'
+  'If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.1.0.'
 ];
 en.resourcePacks.changelog = [
+  {
+    version: '3.1.0',
+    date: '2026-12-21',
+    notes: [
+      'Repainted all 5 C17 v4 64x32 worn armor UVs to match item icons (Abyssal deep purple, Lumina pearl white + sapphire blue, Tidewatcher vibrant teal, Ambercrest burnished gold, Destiny split Cyan/Gold).',
+      'Fixed Destiny Sovereign 3D helmet left/right split orientation to match both the icon and chestplate.',
+      'Added minecraft:select display_context dispatch to all 5 Java helmets: crisp 2D icon in GUI/Crates/SimpleRoll and sculpted 3D model when worn on head.'
+    ]
+  },
   {
     version: '3.0.0',
     date: '2026-12-20',

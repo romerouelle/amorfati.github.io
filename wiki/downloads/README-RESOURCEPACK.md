@@ -1,10 +1,10 @@
-# AMORFATI Resource Pack — Panduan Pemasangan Manual (v3.0.0)
+# AMORFATI Resource Pack — Panduan Pemasangan Manual (v3.1.0)
 **AMORFATI — A Song of Tide and Amber**  
-Diperbarui: `2026-12-20` (`Chronicles // 17`)
+Diperbarui: `2026-12-21` (`Chronicles // 17`)
 
-Paket ini berisi Resource Pack resmi AMORFATI **v3.0.0** yang menggabungkan:
+Paket ini berisi Resource Pack resmi AMORFATI **v3.1.0** yang menggabungkan:
 - **46 ikon Classic Pixel Square** (Rank AlonsoLeagues, Race, Class, VIP & Admin) + font PUA `\uE800 – \uE841`
-- **5 set Armor 3D C17 v3** (`Tidewatcher`, `Ambercrest`, `Abyssal`, `Lumina`, `Destiny Sovereign` — 20 tekstur item & 5 helm 3D / UV 64×32)
+- **5 set Armor C17 v4** (`Tidewatcher`, `Ambercrest`, `Abyssal`, `Lumina`, `Destiny Sovereign` — UV `64×32` selaras ikon, 5 helm ikon **2D di GUI / 3D saat dipakai di kepala**)
 - **16 ikon Relic Trinkets** eksklusif Gacha
 - Bundel aset server (`Stellarity`, `MoreSwords`, `ValhallaMMO`, `Fantasy Weapons`) untuk Java Edition
 
@@ -33,5 +33,5 @@ Paket ini berisi Resource Pack resmi AMORFATI **v3.0.0** yang menggabungkan:
      *(Pastikan `manifest.json`, `font/`, `textures/`, dan `attachables/` berada langsung di dalam folder tersebut, bukan di dalam folder ganda).*
    - **Windows 10/11**: Ekstrak isi ZIP ke:
      `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\resource_packs\AMORFATI_v3\`
-3. Buka Minecraft -> **Settings -> Global Resources -> My Packs** -> aktifkan **AMORFATI Resource Pack (Bedrock) v3.0.0**.
-4. **Tips Troubleshooting**: Jika ikon atau armor lama masih menempel, buka **Settings -> Storage -> Cached Data**, hapus cache Resource Pack AMORFATI versi lama, lalu aktifkan kembali v3.0.0.
+3. Buka Minecraft -> **Settings -> Global Resources -> My Packs** -> aktifkan **AMORFATI Resource Pack (Bedrock) v3.1.0**.
+4. **Tips Troubleshooting**: Jika ikon atau armor lama masih menempel, buka **Settings -> Storage -> Cached Data**, hapus cache Resource Pack AMORFATI versi lama, lalu aktifkan kembali v3.1.0.

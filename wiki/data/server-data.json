@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.0.0",
-    "updatedAt": "2026-12-20",
+    "version": "3.1.0",
+    "updatedAt": "2026-12-21",
     "autoUpdateNote": "Server menyediakan auto-download Resource Pack saat bergabung ke AMORFATI. Namun, jika Anda mengunduh paket ZIP manual di halaman ini, pembaruan versi baru tetap memerlukan unduhan ulang dan pemasangan manual dari Wiki ini.",
     "packages": [
       {
@@ -73,14 +73,14 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.0.0",
-        "date": "2026-12-20",
-        "sizeBytes": 8140243,
-        "sha256": "150d1219edddbe473b97d167f4a7d1bf79820fb4dfdfa24f022e1ee74e6e6f7f",
+        "version": "3.1.0",
+        "date": "2026-12-21",
+        "sizeBytes": 8142450,
+        "sha256": "1cc04e132e1ca391ed42a21b090810280986ca28fa98d5bccb1cda55bfa2ac17",
         "status": "AVAILABLE",
         "contents": [
           "46 Ikon Square Classic Pixel v2.0 (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, Admin)",
-          "5 Set Armor 3D C17 v3 (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign — 20 tekstur & 5 helm 3D)",
+          "5 Set Armor C17 v4 (UV 64x32 selaras ikon + 5 helm 2D GUI / 3D saat dipakai di kepala)",
           "16 Ikon Relic Trinkets Gacha + 96 pemetaan Custom Model enchanted_book.json",
           "Bundel Aset Server Live (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
         ],
@@ -97,27 +97,36 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.0.0",
-        "date": "2026-12-20",
-        "sizeBytes": 90295,
-        "sha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb",
+        "version": "3.1.0",
+        "date": "2026-12-21",
+        "sizeBytes": 90266,
+        "sha256": "371e0000a5b8f8295ee2e263f8b78b6d37429d842d3d667453559837a15271c0",
         "status": "AVAILABLE",
         "contents": [
           "Font Sprite glyph_E8.png 2048x2048 skala 1x native (9 px tinggi — anti kebesaran di HP)",
           "Seluruh 46 Ikon Rank, Class, Race, VIP & Admin bergaya Classic Pixel Square",
-          "5 Set Armor C17 v3 (UV 64x32 + attachables) & 16 Ikon Relic Trinkets (36 entri item_texture.json) + manifest.json v3.0.0"
+          "5 Set Armor C17 v4 (UV 64x32 selaras ikon + attachables) & 16 Ikon Relic Trinkets (36 entri item_texture.json) + manifest.json v3.1.0"
         ],
         "steps": [
           "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (gunakan ZArchiver/Files).",
           "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
           "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.0.0."
+          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.1.0."
         ],
-        "mcpackSizeBytes": 90295,
-        "mcpackSha256": "3265db962089bc7b4e66c0f17b3150264489e626b2511b2c17f2e3174149c6fb"
+        "mcpackSizeBytes": 90266,
+        "mcpackSha256": "371e0000a5b8f8295ee2e263f8b78b6d37429d842d3d667453559837a15271c0"
       }
     ],
     "changelog": [
+      {
+        "version": "3.1.0",
+        "date": "2026-12-21",
+        "notes": [
+          "Pengecatan ulang UV 64x32 kelima set Armor C17 v4 agar warna & pola selaras dengan ikon (Abyssal ungu penuh, Lumina putih mutiara + biru safir, Tidewatcher teal cerah, Ambercrest perunggu-emas, Destiny Belah Cyan/Gold).",
+          "Perbaikan arah split kiri/kanan pada model 3D Destiny Sovereign Helm agar identik dengan ikon & chestplate.",
+          "Menambahkan dispatch minecraft:select (display_context) pada 5 helm Java: ikon 2D tajam di GUI/Crate/SimpleRoll dan model 3D saat dipakai di kepala."
+        ]
+      },
       {
         "version": "3.0.0",
         "date": "2026-12-20",
