@@ -282,187 +282,311 @@
         "tier": "No Ranked",
         "key": "unranked",
         "points": 0,
-        "icon": "\\uE800"
+        "icon": "\\uE800",
+        "band": 0,
+        "benefit": "0% (Normal)",
+        "challenge": "1.00x HP/Dmg • 1.00x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Admiral IV",
         "key": "admiral_4",
         "points": 500,
-        "icon": "\\uE801"
+        "icon": "\\uE801",
+        "band": 0,
+        "benefit": "0% (Normal)",
+        "challenge": "1.00x HP/Dmg • 1.00x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Admiral III",
         "key": "admiral_3",
         "points": 1500,
-        "icon": "\\uE802"
+        "icon": "\\uE802",
+        "band": 0,
+        "benefit": "0% (Normal)",
+        "challenge": "1.00x HP/Dmg • 1.00x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Admiral II",
         "key": "admiral_2",
         "points": 3000,
-        "icon": "\\uE803"
+        "icon": "\\uE803",
+        "band": 0,
+        "benefit": "0% (Normal)",
+        "challenge": "1.00x HP/Dmg • 1.00x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Admiral I",
         "key": "admiral_1",
         "points": 5000,
-        "icon": "\\uE804"
+        "icon": "\\uE804",
+        "band": 1,
+        "benefit": "up to 2% Discount*",
+        "challenge": "1.10x HP • 1.08x Dmg • 1.20x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Archmage V",
         "key": "archmage_5",
         "points": 8000,
-        "icon": "\\uE805"
+        "icon": "\\uE805",
+        "band": 1,
+        "benefit": "up to 2% Discount*",
+        "challenge": "1.10x HP • 1.08x Dmg • 1.20x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Archmage IV",
         "key": "archmage_4",
         "points": 12000,
-        "icon": "\\uE806"
+        "icon": "\\uE806",
+        "band": 1,
+        "benefit": "up to 2% Discount*",
+        "challenge": "1.10x HP • 1.08x Dmg • 1.20x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Archmage III",
         "key": "archmage_3",
         "points": 17000,
-        "icon": "\\uE807"
+        "icon": "\\uE807",
+        "band": 1,
+        "benefit": "up to 2% Discount*",
+        "challenge": "1.10x HP • 1.08x Dmg • 1.20x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Archmage II",
         "key": "archmage_2",
         "points": 23000,
-        "icon": "\\uE808"
+        "icon": "\\uE808",
+        "band": 2,
+        "benefit": "up to 4% Discount*",
+        "challenge": "1.20x HP • 1.15x Dmg • 1.40x EXP",
+        "trinketUnlock": "Default Slots 1–3"
       },
       {
         "tier": "Archmage I",
         "key": "archmage_1",
         "points": 30000,
-        "icon": "\\uE809"
+        "icon": "\\uE809",
+        "band": 2,
+        "benefit": "up to 4% Discount*",
+        "challenge": "1.20x HP • 1.15x Dmg • 1.40x EXP",
+        "trinketUnlock": "Slot 4 Req. (Archmage I+)"
       },
       {
         "tier": "Master V",
         "key": "master_5",
         "points": 40000,
-        "icon": "\\uE80A"
+        "icon": "\\uE80A",
+        "band": 2,
+        "benefit": "up to 4% Discount*",
+        "challenge": "1.20x HP • 1.15x Dmg • 1.40x EXP",
+        "trinketUnlock": "Slot 4 Req. (Archmage I+)"
       },
       {
         "tier": "Master IV",
         "key": "master_4",
         "points": 52000,
-        "icon": "\\uE80B"
+        "icon": "\\uE80B",
+        "band": 2,
+        "benefit": "up to 4% Discount*",
+        "challenge": "1.20x HP • 1.15x Dmg • 1.40x EXP",
+        "trinketUnlock": "Slot 4 Req. (Archmage I+)"
       },
       {
         "tier": "Master III",
         "key": "master_3",
         "points": 66000,
-        "icon": "\\uE80C"
+        "icon": "\\uE80C",
+        "band": 3,
+        "benefit": "up to 6% Discount*",
+        "challenge": "1.35x HP • 1.25x Dmg • 1.70x EXP",
+        "trinketUnlock": "Slot 4 Req. (Archmage I+)"
       },
       {
         "tier": "Master II",
         "key": "master_2",
         "points": 82000,
-        "icon": "\\uE80D"
+        "icon": "\\uE80D",
+        "band": 3,
+        "benefit": "up to 6% Discount*",
+        "challenge": "1.35x HP • 1.25x Dmg • 1.70x EXP",
+        "trinketUnlock": "Slot 4 Req. (Archmage I+)"
       },
       {
         "tier": "Master I",
         "key": "master_1",
         "points": 100000,
-        "icon": "\\uE80E"
+        "icon": "\\uE80E",
+        "band": 3,
+        "benefit": "up to 6% Discount*",
+        "challenge": "1.35x HP • 1.25x Dmg • 1.70x EXP",
+        "trinketUnlock": "Slot 5 Req. (Master I+)"
       },
       {
         "tier": "Knight V",
         "key": "knight_5",
         "points": 125000,
-        "icon": "\\uE80F"
+        "icon": "\\uE80F",
+        "band": 3,
+        "benefit": "up to 6% Discount*",
+        "challenge": "1.35x HP • 1.25x Dmg • 1.70x EXP",
+        "trinketUnlock": "Slot 5 Req. (Master I+)"
       },
       {
         "tier": "Knight IV",
         "key": "knight_4",
         "points": 155000,
-        "icon": "\\uE810"
+        "icon": "\\uE810",
+        "band": 4,
+        "benefit": "up to 8% Discount*",
+        "challenge": "1.50x HP • 1.40x Dmg • 2.10x EXP",
+        "trinketUnlock": "Slot 5 Req. (Master I+)"
       },
       {
         "tier": "Knight III",
         "key": "knight_3",
         "points": 190000,
-        "icon": "\\uE811"
+        "icon": "\\uE811",
+        "band": 4,
+        "benefit": "up to 8% Discount*",
+        "challenge": "1.50x HP • 1.40x Dmg • 2.10x EXP",
+        "trinketUnlock": "Slot 5 Req. (Master I+)"
       },
       {
         "tier": "Knight II",
         "key": "knight_2",
         "points": 230000,
-        "icon": "\\uE812"
+        "icon": "\\uE812",
+        "band": 4,
+        "benefit": "up to 8% Discount*",
+        "challenge": "1.50x HP • 1.40x Dmg • 2.10x EXP",
+        "trinketUnlock": "Slot 5 Req. (Master I+)"
       },
       {
         "tier": "Knight I",
         "key": "knight_1",
         "points": 275000,
-        "icon": "\\uE813"
+        "icon": "\\uE813",
+        "band": 5,
+        "benefit": "up to 10% Discount*",
+        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP",
+        "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
         "tier": "Chief V",
         "key": "chief_5",
         "points": 330000,
-        "icon": "\\uE814"
+        "icon": "\\uE814",
+        "band": 5,
+        "benefit": "up to 10% Discount*",
+        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP",
+        "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
         "tier": "Chief IV",
         "key": "chief_4",
         "points": 395000,
-        "icon": "\\uE815"
+        "icon": "\\uE815",
+        "band": 5,
+        "benefit": "up to 10% Discount*",
+        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP",
+        "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
         "tier": "Chief III",
         "key": "chief_3",
         "points": 470000,
-        "icon": "\\uE816"
+        "icon": "\\uE816",
+        "band": 6,
+        "benefit": "up to 12% Discount*",
+        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP",
+        "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
         "tier": "Chief II",
         "key": "chief_2",
         "points": 555000,
-        "icon": "\\uE817"
+        "icon": "\\uE817",
+        "band": 6,
+        "benefit": "up to 12% Discount*",
+        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP",
+        "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
         "tier": "Chief I",
         "key": "chief_1",
         "points": 650000,
-        "icon": "\\uE818"
+        "icon": "\\uE818",
+        "band": 7,
+        "benefit": "up to 15% Discount*",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
         "tier": "Grand Admiral V",
         "key": "grand_admiral_5",
         "points": 760000,
-        "icon": "\\uE819"
+        "icon": "\\uE819",
+        "band": 7,
+        "benefit": "up to 15% Discount*",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
         "tier": "Grand Admiral IV",
         "key": "grand_admiral_4",
         "points": 880000,
-        "icon": "\\uE81A"
+        "icon": "\\uE81A",
+        "band": 7,
+        "benefit": "up to 15% Discount*",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
         "tier": "Grand Admiral III",
         "key": "grand_admiral_3",
         "points": 1010000,
-        "icon": "\\uE81B"
+        "icon": "\\uE81B",
+        "band": 8,
+        "benefit": "up to 20% Discount*",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
         "tier": "Grand Admiral II",
         "key": "grand_admiral_2",
         "points": 1150000,
-        "icon": "\\uE81C"
+        "icon": "\\uE81C",
+        "band": 8,
+        "benefit": "up to 20% Discount*",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
         "tier": "Grand Admiral I",
         "key": "grand_admiral_1",
         "points": 1300000,
-        "icon": "\\uE81D"
+        "icon": "\\uE81D",
+        "band": 8,
+        "benefit": "up to 20% Discount*",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
         "tier": "Conqueror",
         "key": "conqueror",
         "points": 1500000,
-        "icon": "\\uE81E"
+        "icon": "\\uE81E",
+        "band": 9,
+        "benefit": "up to 25% Discount* (Cap)",
+        "challenge": "2.50x HP/Dmg • 5.00x EXP",
+        "trinketUnlock": "Slot 7 Req. (Chief I+)"
       }
     ],
     "vipBenefits": [
@@ -2823,7 +2947,102 @@
           "type": "table",
           "heading": "31 AlonsoLeagues Rank Tiers",
           "tableRef": "ranks",
-          "note": "Earn League Points through combat, quests, and Gacha rewards to climb from No Ranked (0 points) to Conqueror (1,500,000 points)."
+          "note": "*Estimated Dynamic Rank-Based Privilege benefits (composite score: 40% AlonsoLeagues + 35% ValhallaMMO + 25% Skills; max 25% discount via max(Rank, VIP) across Gacha Keys, /home, /back, Shop Buy, and /repair). Dynamic World Difficulty is currently STAGED in monitoring mode."
+        },
+        {
+          "type": "table",
+          "heading": "Benefits & Challenge Scaling per Progress Tier",
+          "headers": [
+            "Progress Score",
+            "Equivalent Rank Tier",
+            "Mob HP / Dmg",
+            "Player Damage",
+            "EXP Bonus",
+            "Max Discount*"
+          ],
+          "rows": [
+            [
+              "0–9",
+              "No Ranked – Admiral II",
+              "1.00x / 1.00x",
+              "100%",
+              "1.00x",
+              "0%"
+            ],
+            [
+              "10–19",
+              "Admiral I – Archmage III",
+              "1.10x / 1.08x",
+              "97%",
+              "1.20x",
+              "2%"
+            ],
+            [
+              "20–29",
+              "Archmage II – Archmage I",
+              "1.20x / 1.15x",
+              "94%",
+              "1.40x",
+              "4%"
+            ],
+            [
+              "30–39",
+              "Master V – Master III",
+              "1.35x / 1.25x",
+              "90%",
+              "1.70x",
+              "6%"
+            ],
+            [
+              "40–49",
+              "Master II – Knight IV",
+              "1.50x / 1.40x",
+              "85%",
+              "2.10x",
+              "8%"
+            ],
+            [
+              "50–59",
+              "Knight III – Knight I",
+              "1.70x / 1.55x",
+              "80%",
+              "2.50x",
+              "10%"
+            ],
+            [
+              "60–69",
+              "Chief V – Chief III",
+              "1.90x / 1.75x",
+              "75%",
+              "3.00x",
+              "12%"
+            ],
+            [
+              "70–79",
+              "Chief II – Grand Admiral V",
+              "2.10x / 2.00x",
+              "70%",
+              "3.60x",
+              "15%"
+            ],
+            [
+              "80–89",
+              "Grand Admiral IV – Grand Admiral III",
+              "2.30x / 2.25x",
+              "65%",
+              "4.30x",
+              "20%"
+            ],
+            [
+              "90–100",
+              "Grand Admiral II – Conqueror",
+              "2.50x / 2.50x",
+              "60%",
+              "5.00x",
+              "25%"
+            ]
+          ],
+          "note": "Run /progress in-game after the maintenance update goes live to view your exact score, tier, and active discount."
         },
         {
           "type": "table",
@@ -3639,6 +3858,18 @@
           "note": "To browse interactive per-level skill cards and category filters, also visit section 02 — Player Progression."
         },
         {
+          "type": "list",
+          "heading": "How to Level Up ValhallaMMO Skills Fast",
+          "items": [
+            "1. Track your progress and unlockable perks via /skills — every skill has active and passive perk branches you can unlock as you level up.",
+            "2. Pick matching Race & Class synergies: Human (+10% all EXP), Dwarf (+20% Mining/Smithing/Heavy Weapons), Elf (+20% Enchanting/Archery/Light Weapons).",
+            "3. Stack Party & VIP boosts: playing in a /party shares nearby EXP, and VIP players receive a +20% ValhallaMMO EXP boost.",
+            "4. Combat (Heavy/Light Weapons, Archery, Armor): clear mobs in Dungeons, night-time Overworld, or The Nether (3× tougher & more rewarding). Take controlled hits in heavy/light armor to train armor skills.",
+            "5. Crafting (Smithing, Enchanting, Alchemy): forge and repair your own gear at Crafting Tables/Anvils, enchant at Enchanting Tables, and collect brewed potions directly from Brewing Stands (avoid early hopper extraction).",
+            "6. Gathering (Mining, Woodcutting, Digging, Farming, Fishing): mine ores consistently, fell trees, excavate terrain, harvest mature seasonal crops, and fish for rare loot."
+          ]
+        },
+        {
           "type": "table",
           "heading": "Content Packages",
           "headers": [
@@ -3951,6 +4182,72 @@
           "tone": "amber",
           "title": "Data Safety Guarantee During the 3-Slot Transition",
           "body": "When the 3-slot default policy rolls out in upcoming maintenance, migration runs idempotently per UUID: Slots 1–3 are untouched, and any Trinket in Slot 4+ is moved intact (preserving all metadata & NBT) to the player’s inventory or a safe claim storage if their inventory is full. No existing Trinket will be lost or duplicated."
+        },
+        {
+          "type": "table",
+          "heading": "How to Unlock More Trinket Slots (Slots 4–7)",
+          "headers": [
+            "Slot",
+            "Permission",
+            "Vault Cost",
+            "Rank Req. (AlonsoLeagues)",
+            "Power Req. (ValhallaMMO)",
+            "Required Material"
+          ],
+          "rows": [
+            [
+              "Slots 1–3",
+              "Default (Free)",
+              "$0",
+              "No Ranked (0 pts)",
+              "Lv.0",
+              "None"
+            ],
+            [
+              "Slot 4",
+              "trinkets.slot.4",
+              "$250,000",
+              "Archmage I (30,000 pts)",
+              "Lv.60",
+              "4x Netherite Ingot"
+            ],
+            [
+              "Slot 5",
+              "trinkets.slot.5",
+              "$750,000",
+              "Master I (100,000 pts)",
+              "Lv.120",
+              "8x Echo Shard"
+            ],
+            [
+              "Slot 6",
+              "trinkets.slot.6",
+              "$1,500,000",
+              "Knight I (275,000 pts)",
+              "Lv.200",
+              "2x Heart of the Sea"
+            ],
+            [
+              "Slot 7",
+              "trinkets.slot.7",
+              "$3,000,000",
+              "Chief I (650,000 pts)",
+              "Lv.300",
+              "2x Nether Star"
+            ]
+          ],
+          "note": "STATUS: PENDING MAINTENANCE (ready for activation on the next maintenance restart). Unlocks are permanent per UUID and automatically synced to LuckPerms."
+        },
+        {
+          "type": "list",
+          "heading": "Steps to Unlock Additional Slots",
+          "items": [
+            "1. Type /trinketslots to view your currently unlocked slots and exact requirements for the next slot.",
+            "2. Make sure your Vault balance, AlonsoLeagues Rank Points, ValhallaMMO Power level, and required materials are in your inventory.",
+            "3. Run /trinketslots unlock <4|5|6|7> (example: /trinketslots unlock 4).",
+            "4. Once verified, the fee and materials are deducted automatically, the slot unlocks permanently, and you can immediately equip a Trinket inside /trinkets.",
+            "5. If any legacy Trinkets were moved during the 3-slot transition, clear inventory space and run /trinketclaim to retrieve them intact."
+          ]
         }
       ]
     }

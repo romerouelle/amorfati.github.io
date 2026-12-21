@@ -981,6 +981,109 @@ en.dataTables.trinketCatalog = en.dataTables.trinketCatalog.map((t) => ({
   ...(trinketEnMap[t.id] || {})
 }));
 
+// Natural English rank benefits, challenge scaling & trinket slot unlock milestones
+en.dataTables.ranks = en.dataTables.ranks.map((r) => {
+  const pts = Number(r.points || 0);
+  let benefit = '0% (Normal)';
+  let challenge = '1.00x HP/Dmg • 1.00x EXP';
+  if (pts >= 1_500_000) { benefit = 'up to 25% Discount* (Cap)'; challenge = '2.50x HP/Dmg • 5.00x EXP'; }
+  else if (pts >= 1_010_000) { benefit = 'up to 20% Discount*'; challenge = '2.30x HP • 2.25x Dmg • 4.30x EXP'; }
+  else if (pts >= 650_000) { benefit = 'up to 15% Discount*'; challenge = '2.10x HP • 2.00x Dmg • 3.60x EXP'; }
+  else if (pts >= 470_000) { benefit = 'up to 12% Discount*'; challenge = '1.90x HP • 1.75x Dmg • 3.00x EXP'; }
+  else if (pts >= 275_000) { benefit = 'up to 10% Discount*'; challenge = '1.70x HP • 1.55x Dmg • 2.50x EXP'; }
+  else if (pts >= 155_000) { benefit = 'up to 8% Discount*'; challenge = '1.50x HP • 1.40x Dmg • 2.10x EXP'; }
+  else if (pts >= 66_000) { benefit = 'up to 6% Discount*'; challenge = '1.35x HP • 1.25x Dmg • 1.70x EXP'; }
+  else if (pts >= 23_000) { benefit = 'up to 4% Discount*'; challenge = '1.20x HP • 1.15x Dmg • 1.40x EXP'; }
+  else if (pts >= 5_000) { benefit = 'up to 2% Discount*'; challenge = '1.10x HP • 1.08x Dmg • 1.20x EXP'; }
+
+  let trinketUnlock = 'Default Slots 1–3';
+  if (pts >= 650_000) trinketUnlock = 'Slot 7 Req. (Chief I+)';
+  else if (pts >= 275_000) trinketUnlock = 'Slot 6 Req. (Knight I+)';
+  else if (pts >= 100_000) trinketUnlock = 'Slot 5 Req. (Master I+)';
+  else if (pts >= 30_000) trinketUnlock = 'Slot 4 Req. (Archmage I+)';
+
+  return { ...r, benefit, challenge, trinketUnlock };
+});
+
+// Enrich EN Section 02 with Dynamic Rank Benefit table
+const enSec02 = en.sections.find((s) => s.id === '02-player-progression');
+if (enSec02) {
+  const rankBlkIdx = enSec02.blocks.findIndex((b) => b.tableRef === 'ranks');
+  if (rankBlkIdx !== -1) {
+    enSec02.blocks[rankBlkIdx].note = '*Estimated Dynamic Rank-Based Privilege benefits (composite score: 40% AlonsoLeagues + 35% ValhallaMMO + 25% Skills; max 25% discount via max(Rank, VIP) across Gacha Keys, /home, /back, Shop Buy, and /repair). Dynamic World Difficulty is currently STAGED in monitoring mode.';
+  }
+  const existing = enSec02.blocks.findIndex((b) => b.heading && b.heading.includes('Rincian Benefit'));
+  const tableEn = {
+    type: 'table',
+    heading: 'Benefits & Challenge Scaling per Progress Tier',
+    headers: ['Progress Score', 'Equivalent Rank Tier', 'Mob HP / Dmg', 'Player Damage', 'EXP Bonus', 'Max Discount*'],
+    rows: [
+      ['0–9', 'No Ranked – Admiral II', '1.00x / 1.00x', '100%', '1.00x', '0%'],
+      ['10–19', 'Admiral I – Archmage III', '1.10x / 1.08x', '97%', '1.20x', '2%'],
+      ['20–29', 'Archmage II – Archmage I', '1.20x / 1.15x', '94%', '1.40x', '4%'],
+      ['30–39', 'Master V – Master III', '1.35x / 1.25x', '90%', '1.70x', '6%'],
+      ['40–49', 'Master II – Knight IV', '1.50x / 1.40x', '85%', '2.10x', '8%'],
+      ['50–59', 'Knight III – Knight I', '1.70x / 1.55x', '80%', '2.50x', '10%'],
+      ['60–69', 'Chief V – Chief III', '1.90x / 1.75x', '75%', '3.00x', '12%'],
+      ['70–79', 'Chief II – Grand Admiral V', '2.10x / 2.00x', '70%', '3.60x', '15%'],
+      ['80–89', 'Grand Admiral IV – Grand Admiral III', '2.30x / 2.25x', '65%', '4.30x', '20%'],
+      ['90–100', 'Grand Admiral II – Conqueror', '2.50x / 2.50x', '60%', '5.00x', '25%']
+    ],
+    note: 'Run /progress in-game after the maintenance update goes live to view your exact score, tier, and active discount.'
+  };
+  if (existing !== -1) enSec02.blocks[existing] = tableEn;
+  else enSec02.blocks.splice(rankBlkIdx !== -1 ? rankBlkIdx + 1 : 2, 0, tableEn);
+}
+
+// Enrich EN Section 14 (How to level up ValhallaMMO skills)
+const enSec14 = en.sections.find((s) => s.id === '14-valhallammo');
+if (enSec14) {
+  const enList = {
+    type: 'list',
+    heading: 'How to Level Up ValhallaMMO Skills Fast',
+    items: [
+      '1. Track your progress and unlockable perks via /skills — every skill has active and passive perk branches you can unlock as you level up.',
+      '2. Pick matching Race & Class synergies: Human (+10% all EXP), Dwarf (+20% Mining/Smithing/Heavy Weapons), Elf (+20% Enchanting/Archery/Light Weapons).',
+      '3. Stack Party & VIP boosts: playing in a /party shares nearby EXP, and VIP players receive a +20% ValhallaMMO EXP boost.',
+      '4. Combat (Heavy/Light Weapons, Archery, Armor): clear mobs in Dungeons, night-time Overworld, or The Nether (3× tougher & more rewarding). Take controlled hits in heavy/light armor to train armor skills.',
+      '5. Crafting (Smithing, Enchanting, Alchemy): forge and repair your own gear at Crafting Tables/Anvils, enchant at Enchanting Tables, and collect brewed potions directly from Brewing Stands (avoid early hopper extraction).',
+      '6. Gathering (Mining, Woodcutting, Digging, Farming, Fishing): mine ores consistently, fell trees, excavate terrain, harvest mature seasonal crops, and fish for rare loot.'
+    ]
+  };
+  if (!enSec14.blocks.some((b) => b.heading === enList.heading)) enSec14.blocks.splice(4, 0, enList);
+}
+
+// Enrich EN Section 15 (How to upgrade/unlock Trinket slots 4-7)
+const enSec15 = en.sections.find((s) => s.id === '15-valhallatrinkets');
+if (enSec15 && !enSec15.blocks.some((b) => b.heading === 'How to Unlock More Trinket Slots (Slots 4–7)')) {
+  enSec15.blocks.push(
+    {
+      type: 'table',
+      heading: 'How to Unlock More Trinket Slots (Slots 4–7)',
+      headers: ['Slot', 'Permission', 'Vault Cost', 'Rank Req. (AlonsoLeagues)', 'Power Req. (ValhallaMMO)', 'Required Material'],
+      rows: [
+        ['Slots 1–3', 'Default (Free)', '$0', 'No Ranked (0 pts)', 'Lv.0', 'None'],
+        ['Slot 4', 'trinkets.slot.4', '$250,000', 'Archmage I (30,000 pts)', 'Lv.60', '4x Netherite Ingot'],
+        ['Slot 5', 'trinkets.slot.5', '$750,000', 'Master I (100,000 pts)', 'Lv.120', '8x Echo Shard'],
+        ['Slot 6', 'trinkets.slot.6', '$1,500,000', 'Knight I (275,000 pts)', 'Lv.200', '2x Heart of the Sea'],
+        ['Slot 7', 'trinkets.slot.7', '$3,000,000', 'Chief I (650,000 pts)', 'Lv.300', '2x Nether Star']
+      ],
+      note: 'STATUS: PENDING MAINTENANCE (ready for activation on the next maintenance restart). Unlocks are permanent per UUID and automatically synced to LuckPerms.'
+    },
+    {
+      type: 'list',
+      heading: 'Steps to Unlock Additional Slots',
+      items: [
+        '1. Type /trinketslots to view your currently unlocked slots and exact requirements for the next slot.',
+        '2. Make sure your Vault balance, AlonsoLeagues Rank Points, ValhallaMMO Power level, and required materials are in your inventory.',
+        '3. Run /trinketslots unlock <4|5|6|7> (example: /trinketslots unlock 4).',
+        '4. Once verified, the fee and materials are deducted automatically, the slot unlocks permanently, and you can immediately equip a Trinket inside /trinkets.',
+        '5. If any legacy Trinkets were moved during the 3-slot transition, clear inventory space and run /trinketclaim to retrieve them intact.'
+      ]
+    }
+  );
+}
+
 // 18 Guidebook Pages (each verified <= 255 chars and <= 14 visual lines!)
 en.guidebook.pages = [
   '§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate\'s harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!',
