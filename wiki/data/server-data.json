@@ -4250,6 +4250,151 @@
           ]
         }
       ]
+    },
+    {
+      "id": "16-pvp-arena",
+      "num": "16",
+      "title": "PvP Arena & Minigames",
+      "subtitle": "The Trials of Tide and Amber — 1v1 Duel, 2v2 Team Duel, FFA (3–5 Pemain), 3 Arena Unik, Mutual Kit Agreement, Spectator & Reward 15%.",
+      "status": "STAGED",
+      "icon": "sword",
+      "toc": [
+        "Overview & Tiga Arena",
+        "Alur Pertandingan Tunggal",
+        "Mode 1v1, 2v2 & FFA",
+        "Arena Kit vs Personal Kit",
+        "Sistem Reward & Betting 15%",
+        "Spectator, Antrean & Rules",
+        "FAQ & Troubleshooting"
+      ],
+      "blocks": [
+        {
+          "type": "badges",
+          "items": [
+            {
+              "label": "AMORFATI CUSTOM FEATURE",
+              "tone": "custom"
+            },
+            {
+              "label": "PENDING MAINTENANCE",
+              "tone": "dev"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "heading": "Overview & Tiga Arena",
+          "paragraphs": [
+            "The Trials of Tide and Amber adalah sistem PvP kompetitif utama AMORFATI yang menyatukan tiga mode pertandingan (1v1 Duel, 2v2 Team Duel, dan Free For All) di bawah satu sesi arena global: hanya SATU pertandingan aktif boleh berjalan pada satu waktu. Pemain lain menunggu di antrean (/pvp queue) atau menonton langsung lewat /pvp spectate."
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Tiga Arena Unik",
+          "items": [
+            {
+              "title": "01. The Abyssal Covenant",
+              "meta": "1v1 DUEL • 89 × 32 × 85",
+              "body": "Arena utama berdasarkan map referensi resmi AMORFATI: reruntuhan batu kuno, menara kayu gelap, lentera amber hangat, dan pencahayaan mistis."
+            },
+            {
+              "title": "02. The Twin Tides",
+              "meta": "2v2 TEAM DUEL • 91 × 32 × 67",
+              "body": "Dua pulau oktagonal berhadapan yang dihubungkan jembatan maritim besar, pilar suar Team Tide vs Team Amber, dan balkon spectator di atas perimeter."
+            },
+            {
+              "title": "03. The Eternal Maelstrom",
+              "meta": "FFA (3–5 Pemain) • 85 × 34 × 85",
+              "body": "Colosseum laut melingkar dengan pusaran maelstrom di tengah, 4 jembatan salib menuju altar amber, 5 platform spawn seimbang, dan kristal ungu/amber melayang."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Mode 1v1, 2v2 & FFA",
+          "headers": [
+            "Mode",
+            "Arena",
+            "Peserta",
+            "Format & Target",
+            "Aturan Reward"
+          ],
+          "rows": [
+            [
+              "1v1 Duel",
+              "The Abyssal Covenant",
+              "2 Pemain",
+              "Best of 3 (menang 2 ronde)",
+              "Pemenang terima 15% balance yang kalah"
+            ],
+            [
+              "2v2 Team Duel",
+              "The Twin Tides",
+              "4 Pemain (2 Tim)",
+              "Best of 3 • Friendly Fire OFF",
+              "15% balance tiap pemain kalah dibagi rata ke tim pemenang"
+            ],
+            [
+              "Free For All (FFA)",
+              "The Eternal Maelstrom",
+              "3–5 Pemain",
+              "Target 10 Kill / 5 Menit (Tiebreaker)",
+              "Pool 15% dari pemain non-pemenang dibagi sesuai kill (kill paling sedikit = $0)"
+            ]
+          ],
+          "note": "Seluruh statistik (wins, losses, kills, deaths, total rewards, best FFA kills) dipisahkan per mode di database SQLite."
+        },
+        {
+          "type": "table",
+          "heading": "Arena Kit vs Personal Kit",
+          "headers": [
+            "Opsi Kit",
+            "Isi Peralatan",
+            "Aturan Kesepakatan"
+          ],
+          "rows": [
+            [
+              "Arena Kit",
+              "Full Netherite Protection IV Unbreaking III, pilihan senjata (/pvp weapon sword|axe|mace + 32 Wind Charge khusus Mace), 12 Golden Apple, & 3 Totem of Undying.",
+              "Semua peserta wajib memilih /pvp kit arena."
+            ],
+            [
+              "Personal Kit",
+              "Gunakan armor, senjata, enchant, & trinket milik pribadi. Tidak mendapat item Arena Kit apa pun.",
+              "Semua peserta wajib memilih /pvp kit personal."
+            ]
+          ],
+          "note": "MISMATCH: Jika satu pemain memilih Arena Kit dan yang lain memilih Personal Kit, pertandingan tidak akan dimulai sampai semua sepakat."
+        },
+        {
+          "type": "list",
+          "heading": "Alur Pertandingan Tunggal & Perintah",
+          "items": [
+            "1. /pvp status — lihat status global arena (IDLE / WAITING / KIT_AGREEMENT / IN_PROGRESS).",
+            "2. /pvp queue <1v1|2v2|ffa> — masuk ke antrean matchmaking.",
+            "3. /pvp kit <arena|personal> — konfirmasi pilihan kit bersama seluruh peserta.",
+            "4. /pvp weapon <sword|axe|mace> — pilih senjata untuk mode Arena Kit.",
+            "5. /pvp spectate — tonton pertandingan aktif tanpa mengganggu jalannya duel.",
+            "6. /pvp leave — keluar dari antrean atau mode spectator.",
+            "7. /pvp stats & /pvp top <1v1|2v2|ffa> — lihat statistik dan leaderboard PvP."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Keamanan Inventory, Balance & Anti-Exploit",
+          "body": "Inventory dan lokasi asal pemain otomatis di-snapshot sebelum pertandingan dimulai lalu dipulihkan penuh setelah selesai (zero item loss / zero duplication). Command teleport (/tp, /home, /spawn, /warp, /back) diblokir selama pertandingan, spectator tidak dapat memukul atau mengambil item, dan setiap Match ID hanya membayar reward tepat satu kali."
+        },
+        {
+          "type": "list",
+          "heading": "FAQ & Troubleshooting",
+          "items": [
+            "Tidak bisa memulai pertandingan baru? Artinya masih ada 1 pertandingan aktif global — masuk antrean atau ketik /pvp spectate.",
+            "Pertandingan tertahan di konfirmasi kit? Pastikan semua peserta memilih mode yang SAMA (/pvp kit arena atau /pvp kit personal).",
+            "Tidak menerima reward di FFA? Pemain dengan jumlah kill paling sedikit mendapatkan $0 sesuai aturan kontribusi adil."
+          ]
+        }
+      ]
     }
   ],
   "guidebook": {

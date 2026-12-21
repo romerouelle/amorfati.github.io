@@ -1084,6 +1084,100 @@ if (enSec15 && !enSec15.blocks.some((b) => b.heading === 'How to Unlock More Tri
   );
 }
 
+// Section 16: PvP Arena & Minigames (EN)
+const enSec16Idx = en.sections.findIndex((s) => s.id === '16-pvp-arena');
+const enSec16 = {
+  id: '16-pvp-arena',
+  num: '16',
+  title: 'PvP Arena & Minigames',
+  subtitle: 'The Trials of Tide and Amber — 1v1 Duel, 2v2 Team Duel, FFA (3–5 Players), 3 Unique Arenas, Mutual Kit Agreement, Spectator & 15% Rewards.',
+  status: 'STAGED',
+  icon: 'sword',
+  toc: [
+    'Overview & Three Arenas',
+    'Single-Session Flow & Commands',
+    '1v1, 2v2 & FFA Modes',
+    'Arena Kit vs Personal Kit',
+    'FAQ & Troubleshooting'
+  ],
+  blocks: [
+    {
+      type: 'badges',
+      items: [
+        { label: 'AMORFATI CUSTOM FEATURE', tone: 'custom' },
+        { label: 'PENDING MAINTENANCE', tone: 'dev' }
+      ]
+    },
+    {
+      type: 'prose',
+      heading: 'Overview & Three Arenas',
+      paragraphs: [
+        'The Trials of Tide and Amber is AMORFATI’s flagship competitive PvP system unifying three modes (1v1 Duel, 2v2 Team Duel, and Free For All) under ONE global arena session: only one active match can run at a time. Other players wait in the queue (/pvp queue) or watch live via /pvp spectate.'
+      ]
+    },
+    {
+      type: 'cards',
+      heading: 'Three Unique Arenas',
+      items: [
+        { title: '01. The Abyssal Covenant', meta: '1v1 DUEL • 89 × 32 × 85', body: 'Primary arena built directly from the official AMORFATI reference map: ancient stone ruins, dark oak towers, warm amber lanterns, and mystical accents.' },
+        { title: '02. The Twin Tides', meta: '2v2 TEAM DUEL • 91 × 32 × 67', body: 'Two opposing octagonal islands connected by a grand maritime bridge, Team Tide vs Team Amber beacon pillars, and an elevated spectator gallery.' },
+        { title: '03. The Eternal Maelstrom', meta: 'FFA (3–5 Players) • 85 × 34 × 85', body: 'Circular ocean colosseum with a swirling central maelstrom pit, 4 spoke bridges to an amber altar, 5 balanced spawn pads, and floating purple/amber spires.' }
+      ]
+    },
+    {
+      type: 'table',
+      heading: '1v1, 2v2 & FFA Modes',
+      headers: ['Mode', 'Arena', 'Players', 'Format & Goal', 'Reward Rules'],
+      rows: [
+        ['1v1 Duel', 'The Abyssal Covenant', '2 Players', 'Best of 3 (first to 2 rounds)', 'Winner receives 15% of loser’s starting balance'],
+        ['2v2 Team Duel', 'The Twin Tides', '4 Players (2 Teams)', 'Best of 3 • Friendly Fire OFF', '15% of each loser’s balance split equally to winning team'],
+        ['Free For All (FFA)', 'The Eternal Maelstrom', '3–5 Players', 'Target 10 Kills / 5 Min (Tiebreaker)', '15% pool from non-winners split by kills (lowest kills = $0)']
+      ],
+      note: 'All stats (wins, losses, kills, deaths, total rewards, best FFA kills) are tracked separately per mode in SQLite.'
+    },
+    {
+      type: 'table',
+      heading: 'Arena Kit vs Personal Kit',
+      headers: ['Kit Option', 'Equipment', 'Agreement Rule'],
+      rows: [
+        ['Arena Kit', 'Full Netherite Protection IV Unbreaking III, weapon choice (/pvp weapon sword|axe|mace + 32 Wind Charges for Mace), 12 Golden Apples, & 3 Totems of Undying.', 'All participants must select /pvp kit arena.'],
+        ['Personal Kit', 'Bring your own armor, weapons, enchantments, and trinkets. Zero Arena Kit items are granted.', 'All participants must select /pvp kit personal.']
+      ],
+      note: 'MISMATCH: If one fighter selects Arena Kit and another selects Personal Kit, the match will not start until everyone agrees.'
+    },
+    {
+      type: 'list',
+      heading: 'Single-Session Flow & Commands',
+      items: [
+        '1. /pvp status — check global arena state (IDLE / WAITING / KIT_AGREEMENT / IN_PROGRESS).',
+        '2. /pvp queue <1v1|2v2|ffa> — join the matchmaking queue.',
+        '3. /pvp kit <arena|personal> — confirm mutual kit mode with all participants.',
+        '4. /pvp weapon <sword|axe|mace> — pick your Arena Kit weapon class.',
+        '5. /pvp spectate — watch the live match without interfering.',
+        '6. /pvp leave — exit the waiting queue or spectator mode.',
+        '7. /pvp stats & /pvp top <1v1|2v2|ffa> — view personal stats and PvP leaderboards.'
+      ]
+    },
+    {
+      type: 'callout',
+      tone: 'amber',
+      title: 'Inventory, Balance Safety & Anti-Exploit',
+      body: 'Inventories and return locations are snapshotted before the match and restored fully afterward (zero item loss or duplication). Teleport commands (/tp, /home, /spawn, /warp, /back) are blocked during active matches, spectators cannot hit or pick up items, and every Match ID pays out strictly once.'
+    },
+    {
+      type: 'list',
+      heading: 'FAQ & Troubleshooting',
+      items: [
+        'Cannot start a new match? Another global match is currently live — join the waiting queue or type /pvp spectate.',
+        'Match stuck at kit agreement? Make sure every participant chooses the exact same mode (/pvp kit arena or /pvp kit personal).',
+        'No reward received in FFA? The player with the lowest kill count receives $0 under the fair contribution rules.'
+      ]
+    }
+  ]
+};
+if (enSec16Idx !== -1) en.sections[enSec16Idx] = enSec16;
+else en.sections.push(enSec16);
+
 // 18 Guidebook Pages (each verified <= 255 chars and <= 14 visual lines!)
 en.guidebook.pages = [
   '§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate\'s harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!',
