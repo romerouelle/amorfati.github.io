@@ -448,6 +448,26 @@
     "bookHeading": "Seluruh Halaman ({count} Halaman)",
     "bookPageBadge": "Halaman {n} / {total}",
     "glyphTooltip": "Kode glyph: {code}",
-    "loadErrorTitle": "Gagal memuat Wiki"
+    "loadErrorTitle": "Gagal memuat Wiki",
+    "trinketFilterAll": "Semua ({count})",
+    "trinketFilterCustom": "AMORFATI Custom (16)",
+    "trinketFilterDefault": "Valhalla Default (21)",
+    "trinketSearchPlaceholder": "Cari trinket, efek, atau crate...",
+    "trinketSearchAria": "Filter katalog trinkets",
+    "trinketEmpty": "Tidak ada trinket yang cocok dengan pencarian.",
+    "trinketSourceCustom": "AMORFATI Custom",
+    "trinketSourceDefault": "Valhalla Default",
+    "trinketLabelId": "ID Item",
+    "trinketLabelRarity": "Rarity",
+    "trinketLabelSource": "Sumber",
+    "trinketLabelCrate": "Crate",
+    "trinketLabelStats": "Efek / Statistik",
+    "trinketLabelTrigger": "Trigger",
+    "trinketLabelCooldown": "Cooldown",
+    "trinketLabelObtain": "Cara Mendapatkan",
+    "trinketCloseBtn": "Tutup",
+    "tutAlchemy": "Alchemy",
+    "tutEnchanting": "Enchanting",
+    "tutSmithing": "Smithing"
   }
 }

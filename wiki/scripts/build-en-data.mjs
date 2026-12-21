@@ -695,8 +695,291 @@ en.sections = [
       { type: 'customEnchantsBrowser', heading: '119 Active Custom Enchantments', note: 'Obtained from Enchanting Tables, dungeon chests, Villager trades, and mob gear. Volatile-tagged enchantments grant powerful upsides alongside clear trade-offs.' },
       { type: 'customSystemsBrowser', heading: 'All Other Custom Features & Mechanics', note: 'All mechanics above are tuned for fair parity between Java PC and Bedrock Mobile players. Note: extra custom ore drop multipliers remain disabled to keep mining organic.' }
     ]
+  },
+  {
+    id: '14-valhallammo',
+    num: '14',
+    title: 'ValhallaMMO Encyclopedia',
+    subtitle: 'Complete ValhallaMMO v1.10.5 RPG reference: 13 Skills, Recipes, Stats, Alchemy/Enchanting/Smithing tutorials, Resource Pack, Admin & Developer API.',
+    status: 'AVAILABLE',
+    icon: 'book',
+    toc: [
+      'What Is ValhallaMMO?',
+      'Progression Flow & Skill Leveling',
+      'Content Packages',
+      'Stats, Attributes & Foods',
+      'Tutorials: Alchemy, Enchanting & Smithing',
+      'Resource Pack (Java & Bedrock)',
+      'Admin & Configuration',
+      'Developer API'
+    ],
+    blocks: [
+      {
+        type: 'badges',
+        items: [
+          { label: 'OFFICIAL PLUGIN FEATURE', tone: 'official' },
+          { label: 'AMORFATI CUSTOM CONFIGURATION', tone: 'custom' },
+          { label: 'VERSION DEPENDENT (v1.10.5)', tone: 'version' }
+        ]
+      },
+      {
+        type: 'prose',
+        heading: 'What Is ValhallaMMO?',
+        paragraphs: [
+          'ValhallaMMO is the core RPG engine powering AMORFATI — combining skill progression, perk trees, quality-based crafting, dynamic item attributes, and combat mechanics with zero client-side mods required.',
+          'Every action you take — mining, harvesting, fighting, brewing, enchanting, or forging armor — feeds XP into its matching skill as well as your overall PowerProfile. As your levels and perks grow, both your character stats and crafted gear quality scale up.'
+        ]
+      },
+      {
+        type: 'diagram',
+        diagramId: 'valhalla-flow',
+        heading: 'Progression Flow & Skill Leveling',
+        caption: 'How player actions translate into XP, Perks, Attributes, and endgame power inside ValhallaMMO.'
+      },
+      {
+        type: 'table',
+        heading: '13 Core Skills Overview (Verified from ValhallaMMO v1.10.5)',
+        headers: ['Category', 'Skill', 'Primary XP Sources', 'Gameplay Impact'],
+        rows: [
+          ['Core', 'Power (PowerProfile)', 'Combined total across all 13 skills', 'Unlocks global perks & serves as a primary progression indicator'],
+          ['Combat', 'Heavy Weapons', 'Attacking & killing with Swords / Axes / Heavy gear', 'Damage, crits, bleeding & heavy weapon bonuses'],
+          ['Combat', 'Light Weapons', 'Fast strikes with light weapons / barehanded', 'Attack speed, crit chance & combat mobility'],
+          ['Combat', 'Archery', 'Shooting Bows / Crossbows', 'Arrow velocity, ranged damage & special effects'],
+          ['Combat', 'Heavy Armor', 'Taking hits in Iron/Diamond/Netherite armor', 'Armor effectiveness, melee resistance & knockback defense'],
+          ['Combat', 'Light Armor', 'Taking hits in Leather/Chain/Gold/light armor', 'Lightweight protection, speed & stamina efficiency'],
+          ['Crafting', 'Smithing', 'Forging, repairing, & crafting gear', 'Boosts durability, armor & weapon damage quality'],
+          ['Crafting', 'Enchanting', 'Enchanting Table & combining books', 'Higher enchant quality & extra vanilla caps (+1/+2)'],
+          ['Crafting', 'Alchemy', 'Brewing potions at a Brewing Stand', 'Longer duration, stronger effects & ingredient efficiency'],
+          ['Gathering', 'Mining', 'Mining stone & ores', 'Mining speed, extra drops & ore vein perks'],
+          ['Gathering', 'Woodcutting', 'Chopping logs & trees', 'Chopping speed, bonus logs & tree feller'],
+          ['Gathering', 'Digging', 'Excavating dirt/sand/gravel', 'Dig speed & bonus treasure finds'],
+          ['Gathering', 'Farming', 'Planting & harvesting crops', 'Extra crop yield & efficient growth'],
+          ['Gathering', 'Fishing', 'Fishing', 'Fishing luck, catch speed & rare loot']
+        ],
+        note: 'To browse interactive per-level skill cards and category filters, also visit section 02 — Player Progression.'
+      },
+      {
+        type: 'table',
+        heading: 'Content Packages',
+        headers: ['Content Package', 'Key Characteristics', 'Best For', 'AMORFATI Status'],
+        rows: [
+          ['Blank Slate', 'Almost no built-in recipes or stats; everything must be built from scratch.', 'Developers creating a full custom overhaul.', 'Not used (too bare)'],
+          ['Lite', 'Streamlines complex crafting while keeping skills, perks, and lighter balancing.', 'Casual survival servers wanting a fast curve.', 'Reference baseline'],
+          ['Classic', 'Full RPG suite: tiered quality recipes, deep smithing/alchemy/enchanting, and custom stats.', 'Long-term Survival RPG servers.', 'Active base + AMORFATI tuning']
+        ],
+        note: 'AMORFATI tunes the Classic baseline to stay welcoming for newcomers, fair across Java & Bedrock, and integrated with AlonsoLeagues and Gacha Crates.'
+      },
+      {
+        type: 'table',
+        heading: 'Stats, Attributes & Foods',
+        headers: ['Group', 'Example Attributes / Mechanics', 'Gameplay Effect'],
+        rows: [
+          ['Offense', 'DAMAGE_MELEE, DAMAGE_ALL, CRIT_CHANCE, CRIT_DAMAGE, ARMOR_PENETRATION_FRACTION', 'Determines physical hit power, critical strike odds, and armor penetration.'],
+          ['Defense', 'GENERIC_MAX_HEALTH, GENERIC_ARMOR, GENERIC_KNOCKBACK_RESISTANCE, IMMUNITY_BONUS_FLAT', 'Raises max HP, mitigates damage, resists knockback, and extends post-hit invulnerability.'],
+          ['Resistances', 'FIRE_RESISTANCE, MAGIC_RESISTANCE, PROJECTILE_RESISTANCE, POISON_RESISTANCE', 'Targeted protection against Nether fire, Witch/Evoker magic, arrows, and poison.'],
+          ['Utility & Mobility', 'ATTACK_REACH, ARROW_VELOCITY, HEALING_BONUS, GENERIC_MOVEMENT_SPEED, JUMPS, JUMP_HEIGHT', 'Extends reach, speeds up projectiles, boosts healing, movement speed, and multi-jump.'],
+          ['Foods & Consumables', 'Food saturation, meal buffs, Alchemy-quality potions', 'Higher-quality foods and brewed potions deliver stronger, longer-lasting effects for exploration and boss raids.']
+        ],
+        note: 'Attributes from Armor, Weapons, Race, Class, and Trinkets stack together through ValhallaMMO’s cache system (and AmorfatiCore’s compatibility bridges).'
+      },
+      {
+        type: 'tutorialTabs',
+        heading: 'Tutorials: Alchemy, Enchanting & Smithing',
+        note: 'Choose a crafting discipline below to view step-by-step instructions, requirements, and common pitfalls to avoid.'
+      },
+      {
+        type: 'cards',
+        heading: 'Resource Pack (Java & Bedrock)',
+        items: [
+          {
+            title: 'Java Edition (Auto + Manual ZIP)',
+            meta: 'AMORFATI Resource Pack v3.2.0',
+            body: 'The server delivers a unified Resource Pack automatically (ValhallaMMO assets, MoreSwords, Stellarity, 5 Full 3D Armor sets & 16 Relic Trinket icons). Keep Server Resource Packs = Enabled or grab the manual ZIP from Downloads.'
+          },
+          {
+            title: 'Bedrock Edition (Geyser Pack)',
+            meta: '.mcpack & .zip v3.2.0',
+            body: 'Visual assets are converted for smooth mobile/Windows Bedrock rendering. If old icons or models linger, clear cache under Settings → Cached Data → Resource Packs and re-enable the latest version.'
+          },
+          {
+            title: 'Missing Texture Troubleshooting',
+            meta: 'Quick Checklist',
+            body: '1) Place AMORFATI pack at the top of Selected. 2) Do NOT unzip the Java archive. 3) Reconnect after server updates. 4) On Bedrock, use .mcpack so UUID v3 cleanly overrides older versions.'
+          }
+        ]
+      },
+      {
+        type: 'adminDetails',
+        heading: 'Admin & Configuration',
+        badge: 'ADMIN ONLY',
+        summary: 'Safe administrator documentation (no secrets, keys, or sensitive internal paths).',
+        items: [
+          { title: 'Core Commands', body: '/skills (player skill menu), /recipes (ValhallaMMO recipe book), /val (ValhallaMMO admin commands such as inspect/official config reload/resourcepack setup per permissions).' },
+          { title: 'Dynamic Item Modifiers & Attributes', body: 'Custom items store structured modifiers (e.g., DefaultAttributeAdd, FlagCustomAdd, FlagVanillaAdd, TrinketTypeSetModifier) controlling stats, display flags, and trinket slot types.' },
+          { title: 'Perk Rewards & Placeholders', body: 'Perk trees grant permanent stat bonuses and recipe unlocks. PlaceholderAPI can read skill progress and stats via the plugin’s official registered expansions.' },
+          { title: 'Config Separation', body: 'For server security, internal filesystem paths, database credentials, and sensitive admin permissions are intentionally omitted from this public wiki.' }
+        ]
+      },
+      {
+        type: 'adminDetails',
+        heading: 'Developer API',
+        badge: 'ADMIN ONLY • VERSION DEPENDENT',
+        summary: 'ValhallaMMO v1.10.5 classes & methods verified directly from AmorfatiCore integration.',
+        items: [
+          { title: 'me.athlaeos.valhallammo.item.CustomItemRegistry', body: 'Verified methods: getItem(String id), getItems(), loadFromFile(File file). Used for custom item registration and the /givetrinket bridge.' },
+          { title: 'me.athlaeos.valhallammo.playerstats.AccumulativeStatManager', body: 'Verified methods: register(String stat, AccumulativeStatSource[] sources), getCachedStats(String, Entity, long, boolean), resetAllCaches(Entity).' },
+          { title: 'me.athlaeos.valhallammo.playerstats.EntityCache & EntityAttributeStats', body: 'Verified methods: EntityCache.resetEquipment(LivingEntity) and EntityAttributeStats.updateStats(LivingEntity) for refreshing active player stats.' },
+          { title: 'me.athlaeos.valhallammo.item.ItemAttributesRegistry', body: 'Verified methods: getStats(ItemMeta, boolean) and AttributeWrapper.getValue() for reading stats stored on ItemMeta.' },
+          { title: 'me.athlaeos.valhallammo.event.PlayerJumpEvent', body: 'Official ValhallaMMO event used for multi-jump handling (constructor PlayerJumpEvent(Player)).' }
+        ]
+      }
+    ]
+  },
+  {
+    id: '15-valhallatrinkets',
+    num: '15',
+    title: 'ValhallaTrinkets Guide',
+    subtitle: 'Visual catalog of 37 verified Trinkets (16 AMORFATI Custom + 21 Default ValhallaTrinkets), equip guide, Gacha-only policy, & 3-slot progression system.',
+    status: 'AVAILABLE',
+    icon: 'sparkles',
+    toc: [
+      'What Is ValhallaTrinkets?',
+      'Visual Trinket Catalog',
+      'How to Obtain Trinkets',
+      'How to Equip & Unequip Trinkets',
+      'Trinket Upgrading',
+      '3-Slot Default & Progression System'
+    ],
+    blocks: [
+      {
+        type: 'badges',
+        items: [
+          { label: 'OFFICIAL PLUGIN FEATURE', tone: 'official' },
+          { label: 'AMORFATI CUSTOM CONFIGURATION', tone: 'custom' },
+          { label: 'UNDER DEVELOPMENT (SLOT PROGRESSION)', tone: 'dev' }
+        ]
+      },
+      {
+        type: 'prose',
+        heading: 'What Is ValhallaTrinkets?',
+        paragraphs: [
+          'ValhallaTrinkets is an official ValhallaMMO add-on that adds dedicated accessory slots (Trinkets) separate from regular armor. When worn in an active slot, their stats and unique abilities stack alongside your Armor, Weapons, Race, and Class.',
+          'On AMORFATI, all Trinket distribution is strictly Gacha-exclusive (Wave, Amber, Echo, Lumina, Destiny Crates) to preserve rarity and prestige. Crafting recipes and world loot drops for Trinkets are intentionally disabled.'
+        ]
+      },
+      {
+        type: 'trinketCatalog',
+        heading: 'Visual Trinket Catalog',
+        note: 'Click any card to inspect full details: item ID, source, stats/ability, trigger, cooldown, and associated Crate. All entries are verified from AmorfatiCore (16 Custom) and default_trinkets.json (21 Default).'
+      },
+      {
+        type: 'table',
+        heading: 'How to Obtain Trinkets',
+        headers: ['Source', 'Status', 'Details'],
+        rows: [
+          ['Wave Crate ($20,000 | VIP $18,000)', 'Active', "Starter trinkets such as Barnacle Shell, Dolphin's Fin, Magic Quiver, Armored Bracer, Ring of Obsidian."],
+          ['Amber Crate ($40,000 | VIP $36,000)', 'Active', "Merchant's Compass, Harvester's Charm, Abyss Lantern, Vault Hunter's Sigil, Amulet of Vitality."],
+          ['Echo Crate ($60,000 | VIP $54,000)', 'Active', "Abyssal Fang, Alchemist's Vial, Zephyr Anklet, Cartographer's Astrolabe, Ring of Reach, Shattering."],
+          ['Lumina Crate ($80,000 | VIP $72,000)', 'Active', 'Maelstrom Aegis, Deepvein Core, Heart of Amber, Divine Necklace, Narya, Ring of Magnus, Rebirth.'],
+          ['Destiny Crate ($100,000 | VIP $90,000)', 'Active', "Tidebreaker Crest, Phoenix Ember, Leviathan Crown, Erinle, Kratos, Fury, Gungnir's Might, Juggernaut."],
+          ['Crafting / Dungeon Chest / Mob Drop', 'Disabled', 'Removed to protect economy balance and AMORFATI Gacha exclusivity.']
+        ],
+        note: 'Admins can grant test items via /givetrinket <player> <trinket_id> [amount] (admin/op permission only).'
+      },
+      {
+        type: 'diagram',
+        diagramId: 'trinket-equip-flow',
+        heading: 'How to Equip & Unequip Trinkets',
+        caption: 'Follow this flow to make sure your Trinket effects activate and sync properly on both Java and Bedrock.'
+      },
+      {
+        type: 'list',
+        heading: 'Equip Steps & Troubleshooting',
+        items: [
+          '1. Place the Trinket in your inventory (requires base permission trinkets.allowtrinkets — already enabled for all players).',
+          '2. Open the accessory menu by typing /trinkets, clicking outside your survival inventory GUI (when supported), or right-clicking while holding a Trinket.',
+          '3. Drop the Trinket into an unlocked slot (Slots 1–3 for non-admin players). Leaving a Trinket in your regular inventory does NOT activate it.',
+          '4. Close /trinkets — AmorfatiCore automatically refreshes stat caches, syncs Knockback Resistance & Arrow Velocity, and protects Max HP clamping for Elves.',
+          '5. To unequip or swap: reopen /trinkets, click the equipped item, and move it back into your inventory.',
+          '6. Bedrock players: +Jumps Trinkets (such as Amulet of Adrenaline) automatically use AmorfatiCore’s safe Multi-Jump fallback.',
+          '7. If effects feel stale after relogging or changing worlds, open and close /trinkets once, or ask staff to run /trinketcheck <player>.'
+        ]
+      },
+      {
+        type: 'table',
+        heading: 'Trinket Upgrading',
+        headers: ['Base Trinket', 'Upgraded Tier', 'Stat Increase'],
+        rows: [
+          ['Amulet of Vitality', 'Erinle', '+4.0 Max HP → +12.0 Max HP'],
+          ['Amulet of the Avenger', 'Kratos', '+10% Melee → +30% Melee Damage'],
+          ['Ring of Reach', "Gungnir's Might", '+0.5 Reach → +1.5 Attack Reach'],
+          ['Cross Necklace', 'Divine Necklace', '+4.0 Immunity → +12.0 Immunity'],
+          ['Armored Bracer', 'Juggernaut', '+5 Armor / +10% KB → +15 Armor / +40% KB'],
+          ['Ring of Obsidian', 'Narya', '+25% Fire Res → +75% Fire Res'],
+          ['Ring of Shattering', "Paladin's Bane", '+10% Armor Pen → +30% Armor Pen']
+        ],
+        note: 'STATUS: AMORFATI CUSTOM CONFIGURATION. On AMORFATI, upgraded variants drop exclusively from higher-tier Crates rather than free crafting recipes.'
+      },
+      {
+        type: 'diagram',
+        diagramId: 'trinket-slots',
+        heading: '3-Slot Default & Progression System',
+        caption: 'Planned AMORFATI slot policy: non-admin players start with 3 active slots; Slots 4–6+ unlock through challenging progression (PENDING MAINTENANCE for server migration & rollout).'
+      },
+      {
+        type: 'callout',
+        tone: 'amber',
+        title: 'Data Safety Guarantee During the 3-Slot Transition',
+        body: 'When the 3-slot default policy rolls out in upcoming maintenance, migration runs idempotently per UUID: Slots 1–3 are untouched, and any Trinket in Slot 4+ is moved intact (preserving all metadata & NBT) to the player’s inventory or a safe claim storage if their inventory is full. No existing Trinket will be lost or duplicated.'
+      }
+    ]
   }
 ];
+
+// Natural English translations for trinketCatalog
+const trinketEnMap = {
+  trinket_abyssal_fang: { stats: '+15% Melee Damage vs wet foes or HP <50%', trigger: 'On Attack', cooldown: '6s cooldown', obtain: 'Echo Crate (Exclusive Gacha)', note: 'AMORFATI custom relic built for fast finishers in water fights and duels.' },
+  trinket_tidebreaker_crest: { stats: 'Every 4th hit deals +25% Damage & Slowness I (2s)', trigger: '4x Melee Combo', cooldown: '5s cooldown', obtain: 'Destiny Crate (Exclusive Gacha)', note: 'Apex offensive relic rewarding consistent melee combos.' },
+  trinket_barnacle_shell: { stats: 'Reduces Explosion & Fall Damage by -20%', trigger: 'Passive (On Hit)', cooldown: 'Always Active', obtain: 'Wave Crate (Exclusive Gacha)', note: 'Ideal starter protection for caving, cliffs, and Creepers.' },
+  trinket_maelstrom_aegis: { stats: 'Below 35% HP, grants Resistance II (4s) & knocks mobs back', trigger: 'Critical HP', cooldown: '35s cooldown', obtain: 'Lumina Crate (Exclusive Gacha)', note: 'Automatic lifesaver when swarmed in the Nether or Dungeons.' },
+  trinket_merchants_compass: { stats: '+20% XP gained & restores slight main-hand durability', trigger: 'On XP Gain', cooldown: '4s cooldown', obtain: 'Amber Crate (Exclusive Gacha)', note: 'Speeds up leveling while maintaining your primary tool or weapon.' },
+  trinket_alchemists_vial: { stats: 'Restores +2.0 HP instantly whenever drinking a Potion', trigger: 'On Potion Drink', cooldown: '10s cooldown', obtain: 'Echo Crate (Exclusive Gacha)', note: 'Synergizes nicely with Alchemy builds and long boss fights.' },
+  trinket_dolphins_fin: { stats: "Grants Dolphin's Grace I & Water Breathing I while submerged", trigger: 'Passive in Water', cooldown: 'Refreshes every 2s', obtain: 'Wave Crate (Exclusive Gacha)', note: 'A must-have for ocean exploration, Monuments, and treasure hunting.' },
+  trinket_zephyr_anklet: { stats: 'Killing a target grants Speed II for 4 seconds', trigger: 'On Kill', cooldown: '6s cooldown', obtain: 'Echo Crate (Exclusive Gacha)', note: 'Keeps combat momentum high while clearing mob packs.' },
+  trinket_harvesters_charm: { stats: '+1 extra crop on mature harvest & 20% chance for +1 Hunger', trigger: 'Harvest Mature Crop', cooldown: '2s cooldown', obtain: 'Amber Crate (Exclusive Gacha)', note: 'Boosts seasonal farm yield without draining extra stamina.' },
+  trinket_deepvein_core: { stats: 'Mining Ore at Y <= 16 grants Haste I (5s) & +2 XP', trigger: 'Deep Ore Mining', cooldown: '8s cooldown', obtain: 'Lumina Crate (Exclusive Gacha)', note: 'Workhorse relic for deepslate, Diamond, and high-tier material mining.' },
+  trinket_abyss_lantern: { stats: 'Grants automatic Night Vision underground in darkness (Y < 55)', trigger: 'Passive in Dark Caves', cooldown: 'Refreshes every 2s', obtain: 'Amber Crate (Exclusive Gacha)', note: 'Makes caving and underground structure runs comfortable without torch spam.' },
+  trinket_cartographers_astrolabe: { stats: 'Reduces hunger drain by 20% while exploring & boating', trigger: 'While Moving', cooldown: '3s cooldown', obtain: 'Echo Crate (Exclusive Gacha)', note: 'Great companion for long expeditions hunting custom biomes and structures.' },
+  trinket_heart_of_amber: { stats: 'Passive regeneration of +1.5 HP every 10 seconds when safe', trigger: 'Periodic Passive', cooldown: '10s interval', obtain: 'Lumina Crate (Exclusive Gacha)', note: 'Keeps health topped up steadily during farming and exploration.' },
+  trinket_phoenix_ember: { stats: 'Saves you from fatal damage (sets 6 HP + Regen II & Fire Res)', trigger: 'On Fatal Damage', cooldown: '300s cooldown', obtain: 'Destiny Crate (Exclusive Gacha)', note: 'Reusable Totem-like second chance with a 5-minute cooldown.' },
+  trinket_vault_hunters_sigil: { stats: '+15% Damage vs Dungeon mobs & -10% damage from their projectiles', trigger: 'Vs Dungeon Mobs', cooldown: 'Always Active', obtain: 'Amber Crate (Exclusive Gacha)', note: 'Tailored for Dungeons & Taverns and Trial Chamber clears.' },
+  trinket_leviathan_crown: { stats: '+18% Damage vs Bosses (Dragon/Wither/Warden/Named) & -12% Boss hits', trigger: 'Vs Bosses', cooldown: 'Always Active', obtain: 'Destiny Crate (Exclusive Gacha)', note: 'Best-in-slot endgame crown for the 100,000 HP Ender Dragon, Wither, and Warden.' },
+  trinket_amulet_of_vitality: { stats: '+4.0 Max Health (2 Hearts)', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Reliable flat health boost; AmorfatiCore safely clamps HP for Elves.' },
+  trinket_erinle: { stats: '+12.0 Max Health (6 Hearts)', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Upgraded Max Health relic compared to Amulet of Vitality.' },
+  trinket_amulet_of_the_avenger: { stats: '+10% Melee Damage (DAMAGE_MELEE +0.10)', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Solid melee boost for Warrior and Barbarian builds.' },
+  trinket_kratos: { stats: '+30% Melee Damage (DAMAGE_MELEE +0.30)', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Top-tier melee relic from ValhallaTrinkets defaults.' },
+  trinket_fury: { stats: '+60% All Damage, +100% Damage Taken', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'High-risk glass-cannon relic: huge damage output, fragile defense.' },
+  trinket_ring_of_reach: { stats: '+0.5 Attack Reach', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Extends melee reach for safer spacing against mobs.' },
+  trinket_gungnirs_might: { stats: '+1.5 Attack Reach', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Upgraded Ring of Reach with triple the extra reach.' },
+  trinket_cross_necklace: { stats: '+4.0 Flat Immunity Frames Bonus', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Extends invulnerability frames after taking a hit.' },
+  trinket_divine_necklace: { stats: '+12.0 Flat Immunity Frames Bonus', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Upgraded Cross Necklace for intense duels and mob crowds.' },
+  trinket_armored_bracer: { stats: '+5.0 Armor, +10% Knockback Resistance', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Knockback Resistance is synced safely onto vanilla attributes by AmorfatiCore.' },
+  trinket_juggernaut: { stats: '+15.0 Armor, +40% Knockback Resistance', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Heavyweight tank relic built for Nether 3× mobs and Bosses.' },
+  trinket_ring_of_obsidian: { stats: '+25% Fire Resistance', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Mitigates fire and lava damage, ideal for The Nether.' },
+  trinket_narya: { stats: '+75% Fire Resistance', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'High-tier fire protection ring for Incendium Legacy exploration.' },
+  trinket_band_of_precision: { stats: '+7% Crit Chance, +15% Crit Damage', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Great offensive pairing for Light Weapons and Archery.' },
+  trinket_ring_of_shattering: { stats: '+10% Armor Penetration Fraction', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Pierces part of enemy armor in PvP and armored mob fights.' },
+  trinket_paladins_bane: { stats: '+30% Armor Penetration Fraction', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Upgraded Ring of Shattering for heavily armored targets.' },
+  trinket_ring_of_magnus: { stats: '+75% Magic Resistance', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Strong defense against Witches, Evokers, and magical hits.' },
+  trinket_ring_of_deflection: { stats: '+15% Projectile Resistance', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Reduces damage from Skeleton arrows, Pillagers, and projectiles.' },
+  trinket_rebirth: { stats: '+75% Healing Bonus', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Amplifies all healing from food, potions, and skills.' },
+  trinket_amulet_of_adrenaline: { stats: '+10% Movement Speed, +1 Extra Jump, +0.35 Jump Height', trigger: 'Passive & Multi-Jump', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Includes automatic safe Bedrock Multi-Jump fallback in AmorfatiCore.' },
+  trinket_magic_quiver: { stats: '+10% Arrow Velocity', trigger: 'Passive (Trinket Slot)', cooldown: 'Always Active', obtain: 'Gacha Crates (AMORFATI Exclusive)', note: 'Bridged into ValhallaMMO RANGED_VELOCITY_BONUS by AmorfatiCore.' }
+};
+en.dataTables.trinketCatalog = en.dataTables.trinketCatalog.map((t) => ({
+  ...t,
+  ...(trinketEnMap[t.id] || {})
+}));
 
 // 18 Guidebook Pages (each verified <= 255 chars and <= 14 visual lines!)
 en.guidebook.pages = [

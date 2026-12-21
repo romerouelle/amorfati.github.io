@@ -448,6 +448,26 @@
     "bookHeading": "All Pages ({count} Pages)",
     "bookPageBadge": "Page {n} / {total}",
     "glyphTooltip": "Glyph code: {code}",
-    "loadErrorTitle": "Failed to load Wiki"
+    "loadErrorTitle": "Failed to load Wiki",
+    "trinketFilterAll": "All ({count})",
+    "trinketFilterCustom": "AMORFATI Custom (16)",
+    "trinketFilterDefault": "Valhalla Default (21)",
+    "trinketSearchPlaceholder": "Search trinkets, effects, or crates...",
+    "trinketSearchAria": "Filter trinket catalog",
+    "trinketEmpty": "No trinkets match your search.",
+    "trinketSourceCustom": "AMORFATI Custom",
+    "trinketSourceDefault": "Valhalla Default",
+    "trinketLabelId": "Item ID",
+    "trinketLabelRarity": "Rarity",
+    "trinketLabelSource": "Source",
+    "trinketLabelCrate": "Crate",
+    "trinketLabelStats": "Effect / Stats",
+    "trinketLabelTrigger": "Trigger",
+    "trinketLabelCooldown": "Cooldown",
+    "trinketLabelObtain": "How to Obtain",
+    "trinketCloseBtn": "Close",
+    "tutAlchemy": "Alchemy",
+    "tutEnchanting": "Enchanting",
+    "tutSmithing": "Smithing"
   }
 }

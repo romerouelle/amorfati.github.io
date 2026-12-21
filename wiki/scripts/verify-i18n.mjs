@@ -191,7 +191,7 @@ if (idData.sections.length !== enData.sections.length) {
 
 const idDt = idData.dataTables;
 const enDt = enData.dataTables;
-for (const k of ['ranks', 'races', 'classes', 'skills', 'vipBenefits', 'moreSwordsCatalog', 'crates', 'commands', 'customWorldGen', 'customEnchants', 'customSystems']) {
+for (const k of ['ranks', 'races', 'classes', 'skills', 'vipBenefits', 'moreSwordsCatalog', 'crates', 'commands', 'customWorldGen', 'customEnchants', 'customSystems', 'trinketCatalog']) {
   if ((idDt[k] || []).length !== (enDt[k] || []).length) {
     fail(`[dataTables] ${k} length mismatch: ID=${(idDt[k] || []).length} EN=${(enDt[k] || []).length}`);
   }

@@ -24,6 +24,8 @@
   let activeCmdRole = 'all';
   let activeSkillCat = 'all';
   let activeEnchCat = 'all';
+  let activeTrinketSrc = 'all';
+  let activeTutTab = 'alchemy';
   let searchIndex = [];
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -88,6 +90,9 @@
     }
     for (const sk of data.dataTables.skills || []) {
       items.push({ route: '02-player-progression', category: `02 — Skill (${sk.category})`, title: `${sk.name} (Max Lv.${sk.maxLv})`, snippet: `${sk.perLevel}. ${sk.whatItDoes}` });
+    }
+    for (const tk of data.dataTables.trinketCatalog || []) {
+      items.push({ route: '15-valhallatrinkets', category: `15 — Trinket (${tk.category})`, title: `${tk.name} (${tk.crate})`, snippet: `${tk.stats}. ${tk.trigger}` });
     }
     items.push({ route: 'downloads-resourcepack', category: tr('wiki.searchRpCat'), title: tr('wiki.searchRpTitle'), snippet: tr('wiki.searchRpSnippet') });
     items.push({ route: 'guidebook-v2', category: tr('wiki.searchBookCat'), title: tr('wiki.searchBookTitle'), snippet: tr('wiki.searchBookSnippet') });
@@ -292,7 +297,204 @@
     if (blk.type === 'commandsBrowser') {
       return `<section class="doc-block">${headHtml}<div class="filter-bar"><button type="button" class="tab-btn ${activeCmdRole === 'all' ? 'active' : ''}" data-cmd-role="all">${esc(tr('wiki.filterAllSimple'))}</button><button type="button" class="tab-btn ${activeCmdRole === 'player' ? 'active' : ''}" data-cmd-role="player">${esc(tr('wiki.filterPlayer'))}</button><button type="button" class="tab-btn ${activeCmdRole === 'vip' ? 'active' : ''}" data-cmd-role="vip">${esc(tr('wiki.filterVip'))}</button><button type="button" class="tab-btn ${activeCmdRole === 'staff' ? 'active' : ''}" data-cmd-role="staff">${esc(tr('wiki.filterStaff'))}</button><input type="search" id="cmd-filter" class="filter-input" placeholder="${esc(tr('wiki.cmdSearchPlaceholder'))}" aria-label="${esc(tr('wiki.cmdSearchAria'))}" /></div><div class="table-wrap"><table><thead><tr><th>${esc(tr('wiki.thCmd'))}</th><th>${esc(tr('wiki.thFunc'))}</th><th>${esc(tr('wiki.thCost'))}</th><th>${esc(tr('wiki.thPerm'))}</th></tr></thead><tbody id="cmd-tbody"></tbody></table></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
+    if (blk.type === 'badges') {
+      return `<div class="doc-badge-row">${(blk.items || []).map((b) => `<span class="doc-badge tone-${esc(b.tone || 'official')}">${esc(b.label)}</span>`).join('')}</div>`;
+    }
+    if (blk.type === 'diagram') {
+      return `<section class="doc-block">${headHtml}<div class="diagram-card">${renderDiagramSvg(blk.diagramId)}${blk.caption ? `<p class="diagram-caption">${esc(blk.caption)}</p>` : ''}</div></section>`;
+    }
+    if (blk.type === 'tutorialTabs') {
+      const tabs = [
+        { id: 'alchemy', label: tr('wiki.tutAlchemy') },
+        { id: 'enchanting', label: tr('wiki.tutEnchanting') },
+        { id: 'smithing', label: tr('wiki.tutSmithing') }
+      ];
+      return `<section class="doc-block">${headHtml}<div class="tab-row">${tabs.map((t) => `<button type="button" class="tab-btn ${activeTutTab === t.id ? 'active' : ''}" data-tut-tab="${esc(t.id)}">${esc(t.label)}</button>`).join('')}</div>${renderTutorialBody(activeTutTab)}${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+    }
+    if (blk.type === 'adminDetails') {
+      return `<section class="doc-block">${headHtml}<details class="admin-details"><summary><span>${esc(blk.summary || '')}</span><span class="doc-badge tone-version">${esc(blk.badge || 'ADMIN ONLY')}</span></summary><div class="admin-details-body">${(blk.items || []).map((it) => `<div class="surface-card"><h3 class="card-title-sm" style="margin:0 0 4px;">${esc(it.title)}</h3><p style="margin:0;color:var(--text-secondary);font-size:0.88rem;">${esc(it.body)}</p></div>`).join('')}</div></details></section>`;
+    }
+    if (blk.type === 'trinketCatalog') {
+      const all = wikiData.dataTables.trinketCatalog || [];
+      const tabs = [
+        { id: 'all', label: tr('wiki.trinketFilterAll', { count: all.length }) },
+        { id: 'custom', label: tr('wiki.trinketFilterCustom') },
+        { id: 'default', label: tr('wiki.trinketFilterDefault') }
+      ];
+      return `<section class="doc-block">${headHtml}<div class="tab-row">${tabs.map((t) => `<button type="button" class="tab-btn ${activeTrinketSrc === t.id ? 'active' : ''}" data-trinket-src="${esc(t.id)}">${esc(t.label)}</button>`).join('')}</div><div class="filter-bar"><input type="search" id="trinket-filter" class="filter-input" placeholder="${esc(tr('wiki.trinketSearchPlaceholder'))}" aria-label="${esc(tr('wiki.trinketSearchAria'))}" /></div><div id="trinket-grid" class="card-grid"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+    }
     return '';
+  }
+
+  function renderDiagramSvg(id) {
+    const isEn = lang() === 'en';
+    if (id === 'valhalla-flow') {
+      const labels = isEn
+        ? ['Actions', 'Mine / Fight / Craft', '13 Skills + XP', 'Levels & Power', 'Perks & Stats', 'Attributes & Bonus', 'Endgame Gear', 'Boss & Raid Ready']
+        : ['Aksi Pemain', 'Tambang / Duel / Craft', '13 Skill + XP', 'Level & Power', 'Perk & Stats', 'Atribut & Bonus', 'Gear Endgame', 'Siap Raid & Boss'];
+      return `<svg viewBox="0 0 760 130" role="img" aria-label="${esc(labels[0])} -> ${esc(labels[6])}">
+        <defs><marker id="af-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d8b05b"/></marker></defs>
+        <rect x="10" y="25" width="160" height="80" rx="10" fill="#131c29" stroke="#4cc9f0" stroke-width="1.5"/>
+        <text x="90" y="58" text-anchor="middle" fill="#f3f6fb" font-size="13" font-weight="600">${esc(labels[0])}</text>
+        <text x="90" y="79" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(labels[1])}</text>
+        <line x1="170" y1="65" x2="202" y2="65" stroke="#d8b05b" stroke-width="2" marker-end="url(#af-arr)"/>
+        <rect x="206" y="25" width="160" height="80" rx="10" fill="#131c29" stroke="#d8b05b" stroke-width="1.5"/>
+        <text x="286" y="58" text-anchor="middle" fill="#f3f6fb" font-size="13" font-weight="600">${esc(labels[2])}</text>
+        <text x="286" y="79" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(labels[3])}</text>
+        <line x1="366" y1="65" x2="398" y2="65" stroke="#d8b05b" stroke-width="2" marker-end="url(#af-arr)"/>
+        <rect x="402" y="25" width="160" height="80" rx="10" fill="#131c29" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="482" y="58" text-anchor="middle" fill="#f3f6fb" font-size="13" font-weight="600">${esc(labels[4])}</text>
+        <text x="482" y="79" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(labels[5])}</text>
+        <line x1="562" y1="65" x2="594" y2="65" stroke="#d8b05b" stroke-width="2" marker-end="url(#af-arr)"/>
+        <rect x="598" y="25" width="152" height="80" rx="10" fill="#131c29" stroke="#34d399" stroke-width="1.5"/>
+        <text x="674" y="58" text-anchor="middle" fill="#f3f6fb" font-size="13" font-weight="600">${esc(labels[6])}</text>
+        <text x="674" y="79" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(labels[7])}</text>
+      </svg>`;
+    }
+    if (id === 'trinket-equip-flow') {
+      const l = isEn
+        ? ['1. Hold Trinket', 'From Gacha Crate', '2. Open /trinkets', 'GUI / Right-Click', '3. Equip Slot 1–3', 'Close Menu', '4. Stats Synced', 'Active + ActionBar']
+        : ['1. Pegang Trinket', 'Dari Gacha Crate', '2. Buka /trinkets', 'GUI / Klik Kanan', '3. Pasang Slot 1–3', 'Tutup Menu', '4. Stat Tersinkron', 'Aktif + ActionBar'];
+      return `<svg viewBox="0 0 760 120" role="img" aria-label="Trinket Equip Flow">
+        <defs><marker id="tk-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4cc9f0"/></marker></defs>
+        <rect x="10" y="20" width="160" height="76" rx="10" fill="#131c29" stroke="#d8b05b" stroke-width="1.5"/>
+        <text x="90" y="52" text-anchor="middle" fill="#f3f6fb" font-size="12.5" font-weight="600">${esc(l[0])}</text>
+        <text x="90" y="72" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(l[1])}</text>
+        <line x1="170" y1="58" x2="202" y2="58" stroke="#4cc9f0" stroke-width="2" marker-end="url(#tk-arr)"/>
+        <rect x="206" y="20" width="160" height="76" rx="10" fill="#131c29" stroke="#4cc9f0" stroke-width="1.5"/>
+        <text x="286" y="52" text-anchor="middle" fill="#f3f6fb" font-size="12.5" font-weight="600">${esc(l[2])}</text>
+        <text x="286" y="72" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(l[3])}</text>
+        <line x1="366" y1="58" x2="398" y2="58" stroke="#4cc9f0" stroke-width="2" marker-end="url(#tk-arr)"/>
+        <rect x="402" y="20" width="160" height="76" rx="10" fill="#131c29" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="482" y="52" text-anchor="middle" fill="#f3f6fb" font-size="12.5" font-weight="600">${esc(l[4])}</text>
+        <text x="482" y="72" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(l[5])}</text>
+        <line x1="562" y1="58" x2="594" y2="58" stroke="#4cc9f0" stroke-width="2" marker-end="url(#tk-arr)"/>
+        <rect x="598" y="20" width="152" height="76" rx="10" fill="#131c29" stroke="#34d399" stroke-width="1.5"/>
+        <text x="674" y="52" text-anchor="middle" fill="#f3f6fb" font-size="12.5" font-weight="600">${esc(l[6])}</text>
+        <text x="674" y="72" text-anchor="middle" fill="#9fb0c7" font-size="11">${esc(l[7])}</text>
+      </svg>`;
+    }
+    if (id === 'trinket-slots') {
+      const def = isEn ? 'UNLOCKED (Default)' : 'TERBUKA (Default)';
+      const lock = isEn ? 'LOCKED (Progression)' : 'TERKUNCI (Progression)';
+      return `<svg viewBox="0 0 760 150" role="img" aria-label="Trinket Slots 1 to 6">
+        <text x="380" y="24" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">${esc(isEn ? 'AMORFATI Trinket Slot Policy — Non-Admin Default: 3 Slots' : 'Kebijakan Slot Trinket AMORFATI — Default Non-Admin: 3 Slot')}</text>
+        <rect x="20" y="42" width="110" height="82" rx="10" fill="rgba(52,211,153,0.12)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="75" y="76" text-anchor="middle" fill="#f3f6fb" font-size="13" font-weight="700">Slot 1</text>
+        <text x="75" y="98" text-anchor="middle" fill="#34d399" font-size="10">${esc(def)}</text>
+        <rect x="142" y="42" width="110" height="82" rx="10" fill="rgba(52,211,153,0.12)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="197" y="76" text-anchor="middle" fill="#f3f6fb" font-size="13" font-weight="700">Slot 2</text>
+        <text x="197" y="98" text-anchor="middle" fill="#34d399" font-size="10">${esc(def)}</text>
+        <rect x="264" y="42" width="110" height="82" rx="10" fill="rgba(52,211,153,0.12)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="319" y="76" text-anchor="middle" fill="#f3f6fb" font-size="13" font-weight="700">Slot 3</text>
+        <text x="319" y="98" text-anchor="middle" fill="#34d399" font-size="10">${esc(def)}</text>
+        <rect x="386" y="42" width="110" height="82" rx="10" fill="rgba(216,176,91,0.08)" stroke="#d8b05b" stroke-dasharray="5 3" stroke-width="1.5"/>
+        <text x="441" y="76" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="700">Slot 4</text>
+        <text x="441" y="98" text-anchor="middle" fill="#d8b05b" font-size="10">${esc(lock)}</text>
+        <rect x="508" y="42" width="110" height="82" rx="10" fill="rgba(167,139,250,0.08)" stroke="#a78bfa" stroke-dasharray="5 3" stroke-width="1.5"/>
+        <text x="563" y="76" text-anchor="middle" fill="#ddd6fe" font-size="13" font-weight="700">Slot 5</text>
+        <text x="563" y="98" text-anchor="middle" fill="#a78bfa" font-size="10">${esc(lock)}</text>
+        <rect x="630" y="42" width="110" height="82" rx="10" fill="rgba(248,113,113,0.08)" stroke="#f87171" stroke-dasharray="5 3" stroke-width="1.5"/>
+        <text x="685" y="76" text-anchor="middle" fill="#fecaca" font-size="13" font-weight="700">Slot 6+</text>
+        <text x="685" y="98" text-anchor="middle" fill="#f87171" font-size="10">${esc(isEn ? 'Endgame / Admin' : 'Endgame / Admin')}</text>
+      </svg>`;
+    }
+    return '';
+  }
+
+  function renderTutorialBody(tab) {
+    const isEn = lang() === 'en';
+    const data = {
+      alchemy: {
+        title: isEn ? 'Alchemy — High-Quality Brewing' : 'Alchemy — Meramu Potion Berkualitas',
+        meta: isEn ? 'Station: Brewing Stand • Class Synergy: Alchemist' : 'Stasiun: Brewing Stand • Sinergi Class: Alchemist',
+        steps: isEn ? [
+          'Prepare Nether Wart, Glass Bottles, Blaze Powder, and your target effect ingredient.',
+          'Brew inside a Brewing Stand — Alchemy XP is awarded as each batch completes.',
+          'Unlock Alchemy perks in /skills to increase potion duration, potency, and save ingredients.',
+          'Pair with Alchemist’s Vial Trinket for an instant +2.0 HP heal whenever you drink a potion.',
+          'Common pitfall: letting hoppers extract potions too early can skip XP credit; claim brewed potions directly.'
+        ] : [
+          'Siapkan Nether Wart, botol kaca, Blaze Powder, dan bahan efek potion yang diinginkan.',
+          'Masak di Brewing Stand — XP Alchemy otomatis masuk setiap kali proses selesai.',
+          'Buka perk Alchemy di /skills untuk memperpanjang durasi, memperkuat efek, dan menghemat bahan.',
+          'Padukan dengan Trinket Alchemist’s Vial agar setiap teguk potion juga memulihkan +2.0 HP instan.',
+          'Kesalahan umum: memakai hopper otomatis terlalu cepat bisa melewati kredit XP; ambil potion langsung dari stand.'
+        ]
+      },
+      enchanting: {
+        title: isEn ? 'Enchanting — Exceeding Vanilla Caps' : 'Enchanting — Menembus Batas Vanilla',
+        meta: isEn ? 'Station: Enchanting Table & Anvil • Class Synergy: Enchanter' : 'Stasiun: Enchanting Table & Anvil • Sinergi Class: Enchanter',
+        steps: isEn ? [
+          'Gather Lapis Lazuli, Bookshelves (up to 15), and XP levels to roll enchantments.',
+          'Higher Enchanting skill raises item enchantment quality and allows +1/+2 bonus levels on select vanilla enchants.',
+          'AMORFATI lifts the vanilla Anvil "Too Expensive!" cap so endgame gear remains upgradeable.',
+          'Note on Disenchanting: running Enchanted Books through a Grindstone produces a clean vanilla Book (no leftover lore/chance metadata).',
+          'Common pitfall: red X in Anvil means incompatible target type (e.g., Timber only fits Axes).'
+        ] : [
+          'Siapkan Lapis Lazuli, Bookshelf (maksimal 15), dan level XP untuk melakukan enchant.',
+          'Level Enchanting tinggi meningkatkan kualitas hasil & membuka bonus +1/+2 level pada enchant vanilla tertentu.',
+          'AMORFATI menonaktifkan batas "Too Expensive!" di Anvil sehingga gear endgame tetap bisa ditingkatkan.',
+          'Catatan Grindstone: buku enchant yang diproses di Grindstone otomatis dibersihkan kembali menjadi Book vanilla segar.',
+          'Kesalahan umum: tanda silang merah (X) di Anvil berarti tipe item tidak cocok (contoh: Timber khusus Kapak).'
+        ]
+      },
+      smithing: {
+        title: isEn ? 'Smithing — Forging Superior Gear' : 'Smithing — Menempa Gear Berkualitas',
+        meta: isEn ? 'Station: Crafting Table / Anvil / Smithing Table • Class Synergy: Blacksmith' : 'Stasiun: Crafting Table / Anvil / Smithing Table • Sinergi Class: Blacksmith',
+        steps: isEn ? [
+          'Smelt ores into ingots and craft armor, swords, or tools to earn Smithing XP.',
+          'Higher Smithing quality boosts durability, armor rating, and weapon damage on crafted gear.',
+          'Upgrade Diamond equipment to Netherite at a Smithing Table once your templates are ready.',
+          'Pair with the Blacksmith Class for +25 Smithing Quality and -20% durability loss.',
+          'Common pitfall: check /recipes before crafting high-tier gear to verify any required skill perks.'
+        ] : [
+          'Lebur ore menjadi ingot lalu buat armor, pedang, atau tool untuk mendapatkan XP Smithing.',
+          'Kualitas Smithing yang lebih tinggi meningkatkan durability, armor, dan damage gear buatanmu.',
+          'Tingkatkan peralatan Diamond ke Netherite di Smithing Table setelah memiliki template.',
+          'Padukan dengan Class Blacksmith untuk +25 Smithing Quality dan -20% pengurangan durability.',
+          'Kesalahan umum: periksa /recipes sebelum membuat gear tingkat tinggi untuk memastikan perk yang dibutuhkan.'
+        ]
+      }
+    }[tab] || {};
+    return `<article class="surface-card"><h3 class="card-title-sm">${esc(data.title)}</h3><div class="card-meta-sm">${esc(data.meta)}</div><ol style="margin:12px 0 0;padding-left:20px;display:grid;gap:7px;font-size:0.9rem;color:var(--text-secondary)">${(data.steps || []).map((s) => `<li>${esc(s)}</li>`).join('')}</ol></article>`;
+  }
+
+  function openTrinketModal(id) {
+    const tk = (wikiData.dataTables.trinketCatalog || []).find((x) => x.id === id);
+    if (!tk) return;
+    let modal = $('#trinket-modal');
+    if (!modal) {
+      modal = document.createElement('div');
+      modal.id = 'trinket-modal';
+      modal.className = 'modal-backdrop';
+      document.body.appendChild(modal);
+    }
+    const rCls = 'r-' + String(tk.rarity || '').toLowerCase().split(/\s+/)[0];
+    modal.innerHTML = `<div class="trinket-detail-dialog" role="dialog" aria-modal="true" aria-label="${esc(tk.name)}">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
+        <div>
+          <span class="trinket-rarity ${esc(rCls)}">${esc(tk.rarity)}</span>
+          <h3 class="display-title" style="margin:6px 0 2px;font-size:1.35rem;">${esc(tk.name)}</h3>
+          <div class="card-meta-sm">${esc(tk.category)} &bull; ${esc(tk.source === 'custom' ? tr('wiki.trinketSourceCustom') : tr('wiki.trinketSourceDefault'))}</div>
+        </div>
+        <button type="button" class="btn-secondary" data-close-trinket>${esc(tr('wiki.trinketCloseBtn'))}</button>
+      </div>
+      <div class="trinket-detail-grid">
+        <div class="trinket-kv"><div class="trinket-kv-label">${esc(tr('wiki.trinketLabelId'))}</div><div class="trinket-kv-val"><code>${esc(tk.id)}</code></div></div>
+        <div class="trinket-kv"><div class="trinket-kv-label">${esc(tr('wiki.trinketLabelCrate'))}</div><div class="trinket-kv-val">${esc(tk.crate)}</div></div>
+        <div class="trinket-kv"><div class="trinket-kv-label">${esc(tr('wiki.trinketLabelTrigger'))}</div><div class="trinket-kv-val">${esc(tk.trigger)}</div></div>
+        <div class="trinket-kv"><div class="trinket-kv-label">${esc(tr('wiki.trinketLabelCooldown'))}</div><div class="trinket-kv-val">${esc(tk.cooldown)}</div></div>
+      </div>
+      <div class="trinket-kv"><div class="trinket-kv-label">${esc(tr('wiki.trinketLabelStats'))}</div><div class="trinket-kv-val" style="color:var(--ok);font-weight:500;">${esc(tk.stats)}</div></div>
+      <div class="trinket-kv"><div class="trinket-kv-label">${esc(tr('wiki.trinketLabelObtain'))}</div><div class="trinket-kv-val">${esc(tk.obtain)}</div></div>
+      ${tk.note ? `<p class="doc-note" style="margin:0;">${esc(tk.note)}</p>` : ''}
+    </div>`;
+    modal.classList.add('open');
+  }
+
+  function closeTrinketModal() {
+    $('#trinket-modal')?.classList.remove('open');
   }
 
   function bindFilters() {
@@ -333,6 +535,31 @@
       };
       renderCmds('');
       $('#cmd-filter')?.addEventListener('input', (e) => renderCmds(e.target.value));
+    }
+
+    const trinketGrid = $('#trinket-grid');
+    if (trinketGrid) {
+      const renderTrinkets = (q) => {
+        const term = String(q || '').trim().toLowerCase();
+        const list = (wikiData.dataTables.trinketCatalog || []).filter((t) => {
+          if (activeTrinketSrc !== 'all' && t.source !== activeTrinketSrc) return false;
+          return !term || t.name.toLowerCase().includes(term) || t.stats.toLowerCase().includes(term) || t.crate.toLowerCase().includes(term) || t.category.toLowerCase().includes(term) || t.id.toLowerCase().includes(term);
+        });
+        trinketGrid.innerHTML = list.length ? list.map((t) => {
+          const rCls = 'r-' + String(t.rarity || '').toLowerCase().split(/\s+/)[0];
+          return `<button type="button" class="surface-card trinket-card src-${esc(t.source)}" data-trinket-id="${esc(t.id)}">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;width:100%;">
+              <span class="card-meta-sm">${esc(t.category)}</span>
+              <span class="trinket-rarity ${esc(rCls)}">${esc(t.rarity)}</span>
+            </div>
+            <h3 class="card-title-sm" style="margin:2px 0 0;">${esc(t.name)}</h3>
+            <p style="margin:0;color:var(--text-secondary);font-size:0.84rem;line-height:1.45;">${esc(t.stats)}</p>
+            <div class="doc-note" style="margin:auto 0 0;padding-top:4px;font-size:0.76rem;">${esc(t.crate)} &bull; ${esc(t.cooldown)}</div>
+          </button>`;
+        }).join('') : `<div class="doc-note">${esc(tr('wiki.trinketEmpty'))}</div>`;
+      };
+      renderTrinkets('');
+      $('#trinket-filter')?.addEventListener('input', (e) => renderTrinkets(e.target.value));
     }
   }
 
@@ -545,6 +772,13 @@
       if (enchBtn) { activeEnchCat = enchBtn.getAttribute('data-ench-cat'); renderCurrentRoute(true, true); return; }
       const skillBtn = e.target.closest('[data-skill-cat]');
       if (skillBtn) { activeSkillCat = skillBtn.getAttribute('data-skill-cat'); renderCurrentRoute(true); return; }
+      const tutBtn = e.target.closest('[data-tut-tab]');
+      if (tutBtn) { activeTutTab = tutBtn.getAttribute('data-tut-tab'); renderCurrentRoute(true, true); return; }
+      const tkSrcBtn = e.target.closest('[data-trinket-src]');
+      if (tkSrcBtn) { activeTrinketSrc = tkSrcBtn.getAttribute('data-trinket-src'); renderCurrentRoute(true, true); return; }
+      const tkCard = e.target.closest('[data-trinket-id]');
+      if (tkCard) { openTrinketModal(tkCard.getAttribute('data-trinket-id')); return; }
+      if (e.target.closest('[data-close-trinket]') || e.target.id === 'trinket-modal') { closeTrinketModal(); return; }
       const searchHit = e.target.closest('[data-search-route]');
       if (searchHit) { closeSearchModal(); navigateTo(searchHit.getAttribute('data-search-route')); }
     });
@@ -558,7 +792,7 @@
     document.addEventListener('keydown', (e) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearchModal(); }
       else if (e.key === '/' && document.activeElement?.tagName !== 'INPUT') { e.preventDefault(); openSearchModal(); }
-      else if (e.key === 'Escape') closeSearchModal();
+      else if (e.key === 'Escape') { closeSearchModal(); closeTrinketModal(); }
     });
 
     window.addEventListener('hashchange', () => {
