@@ -4493,6 +4493,173 @@
           ]
         }
       ]
+    },
+    {
+      "id": "17-voice-chat",
+      "num": "17",
+      "title": "Voice Chat (Java & Bedrock)",
+      "subtitle": "Complete beginner guide for cross-platform proximity voice chat across Java (Simple Voice Chat) and Bedrock (Bedrock Voice Chat / BVC).",
+      "status": "AVAILABLE",
+      "icon": "mic",
+      "toc": [
+        "How Voice Chat Works",
+        "Beginner Guide — Java Edition (PC)",
+        "Beginner Guide — Bedrock Edition (Mobile / PC)",
+        "/bvc Command Reference",
+        "Cross-Platform Voice Groups",
+        "Beginner FAQ & Troubleshooting"
+      ],
+      "blocks": [
+        {
+          "type": "badges",
+          "items": [
+            {
+              "label": "JAVA & BEDROCK CROSS-VOICE",
+              "tone": "custom"
+            },
+            {
+              "label": "AVAILABLE",
+              "tone": "available"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "heading": "How Voice Chat Works",
+          "paragraphs": [
+            "AMORFATI supports real-time cross-platform proximity voice chat between Java Edition and Bedrock Edition players. The closer your character stands to someone in-game, the clearer their voice sounds.",
+            "The server bridges the Simple Voice Chat mod (Java players) with the Bedrock Voice Chat / BVC app (Bedrock players) through the dedicated AMORFATI-BVC backend (port 9040)."
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Beginner Guide — Java Edition (PC)",
+          "items": [
+            {
+              "title": "1. Install Simple Voice Chat",
+              "meta": "JAVA PC • MODRINTH",
+              "body": "Download the Simple Voice Chat mod from Modrinth matching your loader and Minecraft version (Fabric / Forge / NeoForge), then drop the .jar into your mods folder."
+            },
+            {
+              "title": "2. Join AMORFATI",
+              "meta": "PORT 25565",
+              "body": "Launch Minecraft with the mod installed and connect to the Java address: amorfati.raznar.net (default port 25565)."
+            },
+            {
+              "title": "3. Open the voice menu (Press V)",
+              "meta": "MICROPHONE SETUP",
+              "body": "Press V on your keyboard to open Simple Voice Chat settings. Pick the right mic and speaker, tune volume, and choose Voice Activation or Push-to-Talk."
+            },
+            {
+              "title": "4. Start talking!",
+              "meta": "JAVA ↔ BEDROCK",
+              "body": "The speaker icon activates automatically. You can hear and speak to nearby Java players and Bedrock players using the BVC app right away."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Beginner Guide — Bedrock Edition (Mobile / PC)",
+          "items": [
+            {
+              "title": "1. Join the server at least once",
+              "meta": "PORT 19132",
+              "body": "Log into amorfatimc.raznar.net (port 19132) first so your account is automatically registered on the BVC voice server."
+            },
+            {
+              "title": "2. Download the Bedrock Voice Chat app",
+              "meta": "ANDROID / IOS / WINDOWS",
+              "body": "Install the official Bedrock Voice Chat (BVC) app from bedrockvoicechat.com for your device."
+            },
+            {
+              "title": "3. Sign in with Xbox Gamertag (NO dot)",
+              "meta": "IMPORTANT • FLOODGATE",
+              "body": "Sign in with the same Xbox Gamertag as your character, WITHOUT the Floodgate leading dot (.). Example: if you appear as .Salman1143 in-game, sign in as Salman1143."
+            },
+            {
+              "title": "4. Enter the BVC server address",
+              "meta": "PORT 9040",
+              "body": "Add voice server 38.46.204.212:9040 (or amorfati.raznar.net:9040 when DNS resolves normally), grant Microphone permission, and keep the app running in the background."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Important: Why does typing bare /bvc show \"unknown or incomplete command\"?",
+          "body": "/bvc is NOT a menu button like pressing V on Java. It REQUIRES a subcommand (for example: /bvc mute on or /bvc deafen off). Bedrock players start talking by using the Bedrock Voice Chat app on mobile or PC."
+        },
+        {
+          "type": "table",
+          "heading": "/bvc Command Reference",
+          "headers": [
+            "Command",
+            "Purpose",
+            "Example"
+          ],
+          "rows": [
+            [
+              "/bvc mute <on|off>",
+              "Mute or unmute your own microphone",
+              "/bvc mute on"
+            ],
+            [
+              "/bvc deafen <on|off>",
+              "Mute or unmute all incoming voice audio",
+              "/bvc deafen off"
+            ],
+            [
+              "/bvc volume <player> <level>",
+              "Adjust volume for a specific player",
+              "/bvc volume Larpip 80"
+            ],
+            [
+              "/bvc hear <player> <on|off>",
+              "Hear or mute a single player",
+              "/bvc hear Smartsky off"
+            ],
+            [
+              "/bvc group create <name>",
+              "Create a voice group (cross Java & Bedrock)",
+              "/bvc group create dungeon"
+            ],
+            [
+              "/bvc group join <name>",
+              "Join an existing voice group",
+              "/bvc group join dungeon"
+            ],
+            [
+              "/bvc group leave",
+              "Leave your current voice group",
+              "/bvc group leave"
+            ],
+            [
+              "/bvc jukebox <mute|volume>",
+              "Adjust or mute BVC jukebox audio",
+              "/bvc jukebox mute"
+            ]
+          ],
+          "note": "Press Tab in-game after typing /bvc to auto-complete available subcommands."
+        },
+        {
+          "type": "prose",
+          "heading": "Cross-Platform Voice Groups",
+          "paragraphs": [
+            "Open voice groups created in Simple Voice Chat (Java) or in the BVC app (Bedrock) sync automatically every 10 seconds. Use groups for Dungeons, Parties, or PvP so you can hear teammates from any distance.",
+            "Note for Java players who also run the BVC app: when using both at once, join groups inside the BVC app so the 10-second sync does not revert your choice."
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Beginner FAQ & Troubleshooting",
+          "items": [
+            "Seeing \"unknown or incomplete command\" on /bvc? Add a subcommand like /bvc mute on or /bvc group join <name>. Bedrock players use the BVC app to activate voice.",
+            "Cannot sign in to the BVC app? Make sure you joined AMORFATI at least once and entered your Xbox Gamertag WITHOUT a leading dot (.).",
+            "No audio output or mic input? Check Microphone permissions on Android/iOS/Windows and confirm you are not muted (/bvc mute off, /bvc deafen off).",
+            "Java players cannot hear Bedrock players? Confirm Simple Voice Chat is installed on your Java launcher (press V to check mic status)."
+          ]
+        }
+      ]
     }
   ],
   "guidebook": {
@@ -4511,10 +4678,10 @@
       "§6§l9. QUEST MASTER\n§8─────────────\n§0Visit §3Quest Master §0in Lobby (X:15 Z:8).\n\n8 quest categories:\n§1Daily, Weekly, Monthly,\n§0plus §3Milestones §0& §3Scrolls§0.\n\n§6Claim manually §0when done!",
       "§6§l10. BATTLE PASS\n§8─────────────\n§0Find the §3Battle Pass §0NPC in Lobby (X:26 Z:1).\n\n§1Season 1: §030 levels, resetting monthly.\n\n§6VIP §0players earn §a1.5x §0Pass XP faster!",
       "§6§l11. PARTY SYSTEM\n§8─────────────\n§0Team up using §3/party§0!\n\n§1Perks:\n§0• Share nearby EXP\n§0• Safer Dungeon runs\n§0• Climb §3Top Party\n\nBring your friends along!",
-      "§6§l12. VOICE CHAT\n§8─────────────\n§1Java PC:\n§0Install the §3Simple Voice Chat §0client mod.\n\n§1Bedrock:\n§3BedrockSimpleVoice §0runs server-side.\n\nEnable mic access & join a voice group.",
+      "§6§l12. VOICE CHAT\n§8─────────────\n§1Java PC:\n§0Install the §3Simple Voice Chat §0mod.\nPress §3V §0in-game.\n\n§1Bedrock Mobile/PC:\n§0Use the §3Bedrock Voice Chat §0app.\nAddr: §338.46.204.212:9040\n§8Info: /bvc <subcmd>",
       "§6§l13. HOME & BACK\n§8─────────────\n§1Set Home: §3/sethome <nm>\n§0(Max 5, VIP 15)\n\n§1Teleport Fees:\n§3/home §0: §6$750 §8(VIP $712.5)\n§3/back §0: §6$500 §8(VIP $475)\n§3/spawn §0& §3/warp lobby §0are free!",
       "§6§l14. FARM & FISH\n§8─────────────\n§1Farming:\n§0Overworld crops follow §3SeasonFlow§0 seasons.\n\n§1Fishing & Mining:\n§0Use §2Farmer §0/ §7Miner §0for extra drops!\nRare bait uses Valhalla items.",
-      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Explore §3Dungeons & Taverns §0with 21 unique Vault Keys.\n\n§1End Boss:\n§0The §5Ender Dragon §0has §6100,000 HP§0 — bring a Party & top gear!",
+      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Explore §3Dungeons & Taverns §0with 21 unique Vault Keys.\n\n§1End Boss:\n§0The §5Ender Dragon §0has §61,000,000 HP§0 — bring a Party & top gear!",
       "§6§l16. COMMANDS\n§8─────────────\n§3/bal §8- §0Balance\n§3/skills §8- §0Skill Tree\n§3/swords §8- §064 Swords\n§3/codex §8- §0World Journal\n§3/keepinv §8- §0KeepInv\n§3/guide §8- §0Guidebook\n§3@sophy §8- §0Ask Sophy AI",
       "§6§l17. RULES\n§8─────────────\n§41. §0No cheats / X-Ray.\n§42. §0No duping / exploits.\n§43. §0No grief / scamming.\n§44. §0Respect Java & Bedrock players.\n\nReclaim this book anytime: §3/guide",
       "§6§l18. WIKI & LINKS\n§8─────────────\n§0Full encyclopedia & manual Resource Pack ZIPs live on §3AMORFATI Wiki§0.\n\n§1Official Linktree:\n§3linktr.ee/amorfatimc\n\n§1Daily Vote:\n§3minecraft-mp.com/server-s368381"
