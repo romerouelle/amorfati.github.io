@@ -57,7 +57,7 @@
       </nav>
       <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);" data-i18n="updates.title">Updates &amp; Patch Notes</h1>
       <p class="subhead-lead" style="max-width:640px;margin-top:8px;" data-i18n="updates.lead">
-        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 17 dengan status deploy aktual server.
+        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 20 dengan status deploy aktual server.
       </p>
     </div>
   </header>
@@ -75,10 +75,26 @@
       <article class="surface-card featured-rule" data-cats="economy combat bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
+            <h2 class="patch-title" data-i18n="updates.pC20Title">Chronicles // 20 — Anvil Fix, Smart AH, /sell 20%, Spawner Limit &amp; Sleep 50%</h2>
+            <div class="meta-line" data-i18n="updates.pC20Meta">2026-12-23 • AmorfatiCore Mega Update + ES Patch + Sleep v4.5.2 + Spawn Tuning</div>
+          </div>
+          <span class="status-badge status-available" id="c20-status-badge" data-i18n="updates.badgeLiveNow">Live Sekarang</span>
+        </div>
+        <ul class="clean-list">
+          <li data-i18n-html="updates.pC20Li1Html"><strong>Perbaikan Permanen Anvil (Java &amp; Bedrock):</strong> <code>too-expensive-removed</code> diganti oleh <code>AnvilCostManagerModule</code> (batas server <code>10.000</code>, reset Prior Work Penalty, biaya tampil &le; <strong>35 level</strong>, patch 1-tick <code>EnchantsSquared</code>) + panduan <code>/applyenchant</code> untuk buku pure-custom Bedrock.</li>
+          <li data-i18n-html="updates.pC20Li2Html"><strong>Smart Auction House (<code>/ah</code>) &amp; <code>/sell</code> 20%:</strong> Harga jual <code>/sell</code> diturunkan ke <strong>20%</strong> (<code>EconomyShopGUI</code>, <code>worth.yml</code>, <code>AdminShop</code>) sementara <code>/ah</code> menjadi pusat dagang <em>One Seller, One Stall</em> dengan beli parsial <code>1x–64x/All</code>, pajak jual 5%, &amp; Claim Stash. Market Info (<code>/marketinfo</code>) tetap aktif 3 hari in-game (hard cap 100%).</li>
+          <li data-i18n-html="updates.pC20Li3Html"><strong>Dynamic Spawner Limit:</strong> Maksimal <strong>3 spawner ACTIVE</strong> per radius 50 blok per world; spawner ke-4+ menjadi <strong>RESTRICTED</strong> (interval acak <strong>20–30 menit</strong>) dengan rotasi dinamis anti-monopoli.</li>
+          <li data-i18n-html="updates.pC20Li4Html"><strong>Sleep 50% &amp; Spawn Rate Moderat:</strong> Memasang <code>sleep-v4.5.2</code> (malam terlewati saat <strong>50%</strong> pemain online tidur) serta menurunkan spawn rate hostile secara moderat (monster limit <strong>32</strong>, interval <strong>8 ticks</strong>).</li>
+        </ul>
+      </article>
+
+      <article class="surface-card" data-cats="economy combat bugfix" data-reveal="dive">
+        <div class="patch-top">
+          <div>
             <h2 class="patch-title" data-i18n="updates.pC19Title">Chronicles // 19 — Ekosistem Enchantment Hybrid &amp; Rebalancing Mob 3 Dimensi</h2>
             <div class="meta-line" data-i18n="updates.pC19Meta">2026-12-23 • EnchantsSquared 26.3 Port + SuperEnchants + Spawner Tracker</div>
           </div>
-          <span class="status-badge status-staged" data-i18n="updates.badgeStaged">Siap Deploy</span>
+          <span class="status-badge status-available" id="c19-status-badge" data-i18n="updates.badgeLiveNow">Live Sekarang</span>
         </div>
         <ul class="clean-list">
           <li data-i18n-html="updates.pC19Li1Html"><strong>Ekosistem Enchantment Hybrid (145 Aktif):</strong> Porting internal <code>EnchantsSquared 2.5.20-AMORFATI-26.3</code> untuk Paper 26.3 (35 EnchantsSquared + 5 ValhallaMMO-ES) dikonsolidasikan dengan 105 SuperEnchants tempur. 9 enchantment utilitas/bleed/dodge dimigrasikan otomatis tanpa merusak item lama, 17 enchantment terlarang dinonaktifkan aman, dan 4 nama bertabrakan di-rename (<code>Blood Mend</code>, <code>Night Hunter</code>, <code>Titan Guard</code>, <code>Item Pull</code>).</li>

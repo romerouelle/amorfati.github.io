@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 19 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 20 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -335,7 +335,13 @@
     "pC19Meta": "2026-12-23 • EnchantsSquared 26.3 Port + SuperEnchants + Spawner Tracker",
     "pC19Li1Html": "<strong>Ekosistem Enchantment Hybrid (145 Aktif):</strong> Porting internal <code>EnchantsSquared 2.5.20-AMORFATI-26.3</code> untuk Paper 26.3 (35 EnchantsSquared + 5 ValhallaMMO-ES) dikonsolidasikan dengan 105 SuperEnchants tempur. 9 enchantment utilitas/bleed/dodge dimigrasikan otomatis tanpa merusak item lama, 17 enchantment terlarang dinonaktifkan aman, dan 4 nama bertabrakan di-rename (<code>Blood Mend</code>, <code>Night Hunter</code>, <code>Titan Guard</code>, <code>Item Pull</code>).",
     "pC19Li2Html": "<strong>Rebalancing Mob 3 Dimensi:</strong> Overworld alami <strong>500–10.000 HP</strong> (kecepatan &le; 1,20&times;), Nether alami <strong>&ge; 2.000 HP</strong> (&le; 10&times; base untuk mob besar, kecepatan &le; 1,50&times;), Enderman <strong>khusus The End</strong> diperlemah (120–260 HP) sementara Ender Dragon menjadi <strong>1.000.000 HP</strong> ber-damage maksimal.",
-    "pC19Li3Html": "<strong>Pengecualian Spawner Pindahan &amp; Combat-Only Scaling:</strong> Spawner yang dihancurkan lalu dipasang ulang pemain dilacak lintas restart (Java &amp; Bedrock) agar mob spawn dengan HP normal proporsional, <strong>1,0&times; XP ketat</strong>, &amp; <strong>0 bonus loot</strong>; enchant utilitas bernilai 0 pada kalkulasi kesulitan."
+    "pC19Li3Html": "<strong>Pengecualian Spawner Pindahan &amp; Combat-Only Scaling:</strong> Spawner yang dihancurkan lalu dipasang ulang pemain dilacak lintas restart (Java &amp; Bedrock) agar mob spawn dengan HP normal proporsional, <strong>1,0&times; XP ketat</strong>, &amp; <strong>0 bonus loot</strong>; enchant utilitas bernilai 0 pada kalkulasi kesulitan.",
+    "pC20Title": "Chronicles // 20 — Anvil Fix, Smart AH, /sell 20%, Spawner Limit & Sleep 50%",
+    "pC20Meta": "2026-12-23 • AmorfatiCore Mega Update + ES Patch + Sleep v4.5.2 + Spawn Tuning",
+    "pC20Li1Html": "<strong>Perbaikan Permanen Anvil (Java &amp; Bedrock):</strong> <code>too-expensive-removed</code> diganti oleh <code>AnvilCostManagerModule</code> (batas server <code>10.000</code>, reset Prior Work Penalty, biaya tampil &le; <strong>35 level</strong>, patch 1-tick <code>EnchantsSquared</code>) + panduan <code>/applyenchant</code> untuk buku pure-custom Bedrock.",
+    "pC20Li2Html": "<strong>Smart Auction House (<code>/ah</code>) &amp; <code>/sell</code> 20%:</strong> Harga jual <code>/sell</code> diturunkan ke <strong>20%</strong> (<code>EconomyShopGUI</code>, <code>worth.yml</code>, <code>AdminShop</code>) sementara <code>/ah</code> menjadi pusat dagang <em>One Seller, One Stall</em> dengan beli parsial <code>1x–64x/All</code>, pajak jual 5%, &amp; Claim Stash. Market Info (<code>/marketinfo</code>) tetap aktif 3 hari in-game (hard cap 100%).",
+    "pC20Li3Html": "<strong>Dynamic Spawner Limit:</strong> Maksimal <strong>3 spawner ACTIVE</strong> per radius 50 blok per world; spawner ke-4+ menjadi <strong>RESTRICTED</strong> (interval acak <strong>20–30 menit</strong>) dengan rotasi dinamis anti-monopoli.",
+    "pC20Li4Html": "<strong>Sleep 50% &amp; Spawn Rate Moderat:</strong> Memasang <code>sleep-v4.5.2</code> (malam terlewati saat <strong>50%</strong> pemain online tidur) serta menurunkan spawn rate hostile secara moderat (monster limit <strong>32</strong>, interval <strong>8 ticks</strong>)."
   },
   "about": {
     "crumb": "About",

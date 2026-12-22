@@ -5,8 +5,8 @@
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
     "version": "2.4.2",
-    "chronicle": "Chronicles // 18",
-    "lastUpdated": "2026-12-22",
+    "chronicle": "Chronicles // 20",
+    "lastUpdated": "2026-12-23",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -1021,9 +1021,9 @@
       },
       {
         "cmd": "/ah",
-        "desc": "Membuka pasar lelang pemain NexusAuctionHouse.",
-        "cost": "Gratis",
-        "perm": "Semua Pemain",
+        "desc": "Membuka Smart Auction House (One Seller, One Stall — penggabungan listing identik, beli parsial 1x–64x/All, Claim Stash).",
+        "cost": "Pajak Jual 5%",
+        "perm": "amorfati.ah (Default)",
         "role": "player"
       },
       {
@@ -1172,6 +1172,34 @@
         "cost": "Staff Only",
         "perm": "amorfati.trinketcheck",
         "role": "staff"
+      },
+      {
+        "cmd": "/ah sell <harga>",
+        "desc": "Memasang item di tangan utama ke Smart Auction House (otomatis digabung jika item & harga satuan sama).",
+        "cost": "Listing $0 / Jual 5%",
+        "perm": "amorfati.ah (Default)",
+        "role": "player"
+      },
+      {
+        "cmd": "/ah my",
+        "desc": "Mengelola lapak aktif, mengambil ulang item, atau mengubah harga lapak milik sendiri.",
+        "cost": "Gratis",
+        "perm": "amorfati.ah (Default)",
+        "role": "player"
+      },
+      {
+        "cmd": "/ah stash",
+        "desc": "Mengambil item kedaluwarsa, dibatalkan, atau pembelian saat inventory penuh (overflow-safe).",
+        "cost": "Gratis",
+        "perm": "amorfati.ah (Default)",
+        "role": "player"
+      },
+      {
+        "cmd": "/applyenchant",
+        "desc": "Memasang buku pure-custom enchant ke gear (Main Hand: gear, Offhand: buku) — wajib dipakai untuk klien Bedrock.",
+        "cost": "1 Buku",
+        "perm": "Semua Pemain",
+        "role": "player"
       }
     ],
     "skills": [
@@ -2666,7 +2694,7 @@
       {
         "tag": "Combat & Boss",
         "title": "Mob 3 Dimensi Dinamis & Pengecualian Spawner",
-        "body": "Overworld alami 500–10.000 HP (maks 1,20x kecepatan), Nether alami >= 2.000 HP (maks 10x / 1,50x), Enderman The End 120–260 HP, & Ender Dragon 1.000.000 HP. Mob dari Spawner pindahan tetap ber-HP normal proporsional, 1,0x XP & 0 bonus loot."
+        "body": "Overworld alami 500–10.000 HP (maks 1,20x kecepatan), Nether alami >= 2.000 HP (maks 10x / 1,50x), Enderman The End 120–260 HP, & Ender Dragon 1.000.000 HP. Spawn rate hostile diturunkan moderat (32 / 8 ticks). Spawner pindahan tetap 1,0x XP & 0 bonus loot; maksimal 3 spawner ACTIVE per radius 50 blok (spawner ke-4+ RESTRICTED interval acak 20–30 menit)."
       },
       {
         "tag": "Survival & Risk",
@@ -2675,8 +2703,8 @@
       },
       {
         "tag": "World Rules",
-        "title": "Tanpa Batas Tinggi & Tanpa \"Too Expensive!\"",
-        "body": "Batas tinggi bangunan dibuka (No Build Limit) dan batas biaya XP Anvil \"Too Expensive!\" dihapus agar kamu bebas membangun menara megah dan menempa senjata puncak."
+        "title": "Tanpa Batas Tinggi & Anvil Permanen Anti \"Too Expensive!\"",
+        "body": "Batas tinggi bangunan dibuka (No Build Limit) dan Anvil dikelola oleh AnvilCostManagerModule: Prior Work Penalty (repair_cost) di-reset ke 0, batas XP Anvil maksimal 35 level untuk gabungan custom + vanilla berat, sementara enchant tidak kompatibel & batas level tetap berlaku."
       },
       {
         "tag": "Season & Lore",
@@ -2692,6 +2720,11 @@
         "tag": "Quest & Economy",
         "title": "8 Kategori Quest, Battle Pass & Bounty",
         "body": "Selesaikan 32 quest cerita AMORFATI, 49 quest umum, misi harian/mingguan/bulanan, milestone, dan Battle Pass. Pasang buruan tanpa kedaluwarsa, berdagang di /ah, dan simpan tanah dengan klaim lahan anti-grief."
+      },
+      {
+        "tag": "Quality of Life",
+        "title": "Multiplayer Sleep 50% (Overworld)",
+        "body": "Malam otomatis dilewati menjadi pagi saat minimal 50% dari total pemain online sedang tidur di tempat tidur — nyaman untuk survival bersama tanpa memaksa seluruh pemain tidur."
       }
     ],
     "trinketCatalog": [
@@ -3444,6 +3477,7 @@
         "64 Custom Swords (/swords)",
         "36 Trinkets (/trinkets) & Armor Signature",
         "Custom Enchants & Anvil Tanpa Batas",
+        "Panduan Anvil & Biaya Level",
         "Status Elytra"
       ],
       "blocks": [
@@ -3472,8 +3506,57 @@
           "items": [
             "36 Trinket Eksklusif (/trinkets): Seluruh 36 aksesori (Bezoar, Band of Regen, Magic Quiver, Band of Force, hingga Fury, Kratos, Hermes, Erinle, & Ring of Magnus) kini tersedia lewat Gacha Crate sesuai tier. Buka menu /trinkets atau klik kanan saat memegang item untuk memasangnya.",
             "10 AMORFATI Signature Oceanic Armor: Set armor bertema samudera dengan tambahan Max Health, Movement Speed, Armor Toughness, Oxygen Bonus, & Knockback Resistance di luar statistik vanilla (Tidewatcher Helm & Coralstrider Boots di Wave hingga Destiny Aegis & Tide & Amber Crown di Destiny).",
-            "20 Custom Enchantment Books via Gacha (/sebooks): Buku sihir seperti Frostbite, Venom, Bleed, Dash, Siphon, Berserk, Last Stand, Chain Lightning, dan Lifeline dapat digabung di Anvil tanpa batas \"Too Expensive!\". Buku berlebih jika tas penuh otomatis tersimpan di /sebooks."
+            "20+ Custom Enchantment Books (145 Custom Enchantments Aktif): Gabungkan buku vanilla, SuperEnchants, & EnchantsSquared di Anvil tanpa batas \"Too Expensive!\" berkat AnvilCostManagerModule (biaya maksimal 35 level + reset Prior Work Penalty otomatis). Untuk pemain Bedrock dengan buku pure-custom enchant, gunakan /applyenchant (equipment di tangan kanan & buku di offhand)."
           ]
+        },
+        {
+          "type": "table",
+          "heading": "Panduan Anvil & Perhitungan Biaya Level (Java & Bedrock)",
+          "headers": [
+            "Skenario Anvil",
+            "Biaya Level XP",
+            "Prior Work Penalty",
+            "Anvil Java",
+            "Bedrock (/applyenchant)"
+          ],
+          "rows": [
+            [
+              "Ganti Nama (Rename Only)",
+              "1 Level tetap",
+              "Reset ke 0",
+              "Berfungsi normal",
+              "Berfungsi normal"
+            ],
+            [
+              "Gabung/Repair Normal (Raw 1–20)",
+              "Sesuai nilai 1–20 Level",
+              "Reset ke 0",
+              "Berfungsi normal",
+              "Berfungsi (vanilla + custom gear)"
+            ],
+            [
+              "Armor + 4 Custom Enchants / Pemakaian Berulang",
+              "Skala mulus 21–35 Level (Selalu < 40)",
+              "Reset otomatis (Open + Output)",
+              "Berfungsi tanpa Too Expensive",
+              "Berfungsi tanpa Too Expensive"
+            ],
+            [
+              "Buku Pure-Custom Enchant (Tanpa Vanilla Enchant)",
+              "Gratis XP via /applyenchant (1 buku)",
+              "Tidak menambah penalti Anvil",
+              "Anvil & Drag-Drop / /applyenchant",
+              "Gunakan /applyenchant (Main Hand + Offhand)"
+            ],
+            [
+              "Enchant Bertentangan / Melebihi Max Level / Terlarang",
+              "Ditolak dengan aman (X)",
+              "Item & buku tetap aman",
+              "Ditolak sesuai aturan",
+              "Ditolak sesuai aturan"
+            ]
+          ],
+          "note": "AnvilCostManagerModule menaikkan batas Anvil Paper 26.3 hingga 10.000, mereset Prior Work Penalty (termasuk slot Armor), dan menjaga biaya tampilan selalu <= 35 agar Java & Bedrock tidak pernah terblokir pesan Too Expensive!"
         }
       ]
     },
@@ -3514,22 +3597,23 @@
       "id": "05-economy",
       "num": "05",
       "title": "Economy",
-      "subtitle": "Mata uang ($), /shop, /ah, Bounty, Biaya Teleport & VIP Benefits",
+      "subtitle": "Mata uang ($), /ah Smart Auction House, /sell 20%, Dynamic Market, & VIP Benefits",
       "status": "AVAILABLE",
       "icon": "coins",
       "toc": [
         "Mata Uang & Penghasilan",
-        "Perdagangan (/shop & /ah)",
+        "Smart Auction House (/ah) & /sell 20%",
         "Biaya Teleport & Kematian",
-        "Tabel Benefit VIP"
+        "Tabel Benefit VIP",
+        "Dynamic Market & Pajak 12%"
       ],
       "blocks": [
         {
           "type": "prose",
           "heading": "Ekonomi Seimbang & Anti-Inflasi",
           "paragraphs": [
-            "Setiap pemain baru menerima saldo awal $10,000. Uang diperoleh dengan menjual hasil alam di /shop (EconomyShopGUI), berdagang antarpemain lewat /ah (NexusAuctionHouse), berburu hadiah di /bounty (NotBounties), menyelesaikan Quest, serta Vote harian berhadiah 1x Key Gacha acak (Wave > Amber > Echo > Lumina > Destiny).",
-            "Catatan pembaruan: NPC Admin Shop Lake Gazebo telah dilepas pada Chronicles // 13 agar estetika danau Lobby tetap alami; seluruh transaksi item terpusat di /shop dan /ah."
+            "Setiap pemain baru menerima saldo awal $10,000. Mulai Chronicles // 20, Auction House (/ah) menjadi pusat perdagangan utama antarpemain (One Seller, One Stall — menggabungkan item identik & harga sama menjadi satu lapak dengan beli parsial 1x/8x/16x/32x/64x/All).",
+            "Seluruh harga jual /sell di server disesuaikan ke 20% dari harga normal sebelumnya (berlaku juga pada EconomyShopGUI, Essentials worth.yml, dan AdminShop) agar ekonomi digerakkan oleh perdagangan pemain. Pantau kondisi pasar 3 hari in-game lewat Mas Willy Bersabda (/marketinfo) — hard cap harga tetap 100%."
           ]
         },
         {
@@ -3552,11 +3636,48 @@
               "body": "Kematian di dunia keras Amorfati memiliki konsekuensi ekonomi ringan agar kehati-hatian saat dungeon tetap terjaga. Aktifkan /keepinv secara pribadi jika ingin mengamankan isi tas sesuai mekanisme server."
             },
             {
-              "title": "Bounty & Lelang (/bounty • /ah)",
-              "meta": "Kompetisi Pemain",
-              "body": "Di /bounty kamu bisa memasang hadiah buronan terhadap pemain di dunia PvP (Lobby terlindung dari klaim bounty). /ah mempermudah jual beli gear langka antarpemain."
+              "title": "Smart AH (/ah) & Bounty (/bounty)",
+              "meta": "Pusat Dagang Pemain",
+              "body": "Pasang barang via /ah sell <harga> (maks 20 lapak normal / 40 VIP, pajak jual 5%, konfirmasi beli >= $10.000, overflow aman di /ah stash). /bounty tetap aktif untuk perburuan PvP (Lobby aman dari klaim)."
             }
           ]
+        },
+        {
+          "type": "table",
+          "heading": "Smart Auction House (/ah) & Rebalance /sell 20%",
+          "headers": [
+            "Fitur Ekonomi",
+            "Aturan Aktif",
+            "Detail & Keamanan"
+          ],
+          "rows": [
+            [
+              "Harga Jual /sell",
+              "20% × Harga Normal",
+              "Berlaku menyeluruh (EconomyShopGUI, worth.yml, AdminShop). Anti-bypass /essentials:sell & /esell dialihkan ke /sell."
+            ],
+            [
+              "One Seller, One Stall (/ah)",
+              "1 Lapak / Item + Harga Sama",
+              "Penggabungan otomatis SHA-256 berdasarkan UUID penjual, item metadata/enchant/CMD/PDC, dan harga satuan."
+            ],
+            [
+              "Pembelian Parsial & GUI",
+              "1x / 8x / 16x / 32x / 64x / All",
+              "Konfirmasi otomatis untuk transaksi >= $10.000; ramah Java & Bedrock."
+            ],
+            [
+              "Pajak, Batas & Expiry AH",
+              "Listing $0 • Jual 5% • 14 Hari",
+              "Maks 20 lapak (40 VIP). Transaksi Vault atomik dengan rollback & overflow otomatis ke /ah stash."
+            ],
+            [
+              "Mas Willy Bersabda (/marketinfo)",
+              "Tetap Aktif (3 Hari In-Game)",
+              "Siklus 72.000 ticks, harga dinamis 5%–100% (Hard Cap 100%, tidak ada item dijual > 100%)."
+            ]
+          ],
+          "note": "Seluruh lapak dan item kedaluwarsa dari NexusAuctionHouse dimigrasikan otomatis tanpa kehilangan item ke SQLite AmorfatiCore."
         },
         {
           "type": "table",
@@ -4038,9 +4159,9 @@
               "body": "Jika hologram tidak terlihat setelah teleport, menjauh lalu dekati kembali (visibility-on-teleport sudah diaktifkan). Perbaikan Bedrock Fishing debounce 150ms, scaling RP Square 9px v2.0.0, dan izin buka Gacha Crate non-admin di Lobby (WorldGuard region gacha_crates + spawn-protection=0) sudah aktif pasca-restart 16:40 WIB."
             },
             {
-              "title": "Anvil Tanda Silang Merah (X)",
-              "meta": "Kompatibilitas Enchant",
-              "body": "Pastikan enchant yang digabung cocok dengan tipe itemnya (mis. Timber hanya untuk Axe). Biaya Anvil tinggi sudah dibuka dengan plugin too-expensive-removed."
+              "title": "Anvil Tanda Silang Merah (X) / Too Expensive",
+              "meta": "AnvilCostManager & /applyenchant",
+              "body": "Limit \"Too Expensive!\" & Prior Work Penalty kini diperbaiki permanen oleh AnvilCostManagerModule (biaya Anvil maksimal 35 level, berlaku untuk armor & pemakaian berulang; plugin lama too-expensive-removed telah dipensiunkan). Jika muncul silang (X), pastikan enchant cocok dengan tipe gear (mis. Deforestation/tree_feller khusus Axe) dan tidak bentrok (Protection vs Blast Protection). Khusus pemain Bedrock yang memasang buku pure-custom enchant tanpa enchant vanilla, gunakan /applyenchant (gear di Main Hand, buku di Offhand)."
             },
             {
               "title": "Suara Bedrock Tidak Terdengar / Gacha Terkunci",
@@ -4060,11 +4181,12 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 19: Pembaruan Live & Catatan Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 20: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
-        "Chronicles // 19 (Terbaru)",
+        "Chronicles // 20 (Mega Overhaul)",
+        "Chronicles // 19 (Enchant & Mob)",
         "Chronicles // 18 & 17",
         "Chronicles // 16 & 15",
         "Chronicles // 14 – 11"
@@ -4082,8 +4204,13 @@
           "heading": "Kronologi Pembaruan",
           "items": [
             {
+              "title": "Chronicles // 20 — Anvil Fix, Smart AH, /sell 20%, Spawner Limit & Sleep 50% (2026-12-23)",
+              "meta": "LIVE • AmorfatiCore + ES Patch + Sleep v4.5.2 + Spawn Tuning",
+              "body": "1) AnvilCostManagerModule menggantikan too-expensive-removed (server cap 10.000, PWP reset = 0, biaya tampil <= 35, patch 1-tick EnchantsSquared, + /applyenchant Bedrock). 2) Rebalance /sell menjadi 20% dari harga normal + peluncuran Smart Auction House (/ah One Seller, One Stall dengan beli parsial, Claim Stash & migrasi penuh dari NexusAuctionHouse). Market Info (/marketinfo) tetap aktif 3 hari in-game (cap 100%). 3) Dynamic Spawner Limit: maks 3 spawner ACTIVE per radius 50 blok per world; ke-4+ menjadi RESTRICTED (interval acak 20–30 menit) dengan rotasi dinamis. 4) Sleep 50% aktif (malam terlewati saat 50% pemain online tidur). 5) Spawn rate hostile mob diturunkan moderat (monster limit 32, ticks-per-spawn 8)."
+            },
+            {
               "title": "Chronicles // 19 — Ekosistem Enchantment Hybrid & Rebalancing Mob 3 Dimensi (2026-12-23)",
-              "meta": "SIAP DEPLOY • EnchantsSquared 26.3 + SuperEnchants + Spawner Tracker",
+              "meta": "LIVE • EnchantsSquared 26.3 + SuperEnchants + Spawner Tracker",
               "body": "Penyatuan 145 Custom Enchantments aktif (35 EnchantsSquared + 5 ValhallaMMO-ES + 105 SuperEnchants) dengan migrasi otomatis aman 9 enchant ke ES, penonaktifan 17 enchant OP/fly, 4 rename (Blood Mend, Night Hunter, Titan Guard, Item Pull), rebalancing mob Overworld 500–10.000 HP (1,20x) & Nether >= 2.000 HP (<= 10x / 1,50x), Enderman The End 120–260 HP, serta pelacak Spawner pindahan (1,0x XP & 0 bonus loot)."
             },
             {
@@ -4243,6 +4370,38 @@
             ]
           ],
           "note": "Mob MythicMobs & EliteMobs tetap menggunakan profil boss/elite masing-masing tanpa scaling ganda."
+        },
+        {
+          "type": "table",
+          "heading": "Dynamic Spawner Limit, Spawn Rate & Sleep 50%",
+          "headers": [
+            "Sistem",
+            "Pengaturan Aktif",
+            "Perilaku Gameplay & Performa"
+          ],
+          "rows": [
+            [
+              "Dynamic Spawner Limit",
+              "Maks 3 ACTIVE / Radius 50 Blok",
+              "Dihitung akurat Euclidean lintas chunk per dunia (tidak saling memengaruhi antar dimensi). Spawner ke-4+ masuk RESTRICTED (interval acak 20–30 menit / 1.200–1.800 detik) dengan rotasi dinamis anti-monopoli setiap 15 menit."
+            ],
+            [
+              "Spawner Pindahan",
+              "1,0× XP & 0 Bonus Loot",
+              "Tetap aktif terintegrasi tanpa melanggar batas spawner; klik kanan spawner menampilkan status ACTIVE / RESTRICTED."
+            ],
+            [
+              "Hostile Mob Spawn Rate",
+              "Limit 32 • Interval 8 Ticks",
+              "Diturunkan moderat dari Paper 50 / Bukkit 40 (4 ticks) agar server lebih ringan namun eksplorasi & tantangan malam tetap terasa hidup."
+            ],
+            [
+              "Multiplayer Sleep (v4.5.2)",
+              "50% Total Pemain Online",
+              "Malam otomatis berganti pagi saat minimal 50% pemain online di Overworld tidur (mengabaikan konflik gamerule vanilla)."
+            ]
+          ],
+          "note": "Semua pengecekan spawner bersifat event-driven (grid spasial 50 blok), tanpa forced chunk load, dan tersimpan permanen di SQLite."
         },
         {
           "type": "customSystemsBrowser",

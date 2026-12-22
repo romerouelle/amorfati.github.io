@@ -224,7 +224,7 @@ const cmdEn = [
   ['/back', 'Return to your previous position before a teleport or death.', '$500 (VIP $475.00)', 'All Players'],
   ['/bal /pay', 'Check your balance and transfer money to other players.', 'Free', 'All Players'],
   ['/shop', 'Open the main EconomyShopGUI buy/sell market.', 'VIP +15% Sell', 'All Players'],
-  ['/ah', 'Open the NexusAuctionHouse player auction market.', 'Free', 'All Players'],
+  ['/ah', 'Open the Smart Auction House (One Seller, One Stall — auto-merges identical listings, partial buy 1x–64x/All, Claim Stash).', '5% Sale Tax', 'amorfati.ah (Default)'],
   ['/bounty', 'Open the bounty board to place or claim rewards (NotBounties).', 'Custom stake', 'All Players'],
   ['/skills', 'Open your ValhallaMMO skill tree, recipes, and stats.', 'Free', 'All Players'],
   ['/party', 'Create or manage a ValhallaMMO adventure party.', 'Free', 'All Players'],
@@ -245,7 +245,11 @@ const cmdEn = [
   ['/party expsharing / itemsharing', 'Toggle EXP Sharing (Lv 1+) and Item Sharing (Lv 3+) for your party.', 'Free', 'Inner Circle / Leader'],
   ['/pc <message>', 'Send a private chat message to all online party members.', 'Free', 'All Party Members'],
   ['/givetrinket <player> <id> [amt]', 'Grant a specific Trinket to a player (also supports /give <player> trinket_<id>).', 'Staff Only', 'amorfati.givetrinket'],
-  ['/trinketcheck [player]', 'Inspect and resync a player\'s active Trinket attributes (available after maintenance).', 'Staff Only', 'amorfati.trinketcheck']
+  ['/trinketcheck [player]', 'Inspect and resync a player\'s active Trinket attributes (available after maintenance).', 'Staff Only', 'amorfati.trinketcheck'],
+  ['/ah sell <price>', 'List the item in your main hand on the Smart Auction House (auto-merges if item & unit price match).', 'Listing $0 / 5% Sale', 'amorfati.ah (Default)'],
+  ['/ah my', 'Manage your active stalls, reclaim items, or update stall pricing.', 'Free', 'amorfati.ah (Default)'],
+  ['/ah stash', 'Claim expired, cancelled, or overflow purchased items safely.', 'Free', 'amorfati.ah (Default)'],
+  ['/applyenchant', 'Apply a pure custom-only enchanted book onto gear (Main Hand: gear, Offhand: book) — required for Bedrock clients.', '1 Book', 'All Players']
 ];
 en.dataTables.commands.forEach((c, i) => {
   if (!cmdEn[i]) return;
@@ -441,12 +445,13 @@ en.dataTables.customSystems = [
   { tag: 'Weapon & Gear', title: '64 Custom Swords (/swords) & Trinkets', body: '64 distinct weapons with active/passive abilities paired with ValhallaTrinkets artifacts equipped via /trinkets (exclusive to Gacha Crates).' },
   { tag: 'Tools Progression', title: 'Leveling Tools', body: 'Core tools like pickaxes gain levels as you mine natural blocks, growing more rewarding the longer you use them.' },
   { tag: 'Companions', title: 'Leveling Pet Dogs', body: 'Your tamed wolves level up in combat up to Lv.20 (higher HP, damage & defense), can teleport across worlds via /mydog comehere, and support 9 breed, 7 personality, and 3 stat boost treats.' },
-  { tag: 'Combat & Boss', title: '3-Dimension Dynamic Mobs & Spawner Exception', body: 'Natural Overworld hostiles scale from 500–10,000 HP (<= 1.20x speed), Nether natural >= 2,000 HP (<= 10x / 1.50x), End Endermen 120–260 HP, and Ender Dragon 1,000,000 HP. Replaced player spawners spawn proportional normal-HP mobs with strict 1.0x XP and 0 bonus loot.' },
+  { tag: 'Combat & Boss', title: '3-Dimension Dynamic Mobs & Spawner Limits', body: 'Natural Overworld hostiles scale from 500–10,000 HP (<= 1.20x speed), Nether natural >= 2,000 HP (<= 10x / 1.50x), End Endermen 120–260 HP, and Ender Dragon 1,000,000 HP. Hostile spawn rate tuned moderately (32 / 8 ticks). Replaced spawners stay at 1.0x XP & 0 bonus loot; max 3 ACTIVE spawners per 50-block radius (4th+ RESTRICTED to 20–30m).' },
   { tag: 'Survival & Risk', title: 'Death Mechanics, Last Words & /keepinv', body: 'Keep your inventory and XP automatically upon death for a realm-scaled fee (Overworld ~8.33% balance, Nether 10% capped at $50,000, The End 20 + 20×level). Includes custom last words and a personal /keepinv toggle.' },
-  { tag: 'World Rules', title: 'No Build Limit & No "Too Expensive!"', body: 'Vertical build height is unlocked (No Build Limit) and the vanilla Anvil "Too Expensive!" XP cap is removed so you can build colossal towers and forge endgame gear.' },
+  { tag: 'World Rules', title: 'No Build Limit & Permanent Anti "Too Expensive!" Anvil', body: 'Vertical build height is unlocked (No Build Limit) and Anvils are managed by AnvilCostManagerModule: Prior Work Penalty (repair_cost) resets to 0, max displayed XP cost is 35 levels for heavy custom + vanilla combinations, while incompatible & over-max enchants stay blocked.' },
   { tag: 'Season & Lore', title: 'Season Progression & Codex Journal', body: 'Season 1: A Song of Tide and Amber rolls out expanding world borders and staged dimension unlocks. Track discovered lore, beasts, and regions inside the Codex.' },
   { tag: 'Roleplay & Social', title: 'Sit, Lay, Crawl & @sophy AI', body: 'Express yourself with /sit, /lay, and automatic crawling through 1-block gaps. Enjoy cross-platform proximity Voice Chat, chat mini-games, custom player models, skin restorer, and @sophy AI.' },
-  { tag: 'Quest & Economy', title: '8 Quest Categories, Battle Pass & Bounties', body: 'Tackle 32 AMORFATI story quests, 49 general quests, daily/weekly/monthly rotations, milestones, and the Battle Pass. Post non-expiring bounties, trade on /ah, and claim land against griefers.' }
+  { tag: 'Quest & Economy', title: '8 Quest Categories, Battle Pass & Bounties', body: 'Tackle 32 AMORFATI story quests, 49 general quests, daily/weekly/monthly rotations, milestones, and the Battle Pass. Post non-expiring bounties, trade on /ah, and claim land against griefers.' },
+  { tag: 'Quality of Life', title: 'Multiplayer Sleep 50% (Overworld)', body: 'Night automatically skips to morning whenever at least 50% of total online players sleep in a bed — smooth cooperative survival without forcing everyone offline.' }
 ];
 
 // All 13 Wiki Sections
@@ -500,7 +505,7 @@ en.sections = [
     id: '03-combat-equipment', num: '03', title: 'Combat & Equipment',
     subtitle: '64 Custom Swords (/swords), 36 Trinkets, Signature Armor, Enchants & Anvil',
     status: 'AVAILABLE', icon: 'sword',
-    toc: ['64 Custom Swords (/swords)', '36 Trinkets (/trinkets) & Signature Armor', 'Custom Enchants & Uncapped Anvil', 'Elytra Status'],
+    toc: ['64 Custom Swords (/swords)', '36 Trinkets (/trinkets) & Signature Armor', 'Custom Enchants & Uncapped Anvil', 'Anvil Guide & Level Costs', 'Elytra Status'],
     blocks: [
       { type: 'prose', heading: 'Weapons, Signature Armor & Character Accessories', paragraphs: [
         'AMORFATI combat combines 64 custom weapons (/swords), 36 passive Trinket accessories (/trinkets), 10 ocean-themed AMORFATI Signature armor pieces, Custom Enchantments, and an Anvil with the "Too Expensive!" cap removed.',
@@ -512,8 +517,21 @@ en.sections = [
       { type: 'list', heading: 'Trinkets, Signature Armor & Custom Enchantments', items: [
         '36 Exclusive Trinkets (/trinkets): All 36 accessories (Bezoar, Band of Regen, Magic Quiver, Band of Force, up to Fury, Kratos, Hermes, Erinle & Ring of Magnus) drop from matching Gacha Crate tiers. Open /trinkets or right-click while holding a trinket to equip it.',
         '10 AMORFATI Signature Oceanic Armor Pieces: Maritime armor sets granting bonus Max Health, Movement Speed, Armor Toughness, Oxygen Bonus & Knockback Resistance beyond vanilla caps (from Tidewatcher Helm & Coralstrider Boots in Wave to Destiny Aegis & Tide & Amber Crown in Destiny).',
-        '20 Custom Enchantment Books via Gacha (/sebooks): Books such as Frostbite, Venom, Bleed, Dash, Siphon, Berserk, Last Stand, Chain Lightning, and Lifeline can be combined freely on Anvils without the "Too Expensive!" limit. Overflow books go straight to /sebooks if your inventory is full.'
-      ]}
+        '20+ Custom Enchantment Books (145 Active Custom Enchantments): Combine vanilla, SuperEnchants & EnchantsSquared books on Anvils without "Too Expensive!" via AnvilCostManagerModule (max 35 displayed levels + automatic Prior Work Penalty reset). On Bedrock with pure custom-only books, use /applyenchant (gear in main hand & book in offhand).'
+      ]},
+      {
+        type: 'table',
+        heading: 'Anvil Guide & Level Cost Curve (Java & Bedrock)',
+        headers: ['Anvil Scenario', 'XP Level Cost', 'Prior Work Penalty', 'Java Anvil', 'Bedrock (/applyenchant)'],
+        rows: [
+          ['Rename Only', 'Fixed 1 Level', 'Reset to 0', 'Works normally', 'Works normally'],
+          ['Normal Combine / Repair (Raw 1–20)', 'Exact 1–20 Levels', 'Reset to 0', 'Works normally', 'Works (vanilla + custom gear)'],
+          ['Armor + 4 Custom Enchants / Repeated Uses', 'Smooth curve 21–35 Levels (Always < 40)', 'Auto-reset (Open + Output)', 'Works without Too Expensive', 'Works without Too Expensive'],
+          ['Pure Custom-Only Book (No Vanilla Enchant)', '0 XP via /applyenchant (1 book)', 'Adds 0 Anvil penalty', 'Anvil & Drag-Drop / /applyenchant', 'Use /applyenchant (Main Hand + Offhand)'],
+          ['Conflicting / Over-Max / Banned Enchant', 'Safely blocked (X)', 'Gear & book stay safe', 'Rejected per rules', 'Rejected per rules']
+        ],
+        note: 'AnvilCostManagerModule lifts Paper 26.3 internal Anvil cap to 10,000, resets Prior Work Penalty (including armor slots), and clamps displayed cost <= 35 so neither Java nor Bedrock hits Too Expensive!'
+      }
     ]
   },
   {
@@ -533,20 +551,33 @@ en.sections = [
   },
   {
     id: '05-economy', num: '05', title: 'Economy',
-    subtitle: 'Currency ($), /shop, /ah, Bounties, Teleport Fees & VIP Perks',
+    subtitle: 'Currency ($), /ah Smart Auction House, /sell 20%, Dynamic Market & VIP Perks',
     status: 'AVAILABLE', icon: 'coins',
-    toc: ['Currency & Income', 'Trading (/shop & /ah)', 'Teleport & Death Fees', 'VIP Benefits Table'],
+    toc: ['Currency & Income', 'Smart Auction House (/ah) & /sell 20%', 'Teleport & Death Fees', 'VIP Benefits Table', 'Dynamic Market & 12% Tax'],
     blocks: [
-      { type: 'prose', heading: 'Balanced, Anti-Inflation Economy', paragraphs: [
-        'Every newcomer starts with $10,000. Earn money by selling resources in /shop (EconomyShopGUI), trading on /ah (NexusAuctionHouse), hunting targets via /bounty (NotBounties), completing Quests, and voting daily for 1x random Gacha Key (weighted Wave > Amber > Echo > Lumina > Destiny).',
-        'Update note: the Lake Gazebo Admin Shop NPC was removed in Chronicles // 13 to keep the Lobby lake natural; all item trading runs through /shop and /ah.'
+      { type: 'prose', heading: 'Balanced, Player-Driven Economy', paragraphs: [
+        'Every newcomer starts with $10,000. Starting Chronicles // 20, the Smart Auction House (/ah) is the primary player marketplace (One Seller, One Stall — merging identical items & unit prices into a single stall with partial buying 1x/8x/16x/32x/64x/All).',
+        'All /sell prices across the server are scaled to 20% of their previous normal value (EconomyShopGUI, Essentials worth.yml & AdminShop) so the economy thrives on player trade. Track 3-in-game-day market shifts via Mas Willy Bersabda (/marketinfo) — hard cap stays 100%.'
       ]},
       { type: 'cards', heading: 'Fees & Core Economic Rules', items: [
         { title: '/home ($750) & /back ($500)', meta: '5% VIP Cashback', body: 'Standard players pay $750 for /home and $500 for /back. VIP players automatically receive 5% cashback ($712.50 and $475.00 effective cost) after a successful teleport.' },
         { title: 'Class / Race Reset ($50,000)', meta: 'NPC (30, 65, -7)', body: 'Want to switch your Class or Race without wiping skill progress? Bring $50,000 ($45,000 for VIP) to the Character Changer confirmation menu.' },
         { title: 'Death Penalty (PayForDeath)', meta: 'Survival Risk', body: 'Dying in AMORFATI carries a measured financial penalty so dungeon encounters stay tense. Toggle /keepinv privately if you prefer keeping your gear according to server rules.' },
-        { title: 'Bounties & Auctions (/bounty • /ah)', meta: 'Player Competition', body: 'Place bounties on players in PvP realms via /bounty (the Lobby is protected from claims), and auction rare equipment directly to other players on /ah.' }
+        { title: 'Smart AH (/ah) & Bounty (/bounty)', meta: 'Player Trade Hub', body: 'List items with /ah sell <price> (max 20 default stalls / 40 VIP, 5% sale tax, >= $10,000 buy confirmation, safe overflow in /ah stash). /bounty remains active for PvP hunts (Lobby protected).' }
       ]},
+      {
+        type: 'table',
+        heading: 'Smart Auction House (/ah) & /sell 20% Rebalance',
+        headers: ['Economy Feature', 'Active Rule', 'Details & Safety'],
+        rows: [
+          ['/sell Payouts', '20% × Normal Price', 'Applies server-wide (EconomyShopGUI, worth.yml, AdminShop). /essentials:sell & /esell redirect to /sell.'],
+          ['One Seller, One Stall (/ah)', '1 Stall / Same Item + Price', 'Automatic SHA-256 grouping by seller UUID, item metadata/enchants/CMD/PDC, and unit price.'],
+          ['Partial Buying & GUI', '1x / 8x / 16x / 32x / 64x / All', 'Confirmation prompt for purchases >= $10,000; clean layout for Java & Bedrock.'],
+          ['Tax, Limits & Expiry', '$0 Listing • 5% Sale • 14 Days', 'Max 20 stalls (40 VIP). Atomic Vault settlement with rollback & safe overflow to /ah stash.'],
+          ['Mas Willy Bersabda (/marketinfo)', 'Preserved (3 In-Game Days)', '72,000-tick cycle, dynamic range 5%–100% (Hard Cap 100%, never exceeds normal price).']
+        ],
+        note: 'All active stalls and expired items from NexusAuctionHouse migrate losslessly into AmorfatiCore SQLite storage.'
+      },
       { type: 'table', heading: 'VIP Rank Perks Summary', tableRef: 'vipBenefits', note: 'Every VIP perk is verified strictly against the LuckPerms VIP group so non-VIP accounts cannot exploit discounts.' }
     ]
   },
@@ -678,7 +709,7 @@ en.sections = [
         { title: 'Cannot Move Inventory Items (Bedrock)', meta: 'Recipe Book Guard', body: 'If items refuse to drag on touchscreens while crafting is open, close the All Recipes tab on the left first, then tap the item again.' },
         { title: 'Missing Resource Pack / Boxy Icons', meta: 'Manual ZIP & Cache', body: 'Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v3.0.0 from the Wiki Downloads tab and clear cached Bedrock packs.' },
         { title: 'Vanishing Holograms / Bedrock Fishing Issues', meta: 'Sync & Maintenance', body: 'If a hologram disappears after teleporting, step away and return (visibility-on-teleport is enabled). The 150ms Bedrock Fishing debounce, 9px v2.0.0 RP scaling, and non-admin Lobby Crate access (WorldGuard gacha_crates + spawn-protection=0) went live after the 16:40 WIB restart.' },
-        { title: 'Red Cross (X) in Anvil', meta: 'Enchant Compatibility', body: 'Make sure the enchantment matches the target gear type (for example, Timber only applies to Axes). High Anvil XP caps are already lifted via too-expensive-removed.' },
+        { title: 'Red Cross (X) in Anvil / Too Expensive', meta: 'AnvilCostManager & /applyenchant', body: 'The "Too Expensive!" cap & Prior Work Penalty are permanently fixed by AnvilCostManagerModule (max 35 displayed levels, armor slots included; legacy too-expensive-removed retired). If you see a red X, verify gear compatibility (e.g. Deforestation/tree_feller is Axe-only) and conflicts (Protection vs Blast Protection). Bedrock players applying pure custom-only books without vanilla enchants should use /applyenchant (gear in Main Hand, book in Offhand).' },
         { title: 'Bedrock Voice Silent / Gacha Locked', meta: 'Voice Groups & VIP Keys', body: 'Confirm microphone permission is granted and join a voice group if required by your client. Discounted VIP key pricing only unlocks for accounts in the active VIP group.' },
         { title: 'Trinket Effects Inactive / Bedrock Multi-Jump', meta: '/trinkets Slot & Staged Fix', body: 'Trinkets only activate when placed in a /trinkets slot (or right-clicked while held), not sitting loosely in your bag. Base permission (trinkets.allowtrinkets) is live; fixes for Arrow Velocity (Quiver/Artemis), Knockback Resistance (Bracer/Juggernaut), Bedrock Multi-Jump, and relog auto-sync are queued for the next maintenance restart.' }
       ]}
@@ -686,15 +717,16 @@ en.sections = [
   },
   {
     id: '12-updates-patch-notes', num: '12', title: 'Updates & Patch Notes',
-    subtitle: 'Chronicles // 11 – 19 History: Live Releases & Staged Core Patches',
+    subtitle: 'Chronicles // 11 – 20 History: Live Releases & Staged Core Patches',
     status: 'AVAILABLE', icon: 'history',
-    toc: ['Chronicles // 19 (Latest)', 'Chronicles // 18 & 17', 'Chronicles // 16 & 15', 'Chronicles // 14 – 11'],
+    toc: ['Chronicles // 20 (Mega Overhaul)', 'Chronicles // 19 (Enchant & Mob)', 'Chronicles // 18 & 17', 'Chronicles // 16 & 15', 'Chronicles // 14 – 11'],
     blocks: [
       { type: 'prose', heading: 'Transparent Server Updates', paragraphs: [
         'Every AMORFATI changelog clearly separates live updates applied without disrupting online sessions from deeper core patches scheduled for the next maintenance restart.'
       ]},
       { type: 'cards', heading: 'Update Timeline', items: [
-        { title: 'Chronicles // 19 — Hybrid Enchantments & 3-Dimension Mob Rebalance (2026-12-23)', meta: 'READY TO DEPLOY • EnchantsSquared 26.3 + SuperEnchants + Spawner Tracker', body: 'Unified 145 active Custom Enchantments (35 EnchantsSquared + 5 ValhallaMMO-ES + 105 SuperEnchants) with safe auto-migration of 9 enchants to ES, 17 disabled exploit/fly enchants, 4 renames (Blood Mend, Night Hunter, Titan Guard, Item Pull), Overworld 500–10,000 HP (1.20x) & Nether >= 2,000 HP (<= 10x / 1.50x), lighter End Endermen (120–260 HP), and persistent Replaced Spawner tracking (1.0x XP & 0 bonus loot).' },
+        { title: 'Chronicles // 20 — Anvil Fix, Smart AH, /sell 20%, Spawner Limit & Sleep 50% (2026-12-23)', meta: 'LIVE • AmorfatiCore + ES Patch + Sleep v4.5.2 + Spawn Tuning', body: '1) AnvilCostManagerModule replaces too-expensive-removed (server cap 10,000, PWP reset = 0, displayed cost <= 35, 1-tick EnchantsSquared patch + /applyenchant Bedrock guide). 2) /sell scaled to 20% + Smart Auction House (/ah One Seller, One Stall with partial buying, Claim Stash & full migration from NexusAuctionHouse). Market Info (/marketinfo) preserved (3 in-game days, 100% cap). 3) Dynamic Spawner Limit: max 3 ACTIVE normal-speed spawners per 50-block radius per world; 4th+ RESTRICTED (random 20–30 min interval) with anti-monopoly rotation. 4) Sleep 50% enabled (night skips at 50% online players). 5) Hostile mob spawn rate lowered moderately (limit 32, ticks-per-spawn 8).' },
+        { title: 'Chronicles // 19 — Hybrid Enchantments & 3-Dimension Mob Rebalance (2026-12-23)', meta: 'LIVE • EnchantsSquared 26.3 + SuperEnchants + Spawner Tracker', body: 'Unified 145 active Custom Enchantments (35 EnchantsSquared + 5 ValhallaMMO-ES + 105 SuperEnchants) with safe auto-migration of 9 enchants to ES, 17 disabled exploit/fly enchants, 4 renames (Blood Mend, Night Hunter, Titan Guard, Item Pull), Overworld 500–10,000 HP (1.20x) & Nether >= 2,000 HP (<= 10x / 1.50x), lighter End Endermen (120–260 HP), and persistent Replaced Spawner tracking (1.0x XP & 0 bonus loot).' },
         { title: 'Chronicles // 18 — Post-Migration & Optimization (2026-12-22)', meta: 'LIVE • Border 12,000 • Nether Open • Dragon 1,000,000 HP • Port 19132', body: 'Migrated to new hardware (Java 25 GraalVM, 23 GB RAM, Aikar 12+ GB Flags): World Border expanded to 12,000 × 12,000 blocks, The Nether reopened (The End & Elytra remain temporarily disabled), Ender Dragon buffed to 1,000,000 HP with max damage, Bedrock moved to default Port 19132, Minecraft-MP Voting reconnected (offline queue supported), 14 missing Resources Page 2 items restored in /shop, CombatEffectManager deduplicates stacked combat effects, and /marketinfo (Mas Willy Bersabda) & /pvp (PvP Arena) are live.' },
         { title: 'Chronicles // 17 — Live Post-Maintenance (2026-12-20 23:40 WIB)', meta: 'RP v3.0.0 • Gacha v5 • FarmProtect v1.1 • /bank & Eco (DRY_RUN)', body: 'Maintenance completed with 72/72 plugins active: Resource Pack v3.0.0 (Java & Bedrock: 46 9px Square icons + 5 C17 v3 3D Armor sets + 16 Relic Trinket icons), Gacha Crates v5 (Legendary & Epic 0.02%–0.055%, Rare 0.20%–0.30% per item, +10 junk items, 234 total rewards), FarmProtect v1.1, /bank upgrades (24h admin fee & 72h anti-gaming interest), Enchant Book Destroy Rate & world book randomization, and Dynamic Economy running in safe DRY_RUN monitoring mode.' },
         { title: 'Chronicles // 16 — Live Now', meta: '150 Gacha Rewards • Trinket Perms • Codex • Party & Item Sharing Wiki', body: 'Wave–Destiny Gacha pools overhauled (150 rewards: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor & materials/EXP/Rank Points) after removing Dragon Egg and 13 unique boss/exploration items. trinkets.allowtrinkets enabled globally, Codex XP reward fixed, and Wiki updated with full Party & Item Sharing docs.' },
@@ -746,6 +778,18 @@ en.sections = [
           ['Replaced Player Spawners', 'Normal Proportional (1.20–3.50x Vanilla)', '1.12x', 'Tracked via PDC & SQLite (Java & Bedrock): strict 1.0x XP & 0 bonus loot with zero exploit stacking.']
         ],
         note: 'MythicMobs & EliteMobs continue using their own boss/elite profiles with zero duplicate scaling.'
+      },
+      {
+        type: 'table',
+        heading: 'Dynamic Spawner Limit, Spawn Rate & Sleep 50%',
+        headers: ['System', 'Active Setting', 'Gameplay & Performance Behavior'],
+        rows: [
+          ['Dynamic Spawner Limit', 'Max 3 ACTIVE / 50-Block Radius', 'Exact Euclidean distance across chunks per world (isolated across dimensions). 4th+ spawners become RESTRICTED (random 20–30 min / 1,200–1,800s interval) with 15-min anti-monopoly rotation.'],
+          ['Replaced Spawners', '1.0× XP & 0 Bonus Loot', 'Stays integrated with spawner limits; right-clicking any spawner shows ACTIVE / RESTRICTED status.'],
+          ['Hostile Mob Spawn Rate', 'Limit 32 • 8 Ticks Interval', 'Moderately tuned down from Paper 50 / Bukkit 40 (4 ticks) to keep performance smooth while night survival stays tense.'],
+          ['Multiplayer Sleep (v4.5.2)', '50% Total Online Players', 'Night skips to morning when at least 50% of online Overworld players sleep (no vanilla gamerule conflict).']
+        ],
+        note: 'Spawner checks are strictly event-driven via a 50-block spatial grid with zero forced chunk loads and SQLite persistence.'
       },
       { type: 'customSystemsBrowser', heading: 'All Other Custom Features & Mechanics', note: 'All features above are balanced equally for both Java PC and Bedrock Mobile players.' }
     ]

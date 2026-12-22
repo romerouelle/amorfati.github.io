@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Chronicles // 11 through Chronicles // 19 changelog with live deployment status.",
+    "lead": "Chronicles // 11 through Chronicles // 20 changelog with live deployment status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -335,7 +335,13 @@
     "pC19Meta": "2026-12-23 • EnchantsSquared 26.3 Port + SuperEnchants + Spawner Tracker",
     "pC19Li1Html": "<strong>Hybrid Enchantment Ecosystem (145 Active):</strong> Internal port of <code>EnchantsSquared 2.5.20-AMORFATI-26.3</code> for Paper 26.3 (35 EnchantsSquared + 5 ValhallaMMO-ES) consolidated with 105 combat SuperEnchants. 9 utility/bleed/dodge enchants auto-migrate non-destructively onto ES, 17 exploit/fly enchants are safely disabled, and 4 overlapping names were clarified (<code>Blood Mend</code>, <code>Night Hunter</code>, <code>Titan Guard</code>, <code>Item Pull</code>).",
     "pC19Li2Html": "<strong>3-Dimension Mob Rebalance:</strong> Natural Overworld hostiles <strong>500–10,000 HP</strong> (speed &le; 1.20&times;), natural Nether <strong>&ge; 2,000 HP</strong> (&le; 10&times; base for large mobs, speed &le; 1.50&times;), Endermen <strong>specifically inside The End</strong> weakened (120–260 HP) while Ender Dragon stands at <strong>1,000,000 HP</strong> with overpowered damage.",
-    "pC19Li3Html": "<strong>Replaced Spawner Exception &amp; Combat-Only Scaling:</strong> Spawners destroyed and re-placed by players are tracked across restarts (Java &amp; Bedrock) to spawn proportional normal-HP mobs with strict <strong>1.0&times; XP</strong> and <strong>0 bonus loot</strong>; utility enchants add 0 threat to difficulty scaling."
+    "pC19Li3Html": "<strong>Replaced Spawner Exception &amp; Combat-Only Scaling:</strong> Spawners destroyed and re-placed by players are tracked across restarts (Java &amp; Bedrock) to spawn proportional normal-HP mobs with strict <strong>1.0&times; XP</strong> and <strong>0 bonus loot</strong>; utility enchants add 0 threat to difficulty scaling.",
+    "pC20Title": "Chronicles // 20 — Anvil Fix, Smart AH, /sell 20%, Spawner Limit & Sleep 50%",
+    "pC20Meta": "2026-12-23 • AmorfatiCore Mega Update + ES Patch + Sleep v4.5.2 + Spawn Tuning",
+    "pC20Li1Html": "<strong>Permanent Anvil Fix (Java &amp; Bedrock):</strong> Replaced <code>too-expensive-removed</code> with <code>AnvilCostManagerModule</code> (server cap <code>10,000</code>, Prior Work Penalty reset, displayed cost &le; <strong>35 levels</strong>, 1-tick <code>EnchantsSquared</code> patch) plus <code>/applyenchant</code> guidance for Bedrock pure custom-only books.",
+    "pC20Li2Html": "<strong>Smart Auction House (<code>/ah</code>) &amp; <code>/sell</code> 20%:</strong> Scaled <code>/sell</code> payouts to <strong>20%</strong> (<code>EconomyShopGUI</code>, <code>worth.yml</code>, <code>AdminShop</code>) while turning <code>/ah</code> into a <em>One Seller, One Stall</em> hub with partial buying <code>1x–64x/All</code>, 5% sale tax &amp; Claim Stash. Market Info (<code>/marketinfo</code>) stays active (3 in-game days, 100% cap).",
+    "pC20Li3Html": "<strong>Dynamic Spawner Limit:</strong> Max <strong>3 ACTIVE spawners</strong> per 50-block radius per world; 4th+ become <strong>RESTRICTED</strong> (random <strong>20–30 min</strong> interval) with anti-monopoly rotation.",
+    "pC20Li4Html": "<strong>Sleep 50% &amp; Moderate Spawn Rate:</strong> Installed <code>sleep-v4.5.2</code> (night skips at <strong>50%</strong> online players) and tuned hostile spawn rate moderately (monster limit <strong>32</strong>, interval <strong>8 ticks</strong>)."
   },
   "about": {
     "crumb": "About",
