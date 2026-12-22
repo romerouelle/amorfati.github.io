@@ -4,7 +4,7 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.0",
+    "version": "2.4.2",
     "chronicle": "Chronicles // 18",
     "lastUpdated": "2026-12-22",
     "language": "en-US",
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.2.0",
-    "updatedAt": "2026-12-21",
+    "version": "3.3.0",
+    "updatedAt": "2026-12-22",
     "autoUpdateNote": "The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.",
     "packages": [
       {
@@ -73,14 +73,14 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.2.0",
-        "date": "2026-12-21",
-        "sizeBytes": 8151864,
-        "sha256": "99400f546498f523631af507f1d3543f8bfafb1f65c7cd532eeb229ed0e2a8af",
+        "version": "3.3.0",
+        "date": "2026-12-22",
+        "sizeBytes": 8155133,
+        "sha256": "3813a5135f14f3d890c48041686f0d07288baaacfe57dd6e16110c5afbb2bc6c",
         "status": "AVAILABLE",
         "contents": [
           "46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)",
-          "5 C17 v5 Full 3D Armor Sets (5 helmets 2D in GUI / 3D on head + 5 lightweight 3D torso/pauldron/wing attachments via /armor3d)",
+          "5 BuiltByBit-inspired 128x64 HD Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign) with sleek open-visor 3D helmets and razor-thin alpha-cutout back wings via /armor3d",
           "16 Gacha Relic Trinket icons + 96 enchanted_book.json Custom Model mappings",
           "Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
         ],
@@ -97,27 +97,37 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.2.0",
-        "date": "2026-12-21",
-        "sizeBytes": 111620,
-        "sha256": "07f3e3c6629fff0fd0135416817831810208c743bad1a685d2fac9728ca77789",
+        "version": "3.3.0",
+        "date": "2026-12-22",
+        "sizeBytes": 105663,
+        "sha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8",
         "status": "AVAILABLE",
         "contents": [
           "2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)",
           "All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin",
-          "5 C17 v5 Full 3D Armor Sets (20 native bone-rigged .geo.json attachables) & 16 Relic Trinket icons + manifest.json v3.2.0"
+          "5 BuiltByBit-inspired 128x64 HD Armor Sets + sleek bone-rigged .geo.json back wings & 16 Relic Trinket icons + manifest.json v3.3.0"
         ],
         "steps": [
           "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).",
           "Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
           "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.2.0."
+          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.3.0."
         ],
-        "mcpackSizeBytes": 111620,
-        "mcpackSha256": "07f3e3c6629fff0fd0135416817831810208c743bad1a685d2fac9728ca77789"
+        "mcpackSizeBytes": 105663,
+        "mcpackSha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8"
       }
     ],
     "changelog": [
+      {
+        "version": "3.3.0",
+        "date": "2026-12-22",
+        "notes": [
+          "Complete BuiltByBit-inspired Armor Redesign (v3.3.0) across all 5 custom sets: Tidewatcher, Ambercrest, Abyssal, Lumina, and Destiny Sovereign.",
+          "Eliminated bulky chest/pauldron boxes from _torso_3d in favor of articulated 128x64 HD worn pixel-art cuirasses, pauldrons, tassets & sabatons paired with razor-thin 64x64 alpha-cutout back wings.",
+          "Upgraded all 5 3D helmets to open-visor crown silhouettes with 64x64 shaded filigree texture sheets for both Java and Bedrock.",
+          "Paired with Server Ecosystem Overhaul: Global Small-Caps announcements, LIVE Three-Day Tide Dynamic Market (100% hard cap), Mob Ecosystem + 5 MythicMobs Dungeon Bosses, PvP Lv.50 Equalization (5 weapons + 3 potions), and Gacha v7 with ZERO 0.0% drop rates."
+        ]
+      },
       {
         "version": "3.2.0",
         "date": "2026-12-21",

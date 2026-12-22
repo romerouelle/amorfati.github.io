@@ -4,7 +4,7 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.0",
+    "version": "2.4.2",
     "chronicle": "Chronicles // 18",
     "lastUpdated": "2026-12-22",
     "language": "id-ID",
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.2.0",
-    "updatedAt": "2026-12-21",
+    "version": "3.3.0",
+    "updatedAt": "2026-12-22",
     "autoUpdateNote": "Server menyediakan auto-download Resource Pack saat bergabung ke AMORFATI. Namun, jika Anda mengunduh paket ZIP manual di halaman ini, pembaruan versi baru tetap memerlukan unduhan ulang dan pemasangan manual dari Wiki ini.",
     "packages": [
       {
@@ -73,14 +73,14 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.2.0",
-        "date": "2026-12-21",
-        "sizeBytes": 8151864,
-        "sha256": "99400f546498f523631af507f1d3543f8bfafb1f65c7cd532eeb229ed0e2a8af",
+        "version": "3.3.0",
+        "date": "2026-12-22",
+        "sizeBytes": 8155133,
+        "sha256": "3813a5135f14f3d890c48041686f0d07288baaacfe57dd6e16110c5afbb2bc6c",
         "status": "AVAILABLE",
         "contents": [
           "46 Ikon Square Classic Pixel v2.0 (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, Admin)",
-          "5 Set Armor Full 3D C17 v5 (5 helm 2D GUI / 3D kepala + 5 torso/pauldron/sayap 3D ringan via /armor3d)",
+          "5 Set Armor HD 128x64 terinspirasi BuiltByBit (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign) dengan helm 3D open-visor & sayap punggung alpha-cutout tipis via /armor3d",
           "16 Ikon Relic Trinkets Gacha + 96 pemetaan Custom Model enchanted_book.json",
           "Bundel Aset Server Live (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
         ],
@@ -97,27 +97,37 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.2.0",
-        "date": "2026-12-21",
-        "sizeBytes": 111620,
-        "sha256": "07f3e3c6629fff0fd0135416817831810208c743bad1a685d2fac9728ca77789",
+        "version": "3.3.0",
+        "date": "2026-12-22",
+        "sizeBytes": 105663,
+        "sha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8",
         "status": "AVAILABLE",
         "contents": [
           "Font Sprite glyph_E8.png 2048x2048 skala 1x native (9 px tinggi — anti kebesaran di HP)",
           "Seluruh 46 Ikon Rank, Class, Race, VIP & Admin bergaya Classic Pixel Square",
-          "5 Set Armor Full 3D C17 v5 (20 attachables native .geo.json bone-rigged 3D) & 16 Ikon Relic Trinkets + manifest.json v3.2.0"
+          "5 Set Armor HD 128x64 bergaya BuiltByBit + sayap punggung .geo.json bone-rigged ramping & 16 Ikon Relic Trinkets + manifest.json v3.3.0"
         ],
         "steps": [
           "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (gunakan ZArchiver/Files).",
           "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
           "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.2.0."
+          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.3.0."
         ],
-        "mcpackSizeBytes": 111620,
-        "mcpackSha256": "07f3e3c6629fff0fd0135416817831810208c743bad1a685d2fac9728ca77789"
+        "mcpackSizeBytes": 105663,
+        "mcpackSha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8"
       }
     ],
     "changelog": [
+      {
+        "version": "3.3.0",
+        "date": "2026-12-22",
+        "notes": [
+          "Redesign menyeluruh 5 Set Armor Kustom bergaya BuiltByBit (v3.3.0): Tidewatcher, Ambercrest, Abyssal, Lumina, dan Destiny Sovereign.",
+          "Menghapus blok kubus dada/bahu yang kaku dari _torso_3d, digantikan tekstur armor 128x64 HD dengan shading filigree detail + sayap punggung alpha-cutout 64x64 super tipis.",
+          "Upgrade ke-5 helm 3D menjadi desain open-visor proporsional lengkap dengan sheet ukiran 64x64 untuk Java & Bedrock.",
+          "Rilis bersamaan dengan Overhaul Ekosistem Server: Font Small-Caps global, Dynamic Market Three-Day Tide LIVE (Hard Cap 100%), Mob Ecosystem + 5 Dungeon Boss MythicMobs, PvP Setara Skill Lv.50 (5 Senjata + 3 Potion), serta Gacha v7 tanpa peluang 0.0%."
+        ]
+      },
       {
         "version": "3.2.0",
         "date": "2026-12-21",
