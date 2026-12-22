@@ -3200,6 +3200,101 @@
           "heading": "VIP Rank Perks Summary",
           "tableRef": "vipBenefits",
           "note": "Every VIP perk is verified strictly against the LuckPerms VIP group so non-VIP accounts cannot exploit discounts."
+        },
+        {
+          "type": "table",
+          "heading": "The Three-Day Tide — Dynamic Market (Every 3 In-Game Days)",
+          "headers": [
+            "Market Condition",
+            "Sell Price Range",
+            "Default Value",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Very High Demand",
+              "85–100%",
+              "95%",
+              "Most profitable livelihood this cycle (Hard Cap 100%)"
+            ],
+            [
+              "High Demand",
+              "65–84%",
+              "75%",
+              "Strong demand — great alternative route"
+            ],
+            [
+              "Normal",
+              "40–64%",
+              "52%",
+              "Mid-range market equilibrium"
+            ],
+            [
+              "Low Demand",
+              "20–39%",
+              "30%",
+              "Supply building up — consider switching routes"
+            ],
+            [
+              "Saturated",
+              "5–19%",
+              "12%",
+              "Heavily oversupplied last cycle — steep price drop"
+            ]
+          ],
+          "note": "HARD CAP: No item ever sells above 100% of its base price. The market rotates every 3 Minecraft days (72,000 ticks) with forced diversity (most-sold crashes, least-sold booms). Check live status via /marketinfo."
+        },
+        {
+          "type": "table",
+          "heading": "Personal Sell Scaling & 12% High-Balance Tax",
+          "headers": [
+            "Player Balance",
+            "Sell Price Modifier",
+            "High-Balance Tax"
+          ],
+          "rows": [
+            [
+              "$0 – $99,999",
+              "100%",
+              "0% (Exempt)"
+            ],
+            [
+              "$100,000 – $199,999",
+              "95%",
+              "0% (Exempt)"
+            ],
+            [
+              "$200,000 – $299,999",
+              "90%",
+              "0% (Exempt)"
+            ],
+            [
+              "$300,000 – $399,999",
+              "85%",
+              "0% (Exempt)"
+            ],
+            [
+              "$400,000 – $499,999",
+              "80%",
+              "0% (Exempt)"
+            ],
+            [
+              "$500,000 – $749,999",
+              "75%",
+              "12% on sell payout"
+            ],
+            [
+              "$750,000 – $999,999",
+              "70%",
+              "12% on sell payout"
+            ],
+            [
+              "$1,000,000+",
+              "65%",
+              "12% on sell payout"
+            ]
+          ],
+          "note": "Formula: Final Sell Price = Base Price × Market Modifier (5%–100%) × Player Balance Modifier (65%–100%). The 12% tax applies strictly to sell transactions when balance ≥ $500,000 and is separate from daily bank admin fees."
         }
       ]
     },

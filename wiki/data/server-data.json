@@ -3200,6 +3200,101 @@
           "heading": "Ringkasan Keuntungan Rank VIP",
           "tableRef": "vipBenefits",
           "note": "Seluruh bonus VIP terverifikasi ketat menggunakan status grup LuckPerms VIP agar tidak disalahgunakan oleh non-VIP."
+        },
+        {
+          "type": "table",
+          "heading": "The Three-Day Tide — Dynamic Market (Setiap 3 Hari In-Game)",
+          "headers": [
+            "Kondisi Pasar",
+            "Rentang Harga Jual",
+            "Nilai Default",
+            "Keterangan"
+          ],
+          "rows": [
+            [
+              "Very High Demand",
+              "85–100%",
+              "95%",
+              "Mata pencaharian paling menguntungkan siklus ini (Hard Cap 100%)"
+            ],
+            [
+              "High Demand",
+              "65–84%",
+              "75%",
+              "Permintaan kuat — alternatif terbaik"
+            ],
+            [
+              "Normal",
+              "40–64%",
+              "52%",
+              "Keseimbangan pasar menengah"
+            ],
+            [
+              "Low Demand",
+              "20–39%",
+              "30%",
+              "Pasokan mulai menumpuk — disarankan pindah kategori"
+            ],
+            [
+              "Saturated (Pasar Jenuh)",
+              "5–19%",
+              "12%",
+              "Terlalu banyak dijual siklus lalu — harga anjlok tajam"
+            ]
+          ],
+          "note": "HARD CAP: Tidak ada item yang pernah dijual di atas 100% harga normal. Rotasi terjadi setiap 3 hari Minecraft (72.000 ticks) dan dijamin selalu beragam (komoditas paling sering dijual anjlok, yang paling jarang melonjak). Cek kondisi aktif lewat /marketinfo."
+        },
+        {
+          "type": "table",
+          "heading": "Personal Sell Scaling & Pajak Balance Tinggi 12%",
+          "headers": [
+            "Balance Pemain",
+            "Sell Price Modifier",
+            "Pajak Balance Tinggi"
+          ],
+          "rows": [
+            [
+              "$0 – $99,999",
+              "100%",
+              "0% (Gratis)"
+            ],
+            [
+              "$100,000 – $199,999",
+              "95%",
+              "0% (Gratis)"
+            ],
+            [
+              "$200,000 – $299,999",
+              "90%",
+              "0% (Gratis)"
+            ],
+            [
+              "$300,000 – $399,999",
+              "85%",
+              "0% (Gratis)"
+            ],
+            [
+              "$400,000 – $499,999",
+              "80%",
+              "0% (Gratis)"
+            ],
+            [
+              "$500,000 – $749,999",
+              "75%",
+              "12% dari hasil jual"
+            ],
+            [
+              "$750,000 – $999,999",
+              "70%",
+              "12% dari hasil jual"
+            ],
+            [
+              "$1,000,000+",
+              "65%",
+              "12% dari hasil jual"
+            ]
+          ],
+          "note": "Formula: Final Sell Price = Base Price × Market Modifier (5%–100%) × Player Balance Modifier (65%–100%). Pajak 12% hanya berlaku pada transaksi jual pemain dengan balance ≥ $500,000 dan terpisah dari biaya admin bank harian."
         }
       ]
     },

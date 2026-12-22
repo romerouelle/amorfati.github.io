@@ -1178,6 +1178,42 @@ const enSec16 = {
 if (enSec16Idx !== -1) en.sections[enSec16Idx] = enSec16;
 else en.sections.push(enSec16);
 
+// Enrich EN Section 05 (The Three-Day Tide Dynamic Market + 12% Tax)
+const enSec05 = en.sections.find((s) => s.id === '05-economy');
+if (enSec05 && !enSec05.blocks.some((b) => b.heading === 'The Three-Day Tide — Dynamic Market (Every 3 In-Game Days)')) {
+  enSec05.blocks.push(
+    {
+      type: 'table',
+      heading: 'The Three-Day Tide — Dynamic Market (Every 3 In-Game Days)',
+      headers: ['Market Condition', 'Sell Price Range', 'Default Value', 'Details'],
+      rows: [
+        ['Very High Demand', '85–100%', '95%', 'Most profitable livelihood this cycle (Hard Cap 100%)'],
+        ['High Demand', '65–84%', '75%', 'Strong demand — great alternative route'],
+        ['Normal', '40–64%', '52%', 'Mid-range market equilibrium'],
+        ['Low Demand', '20–39%', '30%', 'Supply building up — consider switching routes'],
+        ['Saturated', '5–19%', '12%', 'Heavily oversupplied last cycle — steep price drop']
+      ],
+      note: 'HARD CAP: No item ever sells above 100% of its base price. The market rotates every 3 Minecraft days (72,000 ticks) with forced diversity (most-sold crashes, least-sold booms). Check live status via /marketinfo.'
+    },
+    {
+      type: 'table',
+      heading: 'Personal Sell Scaling & 12% High-Balance Tax',
+      headers: ['Player Balance', 'Sell Price Modifier', 'High-Balance Tax'],
+      rows: [
+        ['$0 – $99,999', '100%', '0% (Exempt)'],
+        ['$100,000 – $199,999', '95%', '0% (Exempt)'],
+        ['$200,000 – $299,999', '90%', '0% (Exempt)'],
+        ['$300,000 – $399,999', '85%', '0% (Exempt)'],
+        ['$400,000 – $499,999', '80%', '0% (Exempt)'],
+        ['$500,000 – $749,999', '75%', '12% on sell payout'],
+        ['$750,000 – $999,999', '70%', '12% on sell payout'],
+        ['$1,000,000+', '65%', '12% on sell payout']
+      ],
+      note: 'Formula: Final Sell Price = Base Price × Market Modifier (5%–100%) × Player Balance Modifier (65%–100%). The 12% tax applies strictly to sell transactions when balance ≥ $500,000 and is separate from daily bank admin fees.'
+    }
+  );
+}
+
 // 18 Guidebook Pages (each verified <= 255 chars and <= 14 visual lines!)
 en.guidebook.pages = [
   '§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate\'s harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!',
