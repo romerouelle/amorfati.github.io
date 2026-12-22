@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Chronicles // 11 through Chronicles // 17 changelog with live deployment status.",
+    "lead": "Chronicles // 11 through Chronicles // 19 changelog with live deployment status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -329,7 +329,13 @@
     "p5Title": "Chronicles // 11 & 12 — Last Location, Prefixes & /classdisplay",
     "p5Meta": "Completed",
     "p5Li1": "UUID-based Survival Last Location system supporting both disconnects and Lobby portal returns.",
-    "p5Li2Html": "Unified Chat, TAB List, and Belowname prefixes powered by AlonsoLeagues, ValhallaRaces, &amp; the <code>/classdisplay</code> selector."
+    "p5Li2Html": "Unified Chat, TAB List, and Belowname prefixes powered by AlonsoLeagues, ValhallaRaces, &amp; the <code>/classdisplay</code> selector.",
+    "badgeStaged": "Ready to Deploy",
+    "pC19Title": "Chronicles // 19 — Hybrid Enchantments & 3-Dimension Mob Rebalance",
+    "pC19Meta": "2026-12-23 • EnchantsSquared 26.3 Port + SuperEnchants + Spawner Tracker",
+    "pC19Li1Html": "<strong>Hybrid Enchantment Ecosystem (145 Active):</strong> Internal port of <code>EnchantsSquared 2.5.20-AMORFATI-26.3</code> for Paper 26.3 (35 EnchantsSquared + 5 ValhallaMMO-ES) consolidated with 105 combat SuperEnchants. 9 utility/bleed/dodge enchants auto-migrate non-destructively onto ES, 17 exploit/fly enchants are safely disabled, and 4 overlapping names were clarified (<code>Blood Mend</code>, <code>Night Hunter</code>, <code>Titan Guard</code>, <code>Item Pull</code>).",
+    "pC19Li2Html": "<strong>3-Dimension Mob Rebalance:</strong> Natural Overworld hostiles <strong>500–10,000 HP</strong> (speed &le; 1.20&times;), natural Nether <strong>&ge; 2,000 HP</strong> (&le; 10&times; base for large mobs, speed &le; 1.50&times;), Endermen <strong>specifically inside The End</strong> weakened (120–260 HP) while Ender Dragon stands at <strong>1,000,000 HP</strong> with overpowered damage.",
+    "pC19Li3Html": "<strong>Replaced Spawner Exception &amp; Combat-Only Scaling:</strong> Spawners destroyed and re-placed by players are tracked across restarts (Java &amp; Bedrock) to spawn proportional normal-HP mobs with strict <strong>1.0&times; XP</strong> and <strong>0 bonus loot</strong>; utility enchants add 0 threat to difficulty scaling."
   },
   "about": {
     "crumb": "About",

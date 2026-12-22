@@ -1304,20 +1304,13 @@
     ],
     "customEnchants": [
       {
-        "name": "Abiding",
-        "targets": "tools, armor, swords, bows, fishing_rods, tridents, shields, maces",
-        "maxLv": 1,
-        "desc": "Membuat item tidak bisa rusak (unbreakable).",
-        "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
         "name": "Adrenaline",
         "targets": "swords, axes, maces, tridents",
         "maxLv": 3,
         "desc": "Damage lebih besar saat darahmu <= 2 hati.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Aftershock",
@@ -1325,15 +1318,17 @@
         "maxLv": 3,
         "desc": "Smash attack memicu gelombang kejut kedua ({1 + lv} damage area).",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Airwalker",
-        "targets": "boots",
-        "maxLv": 1,
-        "desc": "Memungkinkan terbang di dimensi The End.",
+        "name": "Alchemic Fortitude",
+        "targets": "helmets",
+        "maxLv": 3,
+        "desc": "Menambah Skill Alchemy secara pasif langsung melalui profil ValhallaMMO.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Tools",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Anchor",
@@ -1341,7 +1336,8 @@
         "maxLv": 3,
         "desc": "Meningkatkan ketahanan knockback.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Angler",
@@ -1349,7 +1345,8 @@
         "maxLv": 5,
         "desc": "Menambah XP yang didapat saat memancing.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Aquabound",
@@ -1357,7 +1354,8 @@
         "maxLv": 1,
         "desc": "Bernapas di air dan berenang bersama lumba-lumba saat memegang trident.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Archer",
@@ -1365,7 +1363,8 @@
         "maxLv": 5,
         "desc": "Meningkatkan damage anak panah.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "ArrowStorm",
@@ -1373,7 +1372,17 @@
         "maxLv": 3,
         "desc": "Menghujani lawan dengan anak panah.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Aspect of the Enderman",
+        "targets": "tools, chestplates",
+        "maxLv": 3,
+        "desc": "Memperpanjang jangkauan pasang/hancurkan blok +2 hingga +6 blok.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Auto Reel",
@@ -1381,15 +1390,8 @@
         "maxLv": 1,
         "desc": "Menarik pancing secara otomatis begitu ikan menyambar.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Autosmelt",
-        "targets": "pickaxes",
-        "maxLv": 1,
-        "desc": "Langsung melebur ore menjadi ingot saat ditambang.",
-        "isVolatile": false,
-        "category": "Tools"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Backstabber",
@@ -1397,7 +1399,8 @@
         "maxLv": 3,
         "desc": "Damage lebih besar pada pukulan pertama dari luar pertarungan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Bait",
@@ -1405,7 +1408,17 @@
         "maxLv": 3,
         "desc": "Peluang memperoleh hasil pancingan ganda.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Basalt Skin",
+        "targets": "chestplates, leggings",
+        "maxLv": 1,
+        "desc": "Memberikan Fire Resistance saat dikenakan (lebih lambat saat terbakar).",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Berserk",
@@ -1413,15 +1426,17 @@
         "maxLv": 3,
         "desc": "Mendapat efek Strength saat menerima serangan.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Bleed",
-        "targets": "swords, axes, maces, tridents",
+        "name": "Blessing",
+        "targets": "helmets, tools, fishing_rods",
         "maxLv": 3,
-        "desc": "Membuat target mengalami pendarahan perlahan.",
+        "desc": "Menambahkan atribut Luck +1 hingga +3 untuk looting dan memancing.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Blindness",
@@ -1429,7 +1444,26 @@
         "maxLv": 3,
         "desc": "Membuat target buta sesaat saat terkena pukul.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Blood Mend",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Memulihkan HP pemain secara pasif berkala saat armor dikenakan.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Bloodletting",
+        "targets": "swords, axes",
+        "maxLv": 3,
+        "desc": "Menimbulkan pendarahan ValhallaMMO yang melukai target secara bertahap.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Bloodlust",
@@ -1437,7 +1471,8 @@
         "maxLv": 3,
         "desc": "Strength, Regeneration, dan Speed setelah mengalahkan player.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Bloodpact",
@@ -1445,7 +1480,8 @@
         "maxLv": 2,
         "desc": "Attack damage +{25 + 15*(lv-1)}%, tapi -{lv} hati Max HP.",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
       },
       {
         "name": "Bounding",
@@ -1453,7 +1489,26 @@
         "maxLv": 3,
         "desc": "Jump Boost saat mulai berlari (sprint).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Brittle",
+        "targets": "all gear & tools",
+        "maxLv": 3,
+        "desc": "CURSE: Membuat durability item berkurang 2–4x lebih cepat saat dipakai.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Burden",
+        "targets": "armor, tools",
+        "maxLv": 2,
+        "desc": "CURSE: Memperlambat kecepatan gerak pemain 10–20% saat dipakai/dipegang.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
       },
       {
         "name": "Cavalier",
@@ -1461,7 +1516,8 @@
         "maxLv": 3,
         "desc": "Tunggangamu mendapat Speed {lv} & sembuh {lv} hati saat dinaiki.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Chain Lightning",
@@ -1469,7 +1525,8 @@
         "maxLv": 3,
         "desc": "Peluang {10 + 5*lv}% sambaran petir merambat ke {1 + lv} monster sekitar.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Concussion",
@@ -1477,7 +1534,8 @@
         "maxLv": 3,
         "desc": "Mengacaukan fokus target lewat pukulan berat.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Confusion",
@@ -1485,15 +1543,8 @@
         "maxLv": 2,
         "desc": "Membuat target pusing & mual.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Consume",
-        "targets": "helmets",
-        "maxLv": 3,
-        "desc": "Memulihkan setengah bar lapar tiap beberapa detik.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Coward",
@@ -1501,7 +1552,17 @@
         "maxLv": 3,
         "desc": "Peluang mendapat Speed saat terkena serangan.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Crushing",
+        "targets": "swords, axes, maces",
+        "maxLv": 3,
+        "desc": "Damage tambahan per keping heavy armor (Iron/Gold/Netherite) yang dipakai target.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Cubism",
@@ -1509,7 +1570,8 @@
         "maxLv": 5,
         "desc": "Damage lebih besar ke mob berbentuk kubus (Slime/Magma Cube).",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Dash",
@@ -1517,7 +1579,8 @@
         "maxLv": 3,
         "desc": "Melompat cepat menjauhi lawan.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Decapitation",
@@ -1525,7 +1588,8 @@
         "maxLv": 3,
         "desc": "Peluang kecil menjatuhkan kepala player saat gugur.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Deflecting",
@@ -1533,7 +1597,26 @@
         "maxLv": 3,
         "desc": "Peluang memantulkan anak panah dari zirah.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Deforestation",
+        "targets": "axes",
+        "maxLv": 1,
+        "desc": "Menebang satu pohon utuh sekaligus saat berjongkok tanpa memutus XP Woodcutting.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Detonate",
+        "targets": "bows, crossbows",
+        "maxLv": 3,
+        "desc": "Membuat anak panah meledak saat mengenai target atau permukaan.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Disarm",
@@ -1541,7 +1624,8 @@
         "maxLv": 3,
         "desc": "Peluang melucuti senjata lawan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Dismantle",
@@ -1549,15 +1633,8 @@
         "maxLv": 3,
         "desc": "Peluang merusak durability zirah lawan.",
         "isVolatile": false,
-        "category": "Weapons"
-      },
-      {
-        "name": "Dodge",
-        "targets": "leggings",
-        "maxLv": 3,
-        "desc": "Peluang menghindari serangan masuk sepenuhnya.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Doublestrike",
@@ -1565,7 +1642,8 @@
         "maxLv": 3,
         "desc": "Peluang menghasilkan damage ganda.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Dragon Hunter",
@@ -1573,7 +1651,8 @@
         "maxLv": 5,
         "desc": "Damage tambahan khusus melawan Ender Dragon.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "EnderAura",
@@ -1581,7 +1660,8 @@
         "maxLv": 3,
         "desc": "Menambah drop Ender Pearl dari Enderman.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Enlightened",
@@ -1589,7 +1669,8 @@
         "maxLv": 5,
         "desc": "Menambah XP saat menghancurkan ore.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Entangle",
@@ -1597,7 +1678,8 @@
         "maxLv": 3,
         "desc": "Memperlambat target secara drastis dengan panah.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Eruption",
@@ -1605,15 +1687,17 @@
         "maxLv": 3,
         "desc": "Kill memicu ledakan kecil di lokasi target.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Excavator",
-        "targets": "pickaxes, shovels",
-        "maxLv": 3,
-        "desc": "Menambang/menggali banyak blok sekaligus.",
+        "name": "Excavation",
+        "targets": "pickaxes, shovels, axes, hoes",
+        "maxLv": 1,
+        "desc": "Menggali area 2x1 / + / 3x3 (berjongkok untuk menambang 1 blok) sambil memberi XP ValhallaMMO.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Executioner",
@@ -1621,7 +1705,17 @@
         "maxLv": 3,
         "desc": "+{10*lv}% damage ke target yang darahnya di bawah 30%.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Explosive",
+        "targets": "armor, boots",
+        "maxLv": 2,
+        "desc": "Tekan sneak (jongkok) untuk memicu ledakan kecil di sekitar kakimu.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Famine",
@@ -1629,23 +1723,8 @@
         "maxLv": 3,
         "desc": "Memberikan efek lapar ke lawan.",
         "isVolatile": false,
-        "category": "Weapons"
-      },
-      {
-        "name": "Farmer",
-        "targets": "hoes",
-        "maxLv": 1,
-        "desc": "Otomatis menanam ulang benih saat panen.",
-        "isVolatile": false,
-        "category": "Tools"
-      },
-      {
-        "name": "Feast",
-        "targets": "swords, axes",
-        "maxLv": 3,
-        "desc": "Peluang mencuri rasa kenyang dari lawan.",
-        "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Featherweight",
@@ -1653,7 +1732,8 @@
         "maxLv": 2,
         "desc": "Movement speed +{5 + 10*lv}%, tapi -{1 + lv} hati Max HP.",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
       },
       {
         "name": "Flippers",
@@ -1661,7 +1741,17 @@
         "maxLv": 3,
         "desc": "Berenang lebih cepat di dalam air.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Forgemaster",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Menambah Skill Smithing secara pasif saat menempa perlengkapan.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Fortify",
@@ -1669,7 +1759,8 @@
         "maxLv": 3,
         "desc": "Mendapat Resistance saat terkena pukul.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Fortress",
@@ -1677,7 +1768,8 @@
         "maxLv": 3,
         "desc": "Mendapat Absorption saat berhasil menangkis serangan dengan perisai.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Freeze",
@@ -1685,7 +1777,8 @@
         "maxLv": 3,
         "desc": "Membekukan player sejenak saat terkena serangan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Frostbite",
@@ -1693,7 +1786,17 @@
         "maxLv": 3,
         "desc": "Memperlambat gerak target saat dipukul.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Gills",
+        "targets": "helmets",
+        "maxLv": 1,
+        "desc": "Memberikan Water Breathing permanen selama helm dikenakan.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Glass Cannon",
@@ -1701,7 +1804,17 @@
         "maxLv": 2,
         "desc": "Attack damage +{10 + 10*lv}%, tapi armor -{5 + 10*lv}%.",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Grappling",
+        "targets": "fishing_rods",
+        "maxLv": 2,
+        "desc": "Mengubah Fishing Rod menjadi kait grappling yang menarikmu ke titik kait.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Gravity",
@@ -1709,7 +1822,8 @@
         "maxLv": 3,
         "desc": "Menarik player ke arahmu dengan klik kanan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Greenstride",
@@ -1717,7 +1831,8 @@
         "maxLv": 1,
         "desc": "Tidak lagi menginjak rusak ladang, telur penyu, atau dripleaf.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Growth",
@@ -1725,7 +1840,17 @@
         "maxLv": 5,
         "desc": "Menambahkan Max HP ekstra.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Harpooning",
+        "targets": "tridents",
+        "maxLv": 5,
+        "desc": "Menambah damage serangan Trident sebesar +0.75 hingga +3.75 per level.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Harvester",
@@ -1733,7 +1858,17 @@
         "maxLv": 3,
         "desc": "Peluang mendapatkan hasil panen tanaman lebih banyak.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Harvesting",
+        "targets": "hoes",
+        "maxLv": 1,
+        "desc": "Klik kanan crop matang dengan hoe untuk memanen & menanam kembali otomatis.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Headshot",
@@ -1741,7 +1876,8 @@
         "maxLv": 3,
         "desc": "Damage ekstra saat panah mengenai kepala target.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Healthsteal",
@@ -1749,15 +1885,8 @@
         "maxLv": 3,
         "desc": "Mencuri darah dari target tiap pukulan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Heavy",
-        "targets": "chestplates",
-        "maxLv": 3,
-        "desc": "Menambah Max HP tetapi memperlambat gerakan.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Hell Hunter",
@@ -1765,7 +1894,8 @@
         "maxLv": 3,
         "desc": "Damage tambahan ke seluruh mob di dimensi Nether.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Hook",
@@ -1773,7 +1903,8 @@
         "maxLv": 3,
         "desc": "Menarik entitas mendekat ke arahmu saat menarik pancing.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Hunter's Mark",
@@ -1781,7 +1912,8 @@
         "maxLv": 3,
         "desc": "Menandai target 6 dtk; +{5*lv}% damage ke target bertanda.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Ignite",
@@ -1789,7 +1921,17 @@
         "maxLv": 3,
         "desc": "Membakar target saat terkena serangan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Illuminated",
+        "targets": "pickaxes",
+        "maxLv": 1,
+        "desc": "Shift + klik kanan permukaan kosong dengan pickaxe untuk memasang obor dengan biaya durability.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Inflame",
@@ -1797,7 +1939,8 @@
         "maxLv": 3,
         "desc": "Membakar mob & player di sekitarmu.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Ironclad",
@@ -1805,15 +1948,26 @@
         "maxLv": 3,
         "desc": "Meningkatkan armor toughness.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Janitor",
-        "targets": "pickaxes, shovels, hoes, axes",
-        "maxLv": 1,
-        "desc": "Drop blok langsung masuk ke inventory.",
+        "name": "Item Pull",
+        "targets": "pickaxes, swords, axes",
+        "maxLv": 3,
+        "desc": "Menarik item yang terjatuh di sekitar pemain ke arahmu secara berkala.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Kinship",
+        "targets": "pickaxes",
+        "maxLv": 3,
+        "desc": "Memulihkan durability saat material pickaxe cocok dengan jenis ore yang ditambang.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Last Stand",
@@ -1821,15 +1975,17 @@
         "maxLv": 3,
         "desc": "Saat HP <= 30% mendapat Absorption & Resistance (cooldown {70 - 10*lv} dtk).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Lavawalker",
+        "name": "Lava Walker",
         "targets": "boots",
-        "maxLv": 3,
-        "desc": "Berjalan di atas lava seperti Frost Walker.",
+        "maxLv": 2,
+        "desc": "Mengubah lava sementara di sekitarmu menjadi magma block aman.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Leap",
@@ -1837,15 +1993,8 @@
         "maxLv": 3,
         "desc": "Meningkatkan tinggi lompatan.",
         "isVolatile": false,
-        "category": "Armor & Shield"
-      },
-      {
-        "name": "Lifeline",
-        "targets": "chestplates",
-        "maxLv": 1,
-        "desc": "Bertahan dari serangan mematikan dengan sisa setengah hati.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Lightning",
@@ -1853,7 +2002,8 @@
         "maxLv": 3,
         "desc": "Menyambar petir saat memukul atau klik kanan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Lightweight",
@@ -1861,15 +2011,17 @@
         "maxLv": 3,
         "desc": "Gerakan lebih cepat dengan konsekuensi sedikit pengurangan HP.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Magnet",
-        "targets": "pickaxes, swords, axes",
+        "name": "Longsword",
+        "targets": "swords",
         "maxLv": 3,
-        "desc": "Menarik item di sekitar langsung ke arahmu.",
+        "desc": "Memperpanjang jangkauan serangan jarak dekat pedang sesuai atribut ValhallaMMO.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Weapons",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Martyrdom",
@@ -1877,7 +2029,8 @@
         "maxLv": 3,
         "desc": "Meledak saat gugur untuk membalas penyerang.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Mason",
@@ -1885,7 +2038,26 @@
         "maxLv": 3,
         "desc": "Menempatkan blok memberikan efek Haste.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Mass",
+        "targets": "boots",
+        "maxLv": 2,
+        "desc": "Kebal fall damage dan memicu gelombang hantam area saat mendarat dari ketinggian.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Metabolism",
+        "targets": "helmets, chestplates, leggings, boots",
+        "maxLv": 2,
+        "desc": "Memulihkan bar lapar (hunger) secara perlahan sambil bergerak.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Missile",
@@ -1893,7 +2065,8 @@
         "maxLv": 1,
         "desc": "Mengubah anak panah menjadi proyektil bola api.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Momentum",
@@ -1901,15 +2074,26 @@
         "maxLv": 3,
         "desc": "Serangan penuh menambah +{0.5 + 0.5*lv} dmg beruntun (maks 3 stack).",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
-        "name": "NightOwl",
+        "name": "Neutralizer",
+        "targets": "shields",
+        "maxLv": 1,
+        "desc": "Saat menahan perisai, menangkis efek Splash Potion maupun awan ramuan.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Night Hunter",
         "targets": "swords, axes",
         "maxLv": 3,
-        "desc": "Damage lebih besar di malam hari.",
+        "desc": "Menghasilkan damage serangan lebih besar saat bertarung di malam hari.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Ninja",
@@ -1917,7 +2101,8 @@
         "maxLv": 3,
         "desc": "Damage tambahan saat menyerang sambil jongkok (sneak).",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Nourished",
@@ -1925,7 +2110,8 @@
         "maxLv": 3,
         "desc": "Memakan makanan memicu efek Regeneration.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Overload",
@@ -1933,7 +2119,8 @@
         "maxLv": 3,
         "desc": "Memberikan hati Absorption secara pasif.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Packleader",
@@ -1941,7 +2128,44 @@
         "maxLv": 3,
         "desc": "Kill memanggil serigala tempur 15 dtk (maks ceil(lv/2) ekor).",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Pact of the Berserker",
+        "targets": "weapons",
+        "maxLv": 3,
+        "desc": "VOLATILE: Menambah damage serangan +20–50%, namun kamu menerima +30–70% lebih banyak damage.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Pact of the Perfectionist",
+        "targets": "swords, bows",
+        "maxLv": 2,
+        "desc": "VOLATILE: Damage awal turun 20–40%, tetapi naik +5–10% setiap serangan berturut tanpa meleset.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Parasitic",
+        "targets": "armor, tools",
+        "maxLv": 2,
+        "desc": "CURSE: Menguras bar lapar secara bertahap selama digunakan.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Perforating",
+        "targets": "swords, bows, crossbows",
+        "maxLv": 3,
+        "desc": "Damage tambahan per keping light armor (Leather/Chain/Diamond) yang dipakai target.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Phalanx",
@@ -1949,7 +2173,17 @@
         "maxLv": 2,
         "desc": "Saat sneak memegang spear, kurangi damage masuk {10 + 10*lv}%.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Plating",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Menambahkan +2 hingga +6 nilai Armor ekstra ke chestplate.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Pogo",
@@ -1957,7 +2191,17 @@
         "maxLv": 3,
         "desc": "Memantul seperti slime saat mendarat (jongkok untuk tidak memantul).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Potency",
+        "targets": "chestplates",
+        "maxLv": 2,
+        "desc": "Meningkatkan Amplifier potion +50–100% dengan durasi lebih singkat & intens.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Predator",
@@ -1965,7 +2209,8 @@
         "maxLv": 3,
         "desc": "Membuat target bercahaya (Glow) beberapa detik.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Quick Draw",
@@ -1973,7 +2218,17 @@
         "maxLv": 3,
         "desc": "Berganti ke senjata ini memberi dorongan Speed singkat.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Quickened",
+        "targets": "tools",
+        "maxLv": 2,
+        "desc": "Memberikan Haste I–II saat perkakas dipegang di tangan.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Quickstep",
@@ -1981,7 +2236,8 @@
         "maxLv": 3,
         "desc": "Saat diserang musuh, melompat menghindar otomatis.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Rampage",
@@ -1989,7 +2245,8 @@
         "maxLv": 3,
         "desc": "Kill streak meningkatkan Strength hingga Strength {lv} (reset saat mati).",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Rampart",
@@ -1997,7 +2254,17 @@
         "maxLv": 3,
         "desc": "Menangkis serangan memunculkan dinding batu pelindung {2 + lv} dtk (CD 20 dtk).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Rapid Shot",
+        "targets": "bows",
+        "maxLv": 3,
+        "desc": "Peluang 20–60% menembakkan 2–4 anak panah beruntun secara cepat.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
       },
       {
         "name": "Rebirth",
@@ -2005,7 +2272,8 @@
         "maxLv": 3,
         "desc": "Respawn dengan efek Strength dan Regeneration.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Recoil",
@@ -2013,15 +2281,17 @@
         "maxLv": 2,
         "desc": "Damage mace +{10 + 15*lv}%, tetapi memantulkan 25% damage ke diri sendiri (non-mematikan).",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Rejuvenation",
-        "targets": "chestplates",
+        "name": "Rejuvenation (Durability)",
+        "targets": "all gear & tools",
         "maxLv": 3,
-        "desc": "Memulihkan HP secara pasif.",
+        "desc": "Memulihkan durability perlengkapan dan perkakas secara perlahan seiring waktu.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Resilience",
@@ -2029,7 +2299,8 @@
         "maxLv": 3,
         "desc": "Peluang kebal serangan saat HP <= 2 hati.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Retaliation",
@@ -2037,7 +2308,26 @@
         "maxLv": 3,
         "desc": "Memantulkan sebagian damage saat menangkis dengan perisai.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Rope Dart",
+        "targets": "bows, crossbows",
+        "maxLv": 3,
+        "desc": "Peluang 20–60% menarik target lebih dekat saat terkena anak panah.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Scattershot",
+        "targets": "bows, crossbows",
+        "maxLv": 3,
+        "desc": "Anak panah menyebar 50–90% damage ke seluruh musuh di sekitar titik tumbukan.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
       },
       {
         "name": "Shatter",
@@ -2045,7 +2335,8 @@
         "maxLv": 3,
         "desc": "Peluang {10*lv}% menghancurkan batu/deepslate secara instan.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Shockwave",
@@ -2053,15 +2344,8 @@
         "maxLv": 3,
         "desc": "Gelombang kejut yang mendorong lawan di sekitar.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Siphon",
-        "targets": "armor",
-        "maxLv": 4,
-        "desc": "Mengambil XP memulihkan {0.25*lv} hati (tiap 1 dtk).",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Skewer",
@@ -2069,7 +2353,8 @@
         "maxLv": 3,
         "desc": "Serangan saat sprint +{1 + lv} damage & Slowness II selama {1 + 0.5*lv} dtk.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "SkullCrusher",
@@ -2077,7 +2362,8 @@
         "maxLv": 5,
         "desc": "Damage tambahan ke mob tipe Skeleton.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Slaughter",
@@ -2085,7 +2371,17 @@
         "maxLv": 5,
         "desc": "Damage tambahan ke mob pasif.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Soulbound",
+        "targets": "tools, armor, weapons",
+        "maxLv": 1,
+        "desc": "Menjaga item tetap tersimpan bersamamu saat mati (keep-on-death khusus item).",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Speed",
@@ -2093,7 +2389,8 @@
         "maxLv": 3,
         "desc": "Meningkatkan kecepatan gerak.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Spirit Link",
@@ -2101,7 +2398,17 @@
         "maxLv": 3,
         "desc": "Mendapat hati Absorption saat membunuh target.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Splintering",
+        "targets": "axes, swords",
+        "maxLv": 3,
+        "desc": "Peluang 20–60% melumpuhkan perisai lawan selama 2–4 detik.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Spotlight",
@@ -2109,7 +2416,8 @@
         "maxLv": 1,
         "desc": "Penglihatan terang di tempat gelap (Night Vision).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Stalker",
@@ -2117,7 +2425,8 @@
         "maxLv": 3,
         "desc": "Menghilang sesaat & mendapat Speed setelah kill.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Stealth",
@@ -2125,15 +2434,44 @@
         "maxLv": 1,
         "desc": "Mob bermusuhan mengabaikanmu saat berjalan jongkok.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Swapper",
-        "targets": "melee",
+        "name": "Strider",
+        "targets": "boots, leggings",
         "maxLv": 1,
-        "desc": "Bertukar posisi dengan target saat memukul.",
+        "desc": "Melangkah naik blok setinggi 1 blok penuh secara otomatis tanpa melompat.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Tools",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Sunforged",
+        "targets": "pickaxes, axes, shovels",
+        "maxLv": 1,
+        "desc": "Melebur ore & blok galian langsung menjadi ingot secara otomatis.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Swiftfooted",
+        "targets": "boots",
+        "maxLv": 3,
+        "desc": "Memberikan peluang menghindar (Dodge) terintegrasi langsung dengan statistik ValhallaMMO.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "ValhallaMMO-ES"
+      },
+      {
+        "name": "Telekinesis",
+        "targets": "pickaxes, axes, shovels, hoes",
+        "maxLv": 1,
+        "desc": "Drop blok yang ditambang masuk langsung ke inventaris milikmu (anti-curi).",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Tempest",
@@ -2141,7 +2479,8 @@
         "maxLv": 3,
         "desc": "Menyambar petir pada musuh yang berhasil dikalahkan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Tiller",
@@ -2149,15 +2488,26 @@
         "maxLv": 3,
         "desc": "Mencangkul area tanah lebih luas dengan klik kanan.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Timber",
-        "targets": "axes",
-        "maxLv": 1,
-        "desc": "Menebang seluruh batang pohon sekaligus dalam satu tebasan.",
+        "name": "Titan Guard",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Menambah Max Health pemain dengan kompensasi kecepatan gerak sedikit lebih berat.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Toxic",
+        "targets": "swords, axes, bows",
+        "maxLv": 3,
+        "desc": "Mengurangi pemulihan HP target sebesar 40–80% selama beberapa detik.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
       },
       {
         "name": "Undertow",
@@ -2165,7 +2515,8 @@
         "maxLv": 3,
         "desc": "Trident lempar menarik target ke arahmu (lebih kuat di air).",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Undying",
@@ -2173,15 +2524,8 @@
         "maxLv": 2,
         "desc": "Saat Totem menyelamatkanmu, dapat Strength & Speed {5 + 5*lv} dtk.",
         "isVolatile": false,
-        "category": "Armor & Shield"
-      },
-      {
-        "name": "Updraft",
-        "targets": "chestplates",
-        "maxLv": 3,
-        "desc": "Peluang melontarkan penyerang ke udara.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Vampiric",
@@ -2189,15 +2533,8 @@
         "maxLv": 3,
         "desc": "Mencuri darah dari target yang terkena panah/serangan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Vanish",
-        "targets": "chestplates",
-        "maxLv": 3,
-        "desc": "Peluang menjadi tidak terlihat saat terkena pukul.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Veinminer",
@@ -2205,7 +2542,8 @@
         "maxLv": 3,
         "desc": "Menambang satu urat ore sekaligus (maks 8 + 8*lv blok, tanpa kurangi durability).",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Venom",
@@ -2213,7 +2551,17 @@
         "maxLv": 3,
         "desc": "Meracuni lawan saat memukul.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Vitality",
+        "targets": "armor, shields",
+        "maxLv": 5,
+        "desc": "Meningkatkan efektivitas penyembuhan (+5% per level, ditumpuk antar-slot).",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Warlord",
@@ -2221,7 +2569,8 @@
         "maxLv": 3,
         "desc": "Mendapat Absorption saat mencetak kill dengan mace.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Weaken",
@@ -2229,7 +2578,8 @@
         "maxLv": 3,
         "desc": "Peluang memberi efek Weakness kepada lawan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Windrunner",
@@ -2237,7 +2587,8 @@
         "maxLv": 3,
         "desc": "Mendapat Speed boost saat mulai sprint.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Withering",
@@ -2245,7 +2596,8 @@
         "maxLv": 3,
         "desc": "Peluang memberi efek Wither kepada lawan.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "XPBoost",
@@ -2253,7 +2605,8 @@
         "maxLv": 5,
         "desc": "Menambah XP dari mengalahkan mob maupun player.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       }
     ],
     "customWorldGen": [
@@ -2266,14 +2619,14 @@
       {
         "realm": "The Nether",
         "kind": "Custom Biomes & Structures",
-        "title": "Incendium — Nether Ekstrem",
-        "desc": "Merombak total Nether dengan bioma baru, benteng kuno berbahaya, kastil raksasa, serta tantangan ekstra karena seluruh mob alami diperkuat 3× HP & Attack Damage."
+        "title": "Incendium — Extreme Nether (2.000+ HP)",
+        "desc": "Mengubah Nether menjadi zona berbahaya berisiko tinggi: bioma Incendium, kastil Nether, dan mob alami minimal 2.000 HP (maks 10x base untuk mob besar) serta kecepatan hingga 1,50x."
       },
       {
         "realm": "The End",
         "kind": "Custom Biomes & Endgame",
-        "title": "Stellarity & True Ending",
-        "desc": "Menjadikan The End terasa seperti dunia endgame sejati dengan lanskap misterius, struktur End City yang diperbarui (Better End City), serta pertarungan Ender Dragon berskala besar."
+        "title": "Stellarity, Enderman Ringan & Ender Dragon 1.000.000 HP",
+        "desc": "Enderman di The End lebih ringan (120–260 HP) agar petualang fokus menghadapi Boss utama Ender Dragon 1.000.000 HP ber-damage overpowered (The End & Elytra masih ditutup sementara)."
       },
       {
         "realm": "Overworld",
@@ -2312,8 +2665,8 @@
       },
       {
         "tag": "Combat & Boss",
-        "title": "Mob Berlevel (1–100) & Nether 3×",
-        "body": "Mob di dunia memiliki level dinamis 1–100. Di The Nether, mob alami diperkuat 3× HP & Attack Damage namun menjatuhkan 3× item drop dan 5× XP drop. Ender Dragon hadir sebagai Boss 100.000 HP dengan mode enrage."
+        "title": "Mob 3 Dimensi Dinamis & Pengecualian Spawner",
+        "body": "Overworld alami 500–10.000 HP (maks 1,20x kecepatan), Nether alami >= 2.000 HP (maks 10x / 1,50x), Enderman The End 120–260 HP, & Ender Dragon 1.000.000 HP. Mob dari Spawner pindahan tetap ber-HP normal proporsional, 1,0x XP & 0 bonus loot."
       },
       {
         "tag": "Survival & Risk",
@@ -3351,14 +3704,14 @@
       "id": "07-dungeon-boss",
       "num": "07",
       "title": "Dungeon & Boss",
-      "subtitle": "Dungeons and Taverns 21 Custom Keys, LevelledMobs, & Ender Dragon",
+      "subtitle": "Dungeons and Taverns 21 Custom Keys, Mob 3 Dimensi, Spawner & Ender Dragon 1.000.000 HP",
       "status": "STAGED",
       "icon": "skull",
       "toc": [
         "Trial Chamber & 21 Custom Vault Keys",
-        "Nether 3x Mob Enhancement",
-        "Ender Dragon Boss Buff (Aktif Live)",
-        "Tips Persiapan Boss"
+        "Rebalancing Mob Overworld & Nether",
+        "Ender Dragon 1.000.000 HP & Enderman",
+        "Checklist Persiapan Boss"
       ],
       "blocks": [
         {
@@ -3372,14 +3725,14 @@
         {
           "type": "callout",
           "tone": "amber",
-          "title": "Nether 3x Mob Enhancement — Aktif Live (LevelledMobs)",
-          "body": "Seluruh mob alami di minecraft:the_nether (Zombified Piglin, Piglin, Piglin Brute, Hoglin, Zoglin, Blaze, Ghast, Magma Cube, Wither Skeleton, Strider, dll.) kini memiliki Max Health 3x, Melee Attack Damage 3x, Ranged Attack 3x, serta penyesuaian seimbang Movement Speed (+12%), Armor Bonus (+0.35), dan Knockback Resistance (+0.35). Loot & XP drop tetap normal."
+          "title": "Rebalancing Mob Overworld & Nether — Dinamis Berbasis Progres Tempur",
+          "body": "Mob bermusuhan alami di Overworld kini berada pada rentang 500–10.000 HP (kecepatan maks 1,20x), sedangkan mob Nether alami minimal 2.000 HP (maks 10x HP dasar untuk mob besar, kecepatan maks 1,50x). Kekuatan mob menyesuaikan Rank, Skill ValhallaMMO, Armor, Trinket, & Enchantment tempur saja (enchant utilitas dihitung 0), sementara Spawner yang dipindahkan pemain tetap ber-HP normal proporsional dengan 1,0x XP."
         },
         {
           "type": "callout",
           "tone": "amber",
-          "title": "Ender Dragon Damage Buff — Aktif Live",
-          "body": "HP Ender Dragon tetap 100.000 HP dengan multiplier damage resmi aktif di AmorfatiCore: serangan fisik (1.85x), Dragon Fireball (2.25x), Dragon Breath (2.10x), Enrage Phase <=35% HP (+35% damage), dan single-hit cap 36.0 agar pertarungan End terasa seperti Boss MMORPG sejati."
+          "title": "The End: Ender Dragon 1.000.000 HP & Enderman Ringan",
+          "body": "Enderman khusus di dimensi The End disesuaikan lebih ringan (120–260 HP, damage 0,85–1,10x) agar pemain fokus pada pertarungan klimaks melawan Ender Dragon ber-HP 1.000.000, serangan fisik 3,5x, Fireball 4,0x, Breath 3,5x, dan Enrage <= 40% HP (+50% damage, cap 85.0)."
         },
         {
           "type": "list",
@@ -3707,13 +4060,13 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 17: Pembaruan Live & Catatan Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 19: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
-        "Chronicles // 17 (Live Sekarang)",
-        "Chronicles // 16",
-        "Chronicles // 15",
+        "Chronicles // 19 (Terbaru)",
+        "Chronicles // 18 & 17",
+        "Chronicles // 16 & 15",
         "Chronicles // 14 – 11"
       ],
       "blocks": [
@@ -3728,6 +4081,11 @@
           "type": "cards",
           "heading": "Kronologi Pembaruan",
           "items": [
+            {
+              "title": "Chronicles // 19 — Ekosistem Enchantment Hybrid & Rebalancing Mob 3 Dimensi (2026-12-23)",
+              "meta": "SIAP DEPLOY • EnchantsSquared 26.3 + SuperEnchants + Spawner Tracker",
+              "body": "Penyatuan 145 Custom Enchantments aktif (35 EnchantsSquared + 5 ValhallaMMO-ES + 105 SuperEnchants) dengan migrasi otomatis aman 9 enchant ke ES, penonaktifan 17 enchant OP/fly, 4 rename (Blood Mend, Night Hunter, Titan Guard, Item Pull), rebalancing mob Overworld 500–10.000 HP (1,20x) & Nether >= 2.000 HP (<= 10x / 1,50x), Enderman The End 120–260 HP, serta pelacak Spawner pindahan (1,0x XP & 0 bonus loot)."
+            },
             {
               "title": "Chronicles // 18 — Post-Migration & Optimization (2026-12-22)",
               "meta": "LIVE • Border 12.000 • Nether Open • Dragon 1.000.000 HP • Port 19132",
@@ -3781,12 +4139,14 @@
       "id": "13-custom-content",
       "num": "13",
       "title": "Custom World & Enchants",
-      "subtitle": "Custom Biome, Custom Structure, 119 Custom Enchantment & seluruh mekanik unik AMORFATI",
+      "subtitle": "Custom Biome, Structure, 145 Enchantment Hybrid & Mekanik Mob 3 Dimensi",
       "status": "AVAILABLE",
       "icon": "sparkles",
       "toc": [
         "Custom Biomes & Structures",
-        "119 Custom Enchantments Aktif",
+        "Kebijakan Konsolidasi & Migrasi Enchantment",
+        "145 Custom Enchantments Aktif",
+        "Rebalancing Mob 3 Dimensi & Spawner Pindahan",
         "Seluruh Fitur & Mekanik Kustom Lainnya"
       ],
       "blocks": [
@@ -3794,30 +4154,100 @@
           "type": "prose",
           "heading": "Dunia yang Hidup Tanpa Perlu Install Mod",
           "paragraphs": [
-            "Seluruh custom biome, struktur dungeon, senjata, trinket, pet naik level, hingga 119 custom enchantment sudah tertanam langsung di sisi server. Kamu cukup bergabung menggunakan Minecraft Java (1.21.11–26.4) atau Bedrock (Port 19132) tanpa modpack rumit.",
-            "Catatan penting: sistem batas slot enchantment (capacity) saat ini dinonaktifkan sehingga kamu bebas memadukan enchantment pada item yang kompatibel, dan batas biaya XP Anvil \"Too Expensive!\" telah dihapus."
+            "Seluruh custom biome, struktur dungeon, senjata, trinket, pet naik level, hingga 145 custom enchantment aktif dari sistem Hybrid (Enchants Squared 26.3 + ValhallaMMO-ES + SuperEnchants) berjalan langsung di server untuk pemain Java maupun Bedrock tanpa modpack.",
+            "Batas biaya XP Anvil (\"Too Expensive!\") tetap dihapus, sementara sistem scaling kesulitan mob hanya memperhitungkan enchantment tempur aktif—enchant perkakas & utilitas seperti Efficiency, Excavation, Telekinesis, maupun Fortune bernilai 0 pada ancaman mob."
           ]
         },
         {
           "type": "customWorldBrowser",
           "heading": "Custom Biomes & Structures",
-          "note": "Jelajahi Overworld, The Nether (mob 3× lebih kuat!), dan The End untuk menemukan bioma baru, kastil, reruntuhan, hingga dungeon Vault."
+          "note": "Setiap dimensi memiliki profil kesulitan sendiri: Overworld 500–10.000 HP, Nether >= 2.000 HP, dan The End fokus pada Ender Dragon 1.000.000 HP."
         },
         {
           "type": "callout",
           "tone": "amber",
-          "title": "12 Enchantment Dinonaktifkan Sementara & Bonus Level Vanilla",
-          "body": "Untuk menjaga keseimbangan PvP dan eksplorasi, 12 enchantment berikut tidak aktif: Ascend, Blastoff, Critical, Detonate, Explosive, Homing, Jetpack, Skyward, Slipstream, Soulbound, Teleport, dan Thanos. Selain itu, skill Enchanting ValhallaMMO memungkinkan enchantment vanilla tertentu menembus batas normal (+1 hingga +2 level pada skill tinggi)."
+          "title": "Kebijakan Konsolidasi Hybrid & 26 Enchantment Dinonaktifkan",
+          "body": "Enchants Squared (termasuk 5 enchant ValhallaMMO-ES) kini menangani enchant perkakas, blok, & utilitas (Excavation, Telekinesis, Deforestation, Sunforged, Harvesting, Bloodletting, Swiftfooted). SuperEnchants menangani enchant tempur & pelindung. 17 enchant terlarang (Airwalker, Jetpack, Ascend, Blastoff, Teleport, Swapper, Skyward, Slipstream, Thanos, Abiding, Critical, Lifeline, Homing, Vanish, Updraft, Feast, Siphon) dinonaktifkan dan 4 enchant bertabrakan diganti namanya (Blood Mend, Night Hunter, Titan Guard, Item Pull)."
+        },
+        {
+          "type": "table",
+          "heading": "Tabel Aturan Migrasi & Perlindungan Item Pemain Lama",
+          "headers": [
+            "Kategori",
+            "Enchantment Terlibat",
+            "Tindakan Otomatis & Jaminan Data"
+          ],
+          "rows": [
+            [
+              "Dimigrasikan ke EnchantsSquared (9)",
+              "Excavator, Timber, Autosmelt, Janitor, Farmer, Consume, Bleed, Dodge, Lavawalker",
+              "Dikonversi otomatis ke padanan ES saat login / buka peti; nama item, model kustom, durability & atribut lain tetap utuh 100%."
+            ],
+            [
+              "Dinonaktifkan & Dilepas Aman (17)",
+              "Airwalker, Jetpack, Ascend, Blastoff, Teleport, Swapper, Skyward, Slipstream, Thanos, Abiding, Critical, Lifeline, Homing, Vanish, Updraft, Feast, Siphon",
+              "Hanya entri enchant terlarang yang dilepas dan diblokir di Anvil agar item berharga/gacha milik pemain tidak pernah terhapus."
+            ],
+            [
+              "Rename Case B (4)",
+              "Blood Mend (eks Rejuvenation SE), Night Hunter (NightOwl), Titan Guard (Heavy), Item Pull (Magnet)",
+              "Efek asli tetap aktif penuh; hanya nama tampilan yang dibedakan dari enchant durability ES & trinket."
+            ]
+          ],
+          "note": "Setiap proses migrasi dicatat ke audit database server agar transparan dan tidak berulang."
         },
         {
           "type": "customEnchantsBrowser",
-          "heading": "119 Custom Enchantments Aktif",
-          "note": "Tersedia dari Enchanting Table, peti dungeon, perdagangan Villager, maupun perlengkapan mob. Enchant bertanda Volatile memiliki bonus kuat dengan risiko/trade-off khusus."
+          "heading": "145 Custom Enchantments Aktif (Hybrid)",
+          "note": "Gunakan kolom pencarian (ketik nama, target, atau sumber \"Enchants Squared\" / \"SuperEnchants\" / \"ValhallaMMO-ES\") serta filter kategori di atas."
+        },
+        {
+          "type": "table",
+          "heading": "Rebalancing Mob 3 Dimensi & Pengecualian Spawner Pindahan",
+          "headers": [
+            "Dimensi / Sumber",
+            "Rentang HP",
+            "Kecepatan Maks",
+            "Aturan Khusus & XP"
+          ],
+          "rows": [
+            [
+              "Overworld (Alami)",
+              "500 – 10.000 HP",
+              "1,20×",
+              "Menyesuaikan Rank, Skill Valhalla, Armor/Unarmored, Trinket & enchant tempur."
+            ],
+            [
+              "Nether (Alami)",
+              ">= 2.000 HP (Maks 10× Base >= 200)",
+              "1,50× (Terbang <= 1,22×)",
+              "Jauh lebih mematikan & cepat dari Overworld; drop & XP lebih besar."
+            ],
+            [
+              "The End — Enderman",
+              "120 – 260 HP",
+              "1,08×",
+              "Disesuaikan khusus dimensi The End agar fokus bertarung ke Dragon (Enderman Overworld tetap >= 500 HP)."
+            ],
+            [
+              "The End — Ender Dragon",
+              "1.000.000 HP",
+              "Boss Phase",
+              "Damage OP terkalibrasi (Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage <= 40% HP)."
+            ],
+            [
+              "Spawner Pindahan Pemain",
+              "Normal Proporsional (1,20–3,50× Vanilla)",
+              "1,12×",
+              "Dilacak via PDC & SQLite (Java & Bedrock): 1,0× XP ketat & 0 bonus loot tanpa farming instan."
+            ]
+          ],
+          "note": "Mob MythicMobs & EliteMobs tetap menggunakan profil boss/elite masing-masing tanpa scaling ganda."
         },
         {
           "type": "customSystemsBrowser",
           "heading": "Seluruh Fitur & Mekanik Kustom Lainnya",
-          "note": "Seluruh fitur di atas dirancang berjalan seimbang baik untuk pemain PC (Java) maupun Mobile (Bedrock). Catatan: bonus ore kustom tambahan saat ini tidak diaktifkan agar ekonomi tambang tetap alami."
+          "note": "Seluruh fitur dirancang seimbang bagi pemain Java PC maupun Bedrock Mobile."
         }
       ]
     },

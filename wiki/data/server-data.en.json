@@ -80,7 +80,7 @@
         "status": "AVAILABLE",
         "contents": [
           "46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)",
-          "5 BuiltByBit-inspired 128x64 HD Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign) with sleek open-visor 3D helmets and razor-thin alpha-cutout back wings via /armor3d",
+          "5 C17 v5 Full 3D Armor Sets (5 helmets 2D in GUI / 3D on head + 5 lightweight 3D torso/pauldron/wing attachments via /armor3d)",
           "16 Gacha Relic Trinket icons + 96 enchanted_book.json Custom Model mappings",
           "Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
         ],
@@ -105,29 +105,19 @@
         "contents": [
           "2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)",
           "All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin",
-          "5 BuiltByBit-inspired 128x64 HD Armor Sets + sleek bone-rigged .geo.json back wings & 16 Relic Trinket icons + manifest.json v3.3.0"
+          "5 C17 v5 Full 3D Armor Sets (20 native bone-rigged .geo.json attachables) & 16 Relic Trinket icons + manifest.json v3.2.0"
         ],
         "steps": [
           "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).",
           "Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
           "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.3.0."
+          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.2.0."
         ],
         "mcpackSizeBytes": 105663,
         "mcpackSha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8"
       }
     ],
     "changelog": [
-      {
-        "version": "3.3.0",
-        "date": "2026-12-22",
-        "notes": [
-          "Complete BuiltByBit-inspired Armor Redesign (v3.3.0) across all 5 custom sets: Tidewatcher, Ambercrest, Abyssal, Lumina, and Destiny Sovereign.",
-          "Eliminated bulky chest/pauldron boxes from _torso_3d in favor of articulated 128x64 HD worn pixel-art cuirasses, pauldrons, tassets & sabatons paired with razor-thin 64x64 alpha-cutout back wings.",
-          "Upgraded all 5 3D helmets to open-visor crown silhouettes with 64x64 shaded filigree texture sheets for both Java and Bedrock.",
-          "Paired with Server Ecosystem Overhaul: Global Small-Caps announcements, LIVE Three-Day Tide Dynamic Market (100% hard cap), Mob Ecosystem + 5 MythicMobs Dungeon Bosses, PvP Lv.50 Equalization (5 weapons + 3 potions), and Gacha v7 with ZERO 0.0% drop rates."
-        ]
-      },
       {
         "version": "3.2.0",
         "date": "2026-12-21",
@@ -1304,20 +1294,13 @@
     ],
     "customEnchants": [
       {
-        "name": "Abiding",
-        "targets": "tools, armor, swords, bows, fishing_rods, tridents, shields, maces",
-        "maxLv": 1,
-        "desc": "Makes the item completely unbreakable.",
-        "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
         "name": "Adrenaline",
         "targets": "swords, axes, maces, tridents",
         "maxLv": 3,
         "desc": "Deals increased damage when your health is <= 2 hearts.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Aftershock",
@@ -1325,15 +1308,17 @@
         "maxLv": 3,
         "desc": "Smash attacks trigger a second shockwave ({1 + lv} AoE damage).",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Airwalker",
-        "targets": "boots",
-        "maxLv": 1,
-        "desc": "Grants flight inside The End dimension.",
+        "name": "Alchemic Fortitude",
+        "targets": "helmets",
+        "maxLv": 3,
+        "desc": "Passively boosts your ValhallaMMO Alchemy skill bonus while worn.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Tools",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Anchor",
@@ -1341,7 +1326,8 @@
         "maxLv": 3,
         "desc": "Increases knockback resistance.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Angler",
@@ -1349,7 +1335,8 @@
         "maxLv": 5,
         "desc": "Increases XP gained while fishing.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Aquabound",
@@ -1357,7 +1344,8 @@
         "maxLv": 1,
         "desc": "Breathe underwater and swim with dolphins while holding your trident.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Archer",
@@ -1365,7 +1353,8 @@
         "maxLv": 5,
         "desc": "Increases arrow damage.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "ArrowStorm",
@@ -1373,7 +1362,17 @@
         "maxLv": 3,
         "desc": "Rains a volley of arrows down on your target.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Aspect of the Enderman",
+        "targets": "tools, chestplates",
+        "maxLv": 3,
+        "desc": "Extends block interaction reach by +2 to +6 blocks.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Auto Reel",
@@ -1381,15 +1380,8 @@
         "maxLv": 1,
         "desc": "Automatically reels in your fishing line the instant a fish bites.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Autosmelt",
-        "targets": "pickaxes",
-        "maxLv": 1,
-        "desc": "Automatically smelts mined ores directly into ingots.",
-        "isVolatile": false,
-        "category": "Tools"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Backstabber",
@@ -1397,7 +1389,8 @@
         "maxLv": 3,
         "desc": "Deals bonus damage on the opening hit from outside combat.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Bait",
@@ -1405,7 +1398,17 @@
         "maxLv": 3,
         "desc": "Chance to reel in double fishing catches.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Basalt Skin",
+        "targets": "chestplates, leggings",
+        "maxLv": 1,
+        "desc": "Grants Fire Resistance while equipped (with slight slowness while burning).",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Berserk",
@@ -1413,15 +1416,17 @@
         "maxLv": 3,
         "desc": "Grants Strength when you take damage.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Bleed",
-        "targets": "swords, axes, maces, tridents",
+        "name": "Blessing",
+        "targets": "helmets, tools, fishing_rods",
         "maxLv": 3,
-        "desc": "Inflicts gradual bleed damage over time.",
+        "desc": "Grants +1 to +3 Luck attribute while worn or held.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Blindness",
@@ -1429,7 +1434,26 @@
         "maxLv": 3,
         "desc": "Briefly blinds targets on hit.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Blood Mend",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Passively restores health over time while wearing armor.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Bloodletting",
+        "targets": "swords, axes",
+        "maxLv": 3,
+        "desc": "Inflicts ValhallaMMO bleed damage over time upon striking enemies.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Bloodlust",
@@ -1437,7 +1461,8 @@
         "maxLv": 3,
         "desc": "Grants Strength, Regeneration, and Speed after defeating a player.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Bloodpact",
@@ -1445,7 +1470,8 @@
         "maxLv": 2,
         "desc": "Attack damage +{25 + 15*(lv-1)}%, but -{lv} Max HP hearts.",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
       },
       {
         "name": "Bounding",
@@ -1453,7 +1479,26 @@
         "maxLv": 3,
         "desc": "Grants Jump Boost when you begin sprinting.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Brittle",
+        "targets": "all gear & tools",
+        "maxLv": 3,
+        "desc": "CURSE: Causes item durability to degrade 2–4x faster.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Burden",
+        "targets": "armor, tools",
+        "maxLv": 2,
+        "desc": "CURSE: Slows wearer movement speed by 10–20% while equipped or held.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
       },
       {
         "name": "Cavalier",
@@ -1461,7 +1506,8 @@
         "maxLv": 3,
         "desc": "Your mount receives Speed {lv} and heals {lv} hearts when ridden.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Chain Lightning",
@@ -1469,7 +1515,8 @@
         "maxLv": 3,
         "desc": "{10 + 5*lv}% chance for lightning to arc across {1 + lv} nearby mobs.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Concussion",
@@ -1477,7 +1524,8 @@
         "maxLv": 3,
         "desc": "Disorients targets with a heavy concussive strike.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Confusion",
@@ -1485,15 +1533,8 @@
         "maxLv": 2,
         "desc": "Afflicts targets with dizziness and nausea.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Consume",
-        "targets": "helmets",
-        "maxLv": 3,
-        "desc": "Restores half a hunger bar every few seconds.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Coward",
@@ -1501,7 +1542,17 @@
         "maxLv": 3,
         "desc": "Chance to gain Speed when struck.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Crushing",
+        "targets": "swords, axes, maces",
+        "maxLv": 3,
+        "desc": "Deals bonus damage for each heavy armor piece (Iron/Gold/Netherite) worn by the target.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Cubism",
@@ -1509,7 +1560,8 @@
         "maxLv": 5,
         "desc": "Deals bonus damage to cube-shaped mobs (Slimes/Magma Cubes).",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Dash",
@@ -1517,7 +1569,8 @@
         "maxLv": 3,
         "desc": "Quickly vaults forward or away from enemies.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Decapitation",
@@ -1525,7 +1578,8 @@
         "maxLv": 3,
         "desc": "Small chance to drop a player head on kill.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Deflecting",
@@ -1533,7 +1587,26 @@
         "maxLv": 3,
         "desc": "Chance to deflect incoming arrows off your armor.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Deforestation",
+        "targets": "axes",
+        "maxLv": 1,
+        "desc": "Chops down an entire tree while sneaking without breaking Woodcutting XP.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Detonate",
+        "targets": "bows, crossbows",
+        "maxLv": 3,
+        "desc": "Makes fired arrows detonate on impact.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Disarm",
@@ -1541,7 +1614,8 @@
         "maxLv": 3,
         "desc": "Chance to knock an opponent's weapon out of their hand.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Dismantle",
@@ -1549,15 +1623,8 @@
         "maxLv": 3,
         "desc": "Chance to damage an opponent's armor durability.",
         "isVolatile": false,
-        "category": "Weapons"
-      },
-      {
-        "name": "Dodge",
-        "targets": "leggings",
-        "maxLv": 3,
-        "desc": "Chance to completely evade an incoming attack.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Doublestrike",
@@ -1565,7 +1632,8 @@
         "maxLv": 3,
         "desc": "Chance to land double damage on hit.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Dragon Hunter",
@@ -1573,7 +1641,8 @@
         "maxLv": 5,
         "desc": "Deals bonus damage specifically against the Ender Dragon.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "EnderAura",
@@ -1581,7 +1650,8 @@
         "maxLv": 3,
         "desc": "Increases Ender Pearl drops from Endermen.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Enlightened",
@@ -1589,7 +1659,8 @@
         "maxLv": 5,
         "desc": "Grants extra XP when breaking ores.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Entangle",
@@ -1597,7 +1668,8 @@
         "maxLv": 3,
         "desc": "Heavily slows targets struck by your arrows.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Eruption",
@@ -1605,15 +1677,17 @@
         "maxLv": 3,
         "desc": "Kills trigger a small blast at the target's location.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Excavator",
-        "targets": "pickaxes, shovels",
-        "maxLv": 3,
-        "desc": "Mines or digs multiple blocks in one swing.",
+        "name": "Excavation",
+        "targets": "pickaxes, shovels, axes, hoes",
+        "maxLv": 1,
+        "desc": "Mines 2x1 / + / 3x3 areas (sneak to mine 1 block) while feeding ValhallaMMO Skill XP.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Executioner",
@@ -1621,7 +1695,17 @@
         "maxLv": 3,
         "desc": "+{10*lv}% damage against targets below 30% health.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Explosive",
+        "targets": "armor, boots",
+        "maxLv": 2,
+        "desc": "Press sneak to trigger a tactical explosion around your feet.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Famine",
@@ -1629,23 +1713,8 @@
         "maxLv": 3,
         "desc": "Inflicts hunger on hit.",
         "isVolatile": false,
-        "category": "Weapons"
-      },
-      {
-        "name": "Farmer",
-        "targets": "hoes",
-        "maxLv": 1,
-        "desc": "Automatically replants seeds when harvesting crops.",
-        "isVolatile": false,
-        "category": "Tools"
-      },
-      {
-        "name": "Feast",
-        "targets": "swords, axes",
-        "maxLv": 3,
-        "desc": "Chance to steal saturation and hunger from opponents.",
-        "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Featherweight",
@@ -1653,7 +1722,8 @@
         "maxLv": 2,
         "desc": "Movement speed +{5 + 10*lv}%, but -{1 + lv} Max HP hearts.",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
       },
       {
         "name": "Flippers",
@@ -1661,7 +1731,17 @@
         "maxLv": 3,
         "desc": "Increases swimming speed underwater.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Forgemaster",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Passively increases your ValhallaMMO Smithing skill quality while worn.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Fortify",
@@ -1669,7 +1749,8 @@
         "maxLv": 3,
         "desc": "Grants Resistance when struck.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Fortress",
@@ -1677,7 +1758,8 @@
         "maxLv": 3,
         "desc": "Grants Absorption after successfully blocking with a shield.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Freeze",
@@ -1685,7 +1767,8 @@
         "maxLv": 3,
         "desc": "Briefly freezes players struck by your attack.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Frostbite",
@@ -1693,7 +1776,17 @@
         "maxLv": 3,
         "desc": "Slows struck targets down with frost.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Gills",
+        "targets": "helmets",
+        "maxLv": 1,
+        "desc": "Grants continuous Water Breathing while worn.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Glass Cannon",
@@ -1701,7 +1794,17 @@
         "maxLv": 2,
         "desc": "Attack damage +{10 + 10*lv}%, but armor -{5 + 10*lv}%.",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Grappling",
+        "targets": "fishing_rods",
+        "maxLv": 2,
+        "desc": "Turns Fishing Rods into grappling hooks when latched onto a surface.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Gravity",
@@ -1709,7 +1812,8 @@
         "maxLv": 3,
         "desc": "Pulls players toward you on right-click.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Greenstride",
@@ -1717,7 +1821,8 @@
         "maxLv": 1,
         "desc": "Prevents trampling farmland, turtle eggs, and dripleaf.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Growth",
@@ -1725,7 +1830,17 @@
         "maxLv": 5,
         "desc": "Adds extra Max HP.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Harpooning",
+        "targets": "tridents",
+        "maxLv": 5,
+        "desc": "Increases Trident attack damage by +0.75 up to +3.75 across levels.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Harvester",
@@ -1733,7 +1848,17 @@
         "maxLv": 3,
         "desc": "Chance to yield extra crops when harvesting.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Harvesting",
+        "targets": "hoes",
+        "maxLv": 1,
+        "desc": "Right-click mature crops with a hoe to harvest and automatically replant them.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Headshot",
@@ -1741,7 +1866,8 @@
         "maxLv": 3,
         "desc": "Bonus damage when an arrow strikes the target's head.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Healthsteal",
@@ -1749,15 +1875,8 @@
         "maxLv": 3,
         "desc": "Drains health from your target on every strike.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Heavy",
-        "targets": "chestplates",
-        "maxLv": 3,
-        "desc": "Adds Max HP at the cost of slower movement.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Hell Hunter",
@@ -1765,7 +1884,8 @@
         "maxLv": 3,
         "desc": "Deals bonus damage to all mobs in the Nether.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Hook",
@@ -1773,7 +1893,8 @@
         "maxLv": 3,
         "desc": "Pulls entities toward you when reeling in your fishing rod.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Hunter's Mark",
@@ -1781,7 +1902,8 @@
         "maxLv": 3,
         "desc": "Marks your target for 6s; +{5*lv}% damage against marked foes.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Ignite",
@@ -1789,7 +1911,17 @@
         "maxLv": 3,
         "desc": "Sets targets ablaze on hit.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Illuminated",
+        "targets": "pickaxes",
+        "maxLv": 1,
+        "desc": "Shift-right-click an empty surface with a pickaxe to place a torch using durability.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Inflame",
@@ -1797,7 +1929,8 @@
         "maxLv": 3,
         "desc": "Ignites nearby mobs and players around you.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Ironclad",
@@ -1805,15 +1938,26 @@
         "maxLv": 3,
         "desc": "Increases armor toughness.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Janitor",
-        "targets": "pickaxes, shovels, hoes, axes",
-        "maxLv": 1,
-        "desc": "Sends broken block drops straight into your inventory.",
+        "name": "Item Pull",
+        "targets": "pickaxes, swords, axes",
+        "maxLv": 3,
+        "desc": "Periodically pulls nearby dropped items toward you.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Kinship",
+        "targets": "pickaxes",
+        "maxLv": 3,
+        "desc": "Restores pickaxe durability when tool material matches the mined ore tier.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Last Stand",
@@ -1821,15 +1965,17 @@
         "maxLv": 3,
         "desc": "Grants Absorption & Resistance when HP <= 30% ({70 - 10*lv}s cooldown).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Lavawalker",
+        "name": "Lava Walker",
         "targets": "boots",
-        "maxLv": 3,
-        "desc": "Walk across lava just like Frost Walker.",
+        "maxLv": 2,
+        "desc": "Temporarily freezes surrounding lava into safe walkable magma blocks.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Leap",
@@ -1837,15 +1983,8 @@
         "maxLv": 3,
         "desc": "Increases jump height.",
         "isVolatile": false,
-        "category": "Armor & Shield"
-      },
-      {
-        "name": "Lifeline",
-        "targets": "chestplates",
-        "maxLv": 1,
-        "desc": "Survives a fatal hit with half a heart remaining.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Lightning",
@@ -1853,7 +1992,8 @@
         "maxLv": 3,
         "desc": "Calls down lightning on hit or right-click.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Lightweight",
@@ -1861,15 +2001,17 @@
         "maxLv": 3,
         "desc": "Faster movement speed at the cost of slightly lower HP.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Magnet",
-        "targets": "pickaxes, swords, axes",
+        "name": "Longsword",
+        "targets": "swords",
         "maxLv": 3,
-        "desc": "Pulls nearby dropped items straight toward you.",
+        "desc": "Extends melee attack reach via ValhallaMMO attributes.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Weapons",
+        "source": "ValhallaMMO-ES"
       },
       {
         "name": "Martyrdom",
@@ -1877,7 +2019,8 @@
         "maxLv": 3,
         "desc": "Detonates on death to strike back at your killer.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Mason",
@@ -1885,7 +2028,26 @@
         "maxLv": 3,
         "desc": "Placing blocks grants brief Haste.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Mass",
+        "targets": "boots",
+        "maxLv": 2,
+        "desc": "Grants fall damage immunity and unleashes an impact shockwave on hard landings.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Metabolism",
+        "targets": "helmets, chestplates, leggings, boots",
+        "maxLv": 2,
+        "desc": "Slowly restores hunger bars while moving.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Missile",
@@ -1893,7 +2055,8 @@
         "maxLv": 1,
         "desc": "Turns fired arrows into fiery explosive bolts.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Momentum",
@@ -1901,15 +2064,26 @@
         "maxLv": 3,
         "desc": "Full-charge hits stack +{0.5 + 0.5*lv} bonus damage (max 3 stacks).",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
-        "name": "NightOwl",
+        "name": "Neutralizer",
+        "targets": "shields",
+        "maxLv": 1,
+        "desc": "While blocking with a shield, negates splash potion and potion cloud effects.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Night Hunter",
         "targets": "swords, axes",
         "maxLv": 3,
-        "desc": "Deals bonus damage during nighttime.",
+        "desc": "Deals bonus attack damage during nighttime combat.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Ninja",
@@ -1917,7 +2091,8 @@
         "maxLv": 3,
         "desc": "Deals bonus damage when attacking while sneaking.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       },
       {
         "name": "Nourished",
@@ -1925,7 +2100,8 @@
         "maxLv": 3,
         "desc": "Eating food triggers Regeneration.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Overload",
@@ -1933,7 +2109,8 @@
         "maxLv": 3,
         "desc": "Grants passive Absorption hearts.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Packleader",
@@ -1941,7 +2118,44 @@
         "maxLv": 3,
         "desc": "Kills summon combat wolves for 15s (up to ceil(lv/2) wolves).",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Pact of the Berserker",
+        "targets": "weapons",
+        "maxLv": 3,
+        "desc": "VOLATILE: Deal +20–50% more damage while taking +30–70% extra incoming damage.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Pact of the Perfectionist",
+        "targets": "swords, bows",
+        "maxLv": 2,
+        "desc": "VOLATILE: Base damage -20–40%, stacking +5–10% damage per consecutive hit without missing.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Parasitic",
+        "targets": "armor, tools",
+        "maxLv": 2,
+        "desc": "CURSE: Steadily drains hunger points over time while active.",
+        "isVolatile": true,
+        "category": "Volatile",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Perforating",
+        "targets": "swords, bows, crossbows",
+        "maxLv": 3,
+        "desc": "Deals bonus damage for each light armor piece (Leather/Chain/Diamond) worn by the target.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Phalanx",
@@ -1949,7 +2163,17 @@
         "maxLv": 2,
         "desc": "Reduces incoming damage by {10 + 10*lv}% while sneaking with a spear.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Plating",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Adds +2 to +6 bonus Armor directly onto chestplates.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Pogo",
@@ -1957,7 +2181,17 @@
         "maxLv": 3,
         "desc": "Bounce like a slime on landing (sneak to suppress).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Potency",
+        "targets": "chestplates",
+        "maxLv": 2,
+        "desc": "Amplifies drunk potion potency by +50–100% with shorter, focused duration.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Predator",
@@ -1965,7 +2199,8 @@
         "maxLv": 3,
         "desc": "Causes targets to glow for several seconds.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Quick Draw",
@@ -1973,7 +2208,17 @@
         "maxLv": 3,
         "desc": "Switching to this weapon grants a brief Speed burst.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Quickened",
+        "targets": "tools",
+        "maxLv": 2,
+        "desc": "Grants Haste I–II while holding the tool.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Quickstep",
@@ -1981,7 +2226,8 @@
         "maxLv": 3,
         "desc": "Automatically hops clear when struck by enemies.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Rampage",
@@ -1989,7 +2235,8 @@
         "maxLv": 3,
         "desc": "Kill streaks stack Strength up to Strength {lv} (resets on death).",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Rampart",
@@ -1997,7 +2244,17 @@
         "maxLv": 3,
         "desc": "Blocking spawns a protective stone wall for {2 + lv}s (20s CD).",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Rapid Shot",
+        "targets": "bows",
+        "maxLv": 3,
+        "desc": "20–60% chance to fire 2–4 arrows in rapid succession.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
       },
       {
         "name": "Rebirth",
@@ -2005,7 +2262,8 @@
         "maxLv": 3,
         "desc": "Respawn with Strength and Regeneration.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Recoil",
@@ -2013,15 +2271,17 @@
         "maxLv": 2,
         "desc": "Mace damage +{10 + 15*lv}%, reflecting 25% non-lethal damage back to you.",
         "isVolatile": true,
-        "category": "Volatile"
+        "category": "Volatile",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Rejuvenation",
-        "targets": "chestplates",
+        "name": "Rejuvenation (Durability)",
+        "targets": "all gear & tools",
         "maxLv": 3,
-        "desc": "Passively restores health over time.",
+        "desc": "Passively regenerates tool and armor durability slowly over time.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Resilience",
@@ -2029,7 +2289,8 @@
         "maxLv": 3,
         "desc": "Chance to shrug off hits when HP <= 2 hearts.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Retaliation",
@@ -2037,7 +2298,26 @@
         "maxLv": 3,
         "desc": "Reflects partial damage when blocking with a shield.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Rope Dart",
+        "targets": "bows, crossbows",
+        "maxLv": 3,
+        "desc": "20–60% chance to pull struck targets closer on arrow hit.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Scattershot",
+        "targets": "bows, crossbows",
+        "maxLv": 3,
+        "desc": "Arrows splash 50–90% of damage onto nearby enemies around impact.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
       },
       {
         "name": "Shatter",
@@ -2045,7 +2325,8 @@
         "maxLv": 3,
         "desc": "{10*lv}% chance to shatter stone and deepslate instantly.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Shockwave",
@@ -2053,15 +2334,8 @@
         "maxLv": 3,
         "desc": "Unleashes a shockwave that knocks nearby enemies back.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Siphon",
-        "targets": "armor",
-        "maxLv": 4,
-        "desc": "Collecting XP restores {0.25*lv} hearts (1s cooldown).",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Skewer",
@@ -2069,7 +2343,8 @@
         "maxLv": 3,
         "desc": "Sprint attacks deal +{1 + lv} damage & Slowness II for {1 + 0.5*lv}s.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "SkullCrusher",
@@ -2077,7 +2352,8 @@
         "maxLv": 5,
         "desc": "Deals bonus damage against Skeleton-type mobs.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Slaughter",
@@ -2085,7 +2361,17 @@
         "maxLv": 5,
         "desc": "Deals bonus damage against passive mobs.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Soulbound",
+        "targets": "tools, armor, weapons",
+        "maxLv": 1,
+        "desc": "Keeps the enchanted item bound to your inventory upon death.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Speed",
@@ -2093,7 +2379,8 @@
         "maxLv": 3,
         "desc": "Increases movement speed.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Spirit Link",
@@ -2101,7 +2388,17 @@
         "maxLv": 3,
         "desc": "Grants Absorption hearts upon killing a target.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Splintering",
+        "targets": "axes, swords",
+        "maxLv": 3,
+        "desc": "20–60% chance on hit to disable enemy shields for 2–4 seconds.",
+        "isVolatile": false,
+        "category": "Weapons",
+        "source": "Enchants Squared"
       },
       {
         "name": "Spotlight",
@@ -2109,7 +2406,8 @@
         "maxLv": 1,
         "desc": "Grants Night Vision in dark areas.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Stalker",
@@ -2117,7 +2415,8 @@
         "maxLv": 3,
         "desc": "Grants brief invisibility and Speed after scoring a kill.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Stealth",
@@ -2125,15 +2424,44 @@
         "maxLv": 1,
         "desc": "Hostile mobs ignore you while sneaking.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Swapper",
-        "targets": "melee",
+        "name": "Strider",
+        "targets": "boots, leggings",
         "maxLv": 1,
-        "desc": "Swaps positions with your target on hit.",
+        "desc": "Allows stepping up full 1-block ledges smoothly without jumping.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Tools",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Sunforged",
+        "targets": "pickaxes, axes, shovels",
+        "maxLv": 1,
+        "desc": "Automatically smelts mined ores and blocks directly into ingots.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
+      },
+      {
+        "name": "Swiftfooted",
+        "targets": "boots",
+        "maxLv": 3,
+        "desc": "Grants Dodge chance integrated directly into ValhallaMMO defensive stats.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "ValhallaMMO-ES"
+      },
+      {
+        "name": "Telekinesis",
+        "targets": "pickaxes, axes, shovels, hoes",
+        "maxLv": 1,
+        "desc": "Transfers mined block drops directly into your inventory with owner protection.",
+        "isVolatile": false,
+        "category": "Tools",
+        "source": "Enchants Squared"
       },
       {
         "name": "Tempest",
@@ -2141,7 +2469,8 @@
         "maxLv": 3,
         "desc": "Strikes defeated enemies with lightning.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Tiller",
@@ -2149,15 +2478,26 @@
         "maxLv": 3,
         "desc": "Tills a wider area of soil on right-click.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
-        "name": "Timber",
-        "targets": "axes",
-        "maxLv": 1,
-        "desc": "Fells an entire tree trunk in one swing.",
+        "name": "Titan Guard",
+        "targets": "chestplates",
+        "maxLv": 3,
+        "desc": "Adds Max HP at the cost of slightly heavier movement speed.",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Toxic",
+        "targets": "swords, axes, bows",
+        "maxLv": 3,
+        "desc": "Reduces target healing received by 40–80% for several seconds.",
+        "isVolatile": false,
+        "category": "Ranged & Special",
+        "source": "Enchants Squared"
       },
       {
         "name": "Undertow",
@@ -2165,7 +2505,8 @@
         "maxLv": 3,
         "desc": "Thrown tridents pull struck targets toward you (stronger underwater).",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Undying",
@@ -2173,15 +2514,8 @@
         "maxLv": 2,
         "desc": "When a Totem saves you, gain Strength & Speed for {5 + 5*lv}s.",
         "isVolatile": false,
-        "category": "Armor & Shield"
-      },
-      {
-        "name": "Updraft",
-        "targets": "chestplates",
-        "maxLv": 3,
-        "desc": "Chance to launch attackers skyward.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Vampiric",
@@ -2189,15 +2523,8 @@
         "maxLv": 3,
         "desc": "Drains health from targets struck by arrows or melee hits.",
         "isVolatile": false,
-        "category": "Ranged & Special"
-      },
-      {
-        "name": "Vanish",
-        "targets": "chestplates",
-        "maxLv": 3,
-        "desc": "Chance to turn invisible when struck.",
-        "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Veinminer",
@@ -2205,7 +2532,8 @@
         "maxLv": 3,
         "desc": "Mines an entire ore vein at once (up to 8 + 8*lv blocks, no extra durability cost).",
         "isVolatile": false,
-        "category": "Tools"
+        "category": "Tools",
+        "source": "SuperEnchants"
       },
       {
         "name": "Venom",
@@ -2213,7 +2541,17 @@
         "maxLv": 3,
         "desc": "Poisons targets on hit.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
+      },
+      {
+        "name": "Vitality",
+        "targets": "armor, shields",
+        "maxLv": 5,
+        "desc": "Increases healing received by +5% per level across worn items.",
+        "isVolatile": false,
+        "category": "Armor & Shield",
+        "source": "Enchants Squared"
       },
       {
         "name": "Warlord",
@@ -2221,7 +2559,8 @@
         "maxLv": 3,
         "desc": "Grants Absorption after scoring a mace kill.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Weaken",
@@ -2229,7 +2568,8 @@
         "maxLv": 3,
         "desc": "Chance to inflict Weakness on hit.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "Windrunner",
@@ -2237,7 +2577,8 @@
         "maxLv": 3,
         "desc": "Grants a Speed boost when starting a sprint.",
         "isVolatile": false,
-        "category": "Armor & Shield"
+        "category": "Armor & Shield",
+        "source": "SuperEnchants"
       },
       {
         "name": "Withering",
@@ -2245,7 +2586,8 @@
         "maxLv": 3,
         "desc": "Chance to inflict Wither on hit.",
         "isVolatile": false,
-        "category": "Ranged & Special"
+        "category": "Ranged & Special",
+        "source": "SuperEnchants"
       },
       {
         "name": "XPBoost",
@@ -2253,7 +2595,8 @@
         "maxLv": 5,
         "desc": "Increases XP earned from slaying mobs and players.",
         "isVolatile": false,
-        "category": "Weapons"
+        "category": "Weapons",
+        "source": "SuperEnchants"
       }
     ],
     "customWorldGen": [
@@ -2266,14 +2609,14 @@
       {
         "realm": "The Nether",
         "kind": "Custom Biomes & Structures",
-        "title": "Incendium — Extreme Nether",
-        "desc": "Completely reshapes the Nether with new biomes, perilous fortresses, sprawling castles, and naturally spawned mobs buffed to 3× HP & Attack Damage."
+        "title": "Incendium — Extreme Nether (2,000+ HP)",
+        "desc": "Turns The Nether into a high-risk realm with Incendium biomes, towering fortresses, naturally spawned mobs >= 2,000 HP (<= 10x vanilla base for heavy mobs), and speed up to 1.50x."
       },
       {
         "realm": "The End",
         "kind": "Custom Biomes & Endgame",
-        "title": "Stellarity & True Ending",
-        "desc": "Turns The End into a true endgame realm with mysterious landscapes, overhauled End Cities (Better End City), and an epic Ender Dragon encounter."
+        "title": "Stellarity, Light Endermen & 1,000,000 HP Dragon",
+        "desc": "The End Endermen are tuned lighter (120–260 HP) so adventurers focus on the 1,000,000 HP overpowered Ender Dragon encounter (The End & Elytra remain closed for now)."
       },
       {
         "realm": "Overworld",
@@ -2312,8 +2655,8 @@
       },
       {
         "tag": "Combat & Boss",
-        "title": "Levelled Mobs (1–100) & Nether 3×",
-        "body": "World mobs scale dynamically from Lv.1–100. In The Nether, natural mobs hit and tank 3× harder while dropping 3× items and 5× XP. The Ender Dragon stands as a 100,000 HP enraged Boss."
+        "title": "3-Dimension Dynamic Mobs & Spawner Exception",
+        "body": "Natural Overworld hostiles scale from 500–10,000 HP (<= 1.20x speed), Nether natural >= 2,000 HP (<= 10x / 1.50x), End Endermen 120–260 HP, and Ender Dragon 1,000,000 HP. Replaced player spawners spawn proportional normal-HP mobs with strict 1.0x XP and 0 bonus loot."
       },
       {
         "tag": "Survival & Risk",
@@ -3351,14 +3694,14 @@
       "id": "07-dungeon-boss",
       "num": "07",
       "title": "Dungeon & Boss",
-      "subtitle": "Dungeons and Taverns 21 Custom Keys, LevelledMobs & Ender Dragon",
+      "subtitle": "Dungeons and Taverns 21 Custom Keys, 3-Dimension Mobs, Spawners & 1M HP Ender Dragon",
       "status": "STAGED",
       "icon": "skull",
       "toc": [
         "Trial Chambers & 21 Custom Vault Keys",
-        "Nether 3x Mob Enhancement",
-        "Ender Dragon Boss Buff (Live)",
-        "Boss Preparation Tips"
+        "Overworld & Nether Mob Rebalance",
+        "1,000,000 HP Ender Dragon & Endermen",
+        "Boss Preparation Checklist"
       ],
       "blocks": [
         {
@@ -3372,14 +3715,14 @@
         {
           "type": "callout",
           "tone": "amber",
-          "title": "Nether 3x Mob Enhancement — Live Now (LevelledMobs)",
-          "body": "All naturally spawned mobs in minecraft:the_nether (Zombified Piglin, Piglin, Piglin Brute, Hoglin, Zoglin, Blaze, Ghast, Magma Cube, Wither Skeleton, Strider, etc.) carry 3x Max Health, 3x Melee Attack Damage, 3x Ranged Attack Damage, plus tuned Movement Speed (+12%), Armor Bonus (+0.35), and Knockback Resistance (+0.35). Loot and XP drops stay balanced."
+          "title": "Overworld & Nether Mob Rebalance — Combat-Only Dynamic Scaling",
+          "body": "Naturally spawned Overworld hostiles scale within 500–10,000 HP (<= 1.20x speed), while Nether naturals start at >= 2,000 HP (<= 10x vanilla base on large mobs, <= 1.50x speed). Difficulty adapts to Rank, ValhallaMMO Skill, Armor/Unarmored state, Trinkets, and combat enchants only (utility enchants add 0 threat), while player-replaced spawners stay at proportional normal HP with 1.0x XP."
         },
         {
           "type": "callout",
           "tone": "amber",
-          "title": "Ender Dragon Damage Buff — Live Now",
-          "body": "The Ender Dragon holds 100,000 HP with active damage multipliers in AmorfatiCore: melee hits (1.85x), Dragon Fireball (2.25x), Dragon Breath (2.10x), Enrage Phase at <=35% HP (+35% damage), and a 36.0 single-hit cap for a true MMORPG boss battle."
+          "title": "The End: 1,000,000 HP Ender Dragon & Lighter Endermen",
+          "body": "Endermen specifically inside The End are tuned lighter (120–260 HP, 0.85–1.10x damage) so raiders focus on the climax fight against the 1,000,000 HP Ender Dragon featuring 3.5x melee, 4.0x fireball, 3.5x breath, and <= 40% HP Enrage (+50% damage, 85.0 single-hit cap)."
         },
         {
           "type": "list",
@@ -3707,13 +4050,13 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Chronicles // 11 – 17 History: Live Releases & Maintenance Logs",
+      "subtitle": "Chronicles // 11 – 19 History: Live Releases & Staged Core Patches",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
-        "Chronicles // 17 (Live Now)",
-        "Chronicles // 16",
-        "Chronicles // 15",
+        "Chronicles // 19 (Latest)",
+        "Chronicles // 18 & 17",
+        "Chronicles // 16 & 15",
         "Chronicles // 14 – 11"
       ],
       "blocks": [
@@ -3728,6 +4071,11 @@
           "type": "cards",
           "heading": "Update Timeline",
           "items": [
+            {
+              "title": "Chronicles // 19 — Hybrid Enchantments & 3-Dimension Mob Rebalance (2026-12-23)",
+              "meta": "READY TO DEPLOY • EnchantsSquared 26.3 + SuperEnchants + Spawner Tracker",
+              "body": "Unified 145 active Custom Enchantments (35 EnchantsSquared + 5 ValhallaMMO-ES + 105 SuperEnchants) with safe auto-migration of 9 enchants to ES, 17 disabled exploit/fly enchants, 4 renames (Blood Mend, Night Hunter, Titan Guard, Item Pull), Overworld 500–10,000 HP (1.20x) & Nether >= 2,000 HP (<= 10x / 1.50x), lighter End Endermen (120–260 HP), and persistent Replaced Spawner tracking (1.0x XP & 0 bonus loot)."
+            },
             {
               "title": "Chronicles // 18 — Post-Migration & Optimization (2026-12-22)",
               "meta": "LIVE • Border 12,000 • Nether Open • Dragon 1,000,000 HP • Port 19132",
@@ -3781,12 +4129,14 @@
       "id": "13-custom-content",
       "num": "13",
       "title": "Custom World & Enchants",
-      "subtitle": "Custom Biomes, Custom Structures, 119 Custom Enchantments & Unique AMORFATI Mechanics",
+      "subtitle": "Custom Biomes, Structures, 145 Hybrid Enchantments & 3-Dimension Mob Rebalance",
       "status": "AVAILABLE",
       "icon": "sparkles",
       "toc": [
         "Custom Biomes & Structures",
-        "119 Active Custom Enchantments",
+        "Consolidation & Item Migration Policy",
+        "145 Active Custom Enchantments",
+        "3-Dimension Mob Rebalance & Spawner Exception",
         "All Other Custom Features & Mechanics"
       ],
       "blocks": [
@@ -3794,30 +4144,100 @@
           "type": "prose",
           "heading": "A Living World — Zero Client Mods Required",
           "paragraphs": [
-            "Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 119 custom enchantments run natively server-side. Just join on Minecraft Java (1.21.11–26.4) or Bedrock (Port 19132) without installing bulky modpacks.",
-            "Good to know: enchantment slot capacity limits are currently disabled so you can freely stack compatible enchantments, and the vanilla Anvil \"Too Expensive!\" cap has been lifted."
+            "Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 145 active custom enchantments under our Hybrid architecture (Enchants Squared 26.3 + ValhallaMMO-ES + SuperEnchants) run server-side for both Java and Bedrock players without client modpacks.",
+            "The vanilla Anvil \"Too Expensive!\" cap remains lifted, and player-based mob difficulty scaling counts genuine combat enchantments ONLY — tool & utility enchantments such as Efficiency, Excavation, Telekinesis, and Fortune add 0.0 mob threat."
           ]
         },
         {
           "type": "customWorldBrowser",
           "heading": "Custom Biomes & Structures",
-          "note": "Venture across the Overworld, The Nether (3× stronger mobs!), and The End to uncover new biomes, castles, ruins, and Vault dungeons."
+          "note": "Each dimension carries its own balanced challenge profile: Overworld 500–10,000 HP, Nether >= 2,000 HP, and The End focused on the 1,000,000 HP Ender Dragon."
         },
         {
           "type": "callout",
           "tone": "amber",
-          "title": "12 Temporarily Disabled Enchantments & Vanilla Level Bonuses",
-          "body": "To keep PvP and exploration balanced, these 12 enchantments are currently disabled: Ascend, Blastoff, Critical, Detonate, Explosive, Homing, Jetpack, Skyward, Slipstream, Soulbound, Teleport, and Thanos. Meanwhile, ValhallaMMO Enchanting lets certain vanilla enchants surpass standard caps (+1 to +2 levels at high skill)."
+          "title": "Hybrid Consolidation & 26 Disabled Enchantments",
+          "body": "Enchants Squared (plus 5 ValhallaMMO-ES enchants) owns tool, block-break, and utility enchantments (Excavation, Telekinesis, Deforestation, Sunforged, Harvesting, Bloodletting, Swiftfooted). SuperEnchants owns unique combat and armor enchantments. 17 banned flight/exploit/duplicate enchantments (Airwalker, Jetpack, Ascend, Blastoff, Teleport, Swapper, Skyward, Slipstream, Thanos, Abiding, Critical, Lifeline, Homing, Vanish, Updraft, Feast, Siphon) are disabled and 4 overlapping names were clarified (Blood Mend, Night Hunter, Titan Guard, Item Pull)."
+        },
+        {
+          "type": "table",
+          "heading": "Legacy Item Migration & Protection Policy",
+          "headers": [
+            "Category",
+            "Enchantments Involved",
+            "Automatic Action & Item Guarantee"
+          ],
+          "rows": [
+            [
+              "Migrated to EnchantsSquared (9)",
+              "Excavator, Timber, Autosmelt, Janitor, Farmer, Consume, Bleed, Dodge, Lavawalker",
+              "Converted automatically to matching ES enchantments on join/container open while preserving custom names, models, durability & attributes 100%."
+            ],
+            [
+              "Safely Disabled & Stripped (17)",
+              "Airwalker, Jetpack, Ascend, Blastoff, Teleport, Swapper, Skyward, Slipstream, Thanos, Abiding, Critical, Lifeline, Homing, Vanish, Updraft, Feast, Siphon",
+              "Only the disabled enchantment entry is stripped and blocked in Anvils; player items, gacha models & PDC are never deleted."
+            ],
+            [
+              "Case B Renames (4)",
+              "Blood Mend (ex Rejuvenation SE), Night Hunter (NightOwl), Titan Guard (Heavy), Item Pull (Magnet)",
+              "Original effects remain active; display names were clarified to prevent confusion with ES durability regen & Trinkets."
+            ]
+          ],
+          "note": "All migrations are logged to SQLite audit storage for transparency."
         },
         {
           "type": "customEnchantsBrowser",
-          "heading": "119 Active Custom Enchantments",
-          "note": "Obtained from Enchanting Tables, dungeon chests, Villager trades, and mob gear. Volatile-tagged enchantments grant powerful upsides alongside clear trade-offs."
+          "heading": "145 Active Custom Enchantments (Hybrid)",
+          "note": "Search by name, target gear, or plugin source (\"Enchants Squared\", \"SuperEnchants\", \"ValhallaMMO-ES\"), or click category filters above."
+        },
+        {
+          "type": "table",
+          "heading": "3-Dimension Mob Rebalance & Replaced Spawner Exception",
+          "headers": [
+            "Dimension / Source",
+            "HP Range",
+            "Max Speed",
+            "Special Rules & XP"
+          ],
+          "rows": [
+            [
+              "Overworld (Natural)",
+              "500 – 10,000 HP",
+              "1.20x",
+              "Scales with Rank, Valhalla Skill, Armor/Unarmored state, Trinkets & combat-only enchants."
+            ],
+            [
+              "Nether (Natural)",
+              ">= 2,000 HP (Cap 10x Base >= 200)",
+              "1.50x (Flying <= 1.22x)",
+              "Far deadlier & faster than Overworld with stronger rewards and XP."
+            ],
+            [
+              "The End — Enderman",
+              "120 – 260 HP",
+              "1.08x",
+              "Dim-scoped nerf inside The End so raiders focus on Dragon (Overworld Endermen remain >= 500 HP)."
+            ],
+            [
+              "The End — Ender Dragon",
+              "1,000,000 HP",
+              "Boss Phase",
+              "Tuned OP boss damage (Melee 3.5x, Fireball 4.0x, Breath 3.5x, Enrage <= 40% HP)."
+            ],
+            [
+              "Replaced Player Spawners",
+              "Normal Proportional (1.20–3.50x Vanilla)",
+              "1.12x",
+              "Tracked via PDC & SQLite (Java & Bedrock): strict 1.0x XP & 0 bonus loot with zero exploit stacking."
+            ]
+          ],
+          "note": "MythicMobs & EliteMobs continue using their own boss/elite profiles with zero duplicate scaling."
         },
         {
           "type": "customSystemsBrowser",
           "heading": "All Other Custom Features & Mechanics",
-          "note": "All mechanics above are tuned for fair parity between Java PC and Bedrock Mobile players. Note: extra custom ore drop multipliers remain disabled to keep mining organic."
+          "note": "All features above are balanced equally for both Java PC and Bedrock Mobile players."
         }
       ]
     },

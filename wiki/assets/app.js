@@ -504,9 +504,9 @@
         const term = String(q || '').trim().toLowerCase();
         const list = (wikiData.dataTables.customEnchants || []).filter((e) => {
           if (activeEnchCat !== 'all' && e.category !== activeEnchCat) return false;
-          return !term || e.name.toLowerCase().includes(term) || e.desc.toLowerCase().includes(term) || e.targets.toLowerCase().includes(term);
+          return !term || e.name.toLowerCase().includes(term) || e.desc.toLowerCase().includes(term) || e.targets.toLowerCase().includes(term) || (e.source || '').toLowerCase().includes(term);
         });
-        enchGrid.innerHTML = list.length ? list.map((e) => `<article class="surface-card" style="display:flex;flex-direction:column;gap:6px;${e.isVolatile ? 'border-left:3px solid var(--color-debuff,#F87171);' : ''}"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><h3 class="card-title-sm" style="margin:0;">${esc(e.name)}</h3><span class="card-meta-sm">${esc(tr('wiki.enchMaxLv', { lv: e.maxLv }))}</span></div><p style="margin:0;color:var(--text-secondary);font-size:0.88rem;">${esc(e.desc)}</p><div class="doc-note" style="margin:0;">${esc(tr('wiki.enchFor'))} ${esc(e.targets)}${e.isVolatile ? ' &bull; <strong style="color:var(--color-debuff,#F87171)">Volatile</strong>' : ''}</div></article>`).join('') : `<div class="doc-note">${esc(tr('wiki.enchEmpty'))}</div>`;
+        enchGrid.innerHTML = list.length ? list.map((e) => `<article class="surface-card" style="display:flex;flex-direction:column;gap:6px;${e.isVolatile ? 'border-left:3px solid var(--color-debuff,#F87171);' : ''}"><div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><h3 class="card-title-sm" style="margin:0;">${esc(e.name)}</h3><span class="card-meta-sm">${e.source ? `${esc(e.source)} &bull; ` : ''}${esc(tr('wiki.enchMaxLv', { lv: e.maxLv }))}</span></div><p style="margin:0;color:var(--text-secondary);font-size:0.88rem;">${esc(e.desc)}</p><div class="doc-note" style="margin:0;">${esc(tr('wiki.enchFor'))} ${esc(e.targets)}${e.isVolatile ? ' &bull; <strong style="color:var(--color-debuff,#F87171)">Volatile</strong>' : ''}</div></article>`).join('') : `<div class="doc-note">${esc(tr('wiki.enchEmpty'))}</div>`;
       };
       renderEnchants('');
       $('#ench-filter')?.addEventListener('input', (ev) => renderEnchants(ev.target.value));
