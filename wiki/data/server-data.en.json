@@ -12,7 +12,7 @@
       "ip": "amorfati.raznar.net",
       "javaVersions": "1.21.11 – 26.4",
       "bedrockIp": "amorfatimc.raznar.net",
-      "bedrockPort": 19200,
+      "bedrockPort": 19132,
       "bedrockVersions": "Latest (Geyser + Floodgate)",
       "paperVersion": "Paper 26.3",
       "worlds": [
@@ -2879,7 +2879,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Official AMORFATI Connection Addresses",
-          "body": "Java Edition: amorfati.raznar.net (versions 1.21.11 through 26.4 via ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net with Port 19200 (Geyser + Floodgate)."
+          "body": "Java Edition: amorfati.raznar.net (versions 1.21.11 through 26.4 via ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net with Port 19132 (Geyser + Floodgate)."
         },
         {
           "type": "cards",
@@ -3657,7 +3657,7 @@
             {
               "title": "Cannot Join the Server (Java / Bedrock)",
               "meta": "Connection & Versions",
-              "body": "Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfatimc.raznar.net and MUST set Port 19200 (not 19132). If AuthMe rejects /login, check for extra spaces or contact Staff."
+              "body": "Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfatimc.raznar.net and MUST set Port 19132 (not 19132). If AuthMe rejects /login, check for extra spaces or contact Staff."
             },
             {
               "title": "Cannot Move Inventory Items (Bedrock)",
@@ -3741,7 +3741,7 @@
             {
               "title": "Chronicles // 15 — Live Prompt & Guidebook",
               "meta": "NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)",
-              "body": "Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfatimc.raznar.net:19200), $20k–$100k Key prices & Vote Key Gacha."
+              "body": "Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfatimc.raznar.net:19132), $20k–$100k Key prices & Vote Key Gacha."
             },
             {
               "title": "Chronicles // 14 — Live Now",
@@ -3779,7 +3779,7 @@
           "type": "prose",
           "heading": "A Living World — Zero Client Mods Required",
           "paragraphs": [
-            "Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 119 custom enchantments run natively server-side. Just join on Minecraft Java (1.21.11–26.4) or Bedrock (Port 19200) without installing bulky modpacks.",
+            "Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 119 custom enchantments run natively server-side. Just join on Minecraft Java (1.21.11–26.4) or Bedrock (Port 19132) without installing bulky modpacks.",
             "Good to know: enchantment slot capacity limits are currently disabled so you can freely stack compatible enchantments, and the vanilla Anvil \"Too Expensive!\" cap has been lifted."
           ]
         },
@@ -4496,7 +4496,7 @@
     "author": "AMORFATI",
     "pages": [
       "§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate's harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!",
-      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19200):\n§3amorfatimc.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.",
+      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfatimc.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.",
       "§6§l3. FIRST STEPS\n§8─────────────\n§1Lobby: §0Safe hub for NPCs, Gacha & Boards.\n\n§1Survival Portal:\n§0Enter the west pool to begin your voyage.\n\n§1Last Location:\n§0Your Survival spot saves automatically!",
       "§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pick on join or at §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 specs across 3 branches.\nSwap badge:\n§3/classdisplay",
       "§6§l5. RANK LEAGUE\n§8─────────────\n§0Ranks (§3AlonsoLeagues§0) climb automatically from No Ranked to §6Conqueror§0.\n\n§0View §3TOP RANK §0in Lobby.\n\nGacha & quests grant bonus §3Rank Points§0!",

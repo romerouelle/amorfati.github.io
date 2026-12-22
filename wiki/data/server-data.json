@@ -12,7 +12,7 @@
       "ip": "amorfati.raznar.net",
       "javaVersions": "1.21.11 – 26.4",
       "bedrockIp": "amorfatimc.raznar.net",
-      "bedrockPort": 19200,
+      "bedrockPort": 19132,
       "bedrockVersions": "Latest (Geyser + Floodgate)",
       "paperVersion": "Paper 26.3",
       "worlds": [
@@ -2879,7 +2879,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Alamat Koneksi Resmi AMORFATI",
-          "body": "Java Edition: amorfati.raznar.net (versi 1.21.11 hingga 26.4, ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net dengan Port 19200 (Geyser + Floodgate)."
+          "body": "Java Edition: amorfati.raznar.net (versi 1.21.11 hingga 26.4, ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net dengan Port 19132 (Geyser + Floodgate)."
         },
         {
           "type": "cards",
@@ -3657,7 +3657,7 @@
             {
               "title": "Tidak Bisa Masuk Server (Java / Bedrock)",
               "meta": "Koneksi & Versi",
-              "body": "Java gunakan versi 1.21.11 – 26.4 ke alamat amorfati.raznar.net. Bedrock gunakan alamat amorfatimc.raznar.net dan WAJIB mengisi Port 19200 (bukan 19132). Jika AuthMe menolak /login, periksa apakah ada spasi berlebih atau hubungi Admin."
+              "body": "Java gunakan versi 1.21.11 – 26.4 ke alamat amorfati.raznar.net. Bedrock gunakan alamat amorfatimc.raznar.net dan WAJIB mengisi Port 19132 (bukan 19132). Jika AuthMe menolak /login, periksa apakah ada spasi berlebih atau hubungi Admin."
             },
             {
               "title": "Item Inventory Tidak Bisa Dipindah (Bedrock)",
@@ -3741,7 +3741,7 @@
             {
               "title": "Chronicles // 15 — Prompt & Guidebook Live",
               "meta": "NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)",
-              "body": "Prompt AI Sophy (NexoAIChat/config.yml) serta Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar Halaman 2 & 7-8) sudah aktif memuat IP Java (amorfati.raznar.net), IP Bedrock (amorfatimc.raznar.net:19200), harga Key $20k–$100k, & Vote Key Gacha."
+              "body": "Prompt AI Sophy (NexoAIChat/config.yml) serta Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar Halaman 2 & 7-8) sudah aktif memuat IP Java (amorfati.raznar.net), IP Bedrock (amorfatimc.raznar.net:19132), harga Key $20k–$100k, & Vote Key Gacha."
             },
             {
               "title": "Chronicles // 14 — Live Sekarang",
@@ -3779,7 +3779,7 @@
           "type": "prose",
           "heading": "Dunia yang Hidup Tanpa Perlu Install Mod",
           "paragraphs": [
-            "Seluruh custom biome, struktur dungeon, senjata, trinket, pet naik level, hingga 119 custom enchantment sudah tertanam langsung di sisi server. Kamu cukup bergabung menggunakan Minecraft Java (1.21.11–26.4) atau Bedrock (Port 19200) tanpa modpack rumit.",
+            "Seluruh custom biome, struktur dungeon, senjata, trinket, pet naik level, hingga 119 custom enchantment sudah tertanam langsung di sisi server. Kamu cukup bergabung menggunakan Minecraft Java (1.21.11–26.4) atau Bedrock (Port 19132) tanpa modpack rumit.",
             "Catatan penting: sistem batas slot enchantment (capacity) saat ini dinonaktifkan sehingga kamu bebas memadukan enchantment pada item yang kompatibel, dan batas biaya XP Anvil \"Too Expensive!\" telah dihapus."
           ]
         },
@@ -4498,7 +4498,7 @@
     "author": "AMORFATI",
     "pages": [
       "§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Selamat datang, Penjelajah!\n\nKamu tiba di pelabuhan takdir tempat lautan purba, relik amber, dan legenda RPG bersatu.\n\nBaca buku ini sebelum mengarungi §3Survival§0!",
-      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19200):\n§3amorfatimc.raznar.net\n\n§0Wajib login:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Amankan akunmu selalu.",
+      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfatimc.raznar.net\n\n§0Wajib login:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Amankan akunmu selalu.",
       "§6§l3. MULAI MAIN\n§8─────────────\n§1Lobby: §0World aman berisi NPC, Gacha & Top Board.\n\n§1Portal Survival:\n§0Masuk kolam barat untuk memulai petualangan.\n\n§1Last Location:\n§0Posisi Survivalmu selalu tersimpan otomatis!",
       "§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pilih saat join awal atau via §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 spesialisasi di 3 grup skill.\nGanti gelar:\n§3/classdisplay",
       "§6§l5. RANK LEAGUE\n§8─────────────\n§0Pangkat (§3AlonsoLeagues§0) naik otomatis lewat poin dari No Ranked hingga §6Conqueror§0.\n\n§0Cek papan §3TOP RANK §0di Lobby.\n\nGacha & misi memberi §3Rank Points §0tambahan!",

@@ -137,7 +137,7 @@
               <span style="margin-left:8px;">&middot; Holoclub Studios &copy; 2020–2026</span>
               <div style="margin-top:6px;">
                 Java: <code>amorfati.raznar.net</code> (1.21.11–26.4) &middot;
-                Bedrock: <code>amorfatimc.raznar.net</code> ${tr('footer.portLabel', 'Port')} <code>19200</code>
+                Bedrock: <code>amorfatimc.raznar.net</code> ${tr('footer.portLabel', 'Port')} <code>19132</code>
               </div>
             </div>
             <div class="footer-links">

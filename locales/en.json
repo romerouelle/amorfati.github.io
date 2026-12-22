@@ -2,15 +2,15 @@
   "meta": {
     "home": {
       "title": "AMORFATI — A Song of Tide and Amber",
-      "description": "Cross-play Minecraft Survival RPG server: Java amorfati.raznar.net (1.21.11–26.4) & Bedrock amorfatimc.raznar.net Port 19200. ValhallaMMO, 64 MoreSwords & Official Wiki."
+      "description": "Cross-play Minecraft Survival RPG server: Java amorfati.raznar.net (1.21.11–26.4) & Bedrock amorfatimc.raznar.net Port 19132. ValhallaMMO, 64 MoreSwords & Official Wiki."
     },
     "wiki": {
       "title": "Wiki — AMORFATI: A Song of Tide and Amber",
-      "description": "The official AMORFATI encyclopedia: Java amorfati.raznar.net, Bedrock amorfatimc.raznar.net Port 19200, ValhallaMMO, 64 MoreSwords, Gacha Keys $20k–$100k & Vote Keys."
+      "description": "The official AMORFATI encyclopedia: Java amorfati.raznar.net, Bedrock amorfatimc.raznar.net Port 19132, ValhallaMMO, 64 MoreSwords, Gacha Keys $20k–$100k & Vote Keys."
     },
     "guide": {
       "title": "Guide & Player Handbook — AMORFATI",
-      "description": "How to join AMORFATI on Java (amorfati.raznar.net, 1.21.11–26.4) and Bedrock (amorfatimc.raznar.net Port 19200), Voice Chat setup, full 18-page Guidebook & FAQ."
+      "description": "How to join AMORFATI on Java (amorfati.raznar.net, 1.21.11–26.4) and Bedrock (amorfatimc.raznar.net Port 19132), Voice Chat setup, full 18-page Guidebook & FAQ."
     },
     "features": {
       "title": "Features & RPG Systems — AMORFATI",
@@ -53,7 +53,7 @@
   "toast": {
     "copied": "Copied: {text}",
     "javaCopied": "Java IP copied: amorfati.raznar.net",
-    "bedrockCopied": "Bedrock IP copied: amorfatimc.raznar.net Port 19200",
+    "bedrockCopied": "Bedrock IP copied: amorfatimc.raznar.net Port 19132",
     "langSwitched": "Language switched to English"
   },
   "common": {
@@ -75,7 +75,7 @@
     "ipAria": "Java and Bedrock Connection Addresses",
     "javaLabel": "Java Edition · Versions 1.21.11 – 26.4",
     "bedrockLabel": "Bedrock Edition · Android, iOS & Windows",
-    "bedrockVal": "amorfatimc.raznar.net · Port 19200",
+    "bedrockVal": "amorfatimc.raznar.net · Port 19132",
     "ourWorld": "Our World",
     "narrativeHtml": "Crafted by Holoclub Studios around <span class=\"narrative-accent\">Survival Last Location</span>: wherever the tide carries you before logging out or stepping through a portal, your footing stays preserved. Shape your hero with <em>ValhallaMMO</em>, distinct Races &amp; Classes, and <em>AlonsoLeagues</em> ranks.",
     "diveStory": "Read the Story of AMORFATI",
@@ -93,7 +93,7 @@
     "pillar3Tag": "Wave $20k – Destiny $100k",
     "pillar3DescHtml": "5 Crate tiers featuring 150 curated rewards, a 10% VIP discount, player auctions (<code>/ah</code>), bounties, and daily Vote rewards granting random Gacha Keys.",
     "pillar4Title": "Cross-Play & Voice",
-    "pillar4Tag": "Java & Bedrock Port 19200",
+    "pillar4Tag": "Java & Bedrock Port 19132",
     "pillar4DescHtml": "Play seamlessly across PC, Android, and iOS with proximity Voice Chat, compact 9px rank badges, and our in-game AI assistant <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Keys • Ender Dragon",
@@ -109,7 +109,7 @@
     "split1BodyHtml": "Choose Human, Elf, or Dwarf, pair it with 9 combat and craft Classes via <code>/classdisplay</code>, and hunt 64 unique swords plus 10 Trinkets across dungeons, crates, and <code>/skills</code> crafting.",
     "split1Cta": "View all features",
     "split2Title": "Built Equally for Java PC & Bedrock Mobile",
-    "split2BodyHtml": "Join on Java at <code>amorfati.raznar.net</code> or Bedrock at <code>amorfatimc.raznar.net</code> Port <code>19200</code>. Enjoy crisp 9px rank icons, cross-platform Voice Chat, and Sophy AI support via <code>@sophy</code>.",
+    "split2BodyHtml": "Join on Java at <code>amorfati.raznar.net</code> or Bedrock at <code>amorfatimc.raznar.net</code> Port <code>19132</code>. Enjoy crisp 9px rank icons, cross-platform Voice Chat, and Sophy AI support via <code>@sophy</code>.",
     "split2Cta": "Follow the join guide",
     "split2Alt": "Warm wooden cabin interior inside AMORFATI bathed in afternoon light",
     "dirAria": "Wiki Category Directory",
@@ -152,7 +152,7 @@
   "guide": {
     "crumb": "Guide & Player Handbook",
     "title": "Adventurer's Guide",
-    "leadHtml": "Step-by-step setup for Java (<code>amorfati.raznar.net</code>) and Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19200</code>), Lobby basics, Voice Chat, and the complete <em>Chronicles of Amorfati</em> guidebook.",
+    "leadHtml": "Step-by-step setup for Java (<code>amorfati.raznar.net</code>) and Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19132</code>), Lobby basics, Voice Chat, and the complete <em>Chronicles of Amorfati</em> guidebook.",
     "sec1Title": "1. How to Join by Device",
     "javaTitle": "Java Edition (PC)",
     "javaMeta": "Versions 1.21.11 – 26.4 • No port needed",
@@ -162,15 +162,15 @@
     "javaStep4Html": "Once inside the Lobby, run <code>/register &lt;pw&gt; &lt;pw&gt;</code>.",
     "copyJava": "Copy Java IP",
     "bedrockMobTitle": "Bedrock (Android / iOS)",
-    "bedrockMobMeta": "Geyser + Floodgate • Port 19200",
+    "bedrockMobMeta": "Geyser + Floodgate • Port 19132",
     "bedrockMobStep1Html": "Open <strong>Servers &rarr; Add Server</strong>.",
     "bedrockMobStep2Html": "Server Address: <code>amorfatimc.raznar.net</code>",
-    "bedrockMobStep3Html": "Port: <code>19200</code> (replace the default 19132).",
+    "bedrockMobStep3Html": "Port: <code>19132</code> (replace the default 19132).",
     "bedrockMobStep4Html": "Accept the auto-download prompt or install the manual <code>.mcpack</code> from <a href=\"../wiki/#downloads-resourcepack\">Wiki Downloads</a>.",
     "copyBedrock": "Copy Bedrock IP",
     "bedrockPcTitle": "Bedrock (Windows 10/11)",
-    "bedrockPcMeta": "Port 19200 • Full Cross-Play",
-    "bedrockPcStep1Html": "Enter <code>amorfatimc.raznar.net</code> and Port <code>19200</code>.",
+    "bedrockPcMeta": "Port 19132 • Full Cross-Play",
+    "bedrockPcStep1Html": "Enter <code>amorfatimc.raznar.net</code> and Port <code>19132</code>.",
     "bedrockPcStep2": "Bedrock usernames carry a leading dot prefix via Floodgate.",
     "bedrockPcStep3Html": "Run <code>/classdisplay</code> to switch which Class badge shows in chat and TAB.",
     "bedrockPcStep4": "Quests, Gacha, and Last Location stay fully synced with Java players.",
@@ -189,7 +189,7 @@
     "pageLabel": "Page {n} / {total}",
     "sec4Title": "4. Frequently Asked Questions",
     "faq1Q": "What is the difference between the Java and Bedrock server addresses?",
-    "faq1AHtml": "Java Edition (1.21.11 – 26.4) connects through <code>amorfati.raznar.net</code>, while Bedrock Edition (Android, iOS, Windows) uses <code>amorfatimc.raznar.net</code> on Port <code>19200</code>.",
+    "faq1AHtml": "Java Edition (1.21.11 – 26.4) connects through <code>amorfati.raznar.net</code>, while Bedrock Edition (Android, iOS, Windows) uses <code>amorfatimc.raznar.net</code> on Port <code>19132</code>.",
     "faq2Q": "What are the current daily Vote rewards?",
     "faq2AHtml": "Every vote grants 1&times; random Gacha Key, weighted from Wave (most common) &rarr; Amber &rarr; Echo &rarr; Lumina &rarr; Destiny (rarest).",
     "faq3Q": "Will I lose my Survival location if I head back to the Lobby?",
@@ -203,8 +203,8 @@
     "lead": "A cross-platform Java & Bedrock MMORPG built around lasting progression and a balanced economy.",
     "pillarsTitle": "6 Pillars of the AMORFATI Ecosystem",
     "p1Title": "Access & Cross-Play",
-    "p1Meta": "Java 1.21.11–26.4 • Bedrock Port 19200",
-    "p1Li1Html": "Java: <code>amorfati.raznar.net</code> &bull; Bedrock: <code>amorfatimc.raznar.net</code> Port <code>19200</code>.",
+    "p1Meta": "Java 1.21.11–26.4 • Bedrock Port 19132",
+    "p1Li1Html": "Java: <code>amorfati.raznar.net</code> &bull; Bedrock: <code>amorfatimc.raznar.net</code> Port <code>19132</code>.",
     "p1Li2": "In-game Voice Chat: Simple Voice Chat (Java) and BedrockSimpleVoice (Bedrock).",
     "p1Li3Html": "Automatic Resource Pack delivery alongside manual ZIP &amp; <code>.mcpack</code> archives.",
     "p2Title": "RPG, Races & Combat",
@@ -316,7 +316,7 @@
     "p2Meta": "2026-12-19 • Live After 16:40 WIB Restart",
     "p2Li1Html": "<strong>Non-Admin Crate Fix:</strong> WorldGuard region <code>gacha_crates</code> in Lobby <code>fishing</code> (<code>chest-access/use/interact: ALLOW</code>) + <code>spawn-protection=0</code> restored crate access for non-OP players.",
     "p2Li2Html": "<strong>Vote Key Gacha Rewards:</strong> Voting now grants 1&times; random Gacha Key weighted descending (Wave 45% &gt; Amber 28% &gt; Echo 16% &gt; Lumina 8% &gt; Destiny 3%).",
-    "p2Li3Html": "<strong>Server Addresses &amp; AI Prompt:</strong> Guidebook Page 2 &amp; NexoAIChat updated to separate Java (<code>amorfati.raznar.net</code>) and Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19200</code>).",
+    "p2Li3Html": "<strong>Server Addresses &amp; AI Prompt:</strong> Guidebook Page 2 &amp; NexoAIChat updated to separate Java (<code>amorfati.raznar.net</code>) and Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19132</code>).",
     "p2Li4Html": "<strong>Chronicles // 14 Bundle:</strong> Square Classic Pixel 9px pack (v2.0.0) without backslash warnings, Ender Dragon Damage Buff + Enrage, and 150ms Bedrock Fishing debounce fix.",
     "p3Title": "Chronicles // 14 — TAB Rank Icons & AMORFATI Wiki",
     "p3Meta": "Live Fixes",
@@ -339,7 +339,7 @@
     "philP1Html": "<strong>AMORFATI</strong> draws from <em>Amor Fati</em> &mdash; embracing every storm, trial, and crossing as the force that shapes an adventurer. In <strong>A Song of Tide and Amber</strong>, the shifting tide reflects courage against risk, while golden amber relics embody memory and progress preserved across seasons.",
     "philP2Html": "That is why we protect your journey through per-UUID <strong>Survival Last Location</strong>, letting every player resume right where their voyage last paused.",
     "visionTitle": "Holoclub Studios Cross-Play Vision",
-    "visionPHtml": "Built from day one so PC players (<code>amorfati.raznar.net</code>, 1.21.11–26.4) and mobile or Windows Bedrock players (<code>amorfatimc.raznar.net</code>, Port <code>19200</code>) share the same RPG world.",
+    "visionPHtml": "Built from day one so PC players (<code>amorfati.raznar.net</code>, 1.21.11–26.4) and mobile or Windows Bedrock players (<code>amorfatimc.raznar.net</code>, Port <code>19132</code>) share the same RPG world.",
     "visionLi1": "Transparent patch statuses so you always know what is live and what awaits maintenance.",
     "visionLi2": "Crisp 9px UI icons and touch-friendly navigation without sacrificing PC depth.",
     "visionLi3": "A central Wiki so newcomers never have to guess server rules or mechanics.",
