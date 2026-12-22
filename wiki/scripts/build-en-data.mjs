@@ -668,6 +668,7 @@ en.sections = [
         'Every AMORFATI changelog clearly separates live updates applied without disrupting online sessions from deeper core patches scheduled for the next maintenance restart.'
       ]},
       { type: 'cards', heading: 'Update Timeline', items: [
+        { title: 'Chronicles // 18 — Post-Migration & Optimization (2026-12-22)', meta: 'LIVE • Border 12,000 • Nether Open • Dragon 1,000,000 HP • Port 19132', body: 'Migrated to new hardware (Java 25 GraalVM, 23 GB RAM, Aikar 12+ GB Flags): World Border expanded to 12,000 × 12,000 blocks, The Nether reopened (The End & Elytra remain temporarily disabled), Ender Dragon buffed to 1,000,000 HP with max damage, Bedrock moved to default Port 19132, Minecraft-MP Voting reconnected (offline queue supported), 14 missing Resources Page 2 items restored in /shop, CombatEffectManager deduplicates stacked combat effects, and /marketinfo (Mas Willy Bersabda) & /pvp (PvP Arena) are live.' },
         { title: 'Chronicles // 17 — Live Post-Maintenance (2026-12-20 23:40 WIB)', meta: 'RP v3.0.0 • Gacha v5 • FarmProtect v1.1 • /bank & Eco (DRY_RUN)', body: 'Maintenance completed with 72/72 plugins active: Resource Pack v3.0.0 (Java & Bedrock: 46 9px Square icons + 5 C17 v3 3D Armor sets + 16 Relic Trinket icons), Gacha Crates v5 (Legendary & Epic 0.02%–0.055%, Rare 0.20%–0.30% per item, +10 junk items, 234 total rewards), FarmProtect v1.1, /bank upgrades (24h admin fee & 72h anti-gaming interest), Enchant Book Destroy Rate & world book randomization, and Dynamic Economy running in safe DRY_RUN monitoring mode.' },
         { title: 'Chronicles // 16 — Live Now', meta: '150 Gacha Rewards • Trinket Perms • Codex • Party & Item Sharing Wiki', body: 'Wave–Destiny Gacha pools overhauled (150 rewards: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor & materials/EXP/Rank Points) after removing Dragon Egg and 13 unique boss/exploration items. trinkets.allowtrinkets enabled globally, Codex XP reward fixed, and Wiki updated with full Party & Item Sharing docs.' },
         { title: 'Chronicles // 16 — Live After 23:40 WIB Maintenance', meta: 'New AmorfatiCore Build (31/31 Unit Tests)', body: 'Now active live: Trinket engine fixes (Arrow Velocity bridge for Quiver/Artemis, Knockback Resistance sync, Elf HP guard, relog/respawn/right-click cache reset & Bedrock Multi-Jump fallback for Hermes/Adrenaline), projectile deflect vector safety guard, /trinketcheck command, and 100 Crate preview icon mappings (64 Swords + 36 Trinkets).' },
@@ -1091,7 +1092,7 @@ const enSec16 = {
   num: '16',
   title: 'PvP Arena & Minigames',
   subtitle: 'The Trials of Tide and Amber — 1v1 Duel, 2v2 Team Duel, FFA (3–5 Players), 3 Unique Arenas, Mutual Kit Agreement, Spectator & 15% Rewards.',
-  status: 'STAGED',
+  status: 'AVAILABLE',
   icon: 'sword',
   toc: [
     'Overview & Three Arenas',

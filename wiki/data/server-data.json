@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.3.0",
-    "chronicle": "Chronicles // 17",
-    "lastUpdated": "2026-12-20",
+    "version": "2.4.0",
+    "chronicle": "Chronicles // 18",
+    "lastUpdated": "2026-12-22",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -34,7 +34,7 @@
         {
           "id": "minecraft:the_end",
           "label": "The End",
-          "desc": "Arena Ender Dragon, Stellarity, & Tru.e-Ending."
+          "desc": "Arena Ender Dragon 1.000.000 HP (sementara ditutup via DimensionalLock), Stellarity, & Tru.e-Ending."
         }
       ]
     },
@@ -3719,6 +3719,11 @@
           "heading": "Kronologi Pembaruan",
           "items": [
             {
+              "title": "Chronicles // 18 — Post-Migration & Optimization (2026-12-22)",
+              "meta": "LIVE • Border 12.000 • Nether Open • Dragon 1.000.000 HP • Port 19132",
+              "body": "Server resmi berpindah ke node baru (Java 25 GraalVM, RAM 23 GB, Aikar 12+ GB Flags): World Border diperluas ke 12.000 × 12.000 blok, The Nether dibuka kembali (The End & Elytra tetap ditutup sementara), Ender Dragon ditingkatkan ke 1.000.000 HP & damage maksimal, Port Bedrock berpindah ke default 19132, Vote Minecraft-MP terhubung ulang (mendukung antrean offline), 14 item Resources Page 2 di /shop diperbaiki, CombatEffectManager mencegah efek duplikat, Mas Willy Bersabda (/marketinfo) & PvP Arena (/pvp) ditambahkan."
+            },
+            {
               "title": "Chronicles // 17 — Live Pasca-Maintenance (2026-12-20 23:40 WIB)",
               "meta": "RP v3.0.0 • Gacha v5 • FarmProtect v1.1 • /bank & Eco (DRY_RUN)",
               "body": "Maintenance selesai dengan 72/72 plugin aktif: Resource Pack v3.0.0 (Java & Bedrock: 46 ikon Square 9px + 5 set Armor 3D C17 v3 + 16 ikon Relic Trinkets), Gacha Crates v5 (Legendary & Epic 0,02%–0,055%, Rare 0,20%–0,30% per item, +10 item ampas, 234 rewards total), FarmProtect v1.1, sistem /bank (admin fee 24 jam & bunga 72 jam anti-gaming), Enchant Book Destroy Rate & randomize buku dunia, serta Dynamic Economy aktif dalam mode pemantauan DRY_RUN."
@@ -4351,7 +4356,7 @@
       "num": "16",
       "title": "PvP Arena & Minigames",
       "subtitle": "The Trials of Tide and Amber — 1v1 Duel, 2v2 Team Duel, FFA (3–5 Pemain), 3 Arena Unik, Mutual Kit Agreement, Spectator & Reward 15%.",
-      "status": "STAGED",
+      "status": "AVAILABLE",
       "icon": "sword",
       "toc": [
         "Overview & Tiga Arena",
