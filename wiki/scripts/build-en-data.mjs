@@ -277,8 +277,48 @@ en.dataTables.skills = [
   { name: 'Fishing', category: 'Gathering', maxLv: 100, whatItDoes: 'Speeds up catches, boosts fish hauls, and raises sunken treasure chances (pair with Valhalla bait for rare loot).', startEffect: 'No starter penalty', perLevel: '+2% Fishing Speed & +2% Fishing Drops per level', example: 'Lv.50: +100% Speed & +100% Drops • Lv.100: +200% Speed & +200% Drops' }
 ];
 
-// All 145 Hybrid Custom Enchants
+// All 182 Active Custom Enchants (119 SuperEnchants + 58 Enchants Squared + 5 ValhallaMMO-ES)
 const enchEn = {
+  'Shielding': 'Grants passive Resistance while wearing armor.',
+  'Steady': 'Reduces incoming knockback during combat.',
+  'Vigorous': 'Increases maximum HP while armor is worn.',
+  'Speed Boost': 'Passively boosts movement speed while equipped.',
+  'Jump Boost': 'Passively increases jump height while equipped.',
+  'Miniaturized': 'Shrinks player scale while worn.',
+  'Giant': 'Enlarges player scale while worn.',
+  'Night Vision': 'Grants passive Night Vision while wearing the helmet.',
+  'Strength': 'Grants passive Strength while equipped.',
+  'Withering (ES)': 'Inflicts Wither on hit (Enchants Squared).',
+  'Poisoning': 'Inflicts Poison on hit.',
+  'Lightning (ES)': 'Chance to strike targets with lightning on hit (Enchants Squared).',
+  'Weakening': 'Inflicts Weakness on hit.',
+  'Stunning': 'Chance to briefly stun and disrupt targets on hit.',
+  'Slowing': 'Inflicts Slowness on hit.',
+  'Blinding': 'Briefly blinds targets on hit.',
+  'Nausea': 'Temporarily inflicts Nausea on hit.',
+  'Exploding (Death Pulse)': 'Triggers a safe flame pulse on entity kill (distinct from disabled SE Explosive sneak-boom).',
+  'Sapping': 'Drains energy to restore durability or weaken foes on action.',
+  'Vampiric (ES)': 'Restores a portion of melee damage dealt as health (Enchants Squared).',
+  'Beheading': 'Increases chance to drop mob heads upon kill.',
+  'Shockwave (ES)': 'Releases a knockback shockwave against nearby foes when hit (Enchants Squared).',
+  'Damage Reduction': 'Reduces incoming damage by a percentage while worn.',
+  'Abiding': 'Preserves gear integrity under heavy use (restored SuperEnchant).',
+  'Airwalker': 'Grants brief footing across air gaps when stepping off ledges.',
+  'AutoSmelt': 'Automatically smelts mined ores and sand into ingots or glass.',
+  'Bleed': 'Inflicts bleeding damage over time on struck targets.',
+  'Consume': 'Chance to restore hunger when defeating mobs or breaking blocks.',
+  'Dodge': 'Chance to completely evade an incoming melee hit.',
+  'Excavator': 'Mines a wider area of blocks in a single swing (scaling with level).',
+  'Farmer': 'Streamlines crop harvesting and replanting across farmland.',
+  'Feast': 'Improves food saturation and periodically replenishes hunger.',
+  'Janitor': 'Collects and tidies dropped loot while mining or fighting.',
+  'LavaWalker': 'Solidifies lava surfaces into temporary obsidian for safe crossing.',
+  'Lifeline': 'Triggers emergency survival protection when HP drops critically low.',
+  'Siphon': 'Siphons vital energy in combat to aid recovery.',
+  'Swapper': 'Tactically swaps positions with a struck target when triggered.',
+  'Timber': 'Fells an entire connected tree trunk in a single chop.',
+  'Updraft': 'Provides an upward gust boost for terrain traversal.',
+  'Vanish': 'Grants brief invisibility when danger triggers.',
   Adrenaline: 'Deals increased damage when your health is <= 2 hearts.',
   Aftershock: 'Smash attacks trigger a second shockwave ({1 + lv} AoE damage).',
   'Alchemic Fortitude': 'Passively boosts your ValhallaMMO Alchemy skill bonus while worn.',
@@ -388,7 +428,7 @@ const enchEn = {
   'Rapid Shot': '20–60% chance to fire 2–4 arrows in rapid succession.',
   Rebirth: 'Respawn with Strength and Regeneration.',
   Recoil: 'Mace damage +{10 + 15*lv}%, reflecting 25% non-lethal damage back to you.',
-  'Rejuvenation (Durability)': 'Passively regenerates tool and armor durability slowly over time.',
+  Rejuvenation: 'Passively regenerates tool and armor durability slowly over time.',
   Resilience: 'Chance to shrug off hits when HP <= 2 hearts.',
   Retaliation: 'Reflects partial damage when blocking with a shield.',
   'Rope Dart': '20–60% chance to pull struck targets closer on arrow hit.',
@@ -433,8 +473,8 @@ en.dataTables.customEnchants.forEach((e) => {
 // Custom World Gen
 en.dataTables.customWorldGen = [
   { realm: 'Overworld', kind: 'Custom Biomes', title: 'Terralith — Expanded Biomes', desc: 'Towering peaks, deep canyons, vibrant forests, tropical archipelagos, and massive caverns crafted in vanilla style with zero client mods.' },
-  { realm: 'The Nether', kind: 'Custom Biomes & Structures', title: 'Incendium — Extreme Nether (2,000+ HP)', desc: 'Turns The Nether into a high-risk realm with Incendium biomes, towering fortresses, naturally spawned mobs >= 2,000 HP (<= 10x vanilla base for heavy mobs), and speed up to 1.50x.' },
-  { realm: 'The End', kind: 'Custom Biomes & Endgame', title: 'Stellarity, Light Endermen & 1,000,000 HP Dragon', desc: 'The End Endermen are tuned lighter (120–260 HP) so adventurers focus on the 1,000,000 HP overpowered Ender Dragon encounter (The End & Elytra remain closed for now).' },
+  { realm: 'The Nether', kind: 'Custom Biomes & Structures', title: 'Incendium — Nether 3× Threat Zone', desc: 'Turns The Nether into a high-risk realm with Incendium biomes, towering fortresses, and mandatory 3× Base HP, 3× Damage, 3× Ability, and 1.2× Speed plus target-player scaling.' },
+  { realm: 'The End', kind: 'Custom Biomes & Endgame', title: 'Stellarity, End Endermen & 1,000,000 HP Dragon', desc: 'Endermen scoped strictly to The End scale per target (40–180 HP, speed <= 1.10×) so focus stays on the 1,000,000 HP Ender Dragon, which is never weakened by Beginner targets.' },
   { realm: 'Overworld', kind: 'Dungeon & Overhaul', title: 'Dungeons & Taverns + Overhaul', desc: 'Hundreds of dungeons, traveler taverns, watchtowers, Ancient City Overhaul, and Woodland Mansion Overhaul packed with loot chests and Vaults.' },
   { realm: 'Overworld', kind: 'Exploration Structures', title: 'Towns & Towers • Tidal Towns • Explorify', desc: 'Biome-matched villages, coastal and floating towns, hidden outposts, and ancient ruins scattered across the entire world.' },
   { realm: 'Overworld', kind: 'Kingdoms & Dungeons', title: 'Grim Kingdoms • Trek • Decubed Dungeons • DDD', desc: 'Dark kingdoms, long-range trek ruins, trap-laden subterranean vaults, and rare landmarks suited for solo explorers or full parties.' }
@@ -445,7 +485,7 @@ en.dataTables.customSystems = [
   { tag: 'Weapon & Gear', title: '64 Custom Swords (/swords) & Trinkets', body: '64 distinct weapons with active/passive abilities paired with ValhallaTrinkets artifacts equipped via /trinkets (exclusive to Gacha Crates).' },
   { tag: 'Tools Progression', title: 'Leveling Tools', body: 'Core tools like pickaxes gain levels as you mine natural blocks, growing more rewarding the longer you use them.' },
   { tag: 'Companions', title: 'Leveling Pet Dogs', body: 'Your tamed wolves level up in combat up to Lv.20 (higher HP, damage & defense), can teleport across worlds via /mydog comehere, and support 9 breed, 7 personality, and 3 stat boost treats.' },
-  { tag: 'Combat & Boss', title: '3-Dimension Dynamic Mobs & Spawner Limits', body: 'Natural Overworld hostiles scale from 500–10,000 HP (<= 1.20x speed), Nether natural >= 2,000 HP (<= 10x / 1.50x), End Endermen 120–260 HP, and Ender Dragon 1,000,000 HP. Hostile spawn rate tuned moderately (32 / 8 ticks). Replaced spawners stay at 1.0x XP & 0 bonus loot; max 3 ACTIVE spawners per 50-block radius (4th+ RESTRICTED to 20–30m).' },
+  { tag: 'Combat & Boss', title: 'Adaptive Mob Difficulty, Nether 3× & Spawner Limit', body: 'Overworld mobs enforce a 20 HP floor and scale smoothly across 5 tiers (Beginner to Top Player capped at 1.50×) based on the active target player (7 indicators, 20s anti-cheese lock). Nether enforces mandatory 3× Base HP/Damage/Ability + 1.2× Speed; End Endermen 40–180 HP; Ender Dragon 1,000,000 HP (never weakened). Spawner Limits stay intact (max 3 ACTIVE per 50-block radius, 20–30m RESTRICTED; replaced spawners 1.0× XP & 0 bonus loot).' },
   { tag: 'Survival & Risk', title: 'Death Mechanics, Last Words & /keepinv', body: 'Keep your inventory and XP automatically upon death for a realm-scaled fee (Overworld ~8.33% balance, Nether 10% capped at $50,000, The End 20 + 20×level). Includes custom last words and a personal /keepinv toggle.' },
   { tag: 'World Rules', title: 'No Build Limit & Permanent Anti "Too Expensive!" Anvil', body: 'Vertical build height is unlocked (No Build Limit) and Anvils are managed by AnvilCostManagerModule: Prior Work Penalty (repair_cost) resets to 0, max displayed XP cost is 35 levels for heavy custom + vanilla combinations, while incompatible & over-max enchants stay blocked.' },
   { tag: 'Season & Lore', title: 'Season Progression & Codex Journal', body: 'Season 1: A Song of Tide and Amber rolls out expanding world borders and staged dimension unlocks. Track discovered lore, beasts, and regions inside the Codex.' },
@@ -517,7 +557,7 @@ en.sections = [
       { type: 'list', heading: 'Trinkets, Signature Armor & Custom Enchantments', items: [
         '36 Exclusive Trinkets (/trinkets): All 36 accessories (Bezoar, Band of Regen, Magic Quiver, Band of Force, up to Fury, Kratos, Hermes, Erinle & Ring of Magnus) drop from matching Gacha Crate tiers. Open /trinkets or right-click while holding a trinket to equip it.',
         '10 AMORFATI Signature Oceanic Armor Pieces: Maritime armor sets granting bonus Max Health, Movement Speed, Armor Toughness, Oxygen Bonus & Knockback Resistance beyond vanilla caps (from Tidewatcher Helm & Coralstrider Boots in Wave to Destiny Aegis & Tide & Amber Crown in Destiny).',
-        '20+ Custom Enchantment Books (145 Active Custom Enchantments): Combine vanilla, SuperEnchants & EnchantsSquared books on Anvils without "Too Expensive!" via AnvilCostManagerModule (max 35 displayed levels + automatic Prior Work Penalty reset). On Bedrock with pure custom-only books, use /applyenchant (gear in main hand & book in offhand).'
+        '20+ Custom Enchantment Books (182 Active Custom Enchantments): Combine vanilla, SuperEnchants (119), EnchantsSquared (58), & ValhallaMMO-ES (5) books on Anvils without "Too Expensive!" via AnvilCostManagerModule (max 35 displayed levels + automatic Prior Work Penalty reset). Existing player items are never stripped; only 14 disabled/duplicate enchants are blocked in Anvils. On Bedrock with pure custom-only books, use /applyenchant (gear in main hand & book in offhand).'
       ]},
       {
         type: 'table',
@@ -599,18 +639,31 @@ en.sections = [
   },
   {
     id: '07-dungeon-boss', num: '07', title: 'Dungeon & Boss',
-    subtitle: 'Dungeons and Taverns 21 Custom Keys, 3-Dimension Mobs, Spawners & 1M HP Ender Dragon',
-    status: 'STAGED', icon: 'skull',
-    toc: ['Trial Chambers & 21 Custom Vault Keys', 'Overworld & Nether Mob Rebalance', '1,000,000 HP Ender Dragon & Endermen', 'Boss Preparation Checklist'],
+    subtitle: 'Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & 1M HP Ender Dragon',
+    status: 'AVAILABLE', icon: 'skull',
+    toc: ['Trial Chambers & 21 Custom Vault Keys', 'Adaptive Mob Difficulty & Nether 3×', '1,000,000 HP Ender Dragon & Endermen', '5-Tier Adaptive Difficulty Table', 'Boss Preparation Checklist'],
     blocks: [
       { type: 'prose', heading: 'Structured Dungeons & Boss Encounters', paragraphs: [
         'AMORFATI layers 16 adventure datapacks including Terralith, Incendium, Explorify, Tidal Towns, Decubed Dungeons, Dungeons and Taverns (DnT), Stellarity, and Tru.e-Ending.',
         'Dungeons and Taverns structures feature 21 unique custom Trial Keys (such as Shrine Key, Sealing Key, and Cave Chamber Key). Special DnT Vaults only open with their matching dungeon key, never standard vanilla Trial Keys.'
       ]},
-      { type: 'callout', tone: 'amber', title: 'Overworld & Nether Mob Rebalance — Combat-Only Dynamic Scaling',
-        body: 'Naturally spawned Overworld hostiles scale within 500–10,000 HP (<= 1.20x speed), while Nether naturals start at >= 2,000 HP (<= 10x vanilla base on large mobs, <= 1.50x speed). Difficulty adapts to Rank, ValhallaMMO Skill, Armor/Unarmored state, Trinkets, and combat enchants only (utility enchants add 0 threat), while player-replaced spawners stay at proportional normal HP with 1.0x XP.' },
-      { type: 'callout', tone: 'amber', title: 'The End: 1,000,000 HP Ender Dragon & Lighter Endermen',
-        body: 'Endermen specifically inside The End are tuned lighter (120–260 HP, 0.85–1.10x damage) so raiders focus on the climax fight against the 1,000,000 HP Ender Dragon featuring 3.5x melee, 4.0x fireball, 3.5x breath, and <= 40% HP Enrage (+50% damage, 85.0 single-hit cap).' },
+      { type: 'callout', tone: 'amber', title: 'Adaptive Mob Difficulty & Nether 3× Threat System',
+        body: 'Mobs now track the actual targeted player instead of static server-wide stats. Minimum mob HP floor is 20 HP, scaling smoothly across 7 indicators: Top Balance (12%), Top Skill (18%), Top Rank (18%), Equipment (18%), Active Combat Enchants (14%, utility = 0), Working Trinkets (10%), and Combat Progression (10%) into 5 tiers capped at Top Player 1.50×. Includes a 3s stability cooldown and 20s / 32-block anti-cheese lock. Inside The Nether, all hostiles enforce mandatory 3× Base HP, 3× Base Damage, 3× Base Ability, and 1.2× Speed plus target-player scaling through one unified pipeline.' },
+      { type: 'callout', tone: 'amber', title: 'The End: 1,000,000 HP Ender Dragon & Per-Target Endermen',
+        body: 'Endermen scoped strictly to The End scale per target (40–180 HP, <= 1.10× speed, 0.90–1.50× damage) so raiders focus on the 1,000,000 HP Ender Dragon (baseline 3.5× melee, 4.0× fireball, 3.5× breath, <= 40% HP Enrage). The Ender Dragon is never weakened by Beginner targets (>= 1.00× baseline) and rises up to 1.08× (Elite) / 1.15× (Top Player) with an 85.0 single-hit cap.' },
+      {
+        type: 'table',
+        heading: '5-Tier Adaptive Mob Difficulty (Overworld & Nether)',
+        headers: ['Player Tier', 'Profile Score', 'Overworld Zombie (Base 20)', 'Nether 3× (Base 20)', 'Cap & Behavior'],
+        rows: [
+          ['Beginner', '0 – 19.9', '>= 20 HP (20–27 HP range)', '60 HP • 3.00× Dmg/Ability', 'Newcomer-friendly; 0 unarmored penalty'],
+          ['Intermediate', '20 – 39.9', '27 – 44 HP', '60 – 67.2 HP • 3.00–3.36×', 'Balanced mid-tier challenge'],
+          ['Advanced', '40 – 64.9', '44 – 80 HP', '67.2 – 75 HP • 3.36–3.75×', 'Stronger adaptive threat'],
+          ['Elite', '65 – 84.9', '80 – 130 HP', '75 – 82.8 HP • 3.75–4.14×', 'Infernal traits & stronger mob gear'],
+          ['Top Player', '85 – 100', '130 – 195 HP (cap 1.50×)', '82.8 – 90 HP • <= 4.50×', 'Hard cap 1.50× (single application)']
+        ],
+        note: 'Movement speeds stay capped safely: Overworld <= 1.20× (flying <= 1.10×), Nether 1.20×, The End Endermen <= 1.10×. Replaced spawners remain excluded (1.0× XP & 0 bonus loot).'
+      },
       { type: 'list', heading: 'Ender Dragon Preparation Checklist', items: [
         'Bring at least full Protection-enchanted Diamond/Netherite armor plus spare Totems of Undying.',
         'Carry ranged gear (Bow + Archery skill) to destroy End Crystals and chip down the boss from safety.',
@@ -717,14 +770,15 @@ en.sections = [
   },
   {
     id: '12-updates-patch-notes', num: '12', title: 'Updates & Patch Notes',
-    subtitle: 'Chronicles // 11 – 20 History: Live Releases & Staged Core Patches',
+    subtitle: 'Chronicles // 11 – 21 History: Live Releases & Maintenance Records',
     status: 'AVAILABLE', icon: 'history',
-    toc: ['Chronicles // 20 (Mega Overhaul)', 'Chronicles // 19 (Enchant & Mob)', 'Chronicles // 18 & 17', 'Chronicles // 16 & 15', 'Chronicles // 14 – 11'],
+    toc: ['Chronicles // 21 (Adaptive World)', 'Chronicles // 20 (Mega Overhaul)', 'Chronicles // 19 (Enchant & Mob)', 'Chronicles // 18 & 17', 'Chronicles // 16 & 15', 'Chronicles // 14 – 11'],
     blocks: [
       { type: 'prose', heading: 'Transparent Server Updates', paragraphs: [
         'Every AMORFATI changelog clearly separates live updates applied without disrupting online sessions from deeper core patches scheduled for the next maintenance restart.'
       ]},
       { type: 'cards', heading: 'Update Timeline', items: [
+        { title: 'Chronicles // 21 — Adaptive Mob Difficulty, Nether 3× & Enchantment Audit (182 Active) (2026-12-23)', meta: 'LIVE • AmorfatiCore + EnchantsSquared Cache Patch + CME Fix', body: '1) Adaptive Mob Difficulty (20 HP floor, 7 indicators, 5 tiers from Beginner to Top Player capped at 1.50×) replaces the flat 500 HP spawn scaler with a 3s cooldown & 20s anti-cheese lock. 2) Mandatory Nether 3× Base HP/Damage/Ability + 1.2× Speed plus target scaling; End Endermen 40–180 HP; 1,000,000 HP Ender Dragon never weakened (<= 1.15× vs Top Player, cap 85.0). 3) Full Enchantment Audit: 182 active custom enchants (119 SuperEnchants + 58 EnchantsSquared + 5 ValhallaMMO-ES), only 14 disabled (12 SE + 2 ES duplicates: flight & soulbound), zero player item stripping, and EnchantsSquared armor/hand swap cache fixes. 4) Fixed MobEcosystemModule ConcurrentModificationException while keeping Dynamic Spawner Limits (max 3 ACTIVE / 50 blocks / 20–30m RESTRICTED) 100% preserved.' },
         { title: 'Chronicles // 20 — Anvil Fix, Smart AH, /sell 20%, Spawner Limit & Sleep 50% (2026-12-23)', meta: 'LIVE • AmorfatiCore + ES Patch + Sleep v4.5.2 + Spawn Tuning', body: '1) AnvilCostManagerModule replaces too-expensive-removed (server cap 10,000, PWP reset = 0, displayed cost <= 35, 1-tick EnchantsSquared patch + /applyenchant Bedrock guide). 2) /sell scaled to 20% + Smart Auction House (/ah One Seller, One Stall with partial buying, Claim Stash & full migration from NexusAuctionHouse). Market Info (/marketinfo) preserved (3 in-game days, 100% cap). 3) Dynamic Spawner Limit: max 3 ACTIVE normal-speed spawners per 50-block radius per world; 4th+ RESTRICTED (random 20–30 min interval) with anti-monopoly rotation. 4) Sleep 50% enabled (night skips at 50% online players). 5) Hostile mob spawn rate lowered moderately (limit 32, ticks-per-spawn 8).' },
         { title: 'Chronicles // 19 — Hybrid Enchantments & 3-Dimension Mob Rebalance (2026-12-23)', meta: 'LIVE • EnchantsSquared 26.3 + SuperEnchants + Spawner Tracker', body: 'Unified 145 active Custom Enchantments (35 EnchantsSquared + 5 ValhallaMMO-ES + 105 SuperEnchants) with safe auto-migration of 9 enchants to ES, 17 disabled exploit/fly enchants, 4 renames (Blood Mend, Night Hunter, Titan Guard, Item Pull), Overworld 500–10,000 HP (1.20x) & Nether >= 2,000 HP (<= 10x / 1.50x), lighter End Endermen (120–260 HP), and persistent Replaced Spawner tracking (1.0x XP & 0 bonus loot).' },
         { title: 'Chronicles // 18 — Post-Migration & Optimization (2026-12-22)', meta: 'LIVE • Border 12,000 • Nether Open • Dragon 1,000,000 HP • Port 19132', body: 'Migrated to new hardware (Java 25 GraalVM, 23 GB RAM, Aikar 12+ GB Flags): World Border expanded to 12,000 × 12,000 blocks, The Nether reopened (The End & Elytra remain temporarily disabled), Ender Dragon buffed to 1,000,000 HP with max damage, Bedrock moved to default Port 19132, Minecraft-MP Voting reconnected (offline queue supported), 14 missing Resources Page 2 items restored in /shop, CombatEffectManager deduplicates stacked combat effects, and /marketinfo (Mas Willy Bersabda) & /pvp (PvP Arena) are live.' },
@@ -741,43 +795,47 @@ en.sections = [
   },
   {
     id: '13-custom-content', num: '13', title: 'Custom World & Enchants',
-    subtitle: 'Custom Biomes, Structures, 145 Hybrid Enchantments & 3-Dimension Mob Rebalance',
+    subtitle: 'Custom Biomes, Structures, 182 Active Custom Enchantments & Adaptive Mob Difficulty',
     status: 'AVAILABLE', icon: 'sparkles',
     toc: [
       'Custom Biomes & Structures',
-      'Consolidation & Item Migration Policy',
-      '145 Active Custom Enchantments',
-      '3-Dimension Mob Rebalance & Spawner Exception',
+      'Audit: 182 Active & 14 Disabled',
+      '182 Active Custom Enchantments',
+      'Adaptive Mob Difficulty & Nether 3×',
+      'Dynamic Spawner Limit & Sleep 50%',
       'All Other Custom Features & Mechanics'
     ],
     blocks: [
       { type: 'prose', heading: 'A Living World — Zero Client Mods Required', paragraphs: [
-        'Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 145 active custom enchantments under our Hybrid architecture (Enchants Squared 26.3 + ValhallaMMO-ES + SuperEnchants) run server-side for both Java and Bedrock players without client modpacks.',
+        'Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 182 active custom enchantments (119 SuperEnchants + 58 Enchants Squared + 5 ValhallaMMO-ES) run server-side for both Java and Bedrock players without client modpacks.',
         'The vanilla Anvil "Too Expensive!" cap remains lifted, and player-based mob difficulty scaling counts genuine combat enchantments ONLY — tool & utility enchantments such as Efficiency, Excavation, Telekinesis, and Fortune add 0.0 mob threat.'
       ]},
-      { type: 'customWorldBrowser', heading: 'Custom Biomes & Structures', note: 'Each dimension carries its own balanced challenge profile: Overworld 500–10,000 HP, Nether >= 2,000 HP, and The End focused on the 1,000,000 HP Ender Dragon.' },
-      { type: 'callout', tone: 'amber', title: 'Hybrid Consolidation & 26 Disabled Enchantments',
-        body: 'Enchants Squared (plus 5 ValhallaMMO-ES enchants) owns tool, block-break, and utility enchantments (Excavation, Telekinesis, Deforestation, Sunforged, Harvesting, Bloodletting, Swiftfooted). SuperEnchants owns unique combat and armor enchantments. 17 banned flight/exploit/duplicate enchantments (Airwalker, Jetpack, Ascend, Blastoff, Teleport, Swapper, Skyward, Slipstream, Thanos, Abiding, Critical, Lifeline, Homing, Vanish, Updraft, Feast, Siphon) are disabled and 4 overlapping names were clarified (Blood Mend, Night Hunter, Titan Guard, Item Pull).' },
-      { type: 'table', heading: 'Legacy Item Migration & Protection Policy',
-        headers: ['Category', 'Enchantments Involved', 'Automatic Action & Item Guarantee'],
+      { type: 'customWorldBrowser', heading: 'Custom Biomes & Structures', note: 'Each dimension carries its own balanced challenge profile: Overworld adaptive (20 HP floor to Top Player 1.50×), Nether mandatory 3× Base HP/Damage/Ability + 1.2× Speed, and The End focused on the 1,000,000 HP Ender Dragon.' },
+      { type: 'callout', tone: 'amber', title: 'Chronicles // 21 Enchantment Audit — 182 Active & Only 14 Disabled (Zero Player Item Stripping)',
+        body: 'All 18 previously over-blocked SuperEnchants and 23 non-duplicate Enchants Squared enchantments are now active, totaling 182 active custom enchantments (119 SuperEnchants + 58 Enchants Squared + 5 ValhallaMMO-ES) plus 35 cataloged vanilla enchants. Only 14 enchantments are disabled: 12 inside SuperEnchants/enchants/disabled/ and 2 exact-effect Enchants Squared duplicates (flight = se:jetpack, soulbound = se:soulbound). es:exploding (death flame pulse) and es:aoe_arrows (entity-hit arrow splash) remain ACTIVE because their mechanics differ from se:explosive/se:detonate. Existing player items are NEVER stripped automatically!' },
+      { type: 'table', heading: '14 Disabled Enchantments & Official Reasons',
+        headers: ['Source', 'Disabled Enchantments', 'Official Technical Reason'],
         rows: [
-          ['Migrated to EnchantsSquared (9)', 'Excavator, Timber, Autosmelt, Janitor, Farmer, Consume, Bleed, Dodge, Lavawalker', 'Converted automatically to matching ES enchantments on join/container open while preserving custom names, models, durability & attributes 100%.'],
-          ['Safely Disabled & Stripped (17)', 'Airwalker, Jetpack, Ascend, Blastoff, Teleport, Swapper, Skyward, Slipstream, Thanos, Abiding, Critical, Lifeline, Homing, Vanish, Updraft, Feast, Siphon', 'Only the disabled enchantment entry is stripped and blocked in Anvils; player items, gacha models & PDC are never deleted.'],
-          ['Case B Renames (4)', 'Blood Mend (ex Rejuvenation SE), Night Hunter (NightOwl), Titan Guard (Heavy), Item Pull (Magnet)', 'Original effects remain active; display names were clarified to prevent confusion with ES durability regen & Trinkets.']
+          ['SuperEnchants (2)', 'Jetpack, Ascend', 'Free survival armor flight / vertical climb bypasses progression.'],
+          ['SuperEnchants (2)', 'Skyward, Slipstream', 'Elytra boost & speed — Elytra remains disabled server-wide.'],
+          ['SuperEnchants (2)', 'Detonate, Explosive', 'Explosive projectile & sneak-explosion spam (grief/lag risk).'],
+          ['SuperEnchants (3)', 'Critical, Homing, Thanos', 'PvP/Boss balance: flat +25% dmg, auto-aim bow, & 5% chance to halve HP.'],
+          ['SuperEnchants (3)', 'Blastoff, Teleport, Soulbound', 'Unintended launch, claim/arena bypass risk, & server uses /keepinv.'],
+          ['Enchants Squared (2)', 'Flight, Soulbound (ES)', 'Exact-effect duplicates of disabled SE Jetpack (flight) & SE Soulbound.']
         ],
-        note: 'All migrations are logged to SQLite audit storage for transparency.'
+        note: 'Non-destructive policy: existing player items stay untouched; only new Anvil combinations block these 14 disabled IDs.'
       },
-      { type: 'customEnchantsBrowser', heading: '145 Active Custom Enchantments (Hybrid)', note: 'Search by name, target gear, or plugin source ("Enchants Squared", "SuperEnchants", "ValhallaMMO-ES"), or click category filters above.' },
-      { type: 'table', heading: '3-Dimension Mob Rebalance & Replaced Spawner Exception',
+      { type: 'customEnchantsBrowser', heading: '182 Active Custom Enchantments (119 SE + 58 ES + 5 ValhallaMMO-ES)', note: 'Search by name, target gear, or plugin source ("Enchants Squared", "SuperEnchants", "ValhallaMMO-ES"), or click category filters above.' },
+      { type: 'table', heading: 'Adaptive Mob Difficulty, Nether 3× & Replaced Spawner Exception',
         headers: ['Dimension / Source', 'HP Range', 'Max Speed', 'Special Rules & XP'],
         rows: [
-          ['Overworld (Natural)', '500 – 10,000 HP', '1.20x', 'Scales with Rank, Valhalla Skill, Armor/Unarmored state, Trinkets & combat-only enchants.'],
-          ['Nether (Natural)', '>= 2,000 HP (Cap 10x Base >= 200)', '1.50x (Flying <= 1.22x)', 'Far deadlier & faster than Overworld with stronger rewards and XP.'],
-          ['The End — Enderman', '120 – 260 HP', '1.08x', 'Dim-scoped nerf inside The End so raiders focus on Dragon (Overworld Endermen remain >= 500 HP).'],
-          ['The End — Ender Dragon', '1,000,000 HP', 'Boss Phase', 'Tuned OP boss damage (Melee 3.5x, Fireball 4.0x, Breath 3.5x, Enrage <= 40% HP).'],
-          ['Replaced Player Spawners', 'Normal Proportional (1.20–3.50x Vanilla)', '1.12x', 'Tracked via PDC & SQLite (Java & Bedrock): strict 1.0x XP & 0 bonus loot with zero exploit stacking.']
+          ['Overworld (Adaptive)', '20 – 10,000 HP (20 HP Floor)', '1.20× (Flying <= 1.10×)', 'Follows the active target (7 indicators, 5 tiers, Top Player <= 1.50×, 20s anti-cheese lock).'],
+          ['Nether (Mandatory 3×)', '3× Base HP (min 60 HP base 20)', '1.20×', '3× Base HP, 3× Damage, 3× Ability + target scaling (single pipeline, <= 4.50× Top Player).'],
+          ['The End — Enderman', '40 – 180 HP', '1.10×', 'Scoped strictly to The End (damage 0.90–1.50×) so focus stays on Ender Dragon.'],
+          ['The End — Ender Dragon', '1,000,000 HP', 'Boss Phase', 'Never weakened vs Beginner; scales up to 1.08× (Elite) / 1.15× (Top Player), cap 85.0.'],
+          ['Replaced Player Spawners', '1.0× – 3.5× Vanilla Base (>= 20 HP)', '1.12×', 'Tracked via PDC & SQLite (Java & Bedrock): strict 1.0× XP & 0 bonus loot.']
         ],
-        note: 'MythicMobs & EliteMobs continue using their own boss/elite profiles with zero duplicate scaling.'
+        note: 'MythicMobs & EliteMobs continue using their own boss/elite profiles with zero duplicate scaling. Utility enchants add 0.0 difficulty threat.'
       },
       {
         type: 'table',
@@ -789,7 +847,7 @@ en.sections = [
           ['Hostile Mob Spawn Rate', 'Limit 32 • 8 Ticks Interval', 'Moderately tuned down from Paper 50 / Bukkit 40 (4 ticks) to keep performance smooth while night survival stays tense.'],
           ['Multiplayer Sleep (v4.5.2)', '50% Total Online Players', 'Night skips to morning when at least 50% of online Overworld players sleep (no vanilla gamerule conflict).']
         ],
-        note: 'Spawner checks are strictly event-driven via a 50-block spatial grid with zero forced chunk loads and SQLite persistence.'
+        note: 'Preserved 100% unchanged in Chronicles // 21: event-driven 50-block spatial grid, max 3 ACTIVE / 20–30m RESTRICTED, 15-min anti-monopoly rotation, zero forced chunk loads, and SQLite persistence.'
       },
       { type: 'customSystemsBrowser', heading: 'All Other Custom Features & Mechanics', note: 'All features above are balanced equally for both Java PC and Bedrock Mobile players.' }
     ]
