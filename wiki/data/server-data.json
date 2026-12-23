@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.3",
-    "chronicle": "Chronicles // 23",
+    "version": "2.4.4",
+    "chronicle": "Chronicles // 24",
     "lastUpdated": "2026-12-24",
     "language": "id-ID",
     "server": {
@@ -4609,10 +4609,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 23: Pembaruan Live & Catatan Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 24: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 24 (PvP, Eco & Clean)",
         "Chronicles // 22–23 (Speed, Ore & Fix)",
         "Chronicles // 21 (Adaptive World)",
         "Chronicles // 20 (Mega Overhaul)",
@@ -4633,6 +4634,11 @@
           "type": "cards",
           "heading": "Kronologi Pembaruan",
           "items": [
+            {
+              "title": "Chronicles // 24 — 3 Arena PvP Live, Sistem Ekonomi & Bank Aktif, Enchant Balance & Optimasi Bersih (2026-12-24)",
+              "meta": "LIVE • 3 Arena PvP • Bank Interest • WorldDiff • EnchantBalance • Recovery",
+              "body": "1) Ketiga Arena PvP (1v1 Abyssal Covenant, 2v2 Twin Tides, FFA Eternal Maelstrom) resmi aktif, tervalidasi spawn/spectator/bounds, mode Survival tanpa hancurkan blok, & siap dimainkan lewat /pvp. 2) Seluruh sistem dinamis aktif LIVE: Economy System, Bunga Bank (72 jam), World Difficulty & Diskon Rank, serta Enchant Balance (maks pengurangan 25%). 3) Pemulihan buku enchant pemain C22 masuk antrean atomik (/amorfati claim) dengan rate 100%. 4) Pembersihan log & file duplikat (Geyser duplicate UUID, nametag LevelledMobs, filler ValhallaTrinkets, versi config Paper, & arsip lama)."
+            },
             {
               "title": "Chronicles // 22–23 — Normalisasi Speed Mob, Ore +50%, Bedrock Hoe Fix, /checksell & Gacha Rebalance (2026-12-24)",
               "meta": "LIVE • AmorfatiCore + EnchantsSquared Flash Fix + OreControl + Config Patch",
@@ -5391,7 +5397,7 @@
               "2x Nether Star"
             ]
           ],
-          "note": "STATUS: PENDING MAINTENANCE (siap diaktifkan saat restart maintenance berikutnya). Pembukaan bersifat permanen per UUID dan otomatis disinkronkan ke LuckPerms."
+          "note": "STATUS: LIVE (aktif di server — slot 1–3 gratis, slot 4–7 dibuka permanen per UUID via /trinketslots unlock <4-7>)."
         },
         {
           "type": "list",
@@ -5431,8 +5437,8 @@
               "tone": "custom"
             },
             {
-              "label": "PENDING MAINTENANCE",
-              "tone": "dev"
+              "label": "LIVE • 3 ARENA AKTIF",
+              "tone": "available"
             }
           ]
         },
@@ -5440,7 +5446,7 @@
           "type": "prose",
           "heading": "Overview & Tiga Arena",
           "paragraphs": [
-            "The Trials of Tide and Amber adalah sistem PvP kompetitif utama AMORFATI yang menyatukan tiga mode pertandingan (1v1 Duel, 2v2 Team Duel, dan Free For All) di bawah satu sesi arena global: hanya SATU pertandingan aktif boleh berjalan pada satu waktu. Pemain lain menunggu di antrean (/pvp queue) atau menonton langsung lewat /pvp spectate."
+            "The Trials of Tide and Amber adalah sistem PvP kompetitif utama AMORFATI yang menyatukan tiga mode pertandingan (1v1 Duel, 2v2 Team Duel, dan Free For All) di bawah satu sesi arena global: hanya SATU pertandingan aktif boleh berjalan pada satu waktu. Ketiga arena (1v1 Abyssal Covenant, 2v2 Twin Tides, FFA Eternal Maelstrom) sudah aktif LIVE dalam mode Survival tanpa bisa menghancurkan blok, lengkap dengan pemisahan tribun spectator. Pemain lain menunggu di antrean (/pvp queue) atau menonton langsung lewat /pvp spectate."
           ]
         },
         {

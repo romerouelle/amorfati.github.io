@@ -792,14 +792,15 @@ en.sections = [
   },
   {
     id: '12-updates-patch-notes', num: '12', title: 'Updates & Patch Notes',
-    subtitle: 'Chronicles // 11 – 23 History: Live Releases & Maintenance Records',
+    subtitle: 'Chronicles // 11 – 24 History: Live Releases & Maintenance Records',
     status: 'AVAILABLE', icon: 'history',
-    toc: ['Chronicles // 22–23 (Speed, Ore & Fix)', 'Chronicles // 21 (Adaptive World)', 'Chronicles // 20 (Mega Overhaul)', 'Chronicles // 19 (Enchant & Mob)', 'Chronicles // 18 & 17', 'Chronicles // 16 & 15', 'Chronicles // 14 – 11'],
+    toc: ['Chronicles // 24 (PvP, Eco & Clean)', 'Chronicles // 22–23 (Speed, Ore & Fix)', 'Chronicles // 21 (Adaptive World)', 'Chronicles // 20 (Mega Overhaul)', 'Chronicles // 19 (Enchant & Mob)', 'Chronicles // 18 & 17', 'Chronicles // 16 & 15', 'Chronicles // 14 – 11'],
     blocks: [
       { type: 'prose', heading: 'Transparent Server Updates', paragraphs: [
         'Every AMORFATI changelog clearly separates live updates applied without disrupting online sessions from deeper core patches scheduled for the next maintenance restart.'
       ]},
       { type: 'cards', heading: 'Update Timeline', items: [
+        { title: 'Chronicles // 24 — 3 PvP Arenas Live, Dynamic Economy & Bank Active, Enchant Balance & Cleanup (2026-12-24)', meta: 'LIVE • 3 PvP Arenas • Bank Interest • WorldDiff • EnchantBalance • Recovery', body: '1) All 3 PvP Arenas (1v1 Abyssal Covenant, 2v2 Twin Tides, FFA Eternal Maelstrom) are live, validated (spawns, spectators, bounds), protected in Survival (no block breaking), and ready via /pvp. 2) All dynamic systems switched LIVE: Economy System, 72h Bank Interest, World Difficulty & Rank Discounts, plus Enchant Balance (max 25% reduction). 3) Remaining C22 player enchant recoveries queued atomically (/amorfati claim) at 100% rate. 4) Cleaned duplicate Geyser pack UUID, LevelledMobs nametag config, ValhallaTrinkets filler warning, Paper config versions, and legacy plugin backups.' },
         { title: 'Chronicles // 22–23 — Mob Speed Normalization, Ore +50%, Bedrock Hoe Fix, /checksell & Gacha Rebalance (2026-12-24)', meta: 'LIVE • AmorfatiCore + EnchantsSquared Flash Fix + OreControl + Config Patch', body: '1) Mob speeds locked to vanilla species bases: Overworld 1.00×, Nether 1.20×, End Endermen 1.00× (zero ValhallaMMO double-scaling), Nether strictly higher than Overworld in HP & Damage across all 5 tiers (Top Player 1.50× boost), plus MobEcosystemModule & EnchantsSquared Flash crash fixes. 2) Balanced +50% OreControl hidden ores (11 ores, ore-removal: false, 4% vein chance, ValhallaMMO Mining starter -30% -> -15%) + OreAntiExploitModule (blocks AFK stone generators, placed blocks, pistons, & Silk Touch hidden drops). 3) BedrockOffhandToolFixModule (till soil while holding offhand Shield), Bedrock Arcane Wand/Staff cyan particle fix, & Anvil ValhallaMMO quality guard (Peerless preserved). 4) /checksell GUI, 234-reward ExcellentCrates rebalance (0 Dragon Eggs), strict DnT vs vanilla Vault/Trial Key separation, unclaimed pistons EVERYWHERE_SIMPLE, plus /amorfati claim & staff enchant distribution.' },
         { title: 'Chronicles // 21 — Adaptive Mob Difficulty, Nether 3× & Enchantment Audit (182 Active) (2026-12-23)', meta: 'LIVE • AmorfatiCore + EnchantsSquared Cache Patch + CME Fix', body: '1) Adaptive Mob Difficulty (20 HP floor, 7 indicators, 5 tiers from Beginner to Top Player capped at 1.50×) replaces the flat 500 HP spawn scaler with a 3s cooldown & 20s anti-cheese lock. 2) Mandatory Nether 3× Base HP/Damage/Ability + 1.2× Speed plus target scaling; End Endermen 40–180 HP; 1,000,000 HP Ender Dragon never weakened (<= 1.15× vs Top Player, cap 85.0). 3) Full Enchantment Audit: 182 active custom enchants (119 SuperEnchants + 58 EnchantsSquared + 5 ValhallaMMO-ES), only 14 disabled (12 SE + 2 ES duplicates: flight & soulbound), zero player item stripping, and EnchantsSquared armor/hand swap cache fixes. 4) Fixed MobEcosystemModule ConcurrentModificationException while keeping Dynamic Spawner Limits (max 3 ACTIVE / 50 blocks / 20–30m RESTRICTED) 100% preserved.' },
         { title: 'Chronicles // 20 — Anvil Fix, Smart AH, /sell 20%, Spawner Limit & Sleep 50% (2026-12-23)', meta: 'LIVE • AmorfatiCore + ES Patch + Sleep v4.5.2 + Spawn Tuning', body: '1) AnvilCostManagerModule replaces too-expensive-removed (server cap 10,000, PWP reset = 0, displayed cost <= 35, 1-tick EnchantsSquared patch + /applyenchant Bedrock guide). 2) /sell scaled to 20% + Smart Auction House (/ah One Seller, One Stall with partial buying, Claim Stash & full migration from NexusAuctionHouse). Market Info (/marketinfo) preserved (3 in-game days, 100% cap). 3) Dynamic Spawner Limit: max 3 ACTIVE normal-speed spawners per 50-block radius per world; 4th+ RESTRICTED (random 20–30 min interval) with anti-monopoly rotation. 4) Sleep 50% enabled (night skips at 50% online players). 5) Hostile mob spawn rate lowered moderately (limit 32, ticks-per-spawn 8).' },
@@ -1247,7 +1248,7 @@ if (enSec15 && !enSec15.blocks.some((b) => b.heading === 'How to Unlock More Tri
         ['Slot 6', 'trinkets.slot.6', '$1,500,000', 'Knight I (275,000 pts)', 'Lv.200', '2x Heart of the Sea'],
         ['Slot 7', 'trinkets.slot.7', '$3,000,000', 'Chief I (650,000 pts)', 'Lv.300', '2x Nether Star']
       ],
-      note: 'STATUS: PENDING MAINTENANCE (ready for activation on the next maintenance restart). Unlocks are permanent per UUID and automatically synced to LuckPerms.'
+      note: 'STATUS: LIVE — Slots 1–3 free, Slots 4–7 permanently unlocked per UUID via /trinketslots unlock <4-7>.'
     },
     {
       type: 'list',
@@ -1284,14 +1285,14 @@ const enSec16 = {
       type: 'badges',
       items: [
         { label: 'AMORFATI CUSTOM FEATURE', tone: 'custom' },
-        { label: 'PENDING MAINTENANCE', tone: 'dev' }
+        { label: 'LIVE • 3 ARENAS ACTIVE', tone: 'available' }
       ]
     },
     {
       type: 'prose',
       heading: 'Overview & Three Arenas',
       paragraphs: [
-        'The Trials of Tide and Amber is AMORFATI’s flagship competitive PvP system unifying three modes (1v1 Duel, 2v2 Team Duel, and Free For All) under ONE global arena session: only one active match can run at a time. Other players wait in the queue (/pvp queue) or watch live via /pvp spectate.'
+        'The Trials of Tide and Amber is AMORFATI’s flagship competitive PvP system unifying three modes (1v1 Duel, 2v2 Team Duel, and Free For All) under ONE global arena session: only one active match can run at a time. All three arenas (1v1 Abyssal Covenant, 2v2 Twin Tides, FFA Eternal Maelstrom) are LIVE in Survival mode with block breaking disabled and spectator gallery separation. Other players wait in the queue (/pvp queue) or watch live via /pvp spectate.'
       ]
     },
     {

@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 23: Normalisasi Speed Mob 1,00×/1,20×, Ore +50%, Bedrock Offhand Hoe Fix, /checksell & Admin Give."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 24: 3 Arena PvP Live, Sistem Ekonomi & Bunga Bank Aktif, WorldDiff & EnchantBalance Live, serta Pembersihan Server."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 23 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 24 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -353,7 +353,13 @@
     "pC23Li1Html": "<strong>Normalisasi Speed Mob &amp; Nether &gt; Overworld:</strong> Overworld terkunci <strong>1,00&times; speed</strong>, Nether <strong>1,20&times; speed</strong>, dan End Enderman <strong>1,00&times; speed</strong> (bebas double-scaling ValhallaMMO). Nether wajib lebih tinggi dari Overworld di HP &amp; Damage pada semua 5 tier hingga boost Top Player <strong>1,50&times;</strong>, plus fix crash <code>MobEcosystemModule</code> &amp; <code>EnchantsSquared Flash</code>.",
     "pC23Li2Html": "<strong>Ore Generator +50% &amp; Anti-Exploit:</strong> 11 hidden ore <code>OreControl</code> aktif kembali (+50% seimbang, <code>ore-removal: false</code> sehingga ore alami tetap utuh), penalti awal ValhallaMMO Mining diringankan (<code>-30% &rarr; -15%</code>), dan <code>OreAntiExploitModule</code> memblokir AFK stone generator, blok buatan pemain, piston, serta Silk Touch = 0 hidden drops.",
     "pC23Li3Html": "<strong>Bedrock Shield + Hoe &amp; Kualitas Anvil:</strong> Pemain Bedrock kini dapat mencangkul sambil memegang Shield di offhand (<code>BedrockOffhandToolFixModule</code>, aman proteksi claim), partikel bola cyan <em>Arcane Wand/Staff</em> Bedrock diperbaiki, dan kualitas <code>ValhallaMMO</code> (<code>Peerless</code>) terlindungi saat combine Anvil.",
-    "pC23Li4Html": "<strong>Ekonomi, Gacha, Dungeon &amp; Admin Give:</strong> GUI <code>/checksell</code> (perbandingan 100% normal, Market Info, &amp; payout 20%), rebalance 234 hadiah <code>ExcellentCrates</code> (0 Dragon Egg), pemisahan ketat Vault/Trial Key DnT vs vanilla, piston dungeon <code>EVERYWHERE_SIMPLE</code>, serta <code>/amorfati claim</code> &amp; sistem distribusi enchant staff."
+    "pC23Li4Html": "<strong>Ekonomi, Gacha, Dungeon &amp; Admin Give:</strong> GUI <code>/checksell</code> (perbandingan 100% normal, Market Info, &amp; payout 20%), rebalance 234 hadiah <code>ExcellentCrates</code> (0 Dragon Egg), pemisahan ketat Vault/Trial Key DnT vs vanilla, piston dungeon <code>EVERYWHERE_SIMPLE</code>, serta <code>/amorfati claim</code> &amp; sistem distribusi enchant staff.",
+    "pC24Title": "Chronicles // 24 — 3 Arena PvP Live, Ekonomi & Bank Aktif, Enchant Balance & Cleanup",
+    "pC24Meta": "2026-12-24 • 3 Arena PvP • Bank Interest • WorldDiff • EnchantBalance • Recovery",
+    "pC24Li1Html": "<strong>3 Arena PvP Resmi Dibuka (<code>/pvp</code>):</strong> <em>1v1 Abyssal Covenant</em>, <em>2v2 Twin Tides</em>, dan <em>FFA Eternal Maelstrom</em> telah terpasang, tervalidasi spawn/spectator/bounds, mode Survival tanpa hancurkan blok, dan siap dimainkan.",
+    "pC24Li2Html": "<strong>Sistem Ekonomi, Bank &amp; Progression LIVE:</strong> <code>economy-system</code>, <strong>bunga bank 72 jam</strong>, <code>world-difficulty</code> (diskon rank &amp; EXP), serta <code>enchant-balance</code> (maks pengurangan 25%) kini aktif penuh menggantikan mode simulasi.",
+    "pC24Li3Html": "<strong>Pemulihan Pemain C22 (<code>/amorfati claim</code>):</strong> Sisa buku enchant pemulihan C22 dimasukkan ke antrean atomik 100% rate agar aman diklaim saat pemain online tanpa risiko duplikasi.",
+    "pC24Li4Html": "<strong>Pembersihan &amp; Optimasi Log:</strong> Duplikat UUID pack Bedrock dihapus, visibilitas nametag <code>LevelledMobs</code> dirapikan, warning filler <code>ValhallaTrinkets</code> &amp; versi config Paper dibersihkan, serta file backup/disabled lama dirapikan."
   },
   "about": {
     "crumb": "About",

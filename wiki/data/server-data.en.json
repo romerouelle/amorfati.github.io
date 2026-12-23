@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.3",
-    "chronicle": "Chronicles // 23",
+    "version": "2.4.4",
+    "chronicle": "Chronicles // 24",
     "lastUpdated": "2026-12-24",
     "language": "en-US",
     "server": {
@@ -4654,10 +4654,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Chronicles // 11 – 23 History: Live Releases & Maintenance Records",
+      "subtitle": "Chronicles // 11 – 24 History: Live Releases & Maintenance Records",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 24 (PvP, Eco & Clean)",
         "Chronicles // 22–23 (Speed, Ore & Fix)",
         "Chronicles // 21 (Adaptive World)",
         "Chronicles // 20 (Mega Overhaul)",
@@ -4678,6 +4679,11 @@
           "type": "cards",
           "heading": "Update Timeline",
           "items": [
+            {
+              "title": "Chronicles // 24 — 3 PvP Arenas Live, Dynamic Economy & Bank Active, Enchant Balance & Cleanup (2026-12-24)",
+              "meta": "LIVE • 3 PvP Arenas • Bank Interest • WorldDiff • EnchantBalance • Recovery",
+              "body": "1) All 3 PvP Arenas (1v1 Abyssal Covenant, 2v2 Twin Tides, FFA Eternal Maelstrom) are live, validated (spawns, spectators, bounds), protected in Survival (no block breaking), and ready via /pvp. 2) All dynamic systems switched LIVE: Economy System, 72h Bank Interest, World Difficulty & Rank Discounts, plus Enchant Balance (max 25% reduction). 3) Remaining C22 player enchant recoveries queued atomically (/amorfati claim) at 100% rate. 4) Cleaned duplicate Geyser pack UUID, LevelledMobs nametag config, ValhallaTrinkets filler warning, Paper config versions, and legacy plugin backups."
+            },
             {
               "title": "Chronicles // 22–23 — Mob Speed Normalization, Ore +50%, Bedrock Hoe Fix, /checksell & Gacha Rebalance (2026-12-24)",
               "meta": "LIVE • AmorfatiCore + EnchantsSquared Flash Fix + OreControl + Config Patch",
@@ -5436,7 +5442,7 @@
               "2x Nether Star"
             ]
           ],
-          "note": "STATUS: PENDING MAINTENANCE (ready for activation on the next maintenance restart). Unlocks are permanent per UUID and automatically synced to LuckPerms."
+          "note": "STATUS: LIVE — Slots 1–3 free, Slots 4–7 permanently unlocked per UUID via /trinketslots unlock <4-7>."
         },
         {
           "type": "list",
@@ -5474,8 +5480,8 @@
               "tone": "custom"
             },
             {
-              "label": "PENDING MAINTENANCE",
-              "tone": "dev"
+              "label": "LIVE • 3 ARENAS ACTIVE",
+              "tone": "available"
             }
           ]
         },
@@ -5483,7 +5489,7 @@
           "type": "prose",
           "heading": "Overview & Three Arenas",
           "paragraphs": [
-            "The Trials of Tide and Amber is AMORFATI’s flagship competitive PvP system unifying three modes (1v1 Duel, 2v2 Team Duel, and Free For All) under ONE global arena session: only one active match can run at a time. Other players wait in the queue (/pvp queue) or watch live via /pvp spectate."
+            "The Trials of Tide and Amber is AMORFATI’s flagship competitive PvP system unifying three modes (1v1 Duel, 2v2 Team Duel, and Free For All) under ONE global arena session: only one active match can run at a time. All three arenas (1v1 Abyssal Covenant, 2v2 Twin Tides, FFA Eternal Maelstrom) are LIVE in Survival mode with block breaking disabled and spectator gallery separation. Other players wait in the queue (/pvp queue) or watch live via /pvp spectate."
           ]
         },
         {

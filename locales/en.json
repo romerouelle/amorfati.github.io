@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official AMORFATI changelogs from Chronicles // 11 through Chronicles // 23: Mob Speed 1.00×/1.20×, Ore +50%, Bedrock Offhand Hoe Fix, /checksell & Admin Give."
+      "description": "Official AMORFATI changelogs from Chronicles // 11 through Chronicles // 24: 3 PvP Arenas Live, Economy & Bank Interest Active, WorldDiff & EnchantBalance Live, and Server Cleanup."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Chronicles // 11 through Chronicles // 23 changelog with live deployment status.",
+    "lead": "Chronicles // 11 through Chronicles // 24 changelog with live deployment status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -353,7 +353,13 @@
     "pC23Li1Html": "<strong>Mob Speed Normalization &amp; Nether &gt; Overworld:</strong> Overworld locks at <strong>1.00&times; speed</strong>, Nether at <strong>1.20&times; speed</strong>, and End Endermen at <strong>1.00&times; speed</strong> (no ValhallaMMO double-scaling). Nether stays strictly higher in HP &amp; Damage across all 5 tiers up to the <strong>1.50&times;</strong> Top Player boost, alongside fixes for <code>MobEcosystemModule</code> &amp; <code>EnchantsSquared Flash</code> errors.",
     "pC23Li2Html": "<strong>Ore Generator +50% &amp; Anti-Exploit:</strong> 11 balanced hidden ores re-enabled in <code>OreControl</code> (+50% rate, <code>ore-removal: false</code> so natural world ores remain intact), ValhallaMMO starter Mining penalty eased (<code>-30% &rarr; -15%</code>), and <code>OreAntiExploitModule</code> blocks AFK stone generators, placed blocks, pistons, &amp; Silk Touch hidden drops.",
     "pC23Li3Html": "<strong>Bedrock Shield + Hoe &amp; Anvil Quality Guard:</strong> Bedrock players can now till soil while holding a Shield in their offhand (<code>BedrockOffhandToolFixModule</code>, claim-safe), Bedrock <em>Arcane Wand/Staff</em> cyan head particle spam fixed, and <code>ValhallaMMO</code> item quality (<code>Peerless</code>) preserved on Anvil combines.",
-    "pC23Li4Html": "<strong>Economy, Gacha, Dungeons &amp; Admin Give:</strong> Added <code>/checksell</code> GUI (100% normal, Market Info, &amp; 20% payout comparison), rebalanced 234 <code>ExcellentCrates</code> rewards (0 Dragon Eggs), strict DnT vs vanilla Vault/Trial Key separation, unclaimed pistons enabled (<code>EVERYWHERE_SIMPLE</code>), plus <code>/amorfati claim</code> &amp; staff enchant distribution."
+    "pC23Li4Html": "<strong>Economy, Gacha, Dungeons &amp; Admin Give:</strong> Added <code>/checksell</code> GUI (100% normal, Market Info, &amp; 20% payout comparison), rebalanced 234 <code>ExcellentCrates</code> rewards (0 Dragon Eggs), strict DnT vs vanilla Vault/Trial Key separation, unclaimed pistons enabled (<code>EVERYWHERE_SIMPLE</code>), plus <code>/amorfati claim</code> &amp; staff enchant distribution.",
+    "pC24Title": "Chronicles // 24 — 3 PvP Arenas Live, Economy & Bank Active, Enchant Balance & Cleanup",
+    "pC24Meta": "2026-12-24 • 3 PvP Arenas • Bank Interest • WorldDiff • EnchantBalance • Recovery",
+    "pC24Li1Html": "<strong>3 PvP Arenas Now Live (<code>/pvp</code>):</strong> <em>1v1 Abyssal Covenant</em>, <em>2v2 Twin Tides</em>, and <em>FFA Eternal Maelstrom</em> are pasted, validated (spawns, spectators, bounds), protected in Survival (no block breaking), and ready to play.",
+    "pC24Li2Html": "<strong>Economy, Bank &amp; Progression Systems LIVE:</strong> <code>economy-system</code>, <strong>72h bank interest</strong>, <code>world-difficulty</code> (rank discounts &amp; EXP), and <code>enchant-balance</code> (max 25% reduction) switched from simulation to active LIVE mode.",
+    "pC24Li3Html": "<strong>C22 Player Recoveries (<code>/amorfati claim</code>):</strong> Remaining C22 enchantment book recoveries queued atomically at 100% rate so affected players can claim safely when online with zero duplication.",
+    "pC24Li4Html": "<strong>Server Cleanup &amp; Log Hygiene:</strong> Removed duplicate Bedrock pack UUID warning, tuned <code>LevelledMobs</code> nametag visibility, resolved <code>ValhallaTrinkets</code> filler &amp; Paper config version warnings, and cleared legacy disabled/backup clutter."
   },
   "about": {
     "crumb": "About",
