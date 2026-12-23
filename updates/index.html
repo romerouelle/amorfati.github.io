@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Updates &amp; Patch Notes — AMORFATI</title>
-  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 21: Adaptive Mob Difficulty, Nether 3×, 182 Custom Enchantments, Anvil Fix, Smart AH &amp; Spawner Limit." />
+  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 23: Normalisasi Speed Mob 1,00×/1,20×, Ore +50%, Bedrock Offhand Hoe Fix, /checksell &amp; Admin Give." />
   <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -57,7 +57,7 @@
       </nav>
       <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);" data-i18n="updates.title">Updates &amp; Patch Notes</h1>
       <p class="subhead-lead" style="max-width:640px;margin-top:8px;" data-i18n="updates.lead">
-        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 21 dengan status deploy aktual server.
+        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 23 dengan status deploy aktual server.
       </p>
     </div>
   </header>
@@ -72,7 +72,23 @@
     </div>
 
     <section class="patch-stack" id="patch-list" data-reveal-stagger="65">
-      <article class="surface-card featured-rule" data-cats="combat bugfix" data-reveal="dive">
+      <article class="surface-card featured-rule" data-cats="economy combat visual bugfix" data-reveal="dive">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title" data-i18n="updates.pC23Title">Chronicles // 22–23 — Speed Mob 1,00×/1,20×, Ore +50%, Bedrock Hoe Fix &amp; /checksell</h2>
+            <div class="meta-line" data-i18n="updates.pC23Meta">2026-12-24 • AmorfatiCore + EnchantsSquared Flash Fix + OreControl + Config Patch</div>
+          </div>
+          <span class="status-badge status-available" id="c23-status-badge" data-i18n="updates.badgeLiveNow">Live Sekarang</span>
+        </div>
+        <ul class="clean-list">
+          <li data-i18n-html="updates.pC23Li1Html"><strong>Normalisasi Speed Mob &amp; Nether &gt; Overworld:</strong> Overworld terkunci <strong>1,00&times; speed</strong>, Nether <strong>1,20&times; speed</strong>, dan End Enderman <strong>1,00&times; speed</strong> (bebas double-scaling ValhallaMMO). Nether wajib lebih tinggi dari Overworld di HP &amp; Damage pada semua 5 tier hingga boost Top Player <strong>1,50&times;</strong>, plus fix crash <code>MobEcosystemModule</code> &amp; <code>EnchantsSquared Flash</code>.</li>
+          <li data-i18n-html="updates.pC23Li2Html"><strong>Ore Generator +50% &amp; Anti-Exploit:</strong> 11 hidden ore <code>OreControl</code> aktif kembali (+50% seimbang, <code>ore-removal: false</code> sehingga ore alami tetap utuh), penalti awal ValhallaMMO Mining diringankan (<code>-30% &rarr; -15%</code>), dan <code>OreAntiExploitModule</code> memblokir AFK stone generator, blok buatan pemain, piston, serta Silk Touch = 0 hidden drops.</li>
+          <li data-i18n-html="updates.pC23Li3Html"><strong>Bedrock Shield + Hoe &amp; Kualitas Anvil:</strong> Pemain Bedrock kini dapat mencangkul sambil memegang Shield di offhand (<code>BedrockOffhandToolFixModule</code>, aman proteksi claim), partikel bola cyan <em>Arcane Wand/Staff</em> Bedrock diperbaiki, dan kualitas <code>ValhallaMMO</code> (<code>Peerless</code>) terlindungi saat combine Anvil.</li>
+          <li data-i18n-html="updates.pC23Li4Html"><strong>Ekonomi, Gacha, Dungeon &amp; Admin Give:</strong> GUI <code>/checksell</code> (perbandingan 100% normal, Market Info, &amp; payout 20%), rebalance 234 hadiah <code>ExcellentCrates</code> (0 Dragon Egg), pemisahan ketat Vault/Trial Key DnT vs vanilla, piston dungeon <code>EVERYWHERE_SIMPLE</code>, serta <code>/amorfati claim</code> &amp; sistem distribusi enchant staff.</li>
+        </ul>
+      </article>
+
+      <article class="surface-card" data-cats="combat bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title" data-i18n="updates.pC21Title">Chronicles // 21 — Adaptive Mob Difficulty, Nether 3× &amp; Audit Enchantment (182 Aktif)</h2>

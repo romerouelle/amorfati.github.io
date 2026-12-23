@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 21: Adaptive Mob Difficulty, Nether 3×, 182 Custom Enchantments, Anvil Fix, Smart AH & Spawner Limit."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 23: Normalisasi Speed Mob 1,00×/1,20×, Ore +50%, Bedrock Offhand Hoe Fix, /checksell & Admin Give."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -245,7 +245,7 @@
     "partyCardLink": "Detail Party ›",
     "skillTitle": "Apa yang Terjadi Saat Menaikkan Skill ValhallaMMO?",
     "skillP1Html": "Server AMORFATI mengaktifkan <strong>14 Skill ValhallaMMO</strong> (<code>Power</code> hingga Lv.256 + 13 skill utama hingga Lv.100). Setiap kali skill naik level, stat karaktermu meningkat langsung &mdash; mulai dari <strong>Skill Point</strong> untuk membuka perk, <strong>damage &amp; attack speed</strong>, <strong>kualitas tempaan/enchant/potion</strong>, hingga <strong>bonus hasil mining, farming, fishing, digging, &amp; woodcutting</strong>.",
-    "skillP2Html": "<strong>Kenapa Lv.0 terasa lebih berat dari vanilla?</strong> Beberapa skill awal dimulai dengan penalti ringan (misal Mining <code>-30%</code> drops, Heavy/Light Weapons <code>-30%</code> damage, Archery <code>-20%</code> bow damage) agar progres level benar-benar terasa. Di atas Lv.30–60, karaktermu melampaui kekuatan vanilla!",
+    "skillP2Html": "<strong>Kenapa Lv.0 terasa lebih berat dari vanilla?</strong> Beberapa skill awal dimulai dengan penalti ringan (misal Mining <code>-15%</code> drops, Heavy/Light Weapons <code>-30%</code> damage, Archery <code>-20%</code> bow damage) agar progres level benar-benar terasa. Di atas Lv.15–60, karaktermu melampaui kekuatan vanilla!",
     "skillCta": "Buka Tabel Lengkap Race, Class & 14 Skill →",
     "worldTitle": "Dunia Kustom: Biome, Struktur & 182 Enchantment",
     "worldPHtml": "Overworld, Nether, dan End telah dirombak dengan <strong>custom biome</strong>, ratusan <strong>struktur &amp; dungeon</strong>, serta <strong>182 custom enchantment aktif</strong> (Timber, Veinminer, Bleed, Chain Lightning, dan banyak lagi) &mdash; semuanya tanpa perlu mod di sisi pemain.",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 21 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 23 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -347,7 +347,13 @@
     "pC21Li1Html": "<strong>Adaptive Mob Difficulty (Min 20 HP &rarr; Top Player 1,50&times;):</strong> Mob kini mengikuti profil pemain yang sedang dikejar (7 indikator, 5 tier: Beginner hingga Top Player) dengan cooldown stabilitas 3 detik &amp; anti-cheese lock 20 detik.",
     "pC21Li2Html": "<strong>Nether Wajib 3&times; &amp; The End:</strong> Seluruh mob Nether diperkuat <strong>3&times; Base HP, 3&times; Damage, 3&times; Ability &amp; 1,2&times; Speed</strong> (+ skala target), Enderman <em>The End</em> <strong>40–180 HP</strong>, dan Ender Dragon <strong>1.000.000 HP</strong> tak pernah diperlemah oleh Beginner.",
     "pC21Li3Html": "<strong>Audit Enchantment (182 Aktif / 14 Nonaktif):</strong> 119 SuperEnchants + 58 EnchantsSquared + 5 ValhallaMMO-ES aktif (hanya 12 SE &amp; 2 duplikat ES: <code>flight</code>, <code>soulbound</code> dinonaktifkan), tanpa penghapusan enchant item pemain, serta perbaikan cache armor/hand swap <code>EnchantsSquared</code>.",
-    "pC21Li4Html": "<strong>Stabilitas &amp; Spawner Limit Terjaga:</strong> Fix <code>ConcurrentModificationException</code> pada <code>MobEcosystemModule</code> (0 error baru di log) dan <strong>Dynamic Spawner Limit</strong> (maks 3 ACTIVE / radius 50 blok / 20–30 menit RESTRICTED) tetap utuh 100%."
+    "pC21Li4Html": "<strong>Stabilitas &amp; Spawner Limit Terjaga:</strong> Fix <code>ConcurrentModificationException</code> pada <code>MobEcosystemModule</code> (0 error baru di log) dan <strong>Dynamic Spawner Limit</strong> (maks 3 ACTIVE / radius 50 blok / 20–30 menit RESTRICTED) tetap utuh 100%.",
+    "pC23Title": "Chronicles // 22–23 — Speed Mob 1,00×/1,20×, Ore +50%, Bedrock Hoe Fix & /checksell",
+    "pC23Meta": "2026-12-24 • AmorfatiCore + EnchantsSquared Flash Fix + OreControl + Config Patch",
+    "pC23Li1Html": "<strong>Normalisasi Speed Mob &amp; Nether &gt; Overworld:</strong> Overworld terkunci <strong>1,00&times; speed</strong>, Nether <strong>1,20&times; speed</strong>, dan End Enderman <strong>1,00&times; speed</strong> (bebas double-scaling ValhallaMMO). Nether wajib lebih tinggi dari Overworld di HP &amp; Damage pada semua 5 tier hingga boost Top Player <strong>1,50&times;</strong>, plus fix crash <code>MobEcosystemModule</code> &amp; <code>EnchantsSquared Flash</code>.",
+    "pC23Li2Html": "<strong>Ore Generator +50% &amp; Anti-Exploit:</strong> 11 hidden ore <code>OreControl</code> aktif kembali (+50% seimbang, <code>ore-removal: false</code> sehingga ore alami tetap utuh), penalti awal ValhallaMMO Mining diringankan (<code>-30% &rarr; -15%</code>), dan <code>OreAntiExploitModule</code> memblokir AFK stone generator, blok buatan pemain, piston, serta Silk Touch = 0 hidden drops.",
+    "pC23Li3Html": "<strong>Bedrock Shield + Hoe &amp; Kualitas Anvil:</strong> Pemain Bedrock kini dapat mencangkul sambil memegang Shield di offhand (<code>BedrockOffhandToolFixModule</code>, aman proteksi claim), partikel bola cyan <em>Arcane Wand/Staff</em> Bedrock diperbaiki, dan kualitas <code>ValhallaMMO</code> (<code>Peerless</code>) terlindungi saat combine Anvil.",
+    "pC23Li4Html": "<strong>Ekonomi, Gacha, Dungeon &amp; Admin Give:</strong> GUI <code>/checksell</code> (perbandingan 100% normal, Market Info, &amp; payout 20%), rebalance 234 hadiah <code>ExcellentCrates</code> (0 Dragon Egg), pemisahan ketat Vault/Trial Key DnT vs vanilla, piston dungeon <code>EVERYWHERE_SIMPLE</code>, serta <code>/amorfati claim</code> &amp; sistem distribusi enchant staff."
   },
   "about": {
     "crumb": "About",

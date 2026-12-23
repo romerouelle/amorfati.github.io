@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.2",
-    "chronicle": "Chronicles // 21",
-    "lastUpdated": "2026-12-23",
+    "version": "2.4.3",
+    "chronicle": "Chronicles // 23",
+    "lastUpdated": "2026-12-24",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -1190,6 +1190,27 @@
         "cost": "1 Book",
         "perm": "All Players",
         "role": "player"
+      },
+      {
+        "cmd": "/checksell [item]",
+        "desc": "GUI comparing 100% normal price, Market Info price, and 20% /sell payout with [▲ NAIK], [▼ TURUN], [● STABIL] badges.",
+        "cost": "Free",
+        "perm": "amorfati.checksell",
+        "role": "player"
+      },
+      {
+        "cmd": "/amorfati claim",
+        "desc": "Claim queued offline or overflow-inventory items and enchant books safely (atomic single claim).",
+        "cost": "Free",
+        "perm": "amorfati.claim",
+        "role": "player"
+      },
+      {
+        "cmd": "/amorfati give <player> <ENCHANT|ITEM>",
+        "desc": "Unified OP/Admin distribution for items & custom enchant books with 1%–100% rate (also supports /es give & /se give RATE).",
+        "cost": "-",
+        "perm": "amorfati.admin.give",
+        "role": "staff"
       }
     ],
     "skills": [
@@ -1279,9 +1300,9 @@
         "category": "Gathering",
         "maxLv": 100,
         "whatItDoes": "Increases ore yields, blast-mining returns, and rare mineral chances for high-tier crafting.",
-        "startEffect": "-30% Mining Drops at Lv.0",
+        "startEffect": "-15% Mining Drops at Lv.0",
         "perLevel": "+1% Mining Drops & +1% Blast Mining Drops per level",
-        "example": "Lv.30: back to normal (0%) • Lv.100: +70% Mining Drops & +100% Blast Drops"
+        "example": "Lv.15: back to normal (0%) • Lv.100: +85% Mining Drops & +100% Blast Drops"
       },
       {
         "name": "Woodcutting",
@@ -3779,7 +3800,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Why Do Damage & Drops Feel Lower at Lv.0?",
-          "body": "In ValhallaMMO, several starter skills such as Mining (-30% drops), Heavy/Light Weapons (-30% damage), Heavy/Light Armor (-30% multiplier), and Archery (-20% bow damage) begin with mild penalties so leveling feels genuinely rewarding. Once past Lv.30–60, you surpass vanilla strength! VIP members also enjoy +20% ValhallaMMO EXP."
+          "body": "In ValhallaMMO, several starter skills such as Mining (-15% drops), Heavy/Light Weapons (-30% damage), Heavy/Light Armor (-30% multiplier), and Archery (-20% bow damage) begin with mild penalties so leveling feels genuinely rewarding. Once past Lv.15–60, you surpass vanilla strength! VIP members also enjoy +20% ValhallaMMO EXP."
         },
         {
           "type": "table",
@@ -3936,7 +3957,7 @@
           "heading": "Balanced, Player-Driven Economy",
           "paragraphs": [
             "Every newcomer starts with $10,000. Starting Chronicles // 20, the Smart Auction House (/ah) is the primary player marketplace (One Seller, One Stall — merging identical items & unit prices into a single stall with partial buying 1x/8x/16x/32x/64x/All).",
-            "All /sell prices across the server are scaled to 20% of their previous normal value (EconomyShopGUI, Essentials worth.yml & AdminShop) so the economy thrives on player trade. Track 3-in-game-day market shifts via Mas Willy Bersabda (/marketinfo) — hard cap stays 100%."
+            "All /sell prices across the server are scaled to 20% of their previous normal value (EconomyShopGUI, Essentials worth.yml & AdminShop) so the economy thrives on player trade. Track 3-in-game-day market shifts via Mas Willy Bersabda (/marketinfo) — hard cap stays 100% — and use /checksell [item] to compare 100% normal, Market Info, and 20% /sell payouts with [▲ UP], [▼ DOWN], or [● STABLE] badges."
           ]
         },
         {
@@ -4177,7 +4198,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "The End: 1,000,000 HP Ender Dragon & Per-Target Endermen",
-          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, <= 1.10× speed, 0.90–1.50× damage) so raiders focus on the 1,000,000 HP Ender Dragon (baseline 3.5× melee, 4.0× fireball, 3.5× breath, <= 40% HP Enrage). The Ender Dragon is never weakened by Beginner targets (>= 1.00× baseline) and rises up to 1.08× (Elite) / 1.15× (Top Player) with an 85.0 single-hit cap."
+          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 1,000,000 HP Ender Dragon (baseline 3.5× melee, 4.0× fireball, 3.5× breath, <= 40% HP Enrage). The Ender Dragon is never weakened by Beginner targets (>= 1.00× baseline) and rises up to 1.08× (Elite) / 1.15× (Top Player) with an 85.0 single-hit cap."
         },
         {
           "type": "table",
@@ -4193,40 +4214,40 @@
             [
               "Beginner",
               "0 – 19.9",
-              ">= 20 HP (20–27 HP range)",
+              "20 – 25 HP • 0.85–1.00× Dmg",
               "60 HP • 3.00× Dmg/Ability",
               "Newcomer-friendly; 0 unarmored penalty"
             ],
             [
               "Intermediate",
               "20 – 39.9",
-              "27 – 44 HP",
-              "60 – 67.2 HP • 3.00–3.36×",
+              "25 – 35 HP • 1.00–1.30× Dmg",
+              "60 – 75 HP • 3.00–3.36×",
               "Balanced mid-tier challenge"
             ],
             [
               "Advanced",
               "40 – 64.9",
-              "44 – 80 HP",
-              "67.2 – 75 HP • 3.36–3.75×",
+              "35 – 50 HP • 1.30–1.70× Dmg",
+              "75 – 99 HP • 3.36–3.75×",
               "Stronger adaptive threat"
             ],
             [
               "Elite",
               "65 – 84.9",
-              "80 – 130 HP",
-              "75 – 82.8 HP • 3.75–4.14×",
+              "50 – 70 HP • 1.70–2.15× Dmg",
+              "99 – 132 HP • 3.75–4.14×",
               "Infernal traits & stronger mob gear"
             ],
             [
               "Top Player",
               "85 – 100",
-              "130 – 195 HP (cap 1.50×)",
-              "82.8 – 90 HP • <= 4.50×",
-              "Hard cap 1.50× (single application)"
+              "70 – 105 HP • 2.15–3.23× (1.50×)",
+              "132 – 198 HP • 4.14–4.50×",
+              "1.50× boost over Elite; Nether > OW always"
             ]
           ],
-          "note": "Movement speeds stay capped safely: Overworld <= 1.20× (flying <= 1.10×), Nether 1.20×, The End Endermen <= 1.10×. Replaced spawners remain excluded (1.0× XP & 0 bonus loot)."
+          "note": "Movement speeds stay locked to true vanilla species bases: Overworld 1.00× (normal), Nether 1.20×, The End Endermen 1.00× (zero ValhallaMMO double-scaling). Replaced spawners remain excluded (1.0× XP & 0 bonus loot)."
         },
         {
           "type": "list",
@@ -4258,14 +4279,93 @@
           "heading": "AMORFATI Natural Resources",
           "paragraphs": [
             "Overworld crop growth runs normally (random_tick_speed was restored to 3 in Chronicles // 13) alongside SeasonFlow seasonal cycles and ValhallaMMO harvest bonuses. Pick Farmer-Fisherman for +30% crop drops and +3 Fishing Luck!",
-            "OreControl restrictions have been turned off so all vanilla ores and datapack structures generate cleanly in new chunks while remaining protected by Paper Anti-Xray."
+            "On the mining side (Chronicles // 23), 11 balanced hidden ores are active again in OreControl (+50% rate, ore-removal: false so natural world ores remain intact for exploration & starter quests). ValhallaMMO starter Mining drop penalty eased from -30% to -15%, while OreAntiExploitModule blocks AFK stone generators, placed blocks, pistons, and Silk Touch hidden drops."
           ]
         },
         {
           "type": "callout",
-          "tone": "staged",
-          "title": "Bedrock Fishing Bug Fix — Root Cause Identified",
-          "body": "Investigation traced Bedrock multi-bobber and rod-casting issues to two causes: (1) unpredicated ResourcePackManager overrides mapping every minecraft:fishing_rod to a custom Stellarity model, and (2) double touch taps firing duplicate hooks. A 150ms debounce is ready in AmorfatiCore, with the RP mapping fix scheduled for the next maintenance window."
+          "tone": "available",
+          "title": "Bedrock Fishing & Offhand Shield + Hoe Fix Active",
+          "body": "The 150ms Bedrock fishing debounce is active inside AmorfatiCore. Starting Chronicles // 23, BedrockOffhandToolFixModule also lets Bedrock players till grass, dirt, dirt path, coarse dirt, and rooted dirt with a Hoe while holding a Shield in their offhand — strictly respecting GriefPrevention claims, Adventure mode, Unbreaking, and Abiding."
+        },
+        {
+          "type": "table",
+          "heading": "Ore Generator (+50% Hidden Ores) & Anti-Exploit",
+          "headers": [
+            "Hidden Ore",
+            "New Chance",
+            "Source & Y-Level",
+            "Fortune / Rules"
+          ],
+          "rows": [
+            [
+              "coal_hidden",
+              "3.00%",
+              "STONE/DEEPSLATE (0..320)",
+              "Fortune ON • Wood+"
+            ],
+            [
+              "copper_hidden",
+              "2.25%",
+              "STONE/DEEPSLATE (-16..112)",
+              "Fortune ON • Stone+"
+            ],
+            [
+              "iron_hidden",
+              "1.50%",
+              "STONE/DEEPSLATE (-64..320)",
+              "Fortune OFF • Stone+"
+            ],
+            [
+              "redstone_hidden",
+              "1.20%",
+              "STONE/DEEPSLATE (-64..16)",
+              "Fortune ON • Iron+"
+            ],
+            [
+              "lapis_hidden",
+              "0.90%",
+              "STONE/DEEPSLATE (-64..64)",
+              "Fortune ON • Stone+"
+            ],
+            [
+              "gold_hidden",
+              "0.75%",
+              "STONE/DEEPSLATE (-64..32)",
+              "Fortune ON • Iron+"
+            ],
+            [
+              "emerald_hidden",
+              "0.22%",
+              "STONE/DEEPSLATE (-16..320)",
+              "Fortune ON • Iron+"
+            ],
+            [
+              "diamond_hidden",
+              "0.15%",
+              "STONE/DEEPSLATE (-64..16)",
+              "Fortune OFF • Silk OFF"
+            ],
+            [
+              "quartz_hidden",
+              "1.50%",
+              "NETHERRACK (0..128)",
+              "Fortune ON • Wood+"
+            ],
+            [
+              "nether_gold_hidden",
+              "0.90%",
+              "NETHERRACK (10..117)",
+              "Fortune ON • Wood+"
+            ],
+            [
+              "ancient_debris_hidden",
+              "0.03%",
+              "NETHERRACK (8..22)",
+              "Fortune OFF • Diamond+"
+            ]
+          ],
+          "note": "Vein chance remains 4% (6s cooldown, no double multiplication), lucky_bonus stays off, silk-touch-keeps-block: true (0 hidden drops), and placed/generator/piston blocks always drop clean vanilla stone/cobble/deepslate/netherrack."
         }
       ]
     },
@@ -4554,10 +4654,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Chronicles // 11 – 21 History: Live Releases & Maintenance Records",
+      "subtitle": "Chronicles // 11 – 23 History: Live Releases & Maintenance Records",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 22–23 (Speed, Ore & Fix)",
         "Chronicles // 21 (Adaptive World)",
         "Chronicles // 20 (Mega Overhaul)",
         "Chronicles // 19 (Enchant & Mob)",
@@ -4577,6 +4678,11 @@
           "type": "cards",
           "heading": "Update Timeline",
           "items": [
+            {
+              "title": "Chronicles // 22–23 — Mob Speed Normalization, Ore +50%, Bedrock Hoe Fix, /checksell & Gacha Rebalance (2026-12-24)",
+              "meta": "LIVE • AmorfatiCore + EnchantsSquared Flash Fix + OreControl + Config Patch",
+              "body": "1) Mob speeds locked to vanilla species bases: Overworld 1.00×, Nether 1.20×, End Endermen 1.00× (zero ValhallaMMO double-scaling), Nether strictly higher than Overworld in HP & Damage across all 5 tiers (Top Player 1.50× boost), plus MobEcosystemModule & EnchantsSquared Flash crash fixes. 2) Balanced +50% OreControl hidden ores (11 ores, ore-removal: false, 4% vein chance, ValhallaMMO Mining starter -30% -> -15%) + OreAntiExploitModule (blocks AFK stone generators, placed blocks, pistons, & Silk Touch hidden drops). 3) BedrockOffhandToolFixModule (till soil while holding offhand Shield), Bedrock Arcane Wand/Staff cyan particle fix, & Anvil ValhallaMMO quality guard (Peerless preserved). 4) /checksell GUI, 234-reward ExcellentCrates rebalance (0 Dragon Eggs), strict DnT vs vanilla Vault/Trial Key separation, unclaimed pistons EVERYWHERE_SIMPLE, plus /amorfati claim & staff enchant distribution."
+            },
             {
               "title": "Chronicles // 21 — Adaptive Mob Difficulty, Nether 3× & Enchantment Audit (182 Active) (2026-12-23)",
               "meta": "LIVE • AmorfatiCore + EnchantsSquared Cache Patch + CME Fix",
@@ -4736,19 +4842,19 @@
             [
               "Overworld (Adaptive)",
               "20 – 10,000 HP (20 HP Floor)",
-              "1.20× (Flying <= 1.10×)",
+              "1.00× (Vanilla Normal)",
               "Follows the active target (7 indicators, 5 tiers, Top Player <= 1.50×, 20s anti-cheese lock)."
             ],
             [
               "Nether (Mandatory 3×)",
               "3× Base HP (min 60 HP base 20)",
               "1.20×",
-              "3× Base HP, 3× Damage, 3× Ability + target scaling (single pipeline, <= 4.50× Top Player)."
+              "Strictly > Overworld in HP & Damage at all 5 tiers (single pipeline, <= 4.50× Top Player)."
             ],
             [
               "The End — Enderman",
               "40 – 180 HP",
-              "1.10×",
+              "1.00×",
               "Scoped strictly to The End (damage 0.90–1.50×) so focus stays on Ender Dragon."
             ],
             [
@@ -4760,7 +4866,7 @@
             [
               "Replaced Player Spawners",
               "1.0× – 3.5× Vanilla Base (>= 20 HP)",
-              "1.12×",
+              "1.00× OW / 1.20× Nether",
               "Tracked via PDC & SQLite (Java & Bedrock): strict 1.0× XP & 0 bonus loot."
             ]
           ],

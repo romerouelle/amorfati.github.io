@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.2",
-    "chronicle": "Chronicles // 21",
-    "lastUpdated": "2026-12-23",
+    "version": "2.4.3",
+    "chronicle": "Chronicles // 23",
+    "lastUpdated": "2026-12-24",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -1200,6 +1200,27 @@
         "cost": "1 Buku",
         "perm": "Semua Pemain",
         "role": "player"
+      },
+      {
+        "cmd": "/checksell [item]",
+        "desc": "GUI pembanding harga 100% normal, harga Market Info, & payout /sell 20% lengkap dengan badge tren [▲ NAIK], [▼ TURUN], [● STABIL].",
+        "cost": "Gratis",
+        "perm": "amorfati.checksell",
+        "role": "player"
+      },
+      {
+        "cmd": "/amorfati claim",
+        "desc": "Mengklaim item atau buku enchant dari antrean offline / overflow inventory (aman & atomik sekali klaim).",
+        "cost": "Gratis",
+        "perm": "amorfati.claim",
+        "role": "player"
+      },
+      {
+        "cmd": "/amorfati give <player> <ENCHANT|ITEM>",
+        "desc": "Distribusi terpadu item & buku enchant ber-rate 1%–100% untuk OP/Admin (juga mendukung /es give & /se give dengan RATE).",
+        "cost": "-",
+        "perm": "amorfati.admin.give",
+        "role": "staff"
       }
     ],
     "skills": [
@@ -1289,9 +1310,9 @@
         "category": "Gathering",
         "maxLv": 100,
         "whatItDoes": "Meningkatkan hasil tambang ore, efektivitas blast mining, dan peluang mineral langka untuk crafting.",
-        "startEffect": "-30% Mining Drops di Lv.0",
+        "startEffect": "-15% Mining Drops di Lv.0",
         "perLevel": "+1% Mining Drops & +1% Blast Mining Drops per level",
-        "example": "Lv.30: balik normal (0%) • Lv.100: +70% Mining Drops & +100% Blast Drops"
+        "example": "Lv.15: balik normal (0%) • Lv.100: +85% Mining Drops & +100% Blast Drops"
       },
       {
         "name": "Woodcutting",
@@ -3789,7 +3810,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Kenapa di Lv.0 Damage & Drop Terasa Lebih Kecil?",
-          "body": "Di ValhallaMMO, beberapa skill awal seperti Mining (-30% drops), Heavy/Light Weapons (-30% damage), Heavy/Light Armor (-30% multiplier), dan Archery (-20% bow damage) sengaja dimulai dari penalti ringan agar kenaikan level terasa signifikan. Begitu melewati Lv.30–60, karaktermu melampaui batas vanilla dan jauh lebih kuat! Selain itu, pemain VIP mendapat bonus +20% ValhallaMMO EXP."
+          "body": "Di ValhallaMMO, beberapa skill awal seperti Mining (-15% drops), Heavy/Light Weapons (-30% damage), Heavy/Light Armor (-30% multiplier), dan Archery (-20% bow damage) sengaja dimulai dari penalti ringan agar kenaikan level terasa signifikan. Begitu melewati Lv.15–60, karaktermu melampaui batas vanilla dan jauh lebih kuat! Selain itu, pemain VIP mendapat bonus +20% ValhallaMMO EXP."
         },
         {
           "type": "table",
@@ -3946,7 +3967,7 @@
           "heading": "Ekonomi Seimbang & Anti-Inflasi",
           "paragraphs": [
             "Setiap pemain baru menerima saldo awal $10,000. Mulai Chronicles // 20, Auction House (/ah) menjadi pusat perdagangan utama antarpemain (One Seller, One Stall — menggabungkan item identik & harga sama menjadi satu lapak dengan beli parsial 1x/8x/16x/32x/64x/All).",
-            "Seluruh harga jual /sell di server disesuaikan ke 20% dari harga normal sebelumnya (berlaku juga pada EconomyShopGUI, Essentials worth.yml, dan AdminShop) agar ekonomi digerakkan oleh perdagangan pemain. Pantau kondisi pasar 3 hari in-game lewat Mas Willy Bersabda (/marketinfo) — hard cap harga tetap 100%."
+            "Seluruh harga jual /sell di server disesuaikan ke 20% dari harga normal sebelumnya (berlaku juga pada EconomyShopGUI, Essentials worth.yml, dan AdminShop) agar ekonomi digerakkan oleh perdagangan pemain. Pantau kondisi pasar 3 hari in-game lewat Mas Willy Bersabda (/marketinfo) — hard cap harga tetap 100% — serta gunakan GUI /checksell [item] untuk membandingkan harga 100% normal, Market Info, dan payout /sell 20% dengan badge [▲ NAIK], [▼ TURUN], atau [● STABIL]."
           ]
         },
         {
@@ -4187,7 +4208,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "The End: Ender Dragon 1.000.000 HP & Enderman Per-Target",
-          "body": "Enderman khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan ≤ 1,10×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.000.000 HP (baseline Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage ≤ 40% HP). Ender Dragon tidak pernah diperlemah oleh target Beginner (tetap ≥ 1,00× baseline) dan meningkat hingga 1,08× (Elite) / 1,15× (Top Player) dengan cap aman 85,0 damage."
+          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.000.000 HP (baseline Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage ≤ 40% HP). Ender Dragon tidak pernah diperlemah oleh target Beginner (tetap ≥ 1,00× baseline) dan meningkat hingga 1,08× (Elite) / 1,15× (Top Player) dengan cap aman 85,0 damage."
         },
         {
           "type": "table",
@@ -4203,40 +4224,40 @@
             [
               "Beginner",
               "0 – 19,9",
-              "≥ 20 HP (mulai 20–27 HP)",
+              "20 – 25 HP • 0,85–1,00× Dmg",
               "60 HP • 3,00× Dmg/Ability",
               "RAMAH pemula; 0 penalti unarmored"
             ],
             [
               "Intermediate",
               "20 – 39,9",
-              "27 – 44 HP",
-              "60 – 67,2 HP • 3,00–3,36×",
+              "25 – 35 HP • 1,00–1,30× Dmg",
+              "60 – 75 HP • 3,00–3,36×",
               "Tantangan menengah seimbang"
             ],
             [
               "Advanced",
               "40 – 64,9",
-              "44 – 80 HP",
-              "67,2 – 75 HP • 3,36–3,75×",
+              "35 – 50 HP • 1,30–1,70× Dmg",
+              "75 – 99 HP • 3,36–3,75×",
               "Mob makin agresif & adaptif"
             ],
             [
               "Elite",
               "65 – 84,9",
-              "80 – 130 HP",
-              "75 – 82,8 HP • 3,75–4,14×",
+              "50 – 70 HP • 1,70–2,15× Dmg",
+              "99 – 132 HP • 3,75–4,14×",
               "Trait Infernal & gear mob lebih kuat"
             ],
             [
               "Top Player",
               "85 – 100",
-              "130 – 195 HP (maks 1,50×)",
-              "82,8 – 90 HP • ≤ 4,50×",
-              "Hard cap 1,50× (single application)"
+              "70 – 105 HP • 2,15–3,23× (1,50×)",
+              "132 – 198 HP • 4,14–4,50×",
+              "Boost 1,50× atas Elite; Nether selalu > OW"
             ]
           ],
-          "note": "Kecepatan gerak dibatasi aman: Overworld ≤ 1,20× (terbang ≤ 1,10×), Nether 1,20×, The End Enderman ≤ 1,10×. Spawner pindahan tetap dikecualikan (1,0× XP & 0 bonus loot)."
+          "note": "Kecepatan gerak terkunci dari base spesies vanilla: Overworld 1,00× (normal), Nether 1,20×, The End Enderman 1,00× (tanpa double-scaling ValhallaMMO). Spawner pindahan tetap dikecualikan (1,0× XP & 0 bonus loot)."
         },
         {
           "type": "list",
@@ -4268,14 +4289,38 @@
           "heading": "Sumber Daya Alam AMORFATI",
           "paragraphs": [
             "Pertanian di Overworld kini berjalan normal (random_tick_speed telah dipulihkan ke 3 pada Chronicles // 13) dengan siklus musim dari SeasonFlow dan sistem panen ValhallaMMO. Pilih Class Farmer-Fisherman untuk +30% drop panen dan +3 Fishing Luck!",
-            "Pada sektor pertambangan, pembatasan bijih OreControl telah dimatikan sehingga seluruh ore vanilla dan struktur datapack ter-generate normal di chunk baru, tetap terlindungi oleh Paper Anti-Xray."
+            "Pada sektor pertambangan (Chronicles // 23), 11 hidden ore OreControl kembali aktif dengan peningkatan +50% seimbang (ore-removal: false sehingga ore vanilla alami tetap utuh untuk eksplorasi & quest pemula). Penalti awal ValhallaMMO Mining juga diringankan dari -30% menjadi -15%, dan OreAntiExploitModule melindungi server dari AFK stone generator, blok buatan pemain, dorongan piston, serta Silk Touch (0 hidden drops)."
           ]
         },
         {
           "type": "callout",
-          "tone": "staged",
-          "title": "Perbaikan Bug Fishing Bedrock — Akar Masalah Ditemukan",
-          "body": "Investigasi menemukan bug multi-bobber & kegagalan lempar pancing Bedrock disebabkan dua faktor: (1) pemetaan tanpa predikat ResourcePackManager pada seluruh minecraft:fishing_rod menjadi item kustom Stellarity, serta (2) ketukan ganda layar sentuh yang memicu hook ganda. Debounce 150ms sudah siap di AmorfatiCore, sedangkan perbaikan mapping RP masuk jadwal maintenance terdekat."
+          "tone": "available",
+          "title": "Perbaikan Bedrock Fishing & Offhand Shield + Hoe Aktif",
+          "body": "Debouncing memancing Bedrock 150ms sudah aktif di AmorfatiCore. Mulai Chronicles // 23, BedrockOffhandToolFixModule juga memungkinkan pemain Bedrock mencangkul grass/dirt/dirt path/coarse dirt/rooted dirt dengan Hoe meski memegang Shield di offhand — tetap aman menghormati proteksi claim GriefPrevention, Adventure mode, Unbreaking, dan Abiding."
+        },
+        {
+          "type": "table",
+          "heading": "Ore Generator (+50% Hidden Ore) & Proteksi Anti-Exploit",
+          "headers": [
+            "Hidden Ore",
+            "Peluang Baru",
+            "Sumber & Y-Level",
+            "Fortune / Aturan"
+          ],
+          "rows": [
+            ["coal_hidden", "3.00%", "STONE/DEEPSLATE (0..320)", "Fortune ON • Wood+"],
+            ["copper_hidden", "2.25%", "STONE/DEEPSLATE (-16..112)", "Fortune ON • Stone+"],
+            ["iron_hidden", "1.50%", "STONE/DEEPSLATE (-64..320)", "Fortune OFF • Stone+"],
+            ["redstone_hidden", "1.20%", "STONE/DEEPSLATE (-64..16)", "Fortune ON • Iron+"],
+            ["lapis_hidden", "0.90%", "STONE/DEEPSLATE (-64..64)", "Fortune ON • Stone+"],
+            ["gold_hidden", "0.75%", "STONE/DEEPSLATE (-64..32)", "Fortune ON • Iron+"],
+            ["emerald_hidden", "0.22%", "STONE/DEEPSLATE (-16..320)", "Fortune ON • Iron+"],
+            ["diamond_hidden", "0.15%", "STONE/DEEPSLATE (-64..16)", "Fortune OFF • Silk OFF"],
+            ["quartz_hidden", "1.50%", "NETHERRACK (0..128)", "Fortune ON • Wood+"],
+            ["nether_gold_hidden", "0.90%", "NETHERRACK (10..117)", "Fortune ON • Wood+"],
+            ["ancient_debris_hidden", "0.03%", "NETHERRACK (8..22)", "Fortune OFF • Diamond+"]
+          ],
+          "note": "Vein chance dipertahankan 4% (cooldown 6 dtk, tanpa perkalian ganda), lucky_bonus nonaktif, silk-touch-keeps-block: true (0 hidden drops), & blok buatan/generator/piston selalu menghasilkan drop vanilla bersih."
         }
       ]
     },
@@ -4564,10 +4609,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 21: Pembaruan Live & Catatan Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 23: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 22–23 (Speed, Ore & Fix)",
         "Chronicles // 21 (Adaptive World)",
         "Chronicles // 20 (Mega Overhaul)",
         "Chronicles // 19 (Enchant & Mob)",
@@ -4587,6 +4633,11 @@
           "type": "cards",
           "heading": "Kronologi Pembaruan",
           "items": [
+            {
+              "title": "Chronicles // 22–23 — Normalisasi Speed Mob, Ore +50%, Bedrock Hoe Fix, /checksell & Gacha Rebalance (2026-12-24)",
+              "meta": "LIVE • AmorfatiCore + EnchantsSquared Flash Fix + OreControl + Config Patch",
+              "body": "1) Speed mob dikunci dari base spesies vanilla: Overworld 1,00×, Nether 1,20×, End Enderman 1,00× (tanpa double-scaling ValhallaMMO), Nether selalu > Overworld di HP & Damage pada semua 5 tier (boost Top Player 1,50×), plus fix crash MobEcosystemModule & EnchantsSquared Flash. 2) OreControl +50% seimbang (11 hidden ore, ore-removal: false, vein 4%, ValhallaMMO Mining starter -30% → -15%) + OreAntiExploitModule (AFK stone generator, blok buatan, piston, & Silk Touch = 0 hidden drops). 3) BedrockOffhandToolFixModule (mencangkul sambil memegang Shield di offhand), fix partikel bola cyan Arcane Wand/Staff Bedrock, & proteksi kualitas Anvil ValhallaMMO (Peerless terjaga). 4) GUI /checksell, rebalance 234 hadiah ExcellentCrates (0 Dragon Egg), pemisahan ketat Vault/Trial Key DnT vs vanilla, piston dungeon EVERYWHERE_SIMPLE, serta /amorfati claim & distribusi enchant staff."
+            },
             {
               "title": "Chronicles // 21 — Adaptive Mob Difficulty, Nether 3× & Enchantment Audit (182 Aktif) (2026-12-23)",
               "meta": "LIVE • AmorfatiCore + EnchantsSquared Cache Patch + CME Fix",
@@ -4746,19 +4797,19 @@
             [
               "Overworld (Adaptive)",
               "20 – 10.000 HP (Floor 20 HP)",
-              "1,20× (Terbang ≤ 1,10×)",
+              "1,00× (Normal Vanilla)",
               "Mengikuti target aktual (7 indikator, 5 tier, Top Player ≤ 1,50×, anti-cheese 20 detik)."
             ],
             [
               "Nether (Wajib 3×)",
               "3× Base HP (min 60 HP base 20)",
               "1,20×",
-              "3× Base HP, 3× Damage, 3× Ability + skala target (single pipeline, ≤ 4,50× Top Player)."
+              "Selalu > Overworld di HP & Damage pada semua 5 tier (single pipeline, ≤ 4,50× Top Player)."
             ],
             [
               "The End — Enderman",
               "40 – 180 HP",
-              "1,10×",
+              "1,00×",
               "Khusus dimensi The End (damage 0,90–1,50×) agar fokus tetap ke Ender Dragon."
             ],
             [
@@ -4770,7 +4821,7 @@
             [
               "Spawner Pindahan Pemain",
               "1,0× – 3,5× Vanilla Base (≥ 20 HP)",
-              "1,12×",
+              "1,00× OW / 1,20× Nether",
               "Dilacak via PDC & SQLite (Java & Bedrock): 1,0× XP ketat & 0 bonus loot."
             ]
           ],
