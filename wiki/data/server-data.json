@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.4",
-    "chronicle": "Chronicles // 24",
+    "version": "2.4.5",
+    "chronicle": "Chronicles // 25",
     "lastUpdated": "2026-12-24",
     "language": "id-ID",
     "server": {
@@ -4609,10 +4609,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 24: Pembaruan Live & Catatan Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 25: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 25 (EliteMobs & AmGive)",
         "Chronicles // 24 (PvP, Eco & Clean)",
         "Chronicles // 22–23 (Speed, Ore & Fix)",
         "Chronicles // 21 (Adaptive World)",
@@ -4634,6 +4635,11 @@
           "type": "cards",
           "heading": "Kronologi Pembaruan",
           "items": [
+            {
+              "title": "Chronicles // 25 — Ekosistem 4 Plugin Mob (EliteMobs 10%), Nametag Seragam & Sistem Admin Custom Item (2026-12-24)",
+              "meta": "LIVE • EliteMobs 10% • Unified Mob Nametags • /amgive & 8-Category GUI • 622 Custom Items",
+              "body": "1) EliteMobs aktif penuh dengan natural spawn rate 10% terintegrasi bersama LevelledMobs, InfernalMobsPlus, dan MythicMobs (dinonaktifkan di Lobby/PvP, 0 warning wormhole, bebas teks Combat Lv di atas kepala player). 2) Penyeragaman nametag seluruh mob (LevelledMobs, EliteMobs, InfernalMobsPlus via MobNametagBridgeModule, dan 6 Boss MythicMobs) lengkap dengan indikator HP. 3) Sistem distribusi 622 custom item asli untuk admin (/amgive, /give <kategori> custom, GUI browser 8 kategori, antrean aman /amorfati claim untuk penerima Non-OP, dan audit log UUID)."
+            },
             {
               "title": "Chronicles // 24 — 3 Arena PvP Live, Sistem Ekonomi & Bank Aktif, Enchant Balance & Optimasi Bersih (2026-12-24)",
               "meta": "LIVE • 3 Arena PvP • Bank Interest • WorldDiff • EnchantBalance • Recovery",

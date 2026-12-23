@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official AMORFATI changelogs from Chronicles // 11 through Chronicles // 24: 3 PvP Arenas Live, Economy & Bank Interest Active, WorldDiff & EnchantBalance Live, and Server Cleanup."
+      "description": "Official AMORFATI changelogs from Chronicles // 11 through Chronicles // 25: 4-Plugin Mob Ecosystem (EliteMobs 10%), Unified Mob Nametags, 3 PvP Arenas Live, Economy & Bank Interest Active, and Admin Custom Item System."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Chronicles // 11 through Chronicles // 24 changelog with live deployment status.",
+    "lead": "Chronicles // 11 through Chronicles // 25 changelog with live deployment status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -359,7 +359,13 @@
     "pC24Li1Html": "<strong>3 PvP Arenas Now Live (<code>/pvp</code>):</strong> <em>1v1 Abyssal Covenant</em>, <em>2v2 Twin Tides</em>, and <em>FFA Eternal Maelstrom</em> are pasted, validated (spawns, spectators, bounds), protected in Survival (no block breaking), and ready to play.",
     "pC24Li2Html": "<strong>Economy, Bank &amp; Progression Systems LIVE:</strong> <code>economy-system</code>, <strong>72h bank interest</strong>, <code>world-difficulty</code> (rank discounts &amp; EXP), and <code>enchant-balance</code> (max 25% reduction) switched from simulation to active LIVE mode.",
     "pC24Li3Html": "<strong>C22 Player Recoveries (<code>/amorfati claim</code>):</strong> Remaining C22 enchantment book recoveries queued atomically at 100% rate so affected players can claim safely when online with zero duplication.",
-    "pC24Li4Html": "<strong>Server Cleanup &amp; Log Hygiene:</strong> Removed duplicate Bedrock pack UUID warning, tuned <code>LevelledMobs</code> nametag visibility, resolved <code>ValhallaTrinkets</code> filler &amp; Paper config version warnings, and cleared legacy disabled/backup clutter."
+    "pC24Li4Html": "<strong>Server Cleanup &amp; Log Hygiene:</strong> Removed duplicate Bedrock pack UUID warning, tuned <code>LevelledMobs</code> nametag visibility, resolved <code>ValhallaTrinkets</code> filler &amp; Paper config version warnings, and cleared legacy disabled/backup clutter.",
+    "pC25Title": "Chronicles // 25 — EliteMobs 10%, Unified Mob Nametags & Admin Custom Item System",
+    "pC25Meta": "2026-12-24 • EliteMobs 10% • Unified Nametags • /amgive & 8-Category GUI • 622 Items",
+    "pC25Li1Html": "<strong>4-Plugin Mob Ecosystem &amp; EliteMobs 10%:</strong> <code>EliteMobs</code> is live at <strong>10%</strong> natural spawn rate coordinated with <code>LevelledMobs</code>, <code>InfernalMobsPlus</code>, and <code>MythicMobs</code> (disabled in Lobby/PvP, 0 wormhole warnings, overhead Combat Lv tag removed).",
+    "pC25Li2Html": "<strong>Unified Mob Nametags with Live HP:</strong> Consistent <code>&#x2756; Badge | Name | HP/MaxHP &#x2764; &#x2756;</code> framing across regular mobs, Infernal/Super Infernal (<code>MobNametagBridgeModule</code>), and 6 <code>MythicMobs</code> Bosses.",
+    "pC25Li3Html": "<strong>622-Item Admin Distribution System:</strong> Added <code>/amgive</code>, <code>/give &lt;category&gt; custom</code> (vanilla <code>/give</code> untouched), and an 8-category Browser GUI preserving authentic metadata, models, and abilities.",
+    "pC25Li4Html": "<strong>Non-OP Safety &amp; UUID Audit Logs:</strong> Non-OP players receive gifts directly or via the atomic <code>/amorfati claim</code> queue when offline/full, protected by 7 granular LuckPerms admin permissions and UUID audit logs."
   },
   "about": {
     "crumb": "About",

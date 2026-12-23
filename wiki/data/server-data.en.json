@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.4",
-    "chronicle": "Chronicles // 24",
+    "version": "2.4.5",
+    "chronicle": "Chronicles // 25",
     "lastUpdated": "2026-12-24",
     "language": "en-US",
     "server": {
@@ -4654,10 +4654,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Chronicles // 11 – 24 History: Live Releases & Maintenance Records",
+      "subtitle": "Chronicles // 11 – 25 History: Live Releases & Maintenance Records",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 25 (EliteMobs & AmGive)",
         "Chronicles // 24 (PvP, Eco & Clean)",
         "Chronicles // 22–23 (Speed, Ore & Fix)",
         "Chronicles // 21 (Adaptive World)",
@@ -4679,6 +4680,11 @@
           "type": "cards",
           "heading": "Update Timeline",
           "items": [
+            {
+              "title": "Chronicles // 25 — 4-Plugin Mob Ecosystem (EliteMobs 10%), Unified Nametags & Admin Custom Item System (2026-12-24)",
+              "meta": "LIVE • EliteMobs 10% • Unified Mob Nametags • /amgive & 8-Category GUI • 622 Custom Items",
+              "body": "1) EliteMobs is live at 10% natural spawn rate coordinated with LevelledMobs, InfernalMobsPlus, and MythicMobs (disabled in Lobby/PvP, 0 wormhole warnings, Combat Lv overhead passenger removed). 2) Unified mob nametags across LevelledMobs, EliteMobs, InfernalMobsPlus (via MobNametagBridgeModule), and 6 MythicMobs Bosses with live HP indicators. 3) Authentic 622-item admin distribution system (/amgive, /give <category> custom, 8-category browser GUI, safe /amorfati claim queue for Non-OP recipients, and UUID audit logs)."
+            },
             {
               "title": "Chronicles // 24 — 3 PvP Arenas Live, Dynamic Economy & Bank Active, Enchant Balance & Cleanup (2026-12-24)",
               "meta": "LIVE • 3 PvP Arenas • Bank Interest • WorldDiff • EnchantBalance • Recovery",

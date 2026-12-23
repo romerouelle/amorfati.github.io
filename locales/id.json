@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 24: 3 Arena PvP Live, Sistem Ekonomi & Bunga Bank Aktif, WorldDiff & EnchantBalance Live, serta Pembersihan Server."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 25: Ekosistem 4 Plugin Mob (EliteMobs 10%), Nametag Seragam, 3 Arena PvP Live, Sistem Ekonomi & Bunga Bank Aktif, serta Admin Custom Item System."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 24 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 25 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -359,7 +359,13 @@
     "pC24Li1Html": "<strong>3 Arena PvP Resmi Dibuka (<code>/pvp</code>):</strong> <em>1v1 Abyssal Covenant</em>, <em>2v2 Twin Tides</em>, dan <em>FFA Eternal Maelstrom</em> telah terpasang, tervalidasi spawn/spectator/bounds, mode Survival tanpa hancurkan blok, dan siap dimainkan.",
     "pC24Li2Html": "<strong>Sistem Ekonomi, Bank &amp; Progression LIVE:</strong> <code>economy-system</code>, <strong>bunga bank 72 jam</strong>, <code>world-difficulty</code> (diskon rank &amp; EXP), serta <code>enchant-balance</code> (maks pengurangan 25%) kini aktif penuh menggantikan mode simulasi.",
     "pC24Li3Html": "<strong>Pemulihan Pemain C22 (<code>/amorfati claim</code>):</strong> Sisa buku enchant pemulihan C22 dimasukkan ke antrean atomik 100% rate agar aman diklaim saat pemain online tanpa risiko duplikasi.",
-    "pC24Li4Html": "<strong>Pembersihan &amp; Optimasi Log:</strong> Duplikat UUID pack Bedrock dihapus, visibilitas nametag <code>LevelledMobs</code> dirapikan, warning filler <code>ValhallaTrinkets</code> &amp; versi config Paper dibersihkan, serta file backup/disabled lama dirapikan."
+    "pC24Li4Html": "<strong>Pembersihan &amp; Optimasi Log:</strong> Duplikat UUID pack Bedrock dihapus, visibilitas nametag <code>LevelledMobs</code> dirapikan, warning filler <code>ValhallaTrinkets</code> &amp; versi config Paper dibersihkan, serta file backup/disabled lama dirapikan.",
+    "pC25Title": "Chronicles // 25 — EliteMobs 10%, Nametag Mob Seragam & Sistem Admin Custom Item",
+    "pC25Meta": "2026-12-24 • EliteMobs 10% • Unified Nametags • /amgive & GUI 8 Kategori • 622 Item",
+    "pC25Li1Html": "<strong>Ekosistem 4 Plugin Mob &amp; EliteMobs 10%:</strong> <code>EliteMobs</code> aktif dengan spawn alami <strong>10%</strong> terintegrasi bersama <code>LevelledMobs</code>, <code>InfernalMobsPlus</code>, dan <code>MythicMobs</code> (dinonaktifkan di Lobby/PvP, 0 warning wormhole, bebas label Combat Lv di atas kepala pemain).",
+    "pC25Li2Html": "<strong>Nametag Mob Seragam dengan Indikator HP:</strong> Format <code>&#x2756; Badge | Nama | HP/MaxHP &#x2764; &#x2756;</code> diterapkan selaras pada mob normal, Infernal/Super Infernal (<code>MobNametagBridgeModule</code>), dan 6 Boss <code>MythicMobs</code>.",
+    "pC25Li3Html": "<strong>Sistem Distribusi 622 Custom Item Admin:</strong> Perintah <code>/amgive</code>, <code>/give &lt;kategori&gt; custom</code> (vanilla <code>/give</code> tetap aman), dan Browser GUI 8 kategori dengan metadata, model, serta efek asli.",
+    "pC25Li4Html": "<strong>Keamanan Non-OP &amp; Audit Log UUID:</strong> Penerima Non-OP tetap dapat menerima hadiah melalui pengiriman langsung atau antrean atomik <code>/amorfati claim</code> saat offline/tas penuh, dilengkapi 7 permission LuckPerms khusus admin dan log UUID."
   },
   "about": {
     "crumb": "About",
