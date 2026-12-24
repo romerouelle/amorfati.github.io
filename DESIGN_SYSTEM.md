@@ -1,7 +1,7 @@
 # AMORFATI Design System (Unslopped Maritime Editorial + Old Site Reference)
 
 ## Direction
-- **Product:** Official portal & encyclopedia for AMORFATI: A Song of Tide and Amber (Java `amorfati.raznar.net` & Bedrock `amorfatimc.raznar.net:19200`).
+- **Product:** Official portal & encyclopedia for AMORFATI: A Song of Tide and Amber (Java `amorfati.raznar.net` & Bedrock `amorfati.raznar.net:19132`).
 - **Character:** Calm, weathered, deliberate maritime chronicle.
 - **World:** Night harbor, wooden cabin, moonlight over dark tide, lantern amber.
 - **Moments:**

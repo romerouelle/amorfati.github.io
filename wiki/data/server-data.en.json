@@ -4,16 +4,16 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.5",
-    "chronicle": "Chronicles // 25",
+    "version": "2.5.0",
+    "chronicle": "Chronicles // 28",
     "lastUpdated": "2026-12-24",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
       "javaVersions": "1.21.11 – 26.4",
-      "bedrockIp": "amorfatimc.raznar.net",
+      "bedrockIp": "amorfati.raznar.net",
       "bedrockPort": 19132,
-      "bedrockVersions": "Latest (Geyser + Floodgate)",
+      "bedrockVersions": "latest",
       "paperVersion": "Paper 26.3",
       "worlds": [
         {
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.3.0",
-    "updatedAt": "2026-12-22",
+    "version": "3.6.0",
+    "updatedAt": "2026-12-24",
     "autoUpdateNote": "The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.",
     "packages": [
       {
@@ -73,16 +73,16 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.3.0",
-        "date": "2026-12-22",
-        "sizeBytes": 8155133,
-        "sha256": "3813a5135f14f3d890c48041686f0d07288baaacfe57dd6e16110c5afbb2bc6c",
+        "version": "3.6.0",
+        "date": "2026-12-24",
+        "sizeBytes": 7872589,
+        "sha256": "5453531872a77faa9394d681548db94745d0c8bab74eda41a54069ba5deeb871",
         "status": "AVAILABLE",
         "contents": [
-          "46 Square Classic Pixel v2.0 icons (31 AlonsoLeagues ranks, 3 Races, 10 Classes, VIP, Admin)",
-          "5 C17 v5 Full 3D Armor Sets (5 helmets 2D in GUI / 3D on head + 5 lightweight 3D torso/pauldron/wing attachments via /armor3d)",
-          "16 Gacha Relic Trinket icons + 96 enchanted_book.json Custom Model mappings",
-          "Live server asset bundle (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
+          "46 Classic Pixel Square Icons (31 AlonsoLeagues Ranks, 3 Races, 10 Classes, VIP, Admin)",
+          "5 BBModel 3D Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Helm) + animated Sword of Abyssal",
+          "52 Trinket icons (96 enchanted_book.json mappings) + 77 ValhallaMMO Custom Weapon models/textures",
+          "21 DnT Dungeon Keys + 5 AMORFATI Crate Keys pixel-art + Stellarity, MoreSwords & GUI assets"
         ],
         "steps": [
           "Download AMORFATI-Java-ResourcePack.zip using the button above.",
@@ -97,15 +97,15 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.3.0",
-        "date": "2026-12-22",
-        "sizeBytes": 105663,
-        "sha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8",
+        "version": "3.6.0",
+        "date": "2026-12-24",
+        "sizeBytes": 114312,
+        "sha256": "bb8bc19b093474d5559eb0d182eaa57964b0b154b7f002c09db85c8a535c8f87",
         "status": "AVAILABLE",
         "contents": [
-          "2048x2048 glyph_E8.png font sprite at native 1x scale (9px tall — never oversized on mobile)",
-          "All 46 Classic Pixel Square icons for Ranks, Classes, Races, VIP & Admin",
-          "5 C17 v5 Full 3D Armor Sets (20 native bone-rigged .geo.json attachables) & 16 Relic Trinket icons + manifest.json v3.2.0"
+          "Native 1x glyph_E8.png font sprite (9px height) with all 46 Rank, Class, Race, VIP & Admin icons",
+          "5 bone-rigged native .geo.json BBModel 3D Armor sets + 16 custom Trinkets + Sword of Abyssal",
+          "21 DnT Dungeon Keys + 5 Crate Keys pixel-art textures & Geyser custom mappings v3.6.0"
         ],
         "steps": [
           "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).",
@@ -113,11 +113,21 @@
           "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
           "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.2.0."
         ],
-        "mcpackSizeBytes": 105663,
-        "mcpackSha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8"
+        "mcpackSizeBytes": 114312,
+        "mcpackSha256": "bb8bc19b093474d5559eb0d182eaa57964b0b154b7f002c09db85c8a535c8f87"
       }
     ],
     "changelog": [
+      {
+        "version": "3.6.0",
+        "date": "2026-12-24",
+        "notes": [
+          "Restored all 16 AMORFATI Trinket icons and 37 ValhallaTrinkets PNGs inside the live Mixer RP (fixing book icons in /amgive).",
+          "Added 26 distinct 16x16 pixel-art key textures (21 DnT Dungeon Keys + 5 AMORFATI Crate Keys) for Java, Bedrock & Geyser custom mappings.",
+          "Bundled 77/77 ValhallaMMO custom weapon models/textures, materials, foods, arrows & GUI assets cleanly with zero broken references.",
+          "Preserved Bedrock UUIDs (v3.6.0 replaces v3.5.0/v3.3.0 seamlessly) and synced all 3 archives to Google Drive."
+        ]
+      },
       {
         "version": "3.2.0",
         "date": "2026-12-21",
@@ -1211,6 +1221,13 @@
         "cost": "-",
         "perm": "amorfati.admin.give",
         "role": "staff"
+      },
+      {
+        "cmd": "/vote",
+        "desc": "Display official Minecraft-MP Vote link & daily 1x random Gacha Key reward info (Java & Bedrock).",
+        "cost": "Free",
+        "perm": "All Players",
+        "role": "player"
       }
     ],
     "skills": [
@@ -3619,7 +3636,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Official AMORFATI Connection Addresses",
-          "body": "Java Edition: amorfati.raznar.net (versions 1.21.11 through 26.4 via ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net with Port 19132 (Geyser + Floodgate)."
+          "body": "Java Edition: amorfati.raznar.net (versions 1.21.11 through 26.4 via ViaVersion + ViaBackwards). Bedrock Edition: amorfati.raznar.net with Port 19132 (Geyser + Floodgate)."
         },
         {
           "type": "cards",
@@ -4614,7 +4631,7 @@
             {
               "title": "Cannot Join the Server (Java / Bedrock)",
               "meta": "Connection & Versions",
-              "body": "Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfatimc.raznar.net and MUST set Port 19132 (not 19132). If AuthMe rejects /login, check for extra spaces or contact Staff."
+              "body": "Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfati.raznar.net and MUST set Port 19132. If AuthMe rejects /login, check for extra spaces or contact Staff."
             },
             {
               "title": "Cannot Move Inventory Items (Bedrock)",
@@ -4681,6 +4698,11 @@
           "heading": "Update Timeline",
           "items": [
             {
+              "title": "Chronicles // 27–28 — /vote, RP v3.6.0, RGB MOTD, Anti-Terrible & EliteMobs Buff (2026-12-24)",
+              "meta": "LIVE • /vote • RP v3.6.0 • Violet–Ocean MOTD • ValhallaQualityGuard • EliteMobs ≥300 HP",
+              "body": "1) Added /vote command (aliases /voting, /votelink) with clickable Minecraft-MP link & Bedrock note. 2) Unified IP address to amorfati.raznar.net for both Java (1.21.11 – 26.4) and Bedrock (Port 19132, version latest). 3) Deployed Resource Pack v3.6.0 with 26 pixel-art keys, 52 Trinkets, 28 BBModel armors (Destiny Helm), 77 weapon models & Sword of Abyssal (512 catalog items, amgive test PASS=14/FAIL=0). 4) Activated ValhallaQualityGuard removing Terrible quality & flooring attributes above vanilla minimums with join auto-heal. 5) Enabled purple-to-blue Small Caps MotdModule, Paper 26.3 safe hostile HP nametags, buffed EliteMobs >= 300 HP with scaled EXP/drops, and [AFK] chat/TAB badges."
+            },
+            {
               "title": "Chronicles // 25 — 4-Plugin Mob Ecosystem (EliteMobs 10%), Unified Nametags & Admin Custom Item System (2026-12-24)",
               "meta": "LIVE • EliteMobs 10% • Unified Mob Nametags • /amgive & 8-Category GUI • 622 Custom Items",
               "body": "1) EliteMobs is live at 10% natural spawn rate coordinated with LevelledMobs, InfernalMobsPlus, and MythicMobs (disabled in Lobby/PvP, 0 wormhole warnings, Combat Lv overhead passenger removed). 2) Unified mob nametags across LevelledMobs, EliteMobs, InfernalMobsPlus (via MobNametagBridgeModule), and 6 MythicMobs Bosses with live HP indicators. 3) Authentic 622-item admin distribution system (/amgive, /give <category> custom, 8-category browser GUI, safe /amorfati claim queue for Non-OP recipients, and UUID audit logs)."
@@ -4738,7 +4760,7 @@
             {
               "title": "Chronicles // 15 — Live Prompt & Guidebook",
               "meta": "NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)",
-              "body": "Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfatimc.raznar.net:19132), $20k–$100k Key prices & Vote Key Gacha."
+              "body": "Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfati.raznar.net:19132), $20k–$100k Key prices & Vote Key Gacha."
             },
             {
               "title": "Chronicles // 14 — Live Now",
@@ -5676,7 +5698,7 @@
             {
               "title": "1. Join the server at least once",
               "meta": "PORT 19132",
-              "body": "Log into amorfatimc.raznar.net (port 19132) first so your account is automatically registered on the BVC voice server."
+              "body": "Log into amorfati.raznar.net (port 19132) first so your account is automatically registered on the BVC voice server."
             },
             {
               "title": "2. Download the Bedrock Voice Chat app",
@@ -5780,7 +5802,7 @@
     "author": "AMORFATI",
     "pages": [
       "§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate's harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!",
-      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfatimc.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.",
+      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfati.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.",
       "§6§l3. FIRST STEPS\n§8─────────────\n§1Lobby: §0Safe hub for NPCs, Gacha & Boards.\n\n§1Survival Portal:\n§0Enter the west pool to begin your voyage.\n\n§1Last Location:\n§0Your Survival spot saves automatically!",
       "§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pick on join or at §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 specs across 3 branches.\nSwap badge:\n§3/classdisplay",
       "§6§l5. RANK LEAGUE\n§8─────────────\n§0Ranks (§3AlonsoLeagues§0) climb automatically from No Ranked to §6Conqueror§0.\n\n§0View §3TOP RANK §0in Lobby.\n\nGacha & quests grant bonus §3Rank Points§0!",

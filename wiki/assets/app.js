@@ -131,7 +131,7 @@
     const srv = wikiData.meta.server;
     $('#sidebar-meta').innerHTML = `
       <div><strong>Java:</strong> <code>${esc(srv.ip)}</code></div>
-      <div><strong>Bedrock:</strong> <code>${esc(srv.bedrockIp || 'amorfatimc.raznar.net')}</code></div>
+      <div><strong>Bedrock:</strong> <code>${esc(srv.bedrockIp || 'amorfati.raznar.net')}</code></div>
       <div><strong>${esc(tr('wiki.bedrockPortLabel'))}:</strong> <code>${esc(srv.bedrockPort)}</code></div>
       <div><strong>${esc(tr('wiki.wikiVersionLabel'))}:</strong> v${esc(wikiData.meta.version)} (${esc(wikiData.meta.chronicle)})</div>
     `;
@@ -636,7 +636,7 @@
           <p class="subhead-lead">${esc(tr('wiki.heroSub'))}</p>
           <div class="hero-stats">
             <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.javaIpLabel', { versions: srv.javaVersions }))}</span><span class="stat-val">${esc(srv.ip)}</span></div>
-            <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.bedrockIpLabel'))}</span><span class="stat-val">${esc(srv.bedrockIp || 'amorfatimc.raznar.net')}</span></div>
+            <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.bedrockIpLabel'))}</span><span class="stat-val">${esc(srv.bedrockIp || 'amorfati.raznar.net')}</span></div>
             <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.bedrockPortLabel'))}</span><span class="stat-val">${esc(srv.bedrockPort)}</span></div>
             <div class="stat-chip"><span class="stat-label">${esc(tr('wiki.versionChipLabel'))}</span><span class="stat-val">v${esc(wikiData.meta.version)}</span></div>
           </div>

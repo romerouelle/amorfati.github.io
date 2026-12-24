@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Updates &amp; Patch Notes — AMORFATI</title>
-  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 25: Ekosistem 4 Plugin Mob (EliteMobs 10%), Nametag Seragam, 3 Arena PvP Live, Sistem Ekonomi &amp; Bunga Bank Aktif, serta Admin Custom Item System." />
+  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 28: Ekosistem 4 Plugin Mob (EliteMobs 10%), Nametag Seragam, 3 Arena PvP Live, Sistem Ekonomi &amp; Bunga Bank Aktif, serta Admin Custom Item System." />
   <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -57,7 +57,7 @@
       </nav>
       <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);" data-i18n="updates.title">Updates &amp; Patch Notes</h1>
       <p class="subhead-lead" style="max-width:640px;margin-top:8px;" data-i18n="updates.lead">
-        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 25 dengan status deploy aktual server.
+        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 28 dengan status deploy aktual server.
       </p>
     </div>
   </header>
@@ -73,6 +73,22 @@
 
     <section class="patch-stack" id="patch-list" data-reveal-stagger="65">
       <article class="surface-card featured-rule" data-cats="economy combat visual bugfix" data-reveal="dive">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title" data-i18n="updates.pC28Title">Chronicles // 27–28 — /vote, RP v3.6.0, MOTD RGB, Anti-Terrible &amp; EliteMobs Buff</h2>
+            <div class="meta-line" data-i18n="updates.pC28Meta">2026-12-24 • /vote • RP v3.6.0 • MOTD Violet–Ocean • ValhallaQualityGuard • EliteMobs ≥300 HP</div>
+          </div>
+          <span class="status-badge status-available" id="c28-status-badge" data-i18n="updates.badgeLiveNow">Live Sekarang</span>
+        </div>
+        <ul class="clean-list">
+          <li data-i18n-html="updates.pC28Li1Html"><strong>Perintah <code>/vote</code> &amp; IP Terpadu:</strong> Ketik <code>/vote</code> di in-game untuk tautan vote resmi Minecraft-MP (hadiah harian 1&times; Key Gacha acak). Java &amp; Bedrock kini terhubung lewat <code>amorfati.raznar.net</code> (Java <code>1.21.11 – 26.4</code>, Bedrock Port <code>19132</code> versi <code>latest</code>).</li>
+          <li data-i18n-html="updates.pC28Li2Html"><strong>Resource Pack v3.6.0 &amp; Perbaikan Visual Custom Items:</strong> <strong>512 item katalog</strong> tervalidasi (<code>52</code> Trinkets + <code>96</code> model <code>enchanted_book.json</code>, <code>28</code> Custom Armor BBModel &amp; <em>Destiny Helm</em>, <code>77</code> Custom Weapons, <code>21</code> Dungeon Key DnT + <code>5</code> Crate Key pixel-art, serta <em>Sword of Abyssal</em> di Destiny Crate).</li>
+          <li data-i18n-html="updates.pC28Li3Html"><strong>Anti-Terrible (<code>ValhallaQualityGuard</code>):</strong> Tier kualitas <em>Terrible</em> resmi dihapus, batas bawah atribut smithing/loot di-floor agar tidak melemah di bawah vanilla, upgrade Netherite menjaga kualitas sebelumnya, dan item terdampak otomatis disembuhkan saat login.</li>
+          <li data-i18n-html="updates.pC28Li4Html"><strong>MOTD RGB, Nametag Mob, EliteMobs &amp; [AFK]:</strong> MOTD gradien ungu–biru Small Caps (<code>MotdModule</code>), nametag HP hostile stabil di Paper 26.3, buff <strong>EliteMobs &ge; 300 HP</strong> beserta EXP/drop, serta indikator <code>[AFK]</code> konsisten di TAB &amp; Chat (<code>BetterChat</code>).</li>
+        </ul>
+      </article>
+
+      <article class="surface-card" data-cats="economy combat visual bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title" data-i18n="updates.pC25Title">Chronicles // 25 — EliteMobs 10%, Nametag Mob Seragam &amp; Sistem Admin Custom Item</h2>
@@ -209,7 +225,7 @@
         <ul class="clean-list">
           <li data-i18n-html="updates.p2Li1Html"><strong>Fix Buka Gacha Non-Admin:</strong> Wilayah WorldGuard <code>gacha_crates</code> di Lobby <code>fishing</code> (<code>chest-access/use/interact: ALLOW</code>) + <code>spawn-protection=0</code> membuka akses klaim crate bagi pemain non-OP.</li>
           <li data-i18n-html="updates.p2Li2Html"><strong>Reward Vote Key Gacha:</strong> Hadiah vote diubah menjadi 1&times; Key Gacha acak berurutan menurun (Wave 45% &gt; Amber 28% &gt; Echo 16% &gt; Lumina 8% &gt; Destiny 3%).</li>
-          <li data-i18n-html="updates.p2Li3Html"><strong>Alamat Server &amp; AI Prompt:</strong> Guidebook Halaman 2 &amp; NexoAIChat diperbarui membedakan Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19132</code>).</li>
+          <li data-i18n-html="updates.p2Li3Html"><strong>Alamat Server &amp; AI Prompt:</strong> Guidebook Halaman 2 &amp; NexoAIChat diperbarui membedakan Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfati.raznar.net</code> Port <code>19132</code>).</li>
           <li data-i18n-html="updates.p2Li4Html"><strong>Bundel Chronicles // 14:</strong> Paket Square Classic Pixel 9px (v2.0.0) tanpa warning backslash, Ender Dragon Damage Buff + Enrage, serta fix Bedrock Fishing debounce 150ms.</li>
         </ul>
       </article>

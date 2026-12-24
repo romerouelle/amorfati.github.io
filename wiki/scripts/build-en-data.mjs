@@ -510,7 +510,7 @@ en.sections = [
         'Unlike ordinary Survival, your progress is built to endure: from your exact Survival logout position and Valhalla skill trees to AlonsoLeagues rankings and your Codex journal.'
       ]},
       { type: 'callout', tone: 'amber', title: 'Official AMORFATI Connection Addresses',
-        body: 'Java Edition: amorfati.raznar.net (versions 1.21.11 through 26.4 via ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net with Port 19132 (Geyser + Floodgate).' },
+        body: 'Java Edition: amorfati.raznar.net (versions 1.21.11 through 26.4 via ViaVersion + ViaBackwards). Bedrock Edition: amorfati.raznar.net with Port 19132 (Geyser + Floodgate).' },
       { type: 'cards', heading: 'First-Login Guide', items: [
         { title: '1. Register & Login', meta: 'AuthMe Account Security', body: 'On your first visit, run /register <password> <password>. On future visits, use /login <password>. Never share your password with anyone.' },
         { title: '2. Safe Lobby (World: fishing)', meta: 'NPCs & Services Hub', body: 'You spawn at the Harbor Lobby. Meet the Quest Master NPC (15, 65, 8), Battle Pass (26, 65, 1), Character Changer (30, 65, -7), and Gacha Key Shop (48, 69, -65).' },
@@ -780,7 +780,7 @@ en.sections = [
     toc: ['Connection & Client Versions', 'Inventory & Recipe Book', 'Bedrock Fishing, Holograms & RP', 'Voice Chat & Anvil'],
     blocks: [
       { type: 'cards', heading: 'Common Issues & Quick Fixes', items: [
-        { title: 'Cannot Join the Server (Java / Bedrock)', meta: 'Connection & Versions', body: 'Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfatimc.raznar.net and MUST set Port 19132 (not 19132). If AuthMe rejects /login, check for extra spaces or contact Staff.' },
+        { title: 'Cannot Join the Server (Java / Bedrock)', meta: 'Connection & Versions', body: 'Java uses versions 1.21.11 – 26.4 at amorfati.raznar.net. Bedrock uses amorfati.raznar.net and MUST set Port 19132. If AuthMe rejects /login, check for extra spaces or contact Staff.' },
         { title: 'Cannot Move Inventory Items (Bedrock)', meta: 'Recipe Book Guard', body: 'If items refuse to drag on touchscreens while crafting is open, close the All Recipes tab on the left first, then tap the item again.' },
         { title: 'Missing Resource Pack / Boxy Icons', meta: 'Manual ZIP & Cache', body: 'Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v3.0.0 from the Wiki Downloads tab and clear cached Bedrock packs.' },
         { title: 'Vanishing Holograms / Bedrock Fishing Issues', meta: 'Sync & Maintenance', body: 'If a hologram disappears after teleporting, step away and return (visibility-on-teleport is enabled). The 150ms Bedrock Fishing debounce, 9px v2.0.0 RP scaling, and non-admin Lobby Crate access (WorldGuard gacha_crates + spawn-protection=0) went live after the 16:40 WIB restart.' },
@@ -811,7 +811,7 @@ en.sections = [
         { title: 'Chronicles // 16 — Live Now', meta: '150 Gacha Rewards • Trinket Perms • Codex • Party & Item Sharing Wiki', body: 'Wave–Destiny Gacha pools overhauled (150 rewards: 50 /swords, 36 Trinkets, 20 Custom Enchant Books, 10 AMORFATI Signature Oceanic Armor & materials/EXP/Rank Points) after removing Dragon Egg and 13 unique boss/exploration items. trinkets.allowtrinkets enabled globally, Codex XP reward fixed, and Wiki updated with full Party & Item Sharing docs.' },
         { title: 'Chronicles // 16 — Live After 23:40 WIB Maintenance', meta: 'New AmorfatiCore Build (31/31 Unit Tests)', body: 'Now active live: Trinket engine fixes (Arrow Velocity bridge for Quiver/Artemis, Knockback Resistance sync, Elf HP guard, relog/respawn/right-click cache reset & Bedrock Multi-Jump fallback for Hermes/Adrenaline), projectile deflect vector safety guard, /trinketcheck command, and 100 Crate preview icon mappings (64 Swords + 36 Trinkets).' },
         { title: 'Chronicles // 15 — Live Now', meta: 'DeluxeMenus • ExcellentCrates • LevelledMobs • WorldGuard', body: 'Updated Gacha Key prices ($20k–$100k, VIP -10%), 150 rebalanced rewards, Nether 3x in minecraft:the_nether, non-admin Crate access fix (WorldGuard fishing gacha_crates + spawn-protection=0), and random Gacha Key Vote rewards (Wave > Amber > Echo > Lumina > Destiny).' },
-        { title: 'Chronicles // 15 — Live Prompt & Guidebook', meta: 'NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)', body: 'Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfatimc.raznar.net:19132), $20k–$100k Key prices & Vote Key Gacha.' },
+        { title: 'Chronicles // 15 — Live Prompt & Guidebook', meta: 'NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)', body: 'Sophy AI prompt (NexoAIChat/config.yml) and Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar pages 2 & 7–8) now actively reflect Java IP (amorfati.raznar.net), Bedrock IP (amorfati.raznar.net:19132), $20k–$100k Key prices & Vote Key Gacha.' },
         { title: 'Chronicles // 14 — Live Now', meta: 'Active Since 16:40 WIB Restart', body: 'Fixed FakePresence & [VIP] TAB icons, Top Rank 1–10 League titles, 18-page Guidebook (/guide), 9px Classic Pixel Square Resource Pack v2.0.0, Ender Dragon Damage Buff + Enrage Phase, and 150ms Bedrock Fishing debounce.' },
         { title: 'Chronicles // 13 — Completed', meta: 'Economy, Gacha & Bug Fixes', body: '150 balanced Gacha rewards + 10 Trinkets, 6 strictly verified VIP perks, restored Overworld crop growth (tick speed 3), restored ore generation across all worlds, SuperEnchants NullPointer fix, and ResourcePackManager auto-hosting launch.' },
         { title: 'Chronicles // 11 & 12 — Completed', meta: 'Identity & Last Location Foundations', body: 'Per-UUID Survival Last Location, Sophy AI (Gemini), unified Chat/TAB/Belowname prefixes, and /classdisplay selector.' }
@@ -1398,7 +1398,7 @@ if (enSec05 && !enSec05.blocks.some((b) => b.heading === 'The Three-Day Tide —
 // 18 Guidebook Pages (each verified <= 255 chars and <= 14 visual lines!)
 en.guidebook.pages = [
   '§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate\'s harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!',
-  '§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfatimc.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.',
+  '§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfati.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.',
   '§6§l3. FIRST STEPS\n§8─────────────\n§1Lobby: §0Safe hub for NPCs, Gacha & Boards.\n\n§1Survival Portal:\n§0Enter the west pool to begin your voyage.\n\n§1Last Location:\n§0Your Survival spot saves automatically!',
   '§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pick on join or at §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 specs across 3 branches.\nSwap badge:\n§3/classdisplay',
   '§6§l5. RANK LEAGUE\n§8─────────────\n§0Ranks (§3AlonsoLeagues§0) climb automatically from No Ranked to §6Conqueror§0.\n\n§0View §3TOP RANK §0in Lobby.\n\nGacha & quests grant bonus §3Rank Points§0!',
@@ -1483,7 +1483,7 @@ const enSec17 = {
         {
           title: '1. Join the server at least once',
           meta: 'PORT 19132',
-          body: 'Log into amorfatimc.raznar.net (port 19132) first so your account is automatically registered on the BVC voice server.'
+          body: 'Log into amorfati.raznar.net (port 19132) first so your account is automatically registered on the BVC voice server.'
         },
         {
           title: '2. Download the Bedrock Voice Chat app',

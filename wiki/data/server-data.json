@@ -4,16 +4,16 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.4.5",
-    "chronicle": "Chronicles // 25",
+    "version": "2.5.0",
+    "chronicle": "Chronicles // 28",
     "lastUpdated": "2026-12-24",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
       "javaVersions": "1.21.11 – 26.4",
-      "bedrockIp": "amorfatimc.raznar.net",
+      "bedrockIp": "amorfati.raznar.net",
       "bedrockPort": 19132,
-      "bedrockVersions": "Latest (Geyser + Floodgate)",
+      "bedrockVersions": "latest",
       "paperVersion": "Paper 26.3",
       "worlds": [
         {
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.3.0",
-    "updatedAt": "2026-12-22",
+    "version": "3.6.0",
+    "updatedAt": "2026-12-24",
     "autoUpdateNote": "Server menyediakan auto-download Resource Pack saat bergabung ke AMORFATI. Namun, jika Anda mengunduh paket ZIP manual di halaman ini, pembaruan versi baru tetap memerlukan unduhan ulang dan pemasangan manual dari Wiki ini.",
     "packages": [
       {
@@ -73,16 +73,16 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.3.0",
-        "date": "2026-12-22",
-        "sizeBytes": 8155133,
-        "sha256": "3813a5135f14f3d890c48041686f0d07288baaacfe57dd6e16110c5afbb2bc6c",
+        "version": "3.6.0",
+        "date": "2026-12-24",
+        "sizeBytes": 7872589,
+        "sha256": "5453531872a77faa9394d681548db94745d0c8bab74eda41a54069ba5deeb871",
         "status": "AVAILABLE",
         "contents": [
-          "46 Ikon Square Classic Pixel v2.0 (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, Admin)",
-          "5 Set Armor HD 128x64 terinspirasi BuiltByBit (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Sovereign) dengan helm 3D open-visor & sayap punggung alpha-cutout tipis via /armor3d",
-          "16 Ikon Relic Trinkets Gacha + 96 pemetaan Custom Model enchanted_book.json",
-          "Bundel Aset Server Live (Stellarity, MoreSwords, ValhallaMMO, Fantasy Weapons)"
+          "46 Ikon Classic Pixel Square (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, Admin)",
+          "5 Set Armor 3D BBModel (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Helm) + Sword of Abyssal",
+          "52 Ikon Trinkets (96 pemetaan enchanted_book.json) + 77 model/tekstur Custom Weapons ValhallaMMO",
+          "21 Dungeon Key DnT + 5 Crate Key AMORFATI pixel-art + bundel aset Stellarity, MoreSwords & GUI"
         ],
         "steps": [
           "Unduh file AMORFATI-Java-ResourcePack.zip dari tombol download.",
@@ -97,27 +97,37 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.3.0",
-        "date": "2026-12-22",
-        "sizeBytes": 105663,
-        "sha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8",
+        "version": "3.6.0",
+        "date": "2026-12-24",
+        "sizeBytes": 114312,
+        "sha256": "bb8bc19b093474d5559eb0d182eaa57964b0b154b7f002c09db85c8a535c8f87",
         "status": "AVAILABLE",
         "contents": [
-          "Font Sprite glyph_E8.png 2048x2048 skala 1x native (9 px tinggi — anti kebesaran di HP)",
-          "Seluruh 46 Ikon Rank, Class, Race, VIP & Admin bergaya Classic Pixel Square",
-          "5 Set Armor HD 128x64 bergaya BuiltByBit + sayap punggung .geo.json bone-rigged ramping & 16 Ikon Relic Trinkets + manifest.json v3.3.0"
+          "Font Sprite glyph_E8.png skala 1x native (9 px) berisi 46 ikon Rank, Class, Race, VIP & Admin",
+          "5 set Armor 3D BBModel native .geo.json + 16 ikon Relic Trinkets + Sword of Abyssal",
+          "21 Dungeon Key DnT + 5 Crate Key pixel-art & Geyser custom mappings v3.6.0"
         ],
         "steps": [
           "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (gunakan ZArchiver/Files).",
           "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
           "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.3.0."
+          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.6.0."
         ],
-        "mcpackSizeBytes": 105663,
-        "mcpackSha256": "233c5e61cb52da2bc092f5961f65a0e2fe64b0297abfd97cc9ea60286ff384c8"
+        "mcpackSizeBytes": 114312,
+        "mcpackSha256": "bb8bc19b093474d5559eb0d182eaa57964b0b154b7f002c09db85c8a535c8f87"
       }
     ],
     "changelog": [
+      {
+        "version": "3.6.0",
+        "date": "2026-12-24",
+        "notes": [
+          "Memulihkan seluruh 16 ikon AMORFATI Trinkets & 37 PNG ValhallaTrinkets di dalam Mixer RP live (fix ikon buku di /amgive).",
+          "Menambahkan 26 tekstur kunci pixel-art 16x16 unik (21 Dungeon Key DnT + 5 Crate Key AMORFATI) untuk Java, Bedrock & Geyser mappings.",
+          "Menyertakan 77/77 model & tekstur senjata ValhallaMMO, material, makanan, panah, & GUI dengan 0 referensi rusak.",
+          "Mempertahankan UUID Bedrock asli (v3.6.0 langsung menimpa v3.5.0/v3.3.0) serta sinkronisasi ke Google Drive."
+        ]
+      },
       {
         "version": "3.3.0",
         "date": "2026-12-22",
@@ -1221,6 +1231,13 @@
         "cost": "-",
         "perm": "amorfati.admin.give",
         "role": "staff"
+      },
+      {
+        "cmd": "/vote",
+        "desc": "Tampilkan link Vote resmi Minecraft-MP & info hadiah 1x Key Gacha acak (Java & Bedrock).",
+        "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
       }
     ],
     "skills": [
@@ -3629,7 +3646,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Alamat Koneksi Resmi AMORFATI",
-          "body": "Java Edition: amorfati.raznar.net (versi 1.21.11 hingga 26.4, ViaVersion + ViaBackwards). Bedrock Edition: amorfatimc.raznar.net dengan Port 19132 (Geyser + Floodgate)."
+          "body": "Java Edition: amorfati.raznar.net (versi 1.21.11 hingga 26.4, ViaVersion + ViaBackwards). Bedrock Edition: amorfati.raznar.net dengan Port 19132 (Geyser + Floodgate)."
         },
         {
           "type": "cards",
@@ -4308,17 +4325,72 @@
             "Fortune / Aturan"
           ],
           "rows": [
-            ["coal_hidden", "3.00%", "STONE/DEEPSLATE (0..320)", "Fortune ON • Wood+"],
-            ["copper_hidden", "2.25%", "STONE/DEEPSLATE (-16..112)", "Fortune ON • Stone+"],
-            ["iron_hidden", "1.50%", "STONE/DEEPSLATE (-64..320)", "Fortune OFF • Stone+"],
-            ["redstone_hidden", "1.20%", "STONE/DEEPSLATE (-64..16)", "Fortune ON • Iron+"],
-            ["lapis_hidden", "0.90%", "STONE/DEEPSLATE (-64..64)", "Fortune ON • Stone+"],
-            ["gold_hidden", "0.75%", "STONE/DEEPSLATE (-64..32)", "Fortune ON • Iron+"],
-            ["emerald_hidden", "0.22%", "STONE/DEEPSLATE (-16..320)", "Fortune ON • Iron+"],
-            ["diamond_hidden", "0.15%", "STONE/DEEPSLATE (-64..16)", "Fortune OFF • Silk OFF"],
-            ["quartz_hidden", "1.50%", "NETHERRACK (0..128)", "Fortune ON • Wood+"],
-            ["nether_gold_hidden", "0.90%", "NETHERRACK (10..117)", "Fortune ON • Wood+"],
-            ["ancient_debris_hidden", "0.03%", "NETHERRACK (8..22)", "Fortune OFF • Diamond+"]
+            [
+              "coal_hidden",
+              "3.00%",
+              "STONE/DEEPSLATE (0..320)",
+              "Fortune ON • Wood+"
+            ],
+            [
+              "copper_hidden",
+              "2.25%",
+              "STONE/DEEPSLATE (-16..112)",
+              "Fortune ON • Stone+"
+            ],
+            [
+              "iron_hidden",
+              "1.50%",
+              "STONE/DEEPSLATE (-64..320)",
+              "Fortune OFF • Stone+"
+            ],
+            [
+              "redstone_hidden",
+              "1.20%",
+              "STONE/DEEPSLATE (-64..16)",
+              "Fortune ON • Iron+"
+            ],
+            [
+              "lapis_hidden",
+              "0.90%",
+              "STONE/DEEPSLATE (-64..64)",
+              "Fortune ON • Stone+"
+            ],
+            [
+              "gold_hidden",
+              "0.75%",
+              "STONE/DEEPSLATE (-64..32)",
+              "Fortune ON • Iron+"
+            ],
+            [
+              "emerald_hidden",
+              "0.22%",
+              "STONE/DEEPSLATE (-16..320)",
+              "Fortune ON • Iron+"
+            ],
+            [
+              "diamond_hidden",
+              "0.15%",
+              "STONE/DEEPSLATE (-64..16)",
+              "Fortune OFF • Silk OFF"
+            ],
+            [
+              "quartz_hidden",
+              "1.50%",
+              "NETHERRACK (0..128)",
+              "Fortune ON • Wood+"
+            ],
+            [
+              "nether_gold_hidden",
+              "0.90%",
+              "NETHERRACK (10..117)",
+              "Fortune ON • Wood+"
+            ],
+            [
+              "ancient_debris_hidden",
+              "0.03%",
+              "NETHERRACK (8..22)",
+              "Fortune OFF • Diamond+"
+            ]
           ],
           "note": "Vein chance dipertahankan 4% (cooldown 6 dtk, tanpa perkalian ganda), lucky_bonus nonaktif, silk-touch-keeps-block: true (0 hidden drops), & blok buatan/generator/piston selalu menghasilkan drop vanilla bersih."
         }
@@ -4569,7 +4641,7 @@
             {
               "title": "Tidak Bisa Masuk Server (Java / Bedrock)",
               "meta": "Koneksi & Versi",
-              "body": "Java gunakan versi 1.21.11 – 26.4 ke alamat amorfati.raznar.net. Bedrock gunakan alamat amorfatimc.raznar.net dan WAJIB mengisi Port 19132 (bukan 19132). Jika AuthMe menolak /login, periksa apakah ada spasi berlebih atau hubungi Admin."
+              "body": "Java gunakan versi 1.21.11 – 26.4 ke alamat amorfati.raznar.net. Bedrock gunakan alamat amorfati.raznar.net dan WAJIB mengisi Port 19132. Jika AuthMe menolak /login, periksa apakah ada spasi berlebih atau hubungi Admin."
             },
             {
               "title": "Item Inventory Tidak Bisa Dipindah (Bedrock)",
@@ -4636,6 +4708,11 @@
           "heading": "Kronologi Pembaruan",
           "items": [
             {
+              "title": "Chronicles // 27–28 — /vote, RP v3.6.0, MOTD RGB, Anti-Terrible & EliteMobs Buff (2026-12-24)",
+              "meta": "LIVE • /vote • RP v3.6.0 • MOTD Violet–Ocean • ValhallaQualityGuard • EliteMobs ≥300 HP",
+              "body": "1) Menambahkan perintah /vote (alias /voting, /votelink) dengan tautan klik Minecraft-MP & catatan Bedrock. 2) IP disatukan menjadi amorfati.raznar.net untuk Java (1.21.11 – 26.4) dan Bedrock (Port 19132, versi latest). 3) Rilis Resource Pack v3.6.0 berisi 26 kunci pixel-art, 52 Trinkets, 28 BBModel Armor (Destiny Helm), 77 senjata & Sword of Abyssal (512 item katalog, amgive test PASS=14/FAIL=0). 4) Aktivasi ValhallaQualityGuard menghapus tier Terrible & menjaga atribut di atas minimum vanilla dengan auto-heal saat login. 5) MOTD gradien ungu–biru Small Caps (MotdModule), nametag HP hostile aman di Paper 26.3, buff EliteMobs >= 300 HP beserta EXP/drop, serta indikator [AFK] di TAB & Chat."
+            },
+            {
               "title": "Chronicles // 25 — Ekosistem 4 Plugin Mob (EliteMobs 10%), Nametag Seragam & Sistem Admin Custom Item (2026-12-24)",
               "meta": "LIVE • EliteMobs 10% • Unified Mob Nametags • /amgive & 8-Category GUI • 622 Custom Items",
               "body": "1) EliteMobs aktif penuh dengan natural spawn rate 10% terintegrasi bersama LevelledMobs, InfernalMobsPlus, dan MythicMobs (dinonaktifkan di Lobby/PvP, 0 warning wormhole, bebas teks Combat Lv di atas kepala player). 2) Penyeragaman nametag seluruh mob (LevelledMobs, EliteMobs, InfernalMobsPlus via MobNametagBridgeModule, dan 6 Boss MythicMobs) lengkap dengan indikator HP. 3) Sistem distribusi 622 custom item asli untuk admin (/amgive, /give <kategori> custom, GUI browser 8 kategori, antrean aman /amorfati claim untuk penerima Non-OP, dan audit log UUID)."
@@ -4693,7 +4770,7 @@
             {
               "title": "Chronicles // 15 — Prompt & Guidebook Live",
               "meta": "NexoAIChat Config • AmorfatiCore JAR (16:40 WIB)",
-              "body": "Prompt AI Sophy (NexoAIChat/config.yml) serta Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar Halaman 2 & 7-8) sudah aktif memuat IP Java (amorfati.raznar.net), IP Bedrock (amorfatimc.raznar.net:19132), harga Key $20k–$100k, & Vote Key Gacha."
+              "body": "Prompt AI Sophy (NexoAIChat/config.yml) serta Guidebook v2.0.0 (AmorfatiCore-1.0.0.jar Halaman 2 & 7-8) sudah aktif memuat IP Java (amorfati.raznar.net), IP Bedrock (amorfati.raznar.net:19132), harga Key $20k–$100k, & Vote Key Gacha."
             },
             {
               "title": "Chronicles // 14 — Live Sekarang",
@@ -5633,7 +5710,7 @@
             {
               "title": "1. Join server minimal 1x dulu",
               "meta": "PORT 19132",
-              "body": "Masuk terlebih dahulu ke amorfatimc.raznar.net (port 19132) agar akun kamu otomatis terdaftar di server suara BVC."
+              "body": "Masuk terlebih dahulu ke amorfati.raznar.net (port 19132) agar akun kamu otomatis terdaftar di server suara BVC."
             },
             {
               "title": "2. Download aplikasi Bedrock Voice Chat",
@@ -5737,7 +5814,7 @@
     "author": "AMORFATI",
     "pages": [
       "§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Selamat datang, Penjelajah!\n\nKamu tiba di pelabuhan takdir tempat lautan purba, relik amber, dan legenda RPG bersatu.\n\nBaca buku ini sebelum mengarungi §3Survival§0!",
-      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfatimc.raznar.net\n\n§0Wajib login:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Amankan akunmu selalu.",
+      "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfati.raznar.net\n\n§0Wajib login:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Amankan akunmu selalu.",
       "§6§l3. MULAI MAIN\n§8─────────────\n§1Lobby: §0World aman berisi NPC, Gacha & Top Board.\n\n§1Portal Survival:\n§0Masuk kolam barat untuk memulai petualangan.\n\n§1Last Location:\n§0Posisi Survivalmu selalu tersimpan otomatis!",
       "§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pilih saat join awal atau via §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 spesialisasi di 3 grup skill.\nGanti gelar:\n§3/classdisplay",
       "§6§l5. RANK LEAGUE\n§8─────────────\n§0Pangkat (§3AlonsoLeagues§0) naik otomatis lewat poin dari No Ranked hingga §6Conqueror§0.\n\n§0Cek papan §3TOP RANK §0di Lobby.\n\nGacha & misi memberi §3Rank Points §0tambahan!",

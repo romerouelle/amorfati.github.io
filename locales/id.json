@@ -2,15 +2,15 @@
   "meta": {
     "home": {
       "title": "AMORFATI — A Song of Tide and Amber",
-      "description": "Server Minecraft Survival RPG Cross-Play: Java amorfati.raznar.net (1.21.11–26.4) & Bedrock amorfatimc.raznar.net Port 19132. ValhallaMMO, 64 MoreSwords & Wiki Resmi."
+      "description": "Server Minecraft Survival RPG Cross-Play: Java amorfati.raznar.net (1.21.11–26.4) & Bedrock amorfati.raznar.net Port 19132. ValhallaMMO, 64 MoreSwords & Wiki Resmi."
     },
     "wiki": {
       "title": "Wiki — AMORFATI: A Song of Tide and Amber",
-      "description": "Ensiklopedia resmi AMORFATI: Java amorfati.raznar.net, Bedrock amorfatimc.raznar.net Port 19132, ValhallaMMO, 64 MoreSwords, Gacha Key $20k–$100k & Vote Key."
+      "description": "Ensiklopedia resmi AMORFATI: Java amorfati.raznar.net, Bedrock amorfati.raznar.net Port 19132, ValhallaMMO, 64 MoreSwords, Gacha Key $20k–$100k & Vote Key."
     },
     "guide": {
       "title": "Guide & Player Handbook — AMORFATI",
-      "description": "Panduan bergabung AMORFATI: Java amorfati.raznar.net (1.21.11–26.4), Bedrock amorfatimc.raznar.net Port 19132, Voice Chat, 18 halaman Guidebook & FAQ."
+      "description": "Panduan bergabung AMORFATI: Java amorfati.raznar.net (1.21.11–26.4), Bedrock amorfati.raznar.net Port 19132, Voice Chat, 18 halaman Guidebook & FAQ."
     },
     "features": {
       "title": "Features & RPG Systems — AMORFATI",
@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 25: Ekosistem 4 Plugin Mob (EliteMobs 10%), Nametag Seragam, 3 Arena PvP Live, Sistem Ekonomi & Bunga Bank Aktif, serta Admin Custom Item System."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 28: /vote, RP v3.6.0, MOTD Violet–Ocean, Anti-Terrible ValhallaQualityGuard, EliteMobs ≥300 HP, & IP terpadu amorfati.raznar.net."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -53,7 +53,7 @@
   "toast": {
     "copied": "Disalin: {text}",
     "javaCopied": "IP Java disalin: amorfati.raznar.net",
-    "bedrockCopied": "IP Bedrock disalin: amorfatimc.raznar.net Port 19132",
+    "bedrockCopied": "IP Bedrock disalin: amorfati.raznar.net Port 19132",
     "langSwitched": "Bahasa diubah ke Bahasa Indonesia"
   },
   "common": {
@@ -74,8 +74,8 @@
     "ctaJoin": "Cara Bergabung",
     "ipAria": "Alamat Koneksi Java dan Bedrock",
     "javaLabel": "Java Edition · Versi 1.21.11 – 26.4",
-    "bedrockLabel": "Bedrock Edition · Android, iOS & Windows",
-    "bedrockVal": "amorfatimc.raznar.net · Port 19132",
+    "bedrockLabel": "Bedrock Edition · Versi latest (Android, iOS & Windows)",
+    "bedrockVal": "amorfati.raznar.net · Port 19132",
     "ourWorld": "Our World",
     "narrativeHtml": "Dibangun Holoclub Studios dengan mekanik <span class=\"narrative-accent\">Survival Last Location</span>: ke mana pun langkahmu pergi sebelum keluar atau berpindah portal, posisimu tetap tersimpan. Kembangkan karakter lewat <em>ValhallaMMO</em>, pilihan Race &amp; Class, serta pangkat <em>AlonsoLeagues</em>.",
     "diveStory": "Selami Cerita AMORFATI",
@@ -109,7 +109,7 @@
     "split1BodyHtml": "Pilih ras Human, Elf, atau Dwarf, padukan dengan 9 Class tempur melalui <code>/classdisplay</code>, dan buru 64 pedang unik beserta 10 Trinket melalui dungeon, gacha, maupun tempaan skill <code>/skills</code>.",
     "split1Cta": "Lihat fitur lengkap",
     "split2Title": "Setara untuk PC Java & Mobile Bedrock",
-    "split2BodyHtml": "Hubungkan Java di <code>amorfati.raznar.net</code> atau Bedrock melalui <code>amorfatimc.raznar.net</code> Port <code>19132</code>. Ikon Rank dioptimalkan dengan ukuran kompak 9px, dukungan Voice Chat lintas platform, serta asisten AI Sophy via <code>@sophy</code>.",
+    "split2BodyHtml": "Hubungkan Java di <code>amorfati.raznar.net</code> atau Bedrock melalui <code>amorfati.raznar.net</code> Port <code>19132</code>. Ikon Rank dioptimalkan dengan ukuran kompak 9px, dukungan Voice Chat lintas platform, serta asisten AI Sophy via <code>@sophy</code>.",
     "split2Cta": "Ikuti panduan bergabung",
     "split2Alt": "Interior kabin kayu hangat AMORFATI bermandikan cahaya sore",
     "dirAria": "Daftar Kategori Wiki",
@@ -152,7 +152,7 @@
   "guide": {
     "crumb": "Guide & Player Handbook",
     "title": "Guide Petualang",
-    "leadHtml": "Langkah bergabung untuk Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19132</code>), mekanik awal Lobby, Voice Chat, serta isi lengkap buku <em>Chronicles of Amorfati</em>.",
+    "leadHtml": "Langkah bergabung untuk Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfati.raznar.net</code> Port <code>19132</code>), mekanik awal Lobby, Voice Chat, serta isi lengkap buku <em>Chronicles of Amorfati</em>.",
     "sec1Title": "1. Cara Bergabung Berdasarkan Perangkat",
     "javaTitle": "Java Edition (PC)",
     "javaMeta": "Versi 1.21.11 – 26.4 • Tanpa port",
@@ -164,13 +164,13 @@
     "bedrockMobTitle": "Bedrock (Android / iOS)",
     "bedrockMobMeta": "Geyser + Floodgate • Port 19132",
     "bedrockMobStep1Html": "Buka menu <strong>Servers &rarr; Add Server</strong>.",
-    "bedrockMobStep2Html": "Alamat Server: <code>amorfatimc.raznar.net</code>",
+    "bedrockMobStep2Html": "Alamat Server: <code>amorfati.raznar.net</code>",
     "bedrockMobStep3Html": "Port: <code>19132</code> (ganti bawaan 19132).",
     "bedrockMobStep4Html": "Terima unduhan pack otomatis atau unduh manual <code>.mcpack</code> di <a href=\"../wiki/#downloads-resourcepack\">Wiki Unduhan</a>.",
     "copyBedrock": "Salin IP Bedrock",
     "bedrockPcTitle": "Bedrock (Windows 10/11)",
     "bedrockPcMeta": "Port 19132 • Cross-Play Setara",
-    "bedrockPcStep1Html": "Gunakan alamat <code>amorfatimc.raznar.net</code> dan Port <code>19132</code>.",
+    "bedrockPcStep1Html": "Gunakan alamat <code>amorfati.raznar.net</code> dan Port <code>19132</code>.",
     "bedrockPcStep2": "Akun Bedrock teridentifikasi Floodgate dengan awalan titik.",
     "bedrockPcStep3Html": "Jalankan <code>/classdisplay</code> untuk menukar tampilan Class di profil &amp; TAB.",
     "bedrockPcStep4": "Quest, Gacha, dan Last Location sinkron penuh dengan pemain Java.",
@@ -189,7 +189,7 @@
     "pageLabel": "Halaman {n} / {total}",
     "sec4Title": "4. Pertanyaan Umum",
     "faq1Q": "Apa perbedaan alamat server Java dan Bedrock?",
-    "faq1AHtml": "Pemain Java Edition (1.21.11 – 26.4) masuk lewat <code>amorfati.raznar.net</code>, sedangkan pemain Bedrock Edition (Android, iOS, Windows) menggunakan <code>amorfatimc.raznar.net</code> dengan Port <code>19132</code>.",
+    "faq1AHtml": "Pemain Java Edition (1.21.11 – 26.4) masuk lewat <code>amorfati.raznar.net</code>, sedangkan pemain Bedrock Edition (Android, iOS, Windows) menggunakan <code>amorfati.raznar.net</code> dengan Port <code>19132</code>.",
     "faq2Q": "Apa hadiah Vote harian sekarang?",
     "faq2AHtml": "Setiap vote memberikan 1&times; Key Gacha acak dengan urutan peluang menurun dari Wave (paling sering) &rarr; Amber &rarr; Echo &rarr; Lumina &rarr; Destiny (paling langka).",
     "faq3Q": "Apakah posisi saya di Survival hilang jika kembali ke Lobby?",
@@ -204,7 +204,7 @@
     "pillarsTitle": "6 Pilar Ekosistem AMORFATI",
     "p1Title": "Akses & Cross-Play",
     "p1Meta": "Java 1.21.11–26.4 • Bedrock Port 19132",
-    "p1Li1Html": "Java: <code>amorfati.raznar.net</code> &bull; Bedrock: <code>amorfatimc.raznar.net</code> Port <code>19132</code>.",
+    "p1Li1Html": "Java: <code>amorfati.raznar.net</code> &bull; Bedrock: <code>amorfati.raznar.net</code> Port <code>19132</code>.",
     "p1Li2": "Voice Chat in-game: Simple Voice Chat (Java) dan BedrockSimpleVoice (Bedrock).",
     "p1Li3Html": "Distribusi paket Resource Pack otomatis beserta arsip ZIP &amp; <code>.mcpack</code> manual.",
     "p2Title": "RPG, Races & Combat",
@@ -291,7 +291,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 25 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 28 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -316,7 +316,7 @@
     "p2Meta": "2026-12-19 • Aktif Pasca-Restart 16:40 WIB",
     "p2Li1Html": "<strong>Fix Buka Gacha Non-Admin:</strong> Wilayah WorldGuard <code>gacha_crates</code> di Lobby <code>fishing</code> (<code>chest-access/use/interact: ALLOW</code>) + <code>spawn-protection=0</code> membuka akses klaim crate bagi pemain non-OP.",
     "p2Li2Html": "<strong>Reward Vote Key Gacha:</strong> Hadiah vote diubah menjadi 1&times; Key Gacha acak berurutan menurun (Wave 45% &gt; Amber 28% &gt; Echo 16% &gt; Lumina 8% &gt; Destiny 3%).",
-    "p2Li3Html": "<strong>Alamat Server &amp; AI Prompt:</strong> Guidebook Halaman 2 &amp; NexoAIChat diperbarui membedakan Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfatimc.raznar.net</code> Port <code>19132</code>).",
+    "p2Li3Html": "<strong>Alamat Server &amp; AI Prompt:</strong> Guidebook Halaman 2 &amp; NexoAIChat diperbarui membedakan Java (<code>amorfati.raznar.net</code>) dan Bedrock (<code>amorfati.raznar.net</code> Port <code>19132</code>).",
     "p2Li4Html": "<strong>Bundel Chronicles // 14:</strong> Paket Square Classic Pixel 9px (v2.0.0) tanpa warning backslash, Ender Dragon Damage Buff + Enrage, serta fix Bedrock Fishing debounce 150ms.",
     "p3Title": "Chronicles // 14 — TAB Rank Icons & AMORFATI Wiki",
     "p3Meta": "Live Fixes",
@@ -365,7 +365,13 @@
     "pC25Li1Html": "<strong>Ekosistem 4 Plugin Mob &amp; EliteMobs 10%:</strong> <code>EliteMobs</code> aktif dengan spawn alami <strong>10%</strong> terintegrasi bersama <code>LevelledMobs</code>, <code>InfernalMobsPlus</code>, dan <code>MythicMobs</code> (dinonaktifkan di Lobby/PvP, 0 warning wormhole, bebas label Combat Lv di atas kepala pemain).",
     "pC25Li2Html": "<strong>Nametag Mob Seragam dengan Indikator HP:</strong> Format <code>&#x2756; Badge | Nama | HP/MaxHP &#x2764; &#x2756;</code> diterapkan selaras pada mob normal, Infernal/Super Infernal (<code>MobNametagBridgeModule</code>), dan 6 Boss <code>MythicMobs</code>.",
     "pC25Li3Html": "<strong>Sistem Distribusi 622 Custom Item Admin:</strong> Perintah <code>/amgive</code>, <code>/give &lt;kategori&gt; custom</code> (vanilla <code>/give</code> tetap aman), dan Browser GUI 8 kategori dengan metadata, model, serta efek asli.",
-    "pC25Li4Html": "<strong>Keamanan Non-OP &amp; Audit Log UUID:</strong> Penerima Non-OP tetap dapat menerima hadiah melalui pengiriman langsung atau antrean atomik <code>/amorfati claim</code> saat offline/tas penuh, dilengkapi 7 permission LuckPerms khusus admin dan log UUID."
+    "pC25Li4Html": "<strong>Keamanan Non-OP &amp; Audit Log UUID:</strong> Penerima Non-OP tetap dapat menerima hadiah melalui pengiriman langsung atau antrean atomik <code>/amorfati claim</code> saat offline/tas penuh, dilengkapi 7 permission LuckPerms khusus admin dan log UUID.",
+    "pC28Title": "Chronicles // 27–28 — /vote, RP v3.6.0, MOTD RGB, Anti-Terrible & EliteMobs Buff",
+    "pC28Meta": "2026-12-24 • /vote • RP v3.6.0 • MOTD Violet–Ocean • ValhallaQualityGuard • EliteMobs ≥300 HP",
+    "pC28Li1Html": "<strong>Perintah <code>/vote</code> &amp; IP Terpadu:</strong> Ketik <code>/vote</code> di in-game untuk tautan vote resmi Minecraft-MP (hadiah harian 1&times; Key Gacha acak). Java &amp; Bedrock kini terhubung lewat <code>amorfati.raznar.net</code> (Java <code>1.21.11 – 26.4</code>, Bedrock Port <code>19132</code> versi <code>latest</code>).",
+    "pC28Li2Html": "<strong>Resource Pack v3.6.0 &amp; Perbaikan Visual Custom Items:</strong> <strong>512 item katalog</strong> tervalidasi (<code>52</code> Trinkets + <code>96</code> model <code>enchanted_book.json</code>, <code>28</code> Custom Armor BBModel &amp; <em>Destiny Helm</em>, <code>77</code> Custom Weapons, <code>21</code> Dungeon Key DnT + <code>5</code> Crate Key pixel-art, serta <em>Sword of Abyssal</em> di Destiny Crate).",
+    "pC28Li3Html": "<strong>Anti-Terrible (<code>ValhallaQualityGuard</code>):</strong> Tier kualitas <em>Terrible</em> resmi dihapus, batas bawah atribut smithing/loot di-floor agar tidak melemah di bawah vanilla, upgrade Netherite menjaga kualitas sebelumnya, dan item terdampak otomatis disembuhkan saat login.",
+    "pC28Li4Html": "<strong>MOTD RGB, Nametag Mob, EliteMobs &amp; [AFK]:</strong> MOTD gradien ungu–biru Small Caps (<code>MotdModule</code>), nametag HP hostile stabil di Paper 26.3, buff <strong>EliteMobs &ge; 300 HP</strong> beserta EXP/drop, serta indikator <code>[AFK]</code> konsisten di TAB &amp; Chat (<code>BetterChat</code>)."
   },
   "about": {
     "crumb": "About",
@@ -375,7 +381,7 @@
     "philP1Html": "<strong>AMORFATI</strong> berasal dari gagasan <em>Amor Fati</em> &mdash; menerima setiap tantangan, badai, dan perjalanan sebagai bagian yang membentuk petualang. Dalam <strong>A Song of Tide and Amber</strong>, pasang surut samudra melambangkan ketangkasan menghadapi risiko, sementara relik amber melambangkan ingatan dan progres yang terus terjaga.",
     "philP2Html": "Itulah alasan kami menjaga keberlanjutan petualangan melalui sistem <strong>Survival Last Location</strong> per UUID, agar pemain melanjutkan langkahnya tepat dari tempat terakhir mereka berhenti.",
     "visionTitle": "Visi Cross-Play Holoclub Studios",
-    "visionPHtml": "Dirancang sejak awal agar pemain PC (<code>amorfati.raznar.net</code>, 1.21.11–26.4) dan pengguna perangkat seluler atau Windows Bedrock (<code>amorfatimc.raznar.net</code>, Port <code>19132</code>) menikmati dunia RPG yang setara.",
+    "visionPHtml": "Dirancang sejak awal agar pemain PC (<code>amorfati.raznar.net</code>, 1.21.11–26.4) dan pengguna perangkat seluler atau Windows Bedrock (<code>amorfati.raznar.net</code>, Port <code>19132</code>) menikmati dunia RPG yang setara.",
     "visionLi1": "Transparansi status pembaruan agar pemain tahu mana perubahan live dan mana yang menunggu maintenance.",
     "visionLi2": "Ikon UI 9px serta navigasi ramah layar sentuh tanpa mengorbankan kelengkapan data PC.",
     "visionLi3": "Dokumentasi terpusat pada Wiki sehingga pemain baru tidak perlu menebak-nebak aturan server.",
