@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.5.0",
-    "chronicle": "Chronicles // 28",
+    "version": "2.6.0",
+    "chronicle": "Chronicles // 29 Audit",
     "lastUpdated": "2026-12-24",
     "language": "id-ID",
     "server": {
@@ -4811,7 +4811,7 @@
           "type": "prose",
           "heading": "Dunia yang Hidup Tanpa Perlu Install Mod",
           "paragraphs": [
-            "Seluruh custom biome, struktur dungeon, senjata, trinket, pet naik level, hingga 182 custom enchantment aktif (119 SuperEnchants + 58 Enchants Squared + 5 ValhallaMMO-ES) berjalan penuh di sisi server untuk pemain Java maupun Bedrock tanpa perlu memasang mod.",
+            "Seluruh custom biome, struktur dungeon, senjata, trinket, pet naik level, hingga 182 custom enchantment aktif (119 SuperEnchants + 58 Enchants Squared + 5 ValhallaMMO-ES) berjalan penuh di sisi server untuk pemain Java maupun Bedrock tanpa perlu memasang mod. Lihat katalog lengkap 314 definisi terverifikasi (termasuk Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FMM) di halaman Enchantment Encyclopedia.",
             "Batas biaya XP Anvil (\"Too Expensive!\") tetap dihapus, sementara sistem scaling kesulitan mob hanya memperhitungkan enchantment tempur aktif—enchant perkakas & utilitas seperti Efficiency, Excavation, Telekinesis, maupun Fortune bernilai 0 pada ancaman mob."
           ]
         },

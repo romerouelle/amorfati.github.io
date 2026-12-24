@@ -4,8 +4,8 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.5.0",
-    "chronicle": "Chronicles // 28",
+    "version": "2.6.0",
+    "chronicle": "Chronicles // 29 Audit",
     "lastUpdated": "2026-12-24",
     "language": "en-US",
     "server": {
@@ -4801,7 +4801,7 @@
           "type": "prose",
           "heading": "A Living World — Zero Client Mods Required",
           "paragraphs": [
-            "Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 182 active custom enchantments (119 SuperEnchants + 58 Enchants Squared + 5 ValhallaMMO-ES) run server-side for both Java and Bedrock players without client modpacks.",
+            "Every custom biome, dungeon structure, weapon, trinket, leveling pet, and all 182 active custom enchantments (119 SuperEnchants + 58 Enchants Squared + 5 ValhallaMMO-ES) run server-side for both Java and Bedrock players without client modpacks. Browse all 314 verified definitions (including Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FMM) in the Enchantment Encyclopedia.",
             "The vanilla Anvil \"Too Expensive!\" cap remains lifted, and player-based mob difficulty scaling counts genuine combat enchantments ONLY — tool & utility enchantments such as Efficiency, Excavation, Telekinesis, and Fortune add 0.0 mob threat."
           ]
         },

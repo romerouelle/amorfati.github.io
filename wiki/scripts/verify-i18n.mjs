@@ -6,6 +6,7 @@ const ROOT = process.cwd();
 const HTML_FILES = [
   'index.html',
   'wiki/index.html',
+  'wiki/enchantments/index.html',
   'guide/index.html',
   'features/index.html',
   'community/index.html',
@@ -114,7 +115,7 @@ for (const rel of HTML_FILES) {
 }
 
 // 3. Check JS tr() keys in site-shell.js and wiki/assets/app.js
-for (const rel of ['assets/js/site-shell.js', 'wiki/assets/app.js']) {
+for (const rel of ['assets/js/site-shell.js', 'wiki/assets/app.js', 'wiki/enchantments/enchantments.js']) {
   const js = fs.readFileSync(path.join(ROOT, rel), 'utf8');
   for (const m of js.matchAll(/\btr\(\s*'([^']+)'/g)) {
     const k = m[1];
@@ -301,6 +302,28 @@ function walkObj(obj, pth) {
   }
 }
 walkObj(enData, 'server-data.en.json');
+
+// 6a. Enchantment Encyclopedia DB parity & EN leak scan
+const encDbPath = path.join(ROOT, 'wiki/enchantments/data/enchantments-db.json');
+const encDbLeaks = [];
+if (fs.existsSync(encDbPath)) {
+  const encDb = JSON.parse(fs.readFileSync(encDbPath, 'utf8'));
+  const encJs = evalBundle('wiki/enchantments/data/enchantments-db.js', 'AMORFATI_ENCHANTS_DB');
+  if (JSON.stringify(encJs) !== JSON.stringify(encDb)) fail('[bundle] enchantments-db.js mismatch with enchantments-db.json');
+  const seenIds = new Set();
+  for (const e of encDb.enchantments || []) {
+    if (seenIds.has(e.internalId)) fail(`[enchantments] Duplicate internalId: ${e.internalId}`);
+    seenIds.add(e.internalId);
+    for (const f of ['description', 'effect', 'intendedEffect', 'actualEffect', 'trigger', 'compatibleItems', 'conflicts', 'obtainingMethod', 'notes']) {
+      if (!e.id?.[f] || !e.en?.[f]) fail(`[enchantments] Missing ${f} on ${e.internalId}`);
+      else scanTextForLeaks(e.en[f], `enchantments-db.json:${e.internalId}.en.${f}`, encDbLeaks);
+    }
+  }
+  console.log(`Enchantments DB: total=${encDb.meta.totalRegistered}, player=${encDb.meta.playerFacing}, technical=${encDb.meta.technicalMarkers}, EN leaks=${encDbLeaks.length}`);
+  encDbLeaks.forEach((h) => warn(`[EN-leak] ${h}`));
+} else {
+  fail('[enchantments] Missing wiki/enchantments/data/enchantments-db.json');
+}
 
 console.log(`EN leftover hits: locales=${enLocaleLeaks.length}, server-data=${enDataLeaks.length}`);
 enLocaleLeaks.forEach((h) => warn(`[EN-leak] ${h}`));

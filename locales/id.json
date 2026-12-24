@@ -27,6 +27,10 @@
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
       "description": "Filosofi AMORFATI: A Song of Tide and Amber, empat alam dunia server, serta visi lintas platform Java & Bedrock oleh Holoclub Studios."
+    },
+    "enchantments": {
+      "title": "Enchantment Encyclopedia — AMORFATI Wiki",
+      "description": "Ensiklopedia resmi 314 definisi enchantment AMORFATI (297 enchantment pemain + 17 penanda teknis) dari SuperEnchants, Enchants Squared, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FMM."
     }
   },
   "nav": {
@@ -47,6 +51,7 @@
   "footer": {
     "portLabel": "Port",
     "wiki": "Wiki",
+    "enchantments": "Enchantments",
     "resourcePack": "Resource Pack",
     "vote": "Vote"
   },
@@ -513,6 +518,65 @@
     "trinketCloseBtn": "Tutup",
     "tutAlchemy": "Alchemy",
     "tutEnchanting": "Enchanting",
-    "tutSmithing": "Smithing"
+    "tutSmithing": "Smithing",
+    "extraEncLabel": "Enchantment Encyclopedia",
+    "encBannerTitle": "Enchantment Encyclopedia Resmi (314 Definisi Terverifikasi)",
+    "encBannerBody": "Buka katalog lengkap lintas sumber (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) lengkap dengan pencarian, filter status, matriks kompatibilitas, dan audit duplikasi efek.",
+    "encBannerCta": "Buka Enchantment Encyclopedia →"
+  },
+  "enc": {
+    "crumbHome": "Home",
+    "crumbWiki": "Wiki",
+    "crumbCurrent": "Enchantment Encyclopedia",
+    "eyebrow": "Paper 26.3 · Audit Read-Only Terverifikasi · 2026-12-24",
+    "heroTitleAccent": "Enchantment",
+    "heroTitleMain": "Encyclopedia",
+    "heroSub": "Pusat dokumentasi resmi seluruh 314 definisi enchantment terverifikasi di server AMORFATI (297 enchantment pemain + 17 penanda teknis) beserta status fungsi, konflik, duplikasi efek, serta pemisahan item kustom.",
+    "backToWiki": "← Kembali ke Wiki",
+    "jumpCompat": "Matriks Kompatibilitas",
+    "jumpIssues": "Known Issues & Disabled",
+    "nav01": "Intro",
+    "nav02": "Sumber",
+    "nav08": "Pack & Plugin Lain",
+    "nav10": "Kompatibilitas",
+    "nav11": "Masalah & Nonaktif",
+    "searchPlaceholder": "Cari nama enchantment, ID, efek, item, atau sumber...",
+    "optAllSources": "Semua Sumber",
+    "optAllCats": "Semua Kategori Item",
+    "catWeapon": "Weapon (Melee)",
+    "catRanged": "Ranged (Bow/Crossbow)",
+    "catArmor": "Armor & Shield",
+    "catTool": "Tools & Mining",
+    "catFishing": "Fishing Rod",
+    "catSpecial": "Special / Utility / Marker",
+    "optAllStatus": "Semua Status",
+    "resetBtn": "Reset Filter",
+    "showTechLabel": "Tampilkan Penanda Teknis Internal (17)",
+    "emptyTitle": "Tidak ada enchantment yang cocok dengan filter saat ini.",
+    "sec01Title": "Introduction to Enchantments",
+    "introP1": "Ekosistem enchantment AMORFATI menggabungkan Vanilla Minecraft 26.3 dengan dua plugin utama (SuperEnchants dan Enchants Squared + ValhallaMMO-ES), tiga datapack ber-enchantment (Incendium Legacy, Stellarity, dan Dungeons & Taverns), serta dua sistem MagmaCore (EliteMobs dan FreeMinecraftModels). Seluruh data di halaman ini dihasilkan langsung dari file konfigurasi live dan arsip sumber resmi tanpa mengubah pengaturan server.",
+    "statusLegendTitle": "Legenda Status Audit",
+    "statusLegendBody": "PASS menandakan mekanisme inti terverifikasi; WARNING menandakan keterbatasan konfigurasi/dimensi/scaling; FAILED menandakan bug fungsi yang terbukti; DISABLED sengaja dimatikan oleh server; NOT TESTED berarti definisi terverifikasi statis tetapi belum diuji langsung dalam gameplay sesi audit ini.",
+    "sec02Title": "Enchantment Sources",
+    "sourcesIntro": "Ringkasan inventaris seluruh sumber enchantment aktif yang dideduplikasi sehingga 5 enchant ValhallaMMO-ES dan 3 ID MagmaCore bersama tidak pernah dihitung ganda.",
+    "seIntro": "131 enchantment terdaftar: 119 aktif di folder default/ dan 12 dinonaktifkan di folder disabled/. Termasuk 4 override nama live (Titan Guard, Blood Mend, Item Pull, Night Hunter) dan dukungan drag-and-drop atau /applyenchant (Bedrock).",
+    "esIntro": "60 enchantment inti (58 aktif, 2 dinonaktifkan: Wings/flight dan Soulbound) ditambah 5 enchantment jembatan ValhallaMMO-ES (Alchemic Fortitude, Forgemaster, Bloodletting, Longsword, Swiftfooted). Muncul di meja enchant mulai Lv.30 (peluang 50%, maks 5 ES per item).",
+    "vanillaIntro": "43 enchantment Vanilla yang terverifikasi pada registry Paper 26.3, termasuk Lunge (Spear) dan trio Mace (Density, Breach, Wind Burst). Sebanyak 33 enchantment di antaranya dapat diperkuat melampaui level maksimum Vanilla melalui skill Enchanting ValhallaMMO.",
+    "valScalingTitle": "Skala Level Vanilla oleh ValhallaMMO (33 Enchantment)",
+    "incIntro": "Incendium hanya menambahkan 1 definisi enchantment asli (Poison Protection). Seluruh senjata artefak, perisai, dan perlengkapan khusus Incendium lainnya bukan enchantment dan dipisahkan pada tabel khusus di bawah ini.",
+    "incNonEnchHeading": "Item & Ability Non-Enchantment Incendium",
+    "stelIntro": "8 enchantment pemain (Ambush, Critical Strike, Dune Speed, Levitation Shot, Plated, Soaring, Void Shot, Void Strike) ditambah 15 penanda teknis (6 ability senjata + 9 varian Void Pendant). Dimensi The End sementara dikunci oleh DimensionalLock.",
+    "stelNonEnchHeading": "Senjata, Spellbook, Tool & Trinket Non-Enchantment Stellarity",
+    "sec08Title": "Other Datapacks & Plugins",
+    "othersIntro": "Mencakup 17 enchantment treasure Dungeons & Taverns (+2 penanda teknis), 18 enchantment khusus gear EliteMobs, dan 14 enchantment skrip Lua unik FreeMinecraftModels (3 ID MagmaCore bersama dideduplikasi ke EliteMobs).",
+    "zeroHeading": "Datapack & Plugin Terverifikasi Tanpa Enchantment (0 Enchantment)",
+    "sec09Title": "AMORFATI Custom Enchantment Systems",
+    "amorfatiIntro": "AmorfatiCore 1.0.0 tidak membuat ID enchantment custom fiktif tersendiri (0 ID baru). Sebaliknya, plugin inti menyediakan 8 sistem manajemen, ekonomi, perlindungan, dan perbaikan live (+1 perbaikan Auto Reel yang menunggu Maintenance), terpisah dari ability senjata dan set armor kustom.",
+    "amorfatiNonEnchHeading": "Ability Equipment Custom AMORFATI (Bukan Enchantment)",
+    "sec10Title": "Compatibility & Conflicts",
+    "compatIntro": "Matriks aturan konflik, batas stacking, perbedaan perilaku Java & Bedrock, serta audit duplikasi efek lintas plugin tanpa mengubah konfigurasi server.",
+    "dupAuditHeading": "Audit Duplikasi Efek Lintas Plugin",
+    "sec11Title": "Known Issues & Disabled Enchantments",
+    "issuesIntro": "Daftar transparan seluruh bug yang ditemukan, anomali scaling YAML, perbedaan jumlah live, kunci dimensi/Elytra, serta 14 enchantment yang sengaja dinonaktifkan. Tidak ada item pemain yang dihapus otomatis."
   }
 }

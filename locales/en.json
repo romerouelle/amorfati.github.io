@@ -27,6 +27,10 @@
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
       "description": "The philosophy behind AMORFATI: A Song of Tide and Amber, our four playable realms, and Holoclub Studios' Java & Bedrock cross-play vision."
+    },
+    "enchantments": {
+      "title": "Enchantment Encyclopedia — AMORFATI Wiki",
+      "description": "Official AMORFATI catalog of 314 verified enchantment definitions (297 player-facing + 17 technical markers) across SuperEnchants, Enchants Squared, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FMM."
     }
   },
   "nav": {
@@ -47,6 +51,7 @@
   "footer": {
     "portLabel": "Port",
     "wiki": "Wiki",
+    "enchantments": "Enchantments",
     "resourcePack": "Resource Pack",
     "vote": "Vote"
   },
@@ -513,6 +518,65 @@
     "trinketCloseBtn": "Close",
     "tutAlchemy": "Alchemy",
     "tutEnchanting": "Enchanting",
-    "tutSmithing": "Smithing"
+    "tutSmithing": "Smithing",
+    "extraEncLabel": "Enchantment Encyclopedia",
+    "encBannerTitle": "Official Enchantment Encyclopedia (314 Verified Definitions)",
+    "encBannerBody": "Explore the full cross-source catalog (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) with live search, status filters, compatibility matrix, and duplicate-effect audit.",
+    "encBannerCta": "Open Enchantment Encyclopedia →"
+  },
+  "enc": {
+    "crumbHome": "Home",
+    "crumbWiki": "Wiki",
+    "crumbCurrent": "Enchantment Encyclopedia",
+    "eyebrow": "Paper 26.3 · Verified Read-Only Audit · 2026-12-24",
+    "heroTitleAccent": "Enchantment",
+    "heroTitleMain": "Encyclopedia",
+    "heroSub": "Official catalog covering 314 verified enchantment definitions on AMORFATI (297 player-facing + 17 technical markers) with functionality status, conflicts, duplicate-effect notes, and separated custom gear.",
+    "backToWiki": "← Back to Wiki",
+    "jumpCompat": "Compatibility Matrix",
+    "jumpIssues": "Known Issues & Disabled",
+    "nav01": "Intro",
+    "nav02": "Sources",
+    "nav08": "Other Packs & Plugins",
+    "nav10": "Compatibility",
+    "nav11": "Issues & Disabled",
+    "searchPlaceholder": "Search enchantment name, ID, effect, item, or source...",
+    "optAllSources": "All Sources",
+    "optAllCats": "All Item Categories",
+    "catWeapon": "Weapon (Melee)",
+    "catRanged": "Ranged (Bow/Crossbow)",
+    "catArmor": "Armor & Shield",
+    "catTool": "Tools & Mining",
+    "catFishing": "Fishing Rod",
+    "catSpecial": "Special / Utility / Marker",
+    "optAllStatus": "All Statuses",
+    "resetBtn": "Reset Filters",
+    "showTechLabel": "Show Internal Technical Markers (17)",
+    "emptyTitle": "No enchantments match the current filters.",
+    "sec01Title": "Introduction to Enchantments",
+    "introP1": "AMORFATI combines Vanilla Minecraft 26.3 with two core enchantment plugins (SuperEnchants and Enchants Squared + ValhallaMMO-ES), three enchantment-bearing datapacks (Incendium Legacy, Stellarity, and Dungeons & Taverns), and two MagmaCore systems (EliteMobs and FreeMinecraftModels). Every record comes directly from live server configs and verified source archives without modifying live server settings.",
+    "statusLegendTitle": "Audit Status Legend",
+    "statusLegendBody": "PASS confirms core mechanics verified; WARNING marks config, dimension, or level-scaling limitations; FAILED marks a proven functional bug; DISABLED is intentionally turned off; NOT TESTED means statically verified definitions not yet runtime-tested in gameplay during this audit.",
+    "sec02Title": "Enchantment Sources",
+    "sourcesIntro": "Deduplicated source inventory ensuring the 5 ValhallaMMO-ES bridge enchantments and 3 shared MagmaCore IDs are never double-counted.",
+    "seIntro": "131 registered enchantments: 119 active in default/ and 12 disabled in disabled/. Includes 4 live display-name overrides (Titan Guard, Blood Mend, Item Pull, Night Hunter) plus drag-and-drop and /applyenchant (Bedrock) support.",
+    "esIntro": "60 core enchantments (58 active, 2 disabled: Wings/flight and Soulbound) plus 5 ValhallaMMO-ES bridge enchantments (Alchemic Fortitude, Forgemaster, Bloodletting, Longsword, Swiftfooted). Appears at Enchanting Tables from Lv.30 (50% chance, max 5 ES per item).",
+    "vanillaIntro": "43 Vanilla enchantments verified in the Paper 26.3 registry, including Lunge (Spear) and the Mace trio (Density, Breach, Wind Burst). 33 of these can scale above Vanilla max levels via ValhallaMMO Enchanting Skill.",
+    "valScalingTitle": "ValhallaMMO Vanilla Level Scaling (33 Enchantments)",
+    "incIntro": "Incendium adds only 1 true enchantment definition (Poison Protection). All other Incendium artifact weapons, shields, and relics are custom items rather than enchantments and appear in the separate table below.",
+    "incNonEnchHeading": "Incendium Non-Enchantment Items & Abilities",
+    "stelIntro": "8 player enchantments (Ambush, Critical Strike, Dune Speed, Levitation Shot, Plated, Soaring, Void Shot, Void Strike) plus 15 technical markers (6 weapon-bound + 9 Void Pendant variants). The End is currently locked by DimensionalLock.",
+    "stelNonEnchHeading": "Stellarity Non-Enchantment Weapons, Spellbooks, Tools & Trinkets",
+    "sec08Title": "Other Datapacks & Plugins",
+    "othersIntro": "Covers 17 Dungeons & Taverns treasure enchantments (+2 technical markers), 18 EliteMobs gear enchantments, and 14 unique FreeMinecraftModels Lua scripts (3 shared MagmaCore IDs deduplicated under EliteMobs).",
+    "zeroHeading": "Verified Zero-Enchantment Datapacks & Plugins (0 Enchantments)",
+    "sec09Title": "AMORFATI Custom Enchantment Systems",
+    "amorfatiIntro": "AmorfatiCore 1.0.0 adds zero standalone custom enchantment IDs. Instead it delivers 8 live management, economy, protection, and fix systems (+1 staged Auto Reel fix awaiting Maintenance), separated from custom gear abilities.",
+    "amorfatiNonEnchHeading": "AMORFATI Custom Equipment Abilities (Not Enchantments)",
+    "sec10Title": "Compatibility & Conflicts",
+    "compatIntro": "Conflict rules, stacking caps, Java vs Bedrock behavior differences, and cross-plugin duplicate-effect audit without altering server configs.",
+    "dupAuditHeading": "Cross-Plugin Duplicate Effect Audit",
+    "sec11Title": "Known Issues & Disabled Enchantments",
+    "issuesIntro": "Transparent list of proven bugs, non-scaling YAML anomalies, live count mismatches, dimension/Elytra locks, and all 14 intentionally disabled enchantments. Existing player items are never auto-stripped."
   }
 }

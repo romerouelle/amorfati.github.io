@@ -118,7 +118,15 @@
       { id: 'downloads-resourcepack', num: 'RP', icon: 'download', label: tr('wiki.extraRpLabel') },
       { id: 'guidebook-v2', num: 'BK', icon: 'book', label: tr('wiki.extraBookLabel') }
     ];
-    utilNav.innerHTML = extras.map((e) => `
+    utilNav.innerHTML = `
+      <li>
+        <a href="enchantments/" class="nav-item-btn" style="text-decoration:none;color:var(--accent-gold-text,#F7E3A1);font-weight:500;">
+          <span class="nav-num">EN</span>
+          ${ICONS.sparkles}
+          <span>${esc(tr('wiki.extraEncLabel'))}</span>
+        </a>
+      </li>
+    ` + extras.map((e) => `
       <li>
         <button type="button" class="nav-item-btn ${activeRoute === e.id ? 'active' : ''}" data-route="${esc(e.id)}">
           <span class="nav-num">${esc(e.num)}</span>
@@ -262,7 +270,7 @@
       const all = wikiData.dataTables.customEnchants || [];
       const cats = ['all', 'Weapons', 'Armor & Shield', 'Tools', 'Ranged & Special', 'Volatile'];
       const label = (c) => (c === 'all' ? tr('wiki.filterAll', { count: all.length }) : c);
-      return `<section class="doc-block">${headHtml}<div class="tab-row" role="group" aria-label="${esc(tr('wiki.enchFilterAria'))}">${cats.map((c) => `<button type="button" class="tab-btn ${activeEnchCat === c ? 'active' : ''}" data-ench-cat="${esc(c)}">${esc(label(c))}</button>`).join('')}</div><div class="filter-bar"><input type="search" id="ench-filter" class="filter-input" placeholder="${esc(tr('wiki.enchSearchPlaceholder'))}" aria-label="${esc(tr('wiki.enchSearchAria'))}" /></div><div id="ench-grid" class="card-grid"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
+      return `<section class="doc-block">${headHtml}<div class="callout tone-info" style="margin-bottom:16px;"><div class="callout-title">${esc(tr('wiki.encBannerTitle'))}</div><div class="callout-body">${esc(tr('wiki.encBannerBody'))} <a href="enchantments/" style="color:var(--accent-gold-text,#F7E3A1);font-weight:600;text-decoration:underline;margin-left:4px;">${esc(tr('wiki.encBannerCta'))}</a></div></div><div class="tab-row" role="group" aria-label="${esc(tr('wiki.enchFilterAria'))}">${cats.map((c) => `<button type="button" class="tab-btn ${activeEnchCat === c ? 'active' : ''}" data-ench-cat="${esc(c)}">${esc(label(c))}</button>`).join('')}</div><div class="filter-bar"><input type="search" id="ench-filter" class="filter-input" placeholder="${esc(tr('wiki.enchSearchPlaceholder'))}" aria-label="${esc(tr('wiki.enchSearchAria'))}" /></div><div id="ench-grid" class="card-grid"></div>${blk.note ? `<p class="doc-note">${esc(blk.note)}</p>` : ''}</section>`;
     }
     if (blk.type === 'customSystemsBrowser') {
       const list = wikiData.dataTables.customSystems || [];

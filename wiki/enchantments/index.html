@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enchantment Encyclopedia — AMORFATI Wiki</title>
+  <meta name="description" content="AMORFATI Official Enchantment Encyclopedia: 314 verified enchantments across SuperEnchants, Enchants Squared, Vanilla 26.3, Incendium, Stellarity, Dungeons & Taverns, EliteMobs, and FreeMinecraftModels." />
+  <link rel="icon" type="image/x-icon" href="../../assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/design-system.css" />
+  <link rel="stylesheet" href="../../assets/css/motion.css" />
+  <link rel="stylesheet" href="enchantments.css" />
+</head>
+<body data-base="../.." data-nav="wiki" data-page-i18n="enchantments">
+  <div id="am-header"></div>
+
+  <main class="wrap enc-page-wrap">
+    <nav class="enc-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../" data-i18n="enc.crumbHome">Home</a>
+      <span aria-hidden="true">&rsaquo;</span>
+      <a href="../" data-i18n="enc.crumbWiki">Wiki</a>
+      <span aria-hidden="true">&rsaquo;</span>
+      <span style="color:var(--enc-pearl)" data-i18n="enc.crumbCurrent">Enchantment Encyclopedia</span>
+    </nav>
+
+    <!-- Masthead -->
+    <header class="enc-hero">
+      <div class="enc-hero-eyebrow" data-i18n="enc.eyebrow">Paper 26.3 · Read-Only Verified Audit · 2026-12-24</div>
+      <h1 class="enc-hero-title"><span data-i18n="enc.heroTitleAccent">Enchantment</span> <span style="color:var(--enc-pearl)" data-i18n="enc.heroTitleMain">Encyclopedia</span></h1>
+      <p class="enc-hero-sub" data-i18n="enc.heroSub">Pusat dokumentasi resmi seluruh 314 definisi enchantment terverifikasi di server AMORFATI (297 enchantment pemain + 17 penanda teknis) beserta status fungsi, konflik, duplikasi efek, serta pemisahan item kustom.</p>
+      <div class="enc-hero-actions">
+        <a href="../" class="btn-secondary" data-i18n="enc.backToWiki">&larr; Kembali ke Wiki</a>
+        <a href="#sec-compatibility" class="btn-primary" data-i18n="enc.jumpCompat">Matriks Kompatibilitas</a>
+        <a href="#sec-issues" class="btn-secondary" data-i18n="enc.jumpIssues">Known Issues &amp; Disabled</a>
+      </div>
+      <div id="enc-kpis" class="enc-kpi-grid" aria-live="polite"></div>
+    </header>
+
+    <!-- 11-Section Anchor Nav -->
+    <nav class="enc-nav-strip" aria-label="Section navigation">
+      <a class="enc-pill" href="#sec-intro"><span class="enc-pill-num">01</span><span data-i18n="enc.nav01">Intro</span></a>
+      <a class="enc-pill" href="#sec-sources"><span class="enc-pill-num">02</span><span data-i18n="enc.nav02">Sources</span></a>
+      <a class="enc-pill" href="#sec-se"><span class="enc-pill-num">03</span><span>SuperEnchants</span></a>
+      <a class="enc-pill" href="#sec-es"><span class="enc-pill-num">04</span><span>Enchants Squared</span></a>
+      <a class="enc-pill" href="#sec-vanilla"><span class="enc-pill-num">05</span><span>Vanilla 26.3</span></a>
+      <a class="enc-pill" href="#sec-incendium"><span class="enc-pill-num">06</span><span>Incendium</span></a>
+      <a class="enc-pill" href="#sec-stellarity"><span class="enc-pill-num">07</span><span>Stellarity</span></a>
+      <a class="enc-pill" href="#sec-others"><span class="enc-pill-num">08</span><span data-i18n="enc.nav08">Other Packs &amp; Plugins</span></a>
+      <a class="enc-pill" href="#sec-amorfati"><span class="enc-pill-num">09</span><span>AMORFATI Systems</span></a>
+      <a class="enc-pill" href="#sec-compatibility"><span class="enc-pill-num">10</span><span data-i18n="enc.nav10">Compatibility</span></a>
+      <a class="enc-pill" href="#sec-issues"><span class="enc-pill-num">11</span><span data-i18n="enc.nav11">Issues &amp; Disabled</span></a>
+    </nav>
+
+    <!-- Sticky Search & Multi-Filter Toolbar -->
+    <section class="enc-toolbar" aria-label="Enchantment search and filters">
+      <div class="enc-toolbar-row">
+        <div class="enc-search-wrap">
+          <svg class="enc-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="enc-search" class="enc-input" type="search" data-i18n-placeholder="enc.searchPlaceholder" placeholder="Cari nama enchantment, ID, efek, item, atau sumber..." autocomplete="off" />
+          <button type="button" id="enc-search-clear" class="enc-clear-btn" aria-label="Clear search">&times;</button>
+        </div>
+
+        <select id="enc-filter-source" class="enc-select" aria-label="Filter by source">
+          <option value="all" data-i18n="enc.optAllSources">Semua Sumber</option>
+          <option value="superenchants">SuperEnchants (131)</option>
+          <option value="enchantssquared">Enchants Squared (60)</option>
+          <option value="valhalla_es">ValhallaMMO-ES (5)</option>
+          <option value="vanilla">Vanilla 26.3 (43)</option>
+          <option value="incendium">Incendium (1)</option>
+          <option value="stellarity">Stellarity (23)</option>
+          <option value="dnt">Dungeons &amp; Taverns (19)</option>
+          <option value="elitemobs">EliteMobs (18)</option>
+          <option value="fmm">FreeMinecraftModels (14)</option>
+        </select>
+
+        <select id="enc-filter-cat" class="enc-select" aria-label="Filter by equipment category">
+          <option value="all" data-i18n="enc.optAllCats">Semua Kategori Item</option>
+          <option value="weapon" data-i18n="enc.catWeapon">Weapon (Melee)</option>
+          <option value="ranged" data-i18n="enc.catRanged">Ranged (Bow/Crossbow)</option>
+          <option value="armor" data-i18n="enc.catArmor">Armor &amp; Shield</option>
+          <option value="tool" data-i18n="enc.catTool">Tools &amp; Mining</option>
+          <option value="fishing" data-i18n="enc.catFishing">Fishing Rod</option>
+          <option value="special" data-i18n="enc.catSpecial">Special / Utility / Marker</option>
+        </select>
+
+        <select id="enc-filter-status" class="enc-select" aria-label="Filter by status">
+          <option value="all" data-i18n="enc.optAllStatus">Semua Status</option>
+          <option value="PASS">PASS</option>
+          <option value="WARNING">WARNING</option>
+          <option value="FAILED">FAILED</option>
+          <option value="DISABLED">DISABLED</option>
+          <option value="NOT TESTED">NOT TESTED</option>
+        </select>
+
+        <button type="button" id="enc-reset-btn" class="enc-reset-btn" data-i18n="enc.resetBtn">Reset Filter</button>
+      </div>
+
+      <div class="enc-toolbar-meta">
+        <span id="enc-result-count"></span>
+        <label class="enc-toggle-tech">
+          <input type="checkbox" id="enc-show-tech" checked />
+          <span data-i18n="enc.showTechLabel">Tampilkan Penanda Teknis Internal (17)</span>
+        </label>
+      </div>
+    </section>
+
+    <div id="enc-empty" class="enc-empty-state">
+      <p style="margin:0 0 12px;font-weight:600;color:var(--enc-pearl)" data-i18n="enc.emptyTitle">Tidak ada enchantment yang cocok dengan filter saat ini.</p>
+      <button type="button" id="enc-empty-reset" class="enc-reset-btn" data-i18n="enc.resetBtn">Reset Filter</button>
+    </div>
+
+    <!-- 01. Introduction -->
+    <section id="sec-intro" class="enc-section enc-static-section">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">01</span><span data-i18n="enc.sec01Title">Introduction to Enchantments</span></h2>
+      </div>
+      <p class="enc-prose" data-i18n="enc.introP1">Ekosistem enchantment AMORFATI menggabungkan Vanilla Minecraft 26.3 dengan dua plugin utama (SuperEnchants dan Enchants Squared + ValhallaMMO-ES), tiga datapack ber-enchantment (Incendium Legacy, Stellarity, dan Dungeons &amp; Taverns), serta dua sistem MagmaCore (EliteMobs dan FreeMinecraftModels). Seluruh data di halaman ini dihasilkan langsung dari file konfigurasi live dan arsip sumber resmi tanpa mengubah pengaturan server.</p>
+      <div class="enc-panel is-amber">
+        <h3 class="enc-panel-title" data-i18n="enc.statusLegendTitle">Legenda Status Audit</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <span class="enc-badge st-pass">PASS</span>
+          <span class="enc-badge st-warning">WARNING</span>
+          <span class="enc-badge st-failed">FAILED</span>
+          <span class="enc-badge st-disabled">DISABLED</span>
+          <span class="enc-badge st-not-tested">NOT TESTED</span>
+        </div>
+        <p class="enc-prose" style="margin:0;font-size:0.86rem;" data-i18n="enc.statusLegendBody">PASS menandakan mekanisme inti terverifikasi; WARNING menandakan keterbatasan konfigurasi/dimensi/scaling; FAILED menandakan bug fungsi yang terbukti; DISABLED sengaja dimatikan oleh server; NOT TESTED berarti definisi terverifikasi statis tetapi belum diuji langsung dalam gameplay sesi audit ini.</p>
+      </div>
+    </section>
+
+    <!-- 02. Enchantment Sources -->
+    <section id="sec-sources" class="enc-section enc-static-section">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">02</span><span data-i18n="enc.sec02Title">Enchantment Sources</span></h2>
+        <span class="enc-sec-count" id="enc-sources-summary"></span>
+      </div>
+      <p class="enc-prose" data-i18n="enc.sourcesIntro">Ringkasan inventaris seluruh sumber enchantment aktif yang dideduplikasi sehingga 5 enchant ValhallaMMO-ES dan 3 ID MagmaCore bersama tidak pernah dihitung ganda.</p>
+      <div id="enc-sources-table"></div>
+    </section>
+
+    <!-- 03. SuperEnchants -->
+    <section id="sec-se" class="enc-section enc-list-section" data-source-group="superenchants">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">03</span><span>SuperEnchants (v5.0.2)</span></h2>
+        <span class="enc-sec-count" id="count-superenchants"></span>
+      </div>
+      <p class="enc-prose" data-i18n="enc.seIntro">131 enchantment terdaftar: 119 aktif di folder default/ dan 12 dinonaktifkan di folder disabled/. Termasuk 4 override nama live (Titan Guard, Blood Mend, Item Pull, Night Hunter) dan dukungan drag-and-drop atau /applyenchant (Bedrock).</p>
+      <div id="grid-superenchants" class="enc-card-grid"></div>
+    </section>
+
+    <!-- 04. Enchants Squared -->
+    <section id="sec-es" class="enc-section enc-list-section" data-source-group="enchantssquared,valhalla_es">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">04</span><span>Enchants Squared &amp; ValhallaMMO-ES</span></h2>
+        <span class="enc-sec-count" id="count-es"></span>
+      </div>
+      <p class="enc-prose" data-i18n="enc.esIntro">60 enchantment inti (58 aktif, 2 dinonaktifkan: Wings/flight dan Soulbound) ditambah 5 enchantment jembatan ValhallaMMO-ES (Alchemic Fortitude, Forgemaster, Bloodletting, Longsword, Swiftfooted). Muncul di meja enchant mulai Lv.30 (peluang 50%, maks 5 ES per item).</p>
+      <div id="grid-es" class="enc-card-grid"></div>
+    </section>
+
+    <!-- 05. Vanilla 26.3 -->
+    <section id="sec-vanilla" class="enc-section enc-list-section" data-source-group="vanilla">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">05</span><span>Vanilla Enchantments (Paper 26.3)</span></h2>
+        <span class="enc-sec-count" id="count-vanilla"></span>
+      </div>
+      <p class="enc-prose" data-i18n="enc.vanillaIntro">43 enchantment Vanilla yang terverifikasi pada registry Paper 26.3, termasuk Lunge (Spear) dan trio Mace (Density, Breach, Wind Burst). Sebanyak 33 enchantment di antaranya dapat diperkuat melampaui level maksimum Vanilla melalui skill Enchanting ValhallaMMO.</p>
+      <div id="enc-vanilla-subtabs" class="enc-subtabs"></div>
+      <div id="grid-vanilla" class="enc-card-grid"></div>
+      <div class="enc-panel is-purple">
+        <h3 class="enc-panel-title" style="color:#DDD6FE" data-i18n="enc.valScalingTitle">Skala Level Vanilla oleh ValhallaMMO (33 Enchantment)</h3>
+        <div id="enc-valhalla-scalings"></div>
+      </div>
+    </section>
+
+    <!-- 06. Incendium -->
+    <section id="sec-incendium" class="enc-section enc-list-section" data-source-group="incendium">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">06</span><span>Incendium Legacy (v5.5.4+26.3)</span></h2>
+        <span class="enc-sec-count" id="count-incendium"></span>
+      </div>
+      <p class="enc-prose" data-i18n="enc.incIntro">Incendium hanya menambahkan 1 definisi enchantment asli (Poison Protection). Seluruh senjata artefak, perisai, dan perlengkapan khusus Incendium lainnya bukan enchantment dan dipisahkan pada tabel khusus di bawah ini.</p>
+      <div id="grid-incendium" class="enc-card-grid"></div>
+      <h3 class="enc-sub-heading" data-i18n="enc.incNonEnchHeading">Item &amp; Ability Non-Enchantment Incendium</h3>
+      <div id="enc-incendium-items"></div>
+    </section>
+
+    <!-- 07. Stellarity -->
+    <section id="sec-stellarity" class="enc-section enc-list-section" data-source-group="stellarity">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">07</span><span>Stellarity (6.0.1)</span></h2>
+        <span class="enc-sec-count" id="count-stellarity"></span>
+      </div>
+      <p class="enc-prose" data-i18n="enc.stelIntro">8 enchantment pemain (Ambush, Critical Strike, Dune Speed, Levitation Shot, Plated, Soaring, Void Shot, Void Strike) ditambah 15 penanda teknis (6 ability senjata + 9 varian Void Pendant). Dimensi The End sementara dikunci oleh DimensionalLock.</p>
+      <div id="grid-stellarity" class="enc-card-grid"></div>
+      <h3 class="enc-sub-heading" data-i18n="enc.stelNonEnchHeading">Senjata, Spellbook, Tool &amp; Trinket Non-Enchantment Stellarity</h3>
+      <div id="enc-stellarity-items"></div>
+    </section>
+
+    <!-- 08. Other Datapacks & Plugins -->
+    <section id="sec-others" class="enc-section enc-list-section" data-source-group="dnt,elitemobs,fmm">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">08</span><span data-i18n="enc.sec08Title">Other Datapacks &amp; Plugins</span></h2>
+        <span class="enc-sec-count" id="count-others"></span>
+      </div>
+      <p class="enc-prose" data-i18n="enc.othersIntro">Mencakup 17 enchantment treasure Dungeons &amp; Taverns (+2 penanda teknis), 18 enchantment khusus gear EliteMobs, dan 14 enchantment skrip Lua unik FreeMinecraftModels (3 ID MagmaCore bersama dideduplikasi ke EliteMobs).</p>
+      <div id="grid-others" class="enc-card-grid"></div>
+      <h3 class="enc-sub-heading" data-i18n="enc.zeroHeading">Datapack &amp; Plugin Terverifikasi Tanpa Enchantment (0 Enchantment)</h3>
+      <div id="enc-zero-table"></div>
+    </section>
+
+    <!-- 09. AMORFATI Custom Enchantment Systems -->
+    <section id="sec-amorfati" class="enc-section enc-static-section">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">09</span><span data-i18n="enc.sec09Title">AMORFATI Custom Enchantment Systems</span></h2>
+      </div>
+      <p class="enc-prose" data-i18n="enc.amorfatiIntro">AmorfatiCore 1.0.0 tidak membuat ID enchantment custom fiktif tersendiri (0 ID baru). Sebaliknya, plugin inti menyediakan 8 sistem manajemen, ekonomi, perlindungan, dan perbaikan live (+1 perbaikan Auto Reel yang menunggu Maintenance), terpisah dari ability senjata dan set armor kustom.</p>
+      <div id="enc-amorfati-systems" class="enc-system-grid"></div>
+      <h3 class="enc-sub-heading" data-i18n="enc.amorfatiNonEnchHeading">Ability Equipment Custom AMORFATI (Bukan Enchantment)</h3>
+      <div id="enc-amorfati-items"></div>
+    </section>
+
+    <!-- 10. Compatibility & Conflicts -->
+    <section id="sec-compatibility" class="enc-section enc-static-section">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">10</span><span data-i18n="enc.sec10Title">Compatibility &amp; Conflicts</span></h2>
+      </div>
+      <p class="enc-prose" data-i18n="enc.compatIntro">Matriks aturan konflik, batas stacking, perbedaan perilaku Java &amp; Bedrock, serta audit duplikasi efek lintas plugin tanpa mengubah konfigurasi server.</p>
+      <div id="enc-compat-tabs" class="enc-subtabs"></div>
+      <div id="enc-compat-table"></div>
+      <h3 class="enc-sub-heading" data-i18n="enc.dupAuditHeading">Audit Duplikasi Efek Lintas Plugin</h3>
+      <div id="enc-dup-table"></div>
+    </section>
+
+    <!-- 11. Known Issues & Disabled Enchantments -->
+    <section id="sec-issues" class="enc-section enc-static-section">
+      <div class="enc-sec-head">
+        <h2 class="enc-sec-title"><span class="enc-sec-num">11</span><span data-i18n="enc.sec11Title">Known Issues &amp; Disabled Enchantments</span></h2>
+      </div>
+      <p class="enc-prose" data-i18n="enc.issuesIntro">Daftar transparan seluruh bug yang ditemukan, anomali scaling YAML, perbedaan jumlah live, kunci dimensi/Elytra, serta 14 enchantment yang sengaja dinonaktifkan. Tidak ada item pemain yang dihapus otomatis.</p>
+      <div id="enc-issues-list" class="enc-issue-list"></div>
+    </section>
+  </main>
+
+  <div id="am-footer"></div>
+
+  <script src="../../assets/js/locales-bundle.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="../../assets/js/site-shell.js"></script>
+  <script src="../../assets/js/motion.js"></script>
+  <script src="data/enchantments-db.js"></script>
+  <script src="enchantments.js"></script>
+</body>
+</html>
