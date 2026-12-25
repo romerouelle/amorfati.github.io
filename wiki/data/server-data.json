@@ -4718,8 +4718,8 @@
           "items": [
             {
               "title": "Chronicles // 30 — MMR Fix, Staff Prefix RP v3.7.0, Power Fix, Warden/Wither, Ore ×3 & Datapack Wiki (2026-12-26)",
-              "meta": "MAINTENANCE • RP v3.7.0 • Free Elite Shrines v12 • DiscordSRV (Token Pending)",
-              "body": "1) AlonsoMmrRewardModule menjadi sumber tunggal hadiah MMR hostile mob (anti double-count & anti farm). 2) Penghapusan badge Class/Race di bawah nametag & FakePlayers, badge staff piksel eksklusif [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0) serta urutan TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Perbaikan deteksi Power ValhallaTrinkets lewat getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Opsi B), dan resep crafting/Stonecutter Diorite/Andesite/Granite. 5) Rilis dwibahasa Datapack Encyclopedia (15 datapack aktif + Free Elite Shrines v12: 49 shrine & 56 boss EliteMobs). DiscordSRV (bot ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs) menunggu pemasangan token manual."
+              "meta": "LIVE (MAINTENANCE) • RP v3.7.0 • Free Elite Shrines v12 • DiscordSRV LIVE",
+              "body": "1) AlonsoMmrRewardModule menjadi sumber tunggal hadiah MMR hostile mob (anti double-count & anti farm). 2) Penghapusan badge Class/Race di bawah nametag & FakePlayers, badge staff piksel eksklusif [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0) serta urutan TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Perbaikan deteksi Power ValhallaTrinkets lewat getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Opsi B), dan resep crafting/Stonecutter Diorite/Andesite/Granite. 5) Rilis dwibahasa Datapack Encyclopedia (15 datapack aktif + Free Elite Shrines v12: 49 shrine & 56 boss EliteMobs) serta integrasi LIVE DiscordSRV (bot ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs)."
             },
             {
               "title": "Chronicles // 27–28 — /vote, RP v3.6.0, MOTD RGB, Anti-Terrible & EliteMobs Buff (2026-12-24)",
