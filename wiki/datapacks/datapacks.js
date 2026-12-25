@@ -52,19 +52,24 @@
     const host = document.getElementById('dp-kpis');
     if (!host) return;
     const total = db.datapacks.length;
-    const active = db.datapacks.filter((d) => d.status === 'ACTIVE').length;
+    const activeDatapacks = db.meta && typeof db.meta.activeDatapacks === 'number'
+      ? db.meta.activeDatapacks
+      : db.datapacks.filter((d) => d.status === 'ACTIVE').length;
+    const contentPacks = db.meta && typeof db.meta.contentPacks === 'number'
+      ? db.meta.contentPacks
+      : 0;
     const pending = db.datapacks.filter((d) => d.status !== 'ACTIVE').length;
     const dims = new Set(db.datapacks.map((d) => d.dimension)).size;
     const items = l === 'en'
       ? [
-          [String(active), 'Active /world/datapacks/'],
-          [String(pending), 'Content Pack / Pending Auth'],
+          [String(activeDatapacks), 'Active /world/datapacks/'],
+          [String(contentPacks), pending > 0 ? 'Content Pack / Pending Auth' : 'Active Content Pack (v12)'],
           [String(dims), 'Dimension Groups'],
           [String(total), 'Documented Entries (12 Sections)']
         ]
       : [
-          [String(active), 'Datapack Aktif di Server'],
-          [String(pending), 'Content Pack / Menunggu Auth'],
+          [String(activeDatapacks), 'Datapack Aktif di Server'],
+          [String(contentPacks), pending > 0 ? 'Content Pack / Menunggu Auth' : 'Content Pack Aktif (v12)'],
           [String(dims), 'Cakupan Dimensi'],
           [String(total), 'Entri Lengkap (12 Bagian)']
         ];

@@ -986,14 +986,14 @@ window.AMORFATI_DATAPACKS_DB = {
     {
       "slug": "free-elite-shrines",
       "name": "Free Elite Shrines (Nightbreak Content Pack)",
-      "version": "Pending Auth (v0)",
+      "version": "12",
       "developer": "MagmaGuy / Nightbreak",
-      "fileName": "free_elite_shrines.yml",
-      "fileSize": "213 B (Descriptor)",
-      "status": "WAITING_FOR_APPROVAL",
+      "fileName": "free_elite_shrines.yml (49 .schem + 49 .yml)",
+      "fileSize": "49 Shrines + 56 Bosses",
+      "status": "ACTIVE",
       "statusLabel": {
-        "id": "MENUNGGU AUTH",
-        "en": "WAITING FOR APPROVAL"
+        "id": "AKTIF (CONTENT PACK)",
+        "en": "ACTIVE (CONTENT PACK)"
       },
       "category": "bosses",
       "categoryLabel": {
@@ -1008,43 +1008,43 @@ window.AMORFATI_DATAPACKS_DB = {
       "sourceUrl": "https://nightbreak.io/content/free-elite-shrines/",
       "sourceLabel": "Nightbreak — Free Elite Shrines",
       "id": {
-        "summary": "Paket konten resmi EliteMobs + BetterStructures yang menambahkan arena shrine boss. Saat ini file deskriptor terpasang (version: 0) namun skematik menunggu otorisasi Nightbreak.",
-        "officialFeatures": "Menambahkan shrine arena tematik untuk bertarung melawan mini-boss dan boss EliteMobs dengan hadiah khusus.",
-        "amorfatiChanges": "Siap dikendalikan oleh EliteShrineBossModule (HP proporsional 100.000–500.000, serangan ≤ 82,0) dan EliteShrinePlacementModule (hanya chunk lama bebas klaim 48b, jauh dari spawn >250b, jarak antar shrine ≥300b).",
-        "disabledOrUntested": "WAITING FOR APPROVAL: Skematik belum terunduh ke /plugins/BetterStructures/schematics/ karena membutuhkan /nightbreaklogin atau unggahan arsip resmi manual.",
+        "summary": "Paket konten resmi EliteMobs + BetterStructures versi 12 yang telah terunduh dan aktif: menambahkan 49 shrine boss dan 56 boss EliteMobs.",
+        "officialFeatures": "Menambahkan 49 shrine arena tematik untuk bertarung melawan 56 mini-boss dan boss EliteMobs dengan hadiah khusus.",
+        "amorfatiChanges": "Hanya Free Elite Shrines yang diaktifkan (6 pack gratis lain dinonaktifkan). Dikendalikan oleh EliteShrineBossModule (HP proporsional 100.000–500.000, serangan ≤ 82,0) dan EliteShrinePlacementModule (hanya chunk bebas klaim 48b, >250b dari spawn, jarak ≥300b).",
+        "disabledOrUntested": "Pemindaian awal /amorfati shrines scan menemukan 0 chunk termuat di >250b dari spawn (server maintenance kosong), sehingga shrine belum ditempatkan paksa di chunk lama. Generasi alami pada chunk baru aktif dan siap diuji.",
         "sections": {
-          "overview": "Free Elite Shrines adalah content pack resmi MagmaGuy (bukan datapack /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
-          "features": "Arena boss shrine terbuka dengan mekanik pertarungan EliteMobs dan drop eksklusif.",
-          "structures": "Shrine boss yang nanti ditempatkan terkendali hanya pada chunk bebas klaim dan bebas bangunan pemain.",
-          "mobsBosses": "Boss Elite Shrines diatur secara proporsional oleh AMORFATI di rentang 100.000–500.000 HP dengan damage ≤ 82,0.",
-          "itemsEquipment": "Drop senjata, armor, dan item EliteMobs ketika skematik resmi sudah diimpor.",
+          "overview": "Free Elite Shrines (v12) adalah content pack resmi MagmaGuy (di luar /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
+          "features": "49 arena boss shrine terbuka dengan mekanik pertarungan EliteMobs dan 56 konfigurasi boss khusus.",
+          "structures": "49 skematik shrine (.schem + .yml) terpasang di /plugins/BetterStructures/schematics/BetterStructures Free Elite Shrines/.",
+          "mobsBosses": "56 boss Elite Shrines diatur secara proporsional oleh AMORFATI di rentang 100.000–500.000 HP dengan damage ≤ 82,0.",
+          "itemsEquipment": "Drop senjata, armor, dan item EliteMobs dari boss shrine.",
           "enchantments": "Tidak menambahkan enchantment datapack baru (menggunakan ekosistem enchant EliteMobs yang telah didokumentasikan).",
           "lootRewards": "Loot boss EliteMobs, EXP besar, koin, serta AlonsoLeagues MMR saat kill.",
           "recipes": "Tidak menambahkan resep crafting khusus.",
-          "abilities": "Kekuatan boss EliteMobs terintegrasi dengan EliteShrineBossModule.",
-          "howToObtain": "Menunggu otorisasi admin melalui /nightbreaklogin atau unggah paket resmi ke folder imports BetterStructures/EliteMobs.",
-          "knownIssues": "File free_elite_shrines.yml saat ini berstatus version: 0 dan folder schematics/ hanya berisi ReadMe.txt sehingga penempatan shrine belum dijalankan.",
-          "compatibility": "Dirancang untuk BetterStructures + EliteMobs pada Paper 26.3."
+          "abilities": "Kekuatan 56 boss EliteMobs terintegrasi dengan EliteShrineBossModule.",
+          "howToObtain": "Jelajahi chunk Overworld baru atau tunggu penempatan terkendali admin via /amorfati shrines scan & place pada chunk bebas klaim.",
+          "knownIssues": "Di chunk lama yang sudah termuat saat maintenance, belum ada shrine ditempatkan paksa demi melindungi 113 klaim dan bangunan pemain.",
+          "compatibility": "Aktif bersama BetterStructures + EliteMobs pada Paper 26.3 dengan ResourcePackManager (2.609 mapping Bedrock)."
         }
       },
       "en": {
-        "summary": "Official EliteMobs + BetterStructures content pack adding outdoor boss shrine arenas. Descriptor is present (version: 0); schematics await Nightbreak login/import.",
-        "officialFeatures": "Adds handcrafted shrine arenas built for EliteMobs mini-boss and boss fights with exclusive loot.",
-        "amorfatiChanges": "Governed by AMORFATI's EliteShrineBossModule (proportional 100,000–500,000 HP, capped damage <= 82.0) and EliteShrinePlacementModule (existing unclaimed chunks only, >250b from spawn, 48b claim buffer, >=300b spacing).",
-        "disabledOrUntested": "WAITING FOR APPROVAL: Schematics are not yet downloaded inside /plugins/BetterStructures/schematics/ pending admin /nightbreaklogin or manual archive import.",
+        "summary": "Official EliteMobs + BetterStructures content pack (v12), now downloaded and active: adds 49 outdoor boss shrine arenas and 56 EliteMobs bosses.",
+        "officialFeatures": "Adds 49 handcrafted shrine arenas built for 56 EliteMobs mini-boss and boss fights with exclusive loot.",
+        "amorfatiChanges": "Only Free Elite Shrines is kept enabled (6 unrelated free packs disabled). Governed by EliteShrineBossModule (proportional 100,000–500,000 HP, capped damage <= 82.0) and EliteShrinePlacementModule (unclaimed chunks only, >250b from spawn, 48b claim buffer, >=300b spacing).",
+        "disabledOrUntested": "Initial /amorfati shrines scan found 0 loaded chunks >250b from spawn during empty maintenance, so no shrines were force-placed inside existing chunks yet. Natural generation on new chunks is live and pending gameplay testing.",
         "sections": {
-          "overview": "Free Elite Shrines is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",
-          "features": "Outdoor shrine boss arenas featuring EliteMobs combat powers and scaled boss drops.",
-          "structures": "Shrine arenas queued for controlled placement strictly inside unclaimed, build-free chunks.",
-          "mobsBosses": "Shrine bosses scaled proportionally by AMORFATI across 100,000–500,000 HP with outgoing damage capped <= 82.0.",
-          "itemsEquipment": "EliteMobs boss drops once the official schematic archive is imported.",
+          "overview": "Free Elite Shrines (v12) is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",
+          "features": "49 outdoor shrine boss arenas featuring EliteMobs combat powers and 56 boss configs.",
+          "structures": "49 shrine schematics (.schem + .yml) installed inside /plugins/BetterStructures/schematics/BetterStructures Free Elite Shrines/.",
+          "mobsBosses": "56 shrine bosses scaled proportionally by AMORFATI across 100,000–500,000 HP with outgoing damage capped <= 82.0.",
+          "itemsEquipment": "EliteMobs weapon, armor, and boss drops from shrine encounters.",
           "enchantments": "Adds no datapack enchantments (uses EliteMobs gear enchantments documented elsewhere).",
           "lootRewards": "EliteMobs drops, bonus EXP, currency, and AlonsoLeagues MMR upon defeat.",
           "recipes": "Adds no custom crafting recipes.",
-          "abilities": "EliteMobs boss powers stabilized by EliteShrineBossModule.",
-          "howToObtain": "Pending admin authorization via /nightbreaklogin or manual archive upload into BetterStructures/EliteMobs imports.",
-          "knownIssues": "free_elite_shrines.yml currently reports version: 0 and schematics/ only holds ReadMe.txt, so placement has not been triggered yet.",
-          "compatibility": "Targets BetterStructures + EliteMobs running on Paper 26.3."
+          "abilities": "56 EliteMobs boss power sets stabilized by EliteShrineBossModule.",
+          "howToObtain": "Explore newly generated Overworld chunks or await controlled admin placement via /amorfati shrines scan & place on unclaimed chunks.",
+          "knownIssues": "No shrines were force-placed inside loaded spawn chunks during maintenance so all 113 player claims and builds stay untouched.",
+          "compatibility": "Active on BetterStructures + EliteMobs running on Paper 26.3 with ResourcePackManager (2,609 Bedrock mappings)."
         }
       }
     }

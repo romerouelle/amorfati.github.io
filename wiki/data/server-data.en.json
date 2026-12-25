@@ -4708,8 +4708,8 @@
           "items": [
             {
               "title": "Chronicles // 30 — MMR Fix, Staff Prefixes RP v3.7.0, Power Fix, Warden/Wither, 3x Ores & Datapack Wiki (2026-12-26)",
-              "meta": "MAINTENANCE • RP v3.7.0 • 15 Datapacks Wiki • DiscordSRV & Elite Shrines (Pending Auth)",
-              "body": "1) AlonsoMmrRewardModule provides single-source hostile mob MMR rewards (anti double-count & anti-farm). 2) Removed Class/Race tags below nametags & FakePlayers, added exclusive pixel badges [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0), and sorted TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Fixed ValhallaTrinkets Power detection via getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Option B), and Diorite/Andesite/Granite crafting/Stonecutter recipes. 5) Launched bilingual Datapack Encyclopedia (15 active datapacks + 1 content pack). DiscordSRV (bot AMORFATI AEGIS) & Free Elite Shrines schematics await manual authorization."
+              "meta": "MAINTENANCE • RP v3.7.0 • Free Elite Shrines v12 • DiscordSRV (Token Pending)",
+              "body": "1) AlonsoMmrRewardModule provides single-source hostile mob MMR rewards (anti double-count & anti-farm). 2) Removed Class/Race tags below nametags & FakePlayers, added exclusive pixel badges [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0), and sorted TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Fixed ValhallaTrinkets Power detection via getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Option B), and Diorite/Andesite/Granite crafting/Stonecutter recipes. 5) Launched bilingual Datapack Encyclopedia (15 active datapacks + Free Elite Shrines v12: 49 shrines & 56 EliteMobs bosses). DiscordSRV (bot AMORFATI AEGIS) awaits manual Bot Token entry."
             },
             {
               "title": "Chronicles // 27–28 — /vote, RP v3.6.0, RGB MOTD, Anti-Terrible & EliteMobs Buff (2026-12-24)",
