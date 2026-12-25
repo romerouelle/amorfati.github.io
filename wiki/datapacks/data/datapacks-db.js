@@ -4,8 +4,8 @@ window.AMORFATI_DATAPACKS_DB = {
     "updatedAt": "2026-12-26",
     "serverVersion": "Paper 26.3",
     "activeDatapacks": 15,
-    "contentPacks": 1,
-    "totalEntries": 16
+    "contentPacks": 6,
+    "totalEntries": 21
   },
   "datapacks": [
     {
@@ -1010,41 +1010,366 @@ window.AMORFATI_DATAPACKS_DB = {
       "id": {
         "summary": "Paket konten resmi EliteMobs + BetterStructures versi 12 yang telah terunduh dan aktif: menambahkan 49 shrine boss dan 56 boss EliteMobs.",
         "officialFeatures": "Menambahkan 49 shrine arena tematik untuk bertarung melawan 56 mini-boss dan boss EliteMobs dengan hadiah khusus.",
-        "amorfatiChanges": "Hanya Free Elite Shrines yang diaktifkan (6 pack gratis lain dinonaktifkan). Dikendalikan oleh EliteShrineBossModule (HP proporsional 100.000–500.000, serangan ≤ 82,0) dan EliteShrinePlacementModule (hanya chunk bebas klaim 48b, >250b dari spawn, jarak ≥300b).",
-        "disabledOrUntested": "Pemindaian awal /amorfati shrines scan menemukan 0 chunk termuat di >250b dari spawn (server maintenance kosong), sehingga shrine belum ditempatkan paksa di chunk lama. Generasi alami pada chunk baru aktif dan siap diuji.",
+        "amorfatiChanges": "Diaktifkan bersama 5 content pack gratis BetterStructures lain (total 6 pack aktif, 277 skematik; pack musiman winterpack tetap nonaktif). Boss dikendalikan oleh EliteShrineBossModule dengan paritas penuh Ancient Blue Dragon (60.000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 / hard cap 80, incoming DR + cap 180 + cheese immunity). Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
+        "disabledOrUntested": "4/4 shrine sudah ditempatkan aman di Overworld tanpa overlap 113 klaim pemain: (-280,107,-408), (248,65,-520), (264,110,-1736), dan (1016,119,1528). Generasi alami di chunk baru juga aktif.",
         "sections": {
           "overview": "Free Elite Shrines (v12) adalah content pack resmi MagmaGuy (di luar /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
           "features": "49 arena boss shrine terbuka dengan mekanik pertarungan EliteMobs dan 56 konfigurasi boss khusus.",
           "structures": "49 skematik shrine (.schem + .yml) terpasang di /plugins/BetterStructures/schematics/BetterStructures Free Elite Shrines/.",
-          "mobsBosses": "56 boss Elite Shrines diatur secara proporsional oleh AMORFATI di rentang 100.000–500.000 HP dengan damage ≤ 82,0.",
+          "mobsBosses": "56 boss Elite Shrines diselaraskan ke paritas penuh Ancient Blue Dragon: 60.000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 (hard cap 80), dan incoming hit cap 180.",
           "itemsEquipment": "Drop senjata, armor, dan item EliteMobs dari boss shrine.",
           "enchantments": "Tidak menambahkan enchantment datapack baru (menggunakan ekosistem enchant EliteMobs yang telah didokumentasikan).",
           "lootRewards": "Loot boss EliteMobs, EXP besar, koin, serta AlonsoLeagues MMR saat kill.",
           "recipes": "Tidak menambahkan resep crafting khusus.",
           "abilities": "Kekuatan 56 boss EliteMobs terintegrasi dengan EliteShrineBossModule.",
           "howToObtain": "Jelajahi chunk Overworld baru atau tunggu penempatan terkendali admin via /amorfati shrines scan & place pada chunk bebas klaim.",
-          "knownIssues": "Di chunk lama yang sudah termuat saat maintenance, belum ada shrine ditempatkan paksa demi melindungi 113 klaim dan bangunan pemain.",
+          "knownIssues": "Seluruh 4 shrine yang terpasang telah lolos pemeriksaan AABB exact terhadap 113 klaim GriefPrevention (0 overlap). Pack musiman betterstructures_winterpack_free (7 .schem) sengaja tetap nonaktif.",
           "compatibility": "Aktif bersama BetterStructures + EliteMobs pada Paper 26.3 dengan ResourcePackManager (2.609 mapping Bedrock)."
         }
       },
       "en": {
         "summary": "Official EliteMobs + BetterStructures content pack (v12), now downloaded and active: adds 49 outdoor boss shrine arenas and 56 EliteMobs bosses.",
         "officialFeatures": "Adds 49 handcrafted shrine arenas built for 56 EliteMobs mini-boss and boss fights with exclusive loot.",
-        "amorfatiChanges": "Only Free Elite Shrines is kept enabled (6 unrelated free packs disabled). Governed by EliteShrineBossModule (proportional 100,000–500,000 HP, capped damage <= 82.0) and EliteShrinePlacementModule (unclaimed chunks only, >250b from spawn, 48b claim buffer, >=300b spacing).",
-        "disabledOrUntested": "Initial /amorfati shrines scan found 0 loaded chunks >250b from spawn during empty maintenance, so no shrines were force-placed inside existing chunks yet. Natural generation on new chunks is live and pending gameplay testing.",
+        "amorfatiChanges": "Enabled alongside 5 additional BetterStructures free content packs (6 active packs total, 277 schematics; seasonal winterpack kept disabled). Bosses are governed by EliteShrineBossModule at exact Ancient Blue Dragon parity (60,000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 / hard cap 80, incoming DR + cap 180 + cheese immunity). Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
+        "disabledOrUntested": "4/4 shrines are safely placed in Overworld with 0 overlap against all 113 player claims: (-280,107,-408), (248,65,-520), (264,110,-1736), and (1016,119,1528). Natural generation on new chunks is also live.",
         "sections": {
           "overview": "Free Elite Shrines (v12) is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",
           "features": "49 outdoor shrine boss arenas featuring EliteMobs combat powers and 56 boss configs.",
           "structures": "49 shrine schematics (.schem + .yml) installed inside /plugins/BetterStructures/schematics/BetterStructures Free Elite Shrines/.",
-          "mobsBosses": "56 shrine bosses scaled proportionally by AMORFATI across 100,000–500,000 HP with outgoing damage capped <= 82.0.",
+          "mobsBosses": "56 shrine bosses synced directly to Ancient Blue Dragon parity: 60,000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 (hard cap 80), and incoming hit cap 180.",
           "itemsEquipment": "EliteMobs weapon, armor, and boss drops from shrine encounters.",
           "enchantments": "Adds no datapack enchantments (uses EliteMobs gear enchantments documented elsewhere).",
           "lootRewards": "EliteMobs drops, bonus EXP, currency, and AlonsoLeagues MMR upon defeat.",
           "recipes": "Adds no custom crafting recipes.",
           "abilities": "56 EliteMobs boss power sets stabilized by EliteShrineBossModule.",
           "howToObtain": "Explore newly generated Overworld chunks or await controlled admin placement via /amorfati shrines scan & place on unclaimed chunks.",
-          "knownIssues": "No shrines were force-placed inside loaded spawn chunks during maintenance so all 113 player claims and builds stay untouched.",
+          "knownIssues": "All 4 placed shrines passed exact AABB verification against all 113 GriefPrevention claims (0 overlap). Seasonal pack betterstructures_winterpack_free (7 .schem) stays intentionally disabled.",
           "compatibility": "Active on BetterStructures + EliteMobs running on Paper 26.3 with ResourcePackManager (2,609 Bedrock mappings)."
+        }
+      }
+    },
+    {
+      "slug": "betterstructures-103-default",
+      "name": "BetterStructures 103 Default Structures",
+      "version": "5",
+      "developer": "MagmaGuy / Nightbreak",
+      "fileName": "103_default_structures.yml (103 .schem + 103 .yml)",
+      "fileSize": "103 Schematics",
+      "status": "ACTIVE",
+      "statusLabel": {
+        "id": "AKTIF (CONTENT PACK)",
+        "en": "ACTIVE (CONTENT PACK)"
+      },
+      "category": "dungeons",
+      "categoryLabel": {
+        "id": "Dungeons & Structures",
+        "en": "Dungeons & Structures"
+      },
+      "dimension": "multi",
+      "dimensionLabel": {
+        "id": "Multi-Dimensi",
+        "en": "Multi-Dimension"
+      },
+      "sourceUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "sourceLabel": "BetterStructures — Default Structures",
+      "id": {
+        "summary": "Paket bawaan BetterStructures berisi 103 struktur permukaan, bawah tanah, dan landmark eksplorasi di seluruh bioma.",
+        "officialFeatures": "Menambahkan 103 bangunan siap pakai untuk chunk baru lengkap dengan chest loot BetterStructures.",
+        "amorfatiChanges": "Diaktifkan di Chronicles // 30 untuk memperkaya variasi eksplorasi (>60 skematik sesuai permintaan). Dinonaktifkan di world Lobby (fishing) dan pvp_arenas.",
+        "disabledOrUntested": "Hanya muncul alami pada chunk baru; gameplay menyeluruh tiap struktur belum diuji satu per satu.",
+        "sections": {
+          "overview": "Paket struktur inti BetterStructures (v5).",
+          "features": "103 struktur tersebar di berbagai bioma.",
+          "structures": "103 file .schem/.yml di /plugins/BetterStructures/schematics/103_default_structures/.",
+          "mobsBosses": "Spawner vanilla/terintegrasi sistem mob AMORFATI.",
+          "itemsEquipment": "Loot peti eksplorasi standar BetterStructures.",
+          "enchantments": "Tidak menambahkan enchantment baru.",
+          "lootRewards": "Material eksplorasi dan item dungeon.",
+          "recipes": "Tidak ada resep baru.",
+          "abilities": "Tidak ada ability khusus.",
+          "howToObtain": "Jelajahi chunk baru di luar area klaim pemain.",
+          "knownIssues": "Aman terhadap 113 klaim pemain (tidak meregenerasi chunk lama).",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      },
+      "en": {
+        "summary": "Core BetterStructures pack adding 103 surface, underground, and landmark exploration builds across biomes.",
+        "officialFeatures": "Adds 103 handcrafted structures on newly generated chunks with BetterStructures loot chests.",
+        "amorfatiChanges": "Enabled in Chronicles // 30 to expand exploration variety (>60 requested schematics). Disabled inside Lobby (fishing) and pvp_arenas.",
+        "disabledOrUntested": "Generates only on new chunks; individual gameplay testing of all 103 structures remains pending.",
+        "sections": {
+          "overview": "Core BetterStructures default structure collection (v5).",
+          "features": "103 biome-distributed landmarks and ruins.",
+          "structures": "103 .schem/.yml files in /plugins/BetterStructures/schematics/103_default_structures/.",
+          "mobsBosses": "Standard mobs integrated with AMORFATI scaling.",
+          "itemsEquipment": "Standard BetterStructures exploration loot.",
+          "enchantments": "Adds no new enchantments.",
+          "lootRewards": "Exploration supplies and chest rewards.",
+          "recipes": "No custom recipes.",
+          "abilities": "No standalone abilities.",
+          "howToObtain": "Explore newly generated chunks outside player claims.",
+          "knownIssues": "Safe for all 113 player claims (never regenerates existing chunks).",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      }
+    },
+    {
+      "slug": "caves-and-lost-civilizations-free",
+      "name": "Caves & Lost Civilizations (Free)",
+      "version": "3",
+      "developer": "MagmaGuy / Nightbreak",
+      "fileName": "caves_and_lost_civilizations_free.yml (49 .schem + 49 .yml)",
+      "fileSize": "49 Schematics",
+      "status": "ACTIVE",
+      "statusLabel": {
+        "id": "AKTIF (CONTENT PACK)",
+        "en": "ACTIVE (CONTENT PACK)"
+      },
+      "category": "dungeons",
+      "categoryLabel": {
+        "id": "Dungeons & Structures",
+        "en": "Dungeons & Structures"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld",
+        "en": "Overworld"
+      },
+      "sourceUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "sourceLabel": "Nightbreak — Caves & Lost Civilizations",
+      "id": {
+        "summary": "Paket gratis BetterStructures berisi 49 reruntuhan peradaban kuno dan struktur gua bawah tanah.",
+        "officialFeatures": "Menghadirkan 49 reruntuhan bawah tanah dan struktur gua atmosferik untuk eksplorasi mining.",
+        "amorfatiChanges": "Diaktifkan di Chronicles // 30. Dinonaktifkan di world Lobby (fishing) dan pvp_arenas; aman terhadap 113 klaim pemain.",
+        "disabledOrUntested": "Hanya muncul di chunk baru; uji visual menyeluruh belum dilakukan pada seluruh varian.",
+        "sections": {
+          "overview": "Paket gua dan reruntuhan kuno v3.",
+          "features": "49 struktur bertema peradaban hilang.",
+          "structures": "49 file .schem/.yml di /plugins/BetterStructures/schematics/caves_and_lost_civilizations_free/.",
+          "mobsBosses": "Mengikuti scaling mob dungeon AMORFATI.",
+          "itemsEquipment": "Loot peti eksplorasi bawah tanah.",
+          "enchantments": "Tidak ada enchantment baru.",
+          "lootRewards": "Supply eksplorasi dan harta gua.",
+          "recipes": "Tidak ada resep baru.",
+          "abilities": "Tidak ada ability khusus.",
+          "howToObtain": "Menjelajahi gua Overworld pada chunk baru.",
+          "knownIssues": "Chunk lama dan klaim pemain 100% aman.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      },
+      "en": {
+        "summary": "Free BetterStructures pack featuring 49 underground ruins and lost civilization caverns.",
+        "officialFeatures": "Adds 49 atmospheric cave builds and ancient ruins that enrich underground exploration.",
+        "amorfatiChanges": "Enabled in Chronicles // 30. Disabled in Lobby (fishing) and pvp_arenas; preserves all 113 player claims.",
+        "disabledOrUntested": "Generates on newly created chunks only; full per-variant testing pending.",
+        "sections": {
+          "overview": "Ancient caves and ruins expansion (v3).",
+          "features": "49 subterranean exploration builds.",
+          "structures": "49 .schem/.yml files in /plugins/BetterStructures/schematics/caves_and_lost_civilizations_free/.",
+          "mobsBosses": "Follows AMORFATI dungeon mob scaling.",
+          "itemsEquipment": "Underground exploration chest loot.",
+          "enchantments": "No new enchantments.",
+          "lootRewards": "Cave loot and adventure supplies.",
+          "recipes": "No custom recipes.",
+          "abilities": "No standalone abilities.",
+          "howToObtain": "Explore newly generated Overworld caves.",
+          "knownIssues": "Existing chunks and player claims remain 100% untouched.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      }
+    },
+    {
+      "slug": "betterstructures-exploration-pack",
+      "name": "BetterStructures Exploration Pack",
+      "version": "6",
+      "developer": "MagmaGuy / Nightbreak",
+      "fileName": "exploration_pack.yml (49 .schem + 49 .yml)",
+      "fileSize": "49 Schematics",
+      "status": "ACTIVE",
+      "statusLabel": {
+        "id": "AKTIF (CONTENT PACK)",
+        "en": "ACTIVE (CONTENT PACK)"
+      },
+      "category": "worldgen",
+      "categoryLabel": {
+        "id": "Worldgen",
+        "en": "Worldgen"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld",
+        "en": "Overworld"
+      },
+      "sourceUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "sourceLabel": "Nightbreak — Exploration Pack",
+      "id": {
+        "summary": "Paket eksplorasi resmi BetterStructures berisi 49 bangunan permukaan dan landmark perjalanan.",
+        "officialFeatures": "Menyajikan 49 struktur tematik baru di permukaan Overworld lengkap dengan variasi bioma.",
+        "amorfatiChanges": "Diaktifkan di Chronicles // 30. Pack musiman winterpack_free (7 .schem) tetap dinonaktifkan.",
+        "disabledOrUntested": "Hanya ter-generate pada chunk baru di luar Lobby/PvP.",
+        "sections": {
+          "overview": "Paket eksplorasi permukaan v6.",
+          "features": "49 struktur perjalanan permukaan.",
+          "structures": "49 file .schem/.yml di /plugins/BetterStructures/schematics/exploration/.",
+          "mobsBosses": "Mob standar sesuai sistem difficulty AMORFATI.",
+          "itemsEquipment": "Loot peti BetterStructures.",
+          "enchantments": "Tidak ada enchantment baru.",
+          "lootRewards": "Supplies eksplorasi permukaan.",
+          "recipes": "Tidak ada resep baru.",
+          "abilities": "Tidak ada ability khusus.",
+          "howToObtain": "Jelajahi chunk Overworld baru.",
+          "knownIssues": "Tidak mengubah chunk lama atau klaim pemain.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      },
+      "en": {
+        "summary": "Official BetterStructures exploration pack delivering 49 surface landmarks and journey stops.",
+        "officialFeatures": "Adds 49 biome-matched surface structures across Overworld exploration routes.",
+        "amorfatiChanges": "Enabled in Chronicles // 30. Seasonal winterpack_free (7 .schem) remains disabled.",
+        "disabledOrUntested": "Spawns exclusively on new chunks outside Lobby/PvP.",
+        "sections": {
+          "overview": "Surface exploration structure pack (v6).",
+          "features": "49 surface landmark builds.",
+          "structures": "49 .schem/.yml files in /plugins/BetterStructures/schematics/exploration/.",
+          "mobsBosses": "Standard hostiles governed by AMORFATI difficulty.",
+          "itemsEquipment": "BetterStructures chest loot.",
+          "enchantments": "No new enchantments.",
+          "lootRewards": "Overworld exploration supplies.",
+          "recipes": "No custom recipes.",
+          "abilities": "No standalone abilities.",
+          "howToObtain": "Explore newly generated Overworld terrain.",
+          "knownIssues": "Existing chunks and player claims stay untouched.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      }
+    },
+    {
+      "slug": "dungeoneering-modules-free",
+      "name": "Dungeoneering Modules (Free)",
+      "version": "3",
+      "developer": "MagmaGuy / Nightbreak",
+      "fileName": "dungeoneering_modules_free.yml (15 .schem + 15 .yml)",
+      "fileSize": "15 Modules",
+      "status": "ACTIVE",
+      "statusLabel": {
+        "id": "AKTIF (CONTENT PACK)",
+        "en": "ACTIVE (CONTENT PACK)"
+      },
+      "category": "dungeons",
+      "categoryLabel": {
+        "id": "Dungeons & Structures",
+        "en": "Dungeons & Structures"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld",
+        "en": "Overworld"
+      },
+      "sourceUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "sourceLabel": "Nightbreak — Dungeoneering Modules",
+      "id": {
+        "summary": "15 modul ruangan dungeon prosedural BetterStructures untuk memperkaya lorong dan ruang tantangan bawah tanah.",
+        "officialFeatures": "Menyediakan 15 modul ruangan dungeon yang dapat dirangkai otomatis pada generasi dungeon baru.",
+        "amorfatiChanges": "Diaktifkan di Chronicles // 30 bersama pack Tommyknockers (total 27 modul dungeon).",
+        "disabledOrUntested": "Hanya muncul pada generasi dungeon modular di chunk baru.",
+        "sections": {
+          "overview": "Paket modul dungeon prosedural v3.",
+          "features": "15 modul ruangan modular.",
+          "structures": "15 file .schem/.yml di /plugins/BetterStructures/modules/dungeoneering_modules_free/.",
+          "mobsBosses": "Mob dungeon mengikuti AMORFATI scaling.",
+          "itemsEquipment": "Loot peti modular BetterStructures.",
+          "enchantments": "Tidak ada enchantment baru.",
+          "lootRewards": "Harta dungeon modular.",
+          "recipes": "Tidak ada resep baru.",
+          "abilities": "Tidak ada ability khusus.",
+          "howToObtain": "Temukan dungeon modular di chunk Overworld baru.",
+          "knownIssues": "Aman terhadap chunk lama dan 113 klaim pemain.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      },
+      "en": {
+        "summary": "15 procedural BetterStructures dungeon modules expanding underground rooms and corridors.",
+        "officialFeatures": "Provides 15 modular rooms assembled automatically during new dungeon generation.",
+        "amorfatiChanges": "Enabled in Chronicles // 30 alongside Tommyknockers (27 dungeon modules total).",
+        "disabledOrUntested": "Appears in modular dungeons inside newly generated chunks only.",
+        "sections": {
+          "overview": "Procedural dungeoneering module pack (v3).",
+          "features": "15 interlocking room modules.",
+          "structures": "15 .schem/.yml files in /plugins/BetterStructures/modules/dungeoneering_modules_free/.",
+          "mobsBosses": "Dungeon mobs follow AMORFATI scaling.",
+          "itemsEquipment": "Modular BetterStructures chest loot.",
+          "enchantments": "No new enchantments.",
+          "lootRewards": "Modular dungeon rewards.",
+          "recipes": "No custom recipes.",
+          "abilities": "No standalone abilities.",
+          "howToObtain": "Explore modular dungeons in new Overworld chunks.",
+          "knownIssues": "Existing chunks and all 113 player claims remain untouched.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      }
+    },
+    {
+      "slug": "tommyknockers-modules-free",
+      "name": "Tommyknockers Modules (Free)",
+      "version": "2",
+      "developer": "MagmaGuy / Nightbreak",
+      "fileName": "tommyknockers_modules_free.yml (12 .schem + 12 .yml)",
+      "fileSize": "12 Modules",
+      "status": "ACTIVE",
+      "statusLabel": {
+        "id": "AKTIF (CONTENT PACK)",
+        "en": "ACTIVE (CONTENT PACK)"
+      },
+      "category": "dungeons",
+      "categoryLabel": {
+        "id": "Dungeons & Structures",
+        "en": "Dungeons & Structures"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld",
+        "en": "Overworld"
+      },
+      "sourceUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "sourceLabel": "Nightbreak — Tommyknockers Modules",
+      "id": {
+        "summary": "12 modul tambang bawah tanah bertema Tommyknockers untuk ekspansi dungeon modular BetterStructures.",
+        "officialFeatures": "Menambahkan 12 modul terowongan dan ruang tambang yang dirangkai otomatis pada chunk baru.",
+        "amorfatiChanges": "Diaktifkan di Chronicles // 30. Pack musiman winterpack_free (7 .schem) tetap nonaktif.",
+        "disabledOrUntested": "Hanya ter-generate pada dungeon modular di chunk baru.",
+        "sections": {
+          "overview": "Paket modul tambang Tommyknockers v2.",
+          "features": "12 modul lorong tambang modular.",
+          "structures": "12 file .schem/.yml di /plugins/BetterStructures/modules/Betterstructures Tommyknockers Free Pack/.",
+          "mobsBosses": "Mob mengikuti sistem scaling AMORFATI.",
+          "itemsEquipment": "Loot tambang BetterStructures.",
+          "enchantments": "Tidak ada enchantment baru.",
+          "lootRewards": "Supplies dan peti eksplorasi tambang.",
+          "recipes": "Tidak ada resep baru.",
+          "abilities": "Tidak ada ability khusus.",
+          "howToObtain": "Temukan jaringan tambang modular di chunk Overworld baru.",
+          "knownIssues": "Aman terhadap chunk lama dan 113 klaim pemain.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      },
+      "en": {
+        "summary": "12 mine-themed Tommyknockers dungeon modules for BetterStructures procedural dungeons.",
+        "officialFeatures": "Adds 12 interlocking mine shaft and chamber modules on newly generated chunks.",
+        "amorfatiChanges": "Enabled in Chronicles // 30. Seasonal winterpack_free (7 .schem) remains disabled.",
+        "disabledOrUntested": "Spawns inside modular dungeons in new chunks only.",
+        "sections": {
+          "overview": "Tommyknockers mine module pack (v2).",
+          "features": "12 subterranean mine modules.",
+          "structures": "12 .schem/.yml files in /plugins/BetterStructures/modules/Betterstructures Tommyknockers Free Pack/.",
+          "mobsBosses": "Follows AMORFATI hostile scaling.",
+          "itemsEquipment": "BetterStructures mine chest loot.",
+          "enchantments": "No new enchantments.",
+          "lootRewards": "Mine exploration chest rewards.",
+          "recipes": "No custom recipes.",
+          "abilities": "No standalone abilities.",
+          "howToObtain": "Discover modular mine networks in new Overworld chunks.",
+          "knownIssues": "Existing chunks and all 113 player claims remain safe.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
         }
       }
     }

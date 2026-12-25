@@ -5,8 +5,8 @@
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
     "version": "2.6.0",
-    "chronicle": "Chronicles // 29 Audit",
-    "lastUpdated": "2026-12-24",
+    "chronicle": "Chronicles // 30 Live (Maintenance)",
+    "lastUpdated": "2026-12-26",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -673,9 +673,9 @@
       {
         "id": "wave",
         "name": "Wave Crate",
-        "priceNormal": "$20,000",
-        "priceVip": "$18,000",
-        "note": "Tier entry-level ($20,000 | VIP $18,000) berisi 10 senjata kustom awal, 6 Trinket dasar, 4 buku Custom Enchant, 2 Armor Tidewatcher/Coralstrider, mineral pemula, Balance, Skill EXP & Rank Points.",
+        "priceNormal": "$50,000",
+        "priceVip": "$45,000",
+        "note": "Tier entry-level ($50,000 | VIP $45,000 | key: wave_v2 | tukar key lama +$30,000) berisi senjata kustom awal, Trinket dasar, buku Custom Enchant, Armor Tidewatcher/Coralstrider, Balance 2×, Skill EXP 2× & Rank Points 2× (0 ore/resource mentah; 32 reward aktif, bobot 1000).",
         "categories": {
           "swords": [
             "Candy Cane Sword (Dmg +4.0 | 1.60/s — Sweet Blessing)",
@@ -699,9 +699,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Tidewatcher Helm (+3 Armor | +2 Toughness | +2 Max Health | Protection III • Respiration III • Aqua Affinity • Unbreaking III)",
-            "🛡 [Armor Signature] Coralstrider Boots (+3 Armor | +2 Toughness | +5% Movement Speed | Protection III • Depth Strider III • Feather Falling III • Unbreaking III)",
-            "4x Diamond",
-            "12x Amethyst Shard"
+            "🛡 [Armor Signature] Coralstrider Boots (+3 Armor | +2 Toughness | +5% Movement Speed | Protection III • Depth Strider III • Feather Falling III • Unbreaking III)"
           ],
           "utility": [
             "📖 [Auto Reel] Otomatis menarik pancing saat ikan menyambar",
@@ -715,18 +713,18 @@
             "12x Gold Ingot"
           ],
           "stats": [
-            "5,000 Balance",
-            "+500 Mining EXP",
-            "+25 Rank Points"
+            "10,000 Balance",
+            "+1,000 Mining EXP",
+            "+50 Rank Points"
           ]
         }
       },
       {
         "id": "amber",
         "name": "Amber Crate",
-        "priceNormal": "$40,000",
-        "priceVip": "$36,000",
-        "note": "Tier petualang ($40,000 | VIP $36,000) berisi 10 senjata menengah, 7 Trinket stat tempur, 5 buku Custom Enchant, 2 Armor Ambercrest/Galebound, Quartz/Amethyst/Diamond, Balance & EXP.",
+        "priceNormal": "$100,000",
+        "priceVip": "$90,000",
+        "note": "Tier petualang ($100,000 | VIP $90,000 | key: amber_v2 | tukar key lama +$60,000) berisi senjata menengah, Trinket stat tempur, buku Custom Enchant, Armor Ambercrest/Galebound, Balance 2×, EXP 2× & Rank Points 2× (0 ore/resource mentah; 36 reward aktif, bobot 1000).",
         "categories": {
           "swords": [
             "Exotic Scimitar (Dmg +5.0 | 2.00/s — Sand Dance)",
@@ -751,9 +749,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Ambercrest Cuirass (+8 Armor | +3 Toughness | +2 Max Health | Protection IV • Unbreaking III)",
-            "🛡 [Armor Signature] Galebound Greaves (+6 Armor | +2 Toughness | +6% Movement Speed | Protection IV • Swift Sneak II • Unbreaking III)",
-            "8x Diamond",
-            "3x Emerald Block"
+            "🛡 [Armor Signature] Galebound Greaves (+6 Armor | +2 Toughness | +6% Movement Speed | Protection IV • Swift Sneak II • Unbreaking III)"
           ],
           "utility": [
             "📖 [Timber] Menebang seluruh pohon sekaligus dalam 1 tebasan",
@@ -765,18 +761,18 @@
           ],
           "common": [],
           "stats": [
-            "12,000 Balance",
-            "+1,000 Smithing EXP",
-            "+50 Rank Points"
+            "24,000 Balance",
+            "+2,000 Smithing EXP",
+            "+100 Rank Points"
           ]
         }
       },
       {
         "id": "echo",
         "name": "Echo Crate",
-        "priceNormal": "$60,000",
-        "priceVip": "$54,000",
-        "note": "Tier lanjutan ($60,000 | VIP $54,000) berisi 10 senjata DPS menengah-tinggi, 7 Trinket ofensif/utilitas, 4 buku Custom Enchant, 2 Armor Abyssal/Deepwalker, Echo Shard/Ancient Debris, Balance & EXP.",
+        "priceNormal": "$150,000",
+        "priceVip": "$135,000",
+        "note": "Tier lanjutan ($150,000 | VIP $135,000 | key: echo_v2 | tukar key lama +$90,000) berisi senjata DPS menengah-tinggi, Trinket ofensif/utilitas, buku Custom Enchant, Armor Abyssal/Deepwalker, Balance 2×, EXP 2× & Rank Points 2× (0 ore/resource mentah; 37 reward aktif, bobot 1000).",
         "categories": {
           "swords": [
             "Falcon Blade (Dmg +6.0 | 1.80/s — Falcon Dive)",
@@ -801,9 +797,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Abyssal Tidebreaker Helm (+3 Armor | +3 Toughness | +3 Max HP | +10% Oxygen | Protection IV • Respiration III • Unbreaking III • Mending)",
-            "🛡 [Armor Signature] Deepwalker Boots (+3 Armor | +3 Toughness | +8% Movement Speed | Protection IV • Depth Strider III • Feather Falling IV • Unbreaking III)",
-            "2x Ancient Debris",
-            "2x Diamond Block"
+            "🛡 [Armor Signature] Deepwalker Boots (+3 Armor | +3 Toughness | +8% Movement Speed | Protection IV • Depth Strider III • Feather Falling IV • Unbreaking III)"
           ],
           "utility": [
             "📖 [Veinminer III] Menambang urat ore maksimal (32 blok sekaligus)",
@@ -815,18 +809,18 @@
           ],
           "common": [],
           "stats": [
-            "20,000 Balance",
-            "+1,600 Light Weapons EXP",
-            "+85 Rank Points"
+            "40,000 Balance",
+            "+3,200 Light Weapons EXP",
+            "+170 Rank Points"
           ]
         }
       },
       {
         "id": "lumina",
         "name": "Lumina Crate",
-        "priceNormal": "$80,000",
-        "priceVip": "$72,000",
-        "note": "Tier elite ($80,000 | VIP $72,000) berisi 10 senjata papan atas, 8 Trinket kelas atas (Artemis, Athena, Narya, Magnus), 3 buku Custom Enchant, 2 Armor Lumina/Tempest, Netherite Material & +150 Rank Points.",
+        "priceNormal": "$200,000",
+        "priceVip": "$180,000",
+        "note": "Tier elite ($200,000 | VIP $180,000 | key: lumina_v2 | tukar key lama +$120,000) berisi senjata papan atas, Trinket kelas atas (Artemis, Athena, Narya, Magnus), buku Custom Enchant, Armor Lumina/Tempest, Balance 2×, EXP 2× & +260 Rank Points (0 ore/resource mentah; 36 reward aktif, bobot 1000).",
         "categories": {
           "swords": [
             "Light Bane (Dmg +7.0 | 1.60/s — Holy Burst)",
@@ -852,9 +846,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Lumina Starforged Aegis (+8 Armor | +4 Toughness | +4 Max HP | +15% KB Res | Protection IV • Unbreaking III • Mending)",
-            "🛡 [Armor Signature] Tempest Greaves (+8 Armor | +3 Toughness | +8% Speed | +10% KB Res | Protection IV • Swift Sneak III • Unbreaking III • Mending)",
-            "1x Netherite Ingot",
-            "3x Diamond Block"
+            "🛡 [Armor Signature] Tempest Greaves (+8 Armor | +3 Toughness | +8% Speed | +10% KB Res | Protection IV • Swift Sneak III • Unbreaking III • Mending)"
           ],
           "utility": [
             "📖 [Healthsteal II] Mencuri HP lawan setiap serangan mengenai target",
@@ -865,18 +857,18 @@
           ],
           "common": [],
           "stats": [
-            "30,000 Balance",
-            "+2,400 Global Power EXP",
-            "+130 Rank Points"
+            "60,000 Balance",
+            "+4,800 Global Power EXP",
+            "+260 Rank Points"
           ]
         }
       },
       {
         "id": "destiny",
         "name": "Destiny Crate",
-        "priceNormal": "$100,000",
-        "priceVip": "$90,000",
-        "note": "Tier puncak ($100,000 | VIP $90,000) berisi 10 senjata terkuat (Omega, Cataclysm, Twilight), 8 Trinket dewa (Fury, Kratos, Hermes, Erinle, Juggernaut, Deathbringer), 4 buku Custom Enchant puncak, 2 Armor Destiny/Tide & Amber Crown, Netherite & +200 Rank Points.",
+        "priceNormal": "$250,000",
+        "priceVip": "$225,000",
+        "note": "Tier puncak ($250,000 | VIP $225,000 | key: destiny_v2 | tukar key lama +$150,000) berisi senjata terkuat + Sword of Abyssal (Peerless), Trinket dewa (Fury, Kratos, Hermes, Erinle, Juggernaut, Deathbringer), buku Custom Enchant puncak, Armor Destiny/Tide & Amber Crown, 10x Enchanted Golden Apple, Balance 2×, EXP 2× & +400 Rank Points (0 ore/resource mentah; 38 reward aktif, bobot 1000).",
         "categories": {
           "swords": [
             "Katana (Dmg +7.5 | 1.80/s — Iaido Strike)",
@@ -903,8 +895,7 @@
           "materials": [
             "🛡 [Armor Signature] Crown of Tide and Amber (+4 Armor | +4 Toughness | +6 Max HP | +10% KB Res | Protection IV • Respiration III • Aqua Affinity • Unbreaking III • Mending)",
             "🛡 [Armor Signature] Destiny Leviathan Aegis (+12 Armor | +4 Toughness | +6 Max HP | +15% KB Res | Protection IV • Unbreaking III • Mending)",
-            "2x Netherite Ingot",
-            "4x Ancient Debris"
+            "10x Enchanted Golden Apple"
           ],
           "utility": [
             "📖 [Last Stand III] Perisai Absorption & Resistance otomatis saat HP <= 30%",
@@ -915,9 +906,9 @@
           ],
           "common": [],
           "stats": [
-            "45,000 Balance",
-            "+3,500 Global Power EXP",
-            "+200 Rank Points"
+            "90,000 Balance",
+            "+7,000 Global Power EXP",
+            "+400 Rank Points"
           ]
         }
       }
@@ -3957,7 +3948,7 @@
           "type": "prose",
           "heading": "Sistem Gacha Crate Chronicles // 16",
           "paragraphs": [
-            "AMORFATI menyediakan 5 tier Gacha Crate di Lobby (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 — VIP diskon 10%). Setiap tier memiliki tepat 30 pilihan hadiah berbeda (total 150 hadiah aktif) tanpa item eksplorasi/boss unik.",
+            "AMORFATI menyediakan 5 tier Gacha Crate di Lobby (Wave $50,000, Amber $100,000, Echo $150,000, Lumina $200,000, Destiny $250,000 — VIP diskon 10%). Sejak Chronicles // 29, 48 reward ore/resource mentah telah dihapus sehingga tersisa 179 reward aktif (bobot 1000.00 per crate), dengan Balance/EXP/Rank Point 2×, Enchanted Golden Apple 10× (Destiny), serta key lama yang dapat ditukar melalui selisih harga.",
             "Reward pool didominasi item eksklusif AMORFATI: 50 senjata /swords tersortir ketat berdasarkan DPS & skill, seluruh 36 Trinket (/trinkets), 20 Custom Enchantment Books (/sebooks), dan 10 AMORFATI Signature Oceanic Armor, dilengkapi Balance, RPG Skill EXP, League Rank Points, serta material progresi."
           ]
         },
@@ -4719,7 +4710,12 @@
             {
               "title": "Chronicles // 30 — MMR Fix, Staff Prefix RP v3.7.0, Power Fix, Warden/Wither, Ore ×3 & Datapack Wiki (2026-12-26)",
               "meta": "LIVE (MAINTENANCE) • RP v3.7.0 • Free Elite Shrines v12 • DiscordSRV LIVE",
-              "body": "1) AlonsoMmrRewardModule menjadi sumber tunggal hadiah MMR hostile mob (anti double-count & anti farm). 2) Penghapusan badge Class/Race di bawah nametag & FakePlayers, badge staff piksel eksklusif [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0) serta urutan TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Perbaikan deteksi Power ValhallaTrinkets lewat getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Opsi B), dan resep crafting/Stonecutter Diorite/Andesite/Granite. 5) Rilis dwibahasa Datapack Encyclopedia (15 datapack aktif + Free Elite Shrines v12: 49 shrine & 56 boss EliteMobs) serta integrasi LIVE DiscordSRV (bot ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs)."
+              "body": "1) AlonsoMmrRewardModule menjadi sumber tunggal hadiah MMR hostile mob (anti double-count & anti farm). 2) Penghapusan badge Class/Race di bawah nametag & FakePlayers, badge staff piksel eksklusif [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0) serta urutan TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Perbaikan deteksi Power ValhallaTrinkets lewat getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Opsi B), dan resep crafting/Stonecutter Diorite/Andesite/Granite. 5) Datapack Encyclopedia (15 datapack aktif + 6 content pack gratis BetterStructures = 277 skematik aktif, termasuk Free Elite Shrines v12 4/4 terpasang aman dengan boss paritas Blue Dragon 60.000 HP, 24 armor, 14 toughness, dmg 28-64/cap 80, incoming cap 180) serta DiscordSRV LIVE (bot AMORFATI AEGIS)."
+            },
+            {
+              "title": "Chronicles // 29 — Autoreel Fix, /checksell 6-Kategori, Gacha Rework (+150%) & Legendary Creatures (2026-12-26)",
+              "meta": "LIVE • Gacha v2 Keys ($50k–$250k) • 179 Rewards • Blue Dragon 60k • ResurrectionChest PvP Guard",
+              "body": "1) AutoreelSkillFixModule memicu PlayerFishEvent asli untuk Skill Point Fishing ValhallaMMO tanpa duplikat (cooldown 250ms) & GUI /checksell dirapikan menjadi 6 kategori. 2) 48 reward ore/resource dihapus dari 5 crate aktif (179 reward aktif berbobot 1000.00); Enchanted Golden Apple menjadi 10x; Balance, ValhallaMMO EXP & Rank Points digandakan 2x; Sword of Abyssal (Peerless) utuh di Destiny Crate. 3) Harga Gacha Key naik +150% (Wave $50k, Amber $100k, Echo $150k, Lumina $200k, Destiny $250k; VIP -10%: $45k-$225k) memakai 5 key *_v2 & 6 DeluxeMenus; key lama bisa ditukar dengan selisih (+$30k/+$60k/+$90k/+$120k/+$150k). 4) Ancient Blue Dragon (60.000 HP, dmg 28-64/cap 80, incoming cap 180), Zelvadia (1.500 HP), Stormrake Wyvern (2.400 HP, Lightning 15% tanpa kerusakan api/claim), dan blacklist pvp_arenas di ResurrectionChest."
             },
             {
               "title": "Chronicles // 27–28 — /vote, RP v3.6.0, MOTD RGB, Anti-Terrible & EliteMobs Buff (2026-12-24)",
@@ -5331,27 +5327,27 @@
           ],
           "rows": [
             [
-              "Wave Crate ($20,000 | VIP $18,000)",
+              "Wave Crate ($50,000 | VIP $45,000)",
               "Aktif",
               "Trinket dasar seperti Barnacle Shell, Dolphin's Fin, Magic Quiver, Armored Bracer, Ring of Obsidian."
             ],
             [
-              "Amber Crate ($40,000 | VIP $36,000)",
+              "Amber Crate ($100,000 | VIP $90,000)",
               "Aktif",
               "Merchant's Compass, Harvester's Charm, Abyss Lantern, Vault Hunter's Sigil, Amulet of Vitality."
             ],
             [
-              "Echo Crate ($60,000 | VIP $54,000)",
+              "Echo Crate ($150,000 | VIP $135,000)",
               "Aktif",
               "Abyssal Fang, Alchemist's Vial, Zephyr Anklet, Cartographer's Astrolabe, Ring of Reach, Shattering."
             ],
             [
-              "Lumina Crate ($80,000 | VIP $72,000)",
+              "Lumina Crate ($200,000 | VIP $180,000)",
               "Aktif",
               "Maelstrom Aegis, Deepvein Core, Heart of Amber, Divine Necklace, Narya, Ring of Magnus, Rebirth."
             ],
             [
-              "Destiny Crate ($100,000 | VIP $90,000)",
+              "Destiny Crate ($250,000 | VIP $225,000)",
               "Aktif",
               "Tidebreaker Crest, Phoenix Ember, Leviathan Crown, Erinle, Kratos, Fury, Gungnir's Might, Juggernaut."
             ],

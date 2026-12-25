@@ -34,7 +34,7 @@
     },
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
-      "description": "Complete documentation for all 15 active datapacks inside /world/datapacks/ plus the Nightbreak Free Elite Shrines content pack on AMORFATI (Indonesian & English)."
+      "description": "Complete documentation of all 15 active datapacks and 6 enabled BetterStructures free content packs (277 active schematics) on AMORFATI — A Song of Tide and Amber."
     }
   },
   "nav": {
@@ -112,7 +112,7 @@
     "showcaseAria": "Updates and Feature Overview",
     "featAlt": "Pine forests and fantasy towers of AMORFATI beneath dusk clouds",
     "featTitle": "Gacha Economy & The Nether 3×",
-    "featBody": "Updated Gacha Key pricing (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 with a 10% VIP discount), daily Vote rewards granting random Gacha Keys (weighted from Wave down to rare Destiny), and naturally spawned Nether mobs buffed to 3× HP and Attack Damage.",
+    "featBody": "Gacha Key prices increased by +150% (Wave $50,000, Amber $100,000, Echo $150,000, Lumina $200,000, Destiny $250,000 with a 10% VIP discount: $45k–$225k), all raw ore/resource rewards removed, Balance/EXP/Rank Points doubled 2×, Enchanted Golden Apple raised to 10×, and legacy keys remain safely exchangeable for the price difference.",
     "featCta": "Read patch notes",
     "split1Alt": "Harbor of AMORFATI at twilight",
     "split1Title": "RPG Systems, Races, Classes & 64 Weapons",
@@ -317,7 +317,7 @@
     "pC30Li1Html": "<strong>AlonsoLeagues MMR &amp; Power Fix:</strong> Added <code>AlonsoMmrRewardModule</code> (single authoritative MMR listener covering vanilla, Nether, Infernal, EliteMobs, MythicMobs &amp; Bosses; anti double-count &amp; anti-farm) and fixed <code>ValhallaTrinkets</code> Power detection via <code>getPersistentProfile</code>.",
     "pC30Li2Html": "<strong>Staff Identity, Chat &amp; Resource Pack v3.7.0:</strong> Removed Class/Race tags below nametags &amp; FakePlayers, added exclusive pixel badges <code>[OWNER]</code>, <code>[ADMIN]</code>, <code>[DEV]</code>, and <code>[HELPER]</code> (<code>StaffPrefixModule</code>), and sorted TAB <code>OWNER &rarr; ADMIN &rarr; DEV &rarr; HELPER &rarr; VIP</code>.",
     "pC30Li3Html": "<strong>Bosses, 3x Ores &amp; Stone Variants:</strong> Rebalanced <strong>Warden (10k–250k HP)</strong> &amp; <strong>Wither (200k–500k HP)</strong>, tripled <code>OreControl</code> hidden-ore rates (<strong>3&times;, Option B</strong>), and added Diorite, Andesite &amp; Granite crafting/Stonecutter recipes for Java &amp; Bedrock.",
-    "pC30Li4Html": "<strong>Datapack Encyclopedia, Free Elite Shrines v12 &amp; DiscordSRV:</strong> Launched the bilingual <a href=\"../wiki/datapacks/\">Datapack Encyclopedia</a> (15 installed datapacks + <strong>Free Elite Shrines v12</strong>: 49 shrines &amp; 56 EliteMobs bosses). <strong>DiscordSRV</strong> (bot <em>ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs</em>) is now connected to global chat &amp; console.",
+    "pC30Li4Html": "<strong>Datapack Encyclopedia, 6 BetterStructures Packs &amp; DiscordSRV:</strong> Launched the bilingual <a href=\"../wiki/datapacks/\">Datapack Encyclopedia</a> (15 active datapacks + <strong>6 enabled BetterStructures free content packs</strong>: <strong>277 active schematics</strong> including <strong>Free Elite Shrines v12</strong> — 4/4 safely placed &amp; bosses aligned to <strong>Blue Dragon parity: 60,000 HP, 24 armor, 14 toughness, dmg 28–64/cap 80, incoming cap 180</strong>). <strong>DiscordSRV</strong> (bot <em>ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs</em>) is now connected to global chat &amp; console.",
     "p0Title": "Chronicles // 17 — Resource Pack v3.0.0, Gacha v5, FarmProtect & /bank",
     "p0Meta": "2026-12-20 • Live After 23:40 WIB Maintenance",
     "p0Li1Html": "<strong>Resource Pack v3.0.0 (Java &amp; Bedrock):</strong> Combined all 46 9px Square Classic Pixel icons with 5 C17 v3 3D Armor sets (20 textures, 5 Java 3D helmets, repainted 64&times;32 UVs), 16 Relic Trinket icons, and 96 <code>enchanted_book.json</code> entries.",
@@ -389,7 +389,13 @@
     "pC28Li1Html": "<strong><code>/vote</code> Command &amp; Unified IP:</strong> Run <code>/vote</code> in-game for the official Minecraft-MP voting link (daily 1&times; random Gacha Key reward). Both Java &amp; Bedrock now connect via <code>amorfati.raznar.net</code> (Java <code>1.21.11 – 26.4</code>, Bedrock Port <code>19132</code>, version <code>latest</code>).",
     "pC28Li2Html": "<strong>Resource Pack v3.6.0 &amp; Custom Item Visual Fixes:</strong> Validated <strong>512 catalog items</strong> (<code>52</code> Trinkets + <code>96</code> <code>enchanted_book.json</code> mappings, <code>28</code> BBModel Custom Armors &amp; <em>Destiny Helm</em>, <code>77</code> Custom Weapons, <code>21</code> DnT Dungeon Keys + <code>5</code> pixel-art Crate Keys, and <em>Sword of Abyssal</em> inside Destiny Crate).",
     "pC28Li3Html": "<strong>Anti-Terrible (<code>ValhallaQualityGuard</code>):</strong> Removed the <em>Terrible</em> quality tier, floored smithing and loot attribute lower bounds above vanilla minimums, preserved prior quality on Netherite upgrades, and auto-healed affected gear on join.",
-    "pC28Li4Html": "<strong>RGB MOTD, Mob Nametags, EliteMobs &amp; [AFK]:</strong> Purple-to-blue Small Caps MOTD (<code>MotdModule</code>), Paper 26.3 safe hostile HP nametags, buffed <strong>EliteMobs &ge; 300 HP</strong> with scaled EXP/drops, and consistent <code>[AFK]</code> badges in TAB &amp; Chat (<code>BetterChat</code>)."
+    "pC28Li4Html": "<strong>RGB MOTD, Mob Nametags, EliteMobs &amp; [AFK]:</strong> Purple-to-blue Small Caps MOTD (<code>MotdModule</code>), Paper 26.3 safe hostile HP nametags, buffed <strong>EliteMobs &ge; 300 HP</strong> with scaled EXP/drops, and consistent <code>[AFK]</code> badges in TAB &amp; Chat (<code>BetterChat</code>).",
+    "pC29Title": "Chronicles // 29 — Autoreel Fix, 6-Category /checksell, Gacha Rework (+150%) & Legendary Creatures",
+    "pC29Meta": "2026-12-26 • LIVE • Gacha v2 Keys ($50k–$250k) • 179 Rewards • Blue Dragon 60k • ResurrectionChest PvP Guard",
+    "pC29Li1Html": "<strong>Autoreel Skill Fix &amp; 6-Category <code>/checksell</code>:</strong> <code>AutoreelSkillFixModule</code> fires genuine <code>PlayerFishEvent</code> catches so ValhallaMMO Fishing Skill Points progress normally with anti-dupe cooldown (250ms), and reorganizes <code>/checksell</code> into 6 clean categories.",
+    "pC29Li2Html": "<strong>Gacha Rework (0 Ores/Resources):</strong> Purged 48 raw ore, mineral, and resource rewards across all 5 active crates (179 kept active rewards normalized to <code>1000.00</code>). <em>Enchanted Golden Apple</em> increased to <strong>10&times;</strong>, while <strong>Balance, ValhallaMMO EXP, &amp; Rank Points doubled 2&times;</strong>. <em>Sword of Abyssal</em> (<strong>Peerless</strong>) remains intact in Destiny Crate.",
+    "pC29Li3Html": "<strong>Gacha Key Prices +150% &amp; Legacy Key Exchange:</strong> Wave <strong>$50,000</strong> (VIP $45k), Amber <strong>$100,000</strong> (VIP $90k), Echo <strong>$150,000</strong> (VIP $135k), Lumina <strong>$200,000</strong> (VIP $180k), Destiny <strong>$250,000</strong> (VIP $225k) powered by 5 <code>*_v2</code> keys &amp; 6 DeluxeMenus GUIs. Legacy keys remain safely exchangeable by paying the difference (+$30k / +$60k / +$90k / +$120k / +$150k).",
+    "pC29Li4Html": "<strong>Legendary Creatures &amp; PvP Arena Safeguard:</strong> Deployed live stats for <strong>Ancient Blue Dragon</strong> (<code>60,000</code> HP, dmg <code>28–64</code>/cap <code>80</code>, incoming cap <code>180</code>), <strong>Zelvadia</strong> (<code>1,500</code> HP), and <strong>Stormrake Wyvern</strong> (<code>2,400</code> HP, 15% Lightning with zero fire/claim damage), plus <code>pvp_arenas</code> blacklisted in <code>ResurrectionChest</code>."
   },
   "about": {
     "crumb": "About",
@@ -599,7 +605,7 @@
     "crumbCurrent": "Datapack Encyclopedia",
     "eyebrow": "Paper 26.3 · Verified Live Server Audit · 2026-12-26",
     "titleRest": "Encyclopedia",
-    "heroSub": "Official documentation covering all 15 datapacks installed inside AMORFATI's world folder plus the Nightbreak Free Elite Shrines content pack, organized into 12 sections (official features vs server edits).",
+    "heroSub": "Official documentation covering all 15 active datapacks inside AMORFATI's world folder plus 6 enabled BetterStructures free content packs (277 active schematics including Free Elite Shrines v12), organized into 12 sections (official features vs server edits).",
     "backWiki": "← Back to Wiki",
     "openEnch": "Enchantment Encyclopedia",
     "expandAll": "Expand All",

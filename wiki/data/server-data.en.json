@@ -5,8 +5,8 @@
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
     "version": "2.6.0",
-    "chronicle": "Chronicles // 29 Audit",
-    "lastUpdated": "2026-12-24",
+    "chronicle": "Chronicles // 30 Live (Maintenance)",
+    "lastUpdated": "2026-12-26",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -663,9 +663,9 @@
       {
         "id": "wave",
         "name": "Wave Crate",
-        "priceNormal": "$20,000",
-        "priceVip": "$18,000",
-        "note": "Entry-level tier ($20,000 | VIP $18,000) featuring 10 starter custom swords, 6 core Trinkets, 4 Custom Enchantment books, 2 Tidewatcher/Coralstrider armor pieces, starter minerals, Balance, Skill EXP & Rank Points.",
+        "priceNormal": "$50,000",
+        "priceVip": "$45,000",
+        "note": "Entry-level tier ($50,000 | VIP $45,000 | key: wave_v2 | legacy exchange +$30,000) featuring starter custom swords, core Trinkets, Custom Enchantment books, Tidewatcher/Coralstrider armor, 2× Balance, 2× Skill EXP & 2× Rank Points (0 raw ores/resources; 32 active rewards, weight 1000).",
         "categories": {
           "swords": [
             "Candy Cane Sword (Dmg +4.0 | 1.60/s — Sweet Blessing)",
@@ -689,9 +689,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Tidewatcher Helm (+3 Armor | +2 Toughness | +2 Max Health | Protection III • Respiration III • Aqua Affinity • Unbreaking III)",
-            "🛡 [Armor Signature] Coralstrider Boots (+3 Armor | +2 Toughness | +5% Movement Speed | Protection III • Depth Strider III • Feather Falling III • Unbreaking III)",
-            "4x Diamond",
-            "12x Amethyst Shard"
+            "🛡 [Armor Signature] Coralstrider Boots (+3 Armor | +2 Toughness | +5% Movement Speed | Protection III • Depth Strider III • Feather Falling III • Unbreaking III)"
           ],
           "utility": [
             "📖 [Auto Reel] Automatically reels in your rod the moment a fish bites",
@@ -705,18 +703,18 @@
             "12x Gold Ingot"
           ],
           "stats": [
-            "5,000 Balance",
-            "+500 Mining EXP",
-            "+25 Rank Points"
+            "10,000 Balance",
+            "+1,000 Mining EXP",
+            "+50 Rank Points"
           ]
         }
       },
       {
         "id": "amber",
         "name": "Amber Crate",
-        "priceNormal": "$40,000",
-        "priceVip": "$36,000",
-        "note": "Adventurer tier ($40,000 | VIP $36,000) featuring 10 mid-tier swords, 7 combat Trinkets, 5 Custom Enchantment books, 2 Ambercrest/Galebound armor pieces, Quartz/Amethyst/Diamond, Balance & EXP.",
+        "priceNormal": "$100,000",
+        "priceVip": "$90,000",
+        "note": "Adventurer tier ($100,000 | VIP $90,000 | key: amber_v2 | legacy exchange +$60,000) featuring mid-tier swords, combat Trinkets, Custom Enchantment books, Ambercrest/Galebound armor, 2× Balance, 2× EXP & 2× Rank Points (0 raw ores/resources; 36 active rewards, weight 1000).",
         "categories": {
           "swords": [
             "Exotic Scimitar (Dmg +5.0 | 2.00/s — Sand Dance)",
@@ -741,9 +739,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Ambercrest Cuirass (+8 Armor | +3 Toughness | +2 Max Health | Protection IV • Unbreaking III)",
-            "🛡 [Armor Signature] Galebound Greaves (+6 Armor | +2 Toughness | +6% Movement Speed | Protection IV • Swift Sneak II • Unbreaking III)",
-            "8x Diamond",
-            "3x Emerald Block"
+            "🛡 [Armor Signature] Galebound Greaves (+6 Armor | +2 Toughness | +6% Movement Speed | Protection IV • Swift Sneak II • Unbreaking III)"
           ],
           "utility": [
             "📖 [Timber] Fells an entire tree trunk in a single chop",
@@ -755,18 +751,18 @@
           ],
           "common": [],
           "stats": [
-            "12,000 Balance",
-            "+1,000 Smithing EXP",
-            "+50 Rank Points"
+            "24,000 Balance",
+            "+2,000 Smithing EXP",
+            "+100 Rank Points"
           ]
         }
       },
       {
         "id": "echo",
         "name": "Echo Crate",
-        "priceNormal": "$60,000",
-        "priceVip": "$54,000",
-        "note": "Advanced tier ($60,000 | VIP $54,000) featuring 10 mid-to-high DPS swords, 7 offensive/utility Trinkets, 4 Custom Enchantment books, 2 Abyssal/Deepwalker armor pieces, Ancient Debris, Balance & EXP.",
+        "priceNormal": "$150,000",
+        "priceVip": "$135,000",
+        "note": "Advanced tier ($150,000 | VIP $135,000 | key: echo_v2 | legacy exchange +$90,000) featuring mid-to-high DPS swords, offensive/utility Trinkets, Custom Enchantment books, Abyssal/Deepwalker armor, 2× Balance, 2× EXP & 2× Rank Points (0 raw ores/resources; 37 active rewards, weight 1000).",
         "categories": {
           "swords": [
             "Falcon Blade (Dmg +6.0 | 1.80/s — Falcon Dive)",
@@ -791,9 +787,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Abyssal Tidebreaker Helm (+3 Armor | +3 Toughness | +3 Max HP | +10% Oxygen | Protection IV • Respiration III • Unbreaking III • Mending)",
-            "🛡 [Armor Signature] Deepwalker Boots (+3 Armor | +3 Toughness | +8% Movement Speed | Protection IV • Depth Strider III • Feather Falling IV • Unbreaking III)",
-            "2x Ancient Debris",
-            "2x Diamond Block"
+            "🛡 [Armor Signature] Deepwalker Boots (+3 Armor | +3 Toughness | +8% Movement Speed | Protection IV • Depth Strider III • Feather Falling IV • Unbreaking III)"
           ],
           "utility": [
             "📖 [Veinminer III] Mines connected ore veins at once (up to 32 blocks)",
@@ -805,18 +799,18 @@
           ],
           "common": [],
           "stats": [
-            "20,000 Balance",
-            "+1,600 Light Weapons EXP",
-            "+85 Rank Points"
+            "40,000 Balance",
+            "+3,200 Light Weapons EXP",
+            "+170 Rank Points"
           ]
         }
       },
       {
         "id": "lumina",
         "name": "Lumina Crate",
-        "priceNormal": "$80,000",
-        "priceVip": "$72,000",
-        "note": "Elite tier ($80,000 | VIP $72,000) featuring 10 top-tier swords, 8 high-end Trinkets (Artemis, Athena, Narya, Magnus), 4 Custom Enchantment books, 2 Lumina/Tempest armor pieces, Netherite materials & +130 Rank Points.",
+        "priceNormal": "$200,000",
+        "priceVip": "$180,000",
+        "note": "Elite tier ($200,000 | VIP $180,000 | key: lumina_v2 | legacy exchange +$120,000) featuring top-tier swords, high-end Trinkets (Artemis, Athena, Narya, Magnus), Custom Enchantment books, Lumina/Tempest armor, 2× Balance, 2× EXP & +260 Rank Points (0 raw ores/resources; 36 active rewards, weight 1000).",
         "categories": {
           "swords": [
             "Light Bane (Dmg +7.0 | 1.60/s — Holy Burst)",
@@ -842,9 +836,7 @@
           ],
           "materials": [
             "🛡 [Armor Signature] Lumina Starforged Aegis (+8 Armor | +4 Toughness | +4 Max HP | +15% KB Res | Protection IV • Unbreaking III • Mending)",
-            "🛡 [Armor Signature] Tempest Greaves (+8 Armor | +3 Toughness | +8% Speed | +10% KB Res | Protection IV • Swift Sneak III • Unbreaking III • Mending)",
-            "1x Netherite Ingot",
-            "3x Diamond Block"
+            "🛡 [Armor Signature] Tempest Greaves (+8 Armor | +3 Toughness | +8% Speed | +10% KB Res | Protection IV • Swift Sneak III • Unbreaking III • Mending)"
           ],
           "utility": [
             "📖 [Healthsteal II] Drains enemy HP with every hit",
@@ -855,18 +847,18 @@
           ],
           "common": [],
           "stats": [
-            "30,000 Balance",
-            "+2,400 Global Power EXP",
-            "+130 Rank Points"
+            "60,000 Balance",
+            "+4,800 Global Power EXP",
+            "+260 Rank Points"
           ]
         }
       },
       {
         "id": "destiny",
         "name": "Destiny Crate",
-        "priceNormal": "$100,000",
-        "priceVip": "$90,000",
-        "note": "Pinnacle tier ($100,000 | VIP $90,000) featuring the 10 strongest swords (Omega, Cataclysm, Twilight), 8 god-tier Trinkets (Fury, Kratos, Hermes, Erinle, Juggernaut, Deathbringer), 4 top Custom Enchantment books, 2 Destiny/Tide & Amber Crown armor pieces, Netherite & +200 Rank Points.",
+        "priceNormal": "$250,000",
+        "priceVip": "$225,000",
+        "note": "Pinnacle tier ($250,000 | VIP $225,000 | key: destiny_v2 | legacy exchange +$150,000) featuring the strongest swords + Sword of Abyssal (Peerless), god-tier Trinkets (Fury, Kratos, Hermes, Erinle, Juggernaut, Deathbringer), top Custom Enchantment books, Destiny/Tide & Amber Crown armor, 10x Enchanted Golden Apple, 2× Balance, 2× EXP & +400 Rank Points (0 raw ores/resources; 38 active rewards, weight 1000).",
         "categories": {
           "swords": [
             "Katana (Dmg +7.5 | 1.80/s — Iaido Strike)",
@@ -893,8 +885,7 @@
           "materials": [
             "🛡 [Armor Signature] Crown of Tide and Amber (+4 Armor | +4 Toughness | +6 Max HP | +10% KB Res | Protection IV • Respiration III • Aqua Affinity • Unbreaking III • Mending)",
             "🛡 [Armor Signature] Destiny Leviathan Aegis (+12 Armor | +4 Toughness | +6 Max HP | +15% KB Res | Protection IV • Unbreaking III • Mending)",
-            "2x Netherite Ingot",
-            "4x Ancient Debris"
+            "10x Enchanted Golden Apple"
           ],
           "utility": [
             "📖 [Last Stand III] Triggers Absorption & Resistance shield at HP <= 30%",
@@ -905,9 +896,9 @@
           ],
           "common": [],
           "stats": [
-            "45,000 Balance",
-            "+3,500 Global Power EXP",
-            "+200 Rank Points"
+            "90,000 Balance",
+            "+7,000 Global Power EXP",
+            "+400 Rank Points"
           ]
         }
       }
@@ -3947,7 +3938,7 @@
           "type": "prose",
           "heading": "Chronicles // 16 Gacha Crate System",
           "paragraphs": [
-            "AMORFATI hosts 5 Gacha Crate tiers in the Lobby (Wave $20,000, Amber $40,000, Echo $60,000, Lumina $80,000, Destiny $100,000 — 10% off for VIP). Every tier features exactly 30 distinct rewards (150 total active entries) with zero unique boss/exploration items.",
+            "AMORFATI hosts 5 Gacha Crate tiers in the Lobby (Wave $50,000, Amber $100,000, Echo $150,000, Lumina $200,000, Destiny $250,000 — 10% off for VIP). As of Chronicles // 29, 48 raw ore/resource rewards were removed leaving 179 active rewards (weight 1000.00 per crate), with 2× Balance/EXP/Rank Points, 10× Enchanted Golden Apple (Destiny), and legacy keys safely exchangeable for the price difference.",
             "Pools center on AMORFATI exclusives: 50 /swords ordered strictly by DPS & skill impact, all 36 Trinkets (/trinkets), 20 Custom Enchantment Books (/sebooks), and 10 AMORFATI Signature Oceanic Armor pieces, paired with Balance, RPG Skill EXP, League Rank Points, and progression materials."
           ]
         },
@@ -4709,7 +4700,12 @@
             {
               "title": "Chronicles // 30 — MMR Fix, Staff Prefixes RP v3.7.0, Power Fix, Warden/Wither, 3x Ores & Datapack Wiki (2026-12-26)",
               "meta": "LIVE (MAINTENANCE) • RP v3.7.0 • Free Elite Shrines v12 • DiscordSRV LIVE",
-              "body": "1) AlonsoMmrRewardModule provides single-source hostile mob MMR rewards (anti double-count & anti-farm). 2) Removed Class/Race tags below nametags & FakePlayers, added exclusive pixel badges [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0), and sorted TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Fixed ValhallaTrinkets Power detection via getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Option B), and Diorite/Andesite/Granite crafting/Stonecutter recipes. 5) Launched bilingual Datapack Encyclopedia (15 active datapacks + Free Elite Shrines v12: 49 shrines & 56 EliteMobs bosses) and connected DiscordSRV LIVE (bot AMORFATI AEGIS)."
+              "body": "1) AlonsoMmrRewardModule provides single-source hostile mob MMR rewards (anti double-count & anti-farm). 2) Removed Class/Race tags below nametags & FakePlayers, added exclusive pixel badges [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0), and sorted TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Fixed ValhallaTrinkets Power detection via getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Option B), and Diorite/Andesite/Granite crafting/Stonecutter recipes. 5) Datapack Encyclopedia (15 active datapacks + 6 enabled BetterStructures free content packs = 277 active schematics, including Free Elite Shrines v12 4/4 safely placed with bosses matching Blue Dragon parity: 60,000 HP, 24 armor, 14 toughness, dmg 28-64/cap 80, incoming cap 180) plus DiscordSRV LIVE (bot AMORFATI AEGIS)."
+            },
+            {
+              "title": "Chronicles // 29 — Autoreel Fix, 6-Category /checksell, Gacha Rework (+150%) & Legendary Creatures (2026-12-26)",
+              "meta": "LIVE • Gacha v2 Keys ($50k–$250k) • 179 Rewards • Blue Dragon 60k • ResurrectionChest PvP Guard",
+              "body": "1) AutoreelSkillFixModule fires real PlayerFishEvent catches for ValhallaMMO Fishing Skill Points (250ms anti-dupe cooldown) and /checksell is reorganized into 6 categories. 2) 48 raw ore/resource rewards purged across all 5 active crates (179 active rewards normalized to 1000.00); Enchanted Golden Apple raised to 10x; Balance, ValhallaMMO EXP & Rank Points doubled 2x; Sword of Abyssal (Peerless) preserved in Destiny Crate. 3) Gacha Key prices raised +150% (Wave $50k, Amber $100k, Echo $150k, Lumina $200k, Destiny $250k; VIP -10%: $45k-$225k) using 5 *_v2 keys & 6 DeluxeMenus; legacy keys remain safely exchangeable for the difference (+$30k/+$60k/+$90k/+$120k/+$150k). 4) Ancient Blue Dragon (60,000 HP, dmg 28-64/cap 80, incoming cap 180), Zelvadia (1,500 HP), Stormrake Wyvern (2,400 HP, 15% Lightning with zero fire/claim damage), and pvp_arenas blacklisted in ResurrectionChest."
             },
             {
               "title": "Chronicles // 27–28 — /vote, RP v3.6.0, RGB MOTD, Anti-Terrible & EliteMobs Buff (2026-12-24)",
@@ -5321,27 +5317,27 @@
           ],
           "rows": [
             [
-              "Wave Crate ($20,000 | VIP $18,000)",
+              "Wave Crate ($50,000 | VIP $45,000)",
               "Active",
               "Starter trinkets such as Barnacle Shell, Dolphin's Fin, Magic Quiver, Armored Bracer, Ring of Obsidian."
             ],
             [
-              "Amber Crate ($40,000 | VIP $36,000)",
+              "Amber Crate ($100,000 | VIP $90,000)",
               "Active",
               "Merchant's Compass, Harvester's Charm, Abyss Lantern, Vault Hunter's Sigil, Amulet of Vitality."
             ],
             [
-              "Echo Crate ($60,000 | VIP $54,000)",
+              "Echo Crate ($150,000 | VIP $135,000)",
               "Active",
               "Abyssal Fang, Alchemist's Vial, Zephyr Anklet, Cartographer's Astrolabe, Ring of Reach, Shattering."
             ],
             [
-              "Lumina Crate ($80,000 | VIP $72,000)",
+              "Lumina Crate ($200,000 | VIP $180,000)",
               "Active",
               "Maelstrom Aegis, Deepvein Core, Heart of Amber, Divine Necklace, Narya, Ring of Magnus, Rebirth."
             ],
             [
-              "Destiny Crate ($100,000 | VIP $90,000)",
+              "Destiny Crate ($250,000 | VIP $225,000)",
               "Active",
               "Tidebreaker Crest, Phoenix Ember, Leviathan Crown, Erinle, Kratos, Fury, Gungnir's Might, Juggernaut."
             ],
