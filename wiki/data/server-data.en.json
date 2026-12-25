@@ -5807,18 +5807,18 @@
     }
   ],
   "guidebook": {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "title": "Chronicles of Amorfati",
     "author": "AMORFATI",
     "pages": [
-      "§6§lAMORFATI v2.0\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate's harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!",
+      "§6§lAMORFATI v2.1\n§3Tide and Amber\n§8─────────────\n§0Welcome, Explorer!\n\nYou stand at fate's harbor where ancient seas, amber relics, and RPG legends meet.\n\nRead this guide before sailing into §3Survival§0!",
       "§6§l2. SERVER INFO\n§8─────────────\n§1Java (1.21.11-26.4):\n§3amorfati.raznar.net\n§1Bedrock (Port 19132):\n§3amorfati.raznar.net\n\n§0Login required:\n§3/register <pw> <pw>\n§3/login <pw>\n\n§8Keep your password safe.",
       "§6§l3. FIRST STEPS\n§8─────────────\n§1Lobby: §0Safe hub for NPCs, Gacha & Boards.\n\n§1Survival Portal:\n§0Enter the west pool to begin your voyage.\n\n§1Last Location:\n§0Your Survival spot saves automatically!",
       "§6§l4. RACE & CLASS\n§8─────────────\n§1Race: §3Human, Elf, Dwarf\n§0Pick on join or at §3Character Changer §0(Lobby X:30 Z:-7).\n\n§1Class: §09 specs across 3 branches.\nSwap badge:\n§3/classdisplay",
       "§6§l5. RANK LEAGUE\n§8─────────────\n§0Ranks (§3AlonsoLeagues§0) climb automatically from No Ranked to §6Conqueror§0.\n\n§0View §3TOP RANK §0in Lobby.\n\nGacha & quests grant bonus §3Rank Points§0!",
       "§6§l6. VALHALLAMMO\n§8─────────────\n§0Every fight, mine, craft & harvest levels skills in §3/skills§0.\n\nUnlock perks to boost your stats.\n\n§6Note: §cElytra §0are temporarily disabled.",
       "§6§l7. EARN MONEY ($)\n§8─────────────\n§0Start with §6$10,000§0!\n§1• §0Sell loot at §3/shop\n§1• §0Auction gear on §3/ah\n§1• §0Hunt via §3/bounty\n§1• §0Run §3Quests §0& §3Vote §0(§6Gacha Key§0)!\n\nVIP sells for §a+15%§0.",
-      "§6§l8. GACHA CRATES\n§8─────────────\n§0Buy Keys at §3Gacha Key Shop §0(X:48 Z:-65):\n§bWave §0$20k | §6Amber §0$40k\n§3Echo §0$60k | §dLumina §0$80k\n§cDestiny §0$100k\n\n§8VIP saves §a10%§8!\n§0Loot: /swords & Trinkets.",
+      "§6§l8. GACHA CRATES\n§8─────────────\n§0Buy Keys at §3Gacha Key Shop §0(X:48 Z:-65):\n§bWave §0$50k | §6Amber §0$100k\n§3Echo §0$150k | §dLumina §0$200k\n§cDestiny §0$250k\n\n§8VIP saves §a10%§8!\n§0Swap old keys for price diff.",
       "§6§l9. QUEST MASTER\n§8─────────────\n§0Visit §3Quest Master §0in Lobby (X:15 Z:8).\n\n8 quest categories:\n§1Daily, Weekly, Monthly,\n§0plus §3Milestones §0& §3Scrolls§0.\n\n§6Claim manually §0when done!",
       "§6§l10. BATTLE PASS\n§8─────────────\n§0Find the §3Battle Pass §0NPC in Lobby (X:26 Z:1).\n\n§1Season 1: §030 levels, resetting monthly.\n\n§6VIP §0players earn §a1.5x §0Pass XP faster!",
       "§6§l11. PARTY SYSTEM\n§8─────────────\n§0Team up using §3/party§0!\n\n§1Perks:\n§0• Share nearby EXP\n§0• Safer Dungeon runs\n§0• Climb §3Top Party\n\nBring your friends along!",
