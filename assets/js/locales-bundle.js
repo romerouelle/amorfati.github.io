@@ -7,7 +7,7 @@ window.AMORFATI_LOCALES = {
       },
       "wiki": {
         "title": "Wiki — AMORFATI: A Song of Tide and Amber",
-        "description": "Ensiklopedia resmi AMORFATI: Java amorfati.raznar.net, Bedrock amorfati.raznar.net Port 19132, ValhallaMMO, 64 MoreSwords, Gacha Key $20k–$100k & Vote Key."
+        "description": "Ensiklopedia resmi AMORFATI: Java amorfati.raznar.net, Bedrock amorfati.raznar.net Port 19132, ValhallaMMO, 64 MoreSwords, Gacha Key $50k–$250k & Vote Key."
       },
       "guide": {
         "title": "Guide & Player Handbook — AMORFATI",
@@ -15,7 +15,7 @@ window.AMORFATI_LOCALES = {
       },
       "features": {
         "title": "Features & RPG Systems — AMORFATI",
-        "description": "Sistem RPG AMORFATI: Cross-Play Java/Bedrock, ValhallaMMO, 3 Race, 9 Class, 64 MoreSwords, Gacha $20k–$100k, Vote Key, Nether 3x & 7 keuntungan VIP."
+        "description": "Sistem RPG AMORFATI: Cross-Play Java/Bedrock, ValhallaMMO, 3 Race, 9 Class, 64 MoreSwords, Gacha $50k–$250k, Vote Key, Nether 3x & 7 keuntungan VIP."
       },
       "community": {
         "title": "Community & Official Links — AMORFATI",
@@ -101,7 +101,7 @@ window.AMORFATI_LOCALES = {
       "pillar2Tag": "ValhallaMMO • 64 Swords • Trinkets",
       "pillar2DescHtml": "Padukan 3 ras (Human, Elf, Dwarf), 9 Class via <code>/classdisplay</code>, 14 skill aktif ValhallaMMO, 64 senjata unik <code>/swords</code>, dan 10 artefak ValhallaTrinkets.",
       "pillar3Title": "Gacha & Economy",
-      "pillar3Tag": "Wave $20k – Destiny $100k",
+      "pillar3Tag": "Wave $50k – Destiny $250k",
       "pillar3DescHtml": "5 tier Crate berisi 150 hadiah terkurasi, diskon VIP 10%, sistem lelang <code>/ah</code>, bounty, serta hadiah Vote harian berupa Key Gacha acak.",
       "pillar4Title": "Cross-Play & Voice",
       "pillar4Tag": "Java & Bedrock Port 19132",
@@ -134,7 +134,7 @@ window.AMORFATI_LOCALES = {
       "dir03Title": "Combat & Equipment",
       "dir03Desc": "Katalog 64 MoreSwords, 10 Trinket, serta aturan enchant Anvil",
       "dir04Title": "Gacha & Crates",
-      "dir04Desc": "150 hadiah terkurasi di 5 Crate (Wave $20k hingga Destiny $100k)",
+      "dir04Desc": "179 hadiah aktif di 5 Crate (Wave $50k hingga Destiny $250k)",
       "dir05Title": "Economy & VIP",
       "dir05Desc": "/shop, lelang /ah, bounty, Vote Key, dan 7 keuntungan VIP",
       "dir07Title": "Dungeon & Boss",
@@ -229,7 +229,7 @@ window.AMORFATI_LOCALES = {
       "p3Li2Html": "Mob alami di <code>minecraft:the_nether</code> diperkuat 3&times; HP dan Attack Damage.",
       "p3Li3": "Quest Master (8 kategori), Battle Pass 30 level, serta jurnal Codex penjelajahan.",
       "p4Title": "Economy, Gacha & Vote Key",
-      "p4Meta": "Wave ($20k) – Destiny ($100k)",
+      "p4Meta": "Wave ($50k) – Destiny ($250k)",
       "p4Li1Html": "Toko server <code>/shop</code>, lelang antarpemain <code>/ah</code>, dan sistem buruan <code>/bounty</code>.",
       "p4Li2": "5 tier Crate (total 150 hadiah terkurasi) dan Vote harian berhadiah 1× Key Gacha acak (peluang berurutan Wave > Amber > Echo > Lumina > Destiny).",
       "p4Li3Html": "31 jenjang pangkat AlonsoLeagues dari <em>No Ranked</em> hingga <em>Conqueror</em>.",
@@ -269,7 +269,7 @@ window.AMORFATI_LOCALES = {
       "thStatus": "Status",
       "stAvailable": "Available",
       "stDisabled": "Temporarily Disabled",
-      "sc1Title": "Nether 3× & Gacha $20k–$100k",
+      "sc1Title": "Nether 3× & Gacha $50k–$250k",
       "sc1BodyHtml": "Harga Gacha Key, 150 hadiah Crate, dan penguatan 3&times; mob alami di <code>minecraft:the_nether</code> aktif berjalan.",
       "sc2Title": "Vote Key Gacha & Chronicles // 14",
       "sc2Body": "Reward Vote acak Key Gacha (Wave > Destiny), Guidebook v2.0, Ender Dragon Damage Buff, izin Crate non-admin, & fix Bedrock Fishing aktif pasca-restart 16:40 WIB.",
@@ -635,7 +635,7 @@ window.AMORFATI_LOCALES = {
       },
       "wiki": {
         "title": "Wiki — AMORFATI: A Song of Tide and Amber",
-        "description": "The official AMORFATI encyclopedia: Java amorfati.raznar.net, Bedrock amorfati.raznar.net Port 19132, ValhallaMMO, 64 MoreSwords, Gacha Keys $20k–$100k & Vote Keys."
+        "description": "The official AMORFATI encyclopedia: Java amorfati.raznar.net, Bedrock amorfati.raznar.net Port 19132, ValhallaMMO, 64 MoreSwords, Gacha Keys $50k–$250k & Vote Keys."
       },
       "guide": {
         "title": "Guide & Player Handbook — AMORFATI",
@@ -643,7 +643,7 @@ window.AMORFATI_LOCALES = {
       },
       "features": {
         "title": "Features & RPG Systems — AMORFATI",
-        "description": "AMORFATI RPG systems: Java/Bedrock cross-play, ValhallaMMO, 3 Races, 9 Classes, 64 MoreSwords, $20k–$100k Gacha, Vote Keys, 3x Nether & 7 VIP perks."
+        "description": "AMORFATI RPG systems: Java/Bedrock cross-play, ValhallaMMO, 3 Races, 9 Classes, 64 MoreSwords, $50k–$250k Gacha, Vote Keys, 3x Nether & 7 VIP perks."
       },
       "community": {
         "title": "Community & Official Links — AMORFATI",
@@ -729,7 +729,7 @@ window.AMORFATI_LOCALES = {
       "pillar2Tag": "ValhallaMMO • 64 Swords • Trinkets",
       "pillar2DescHtml": "Pair 3 races (Human, Elf, Dwarf) with 9 Classes via <code>/classdisplay</code>, 14 active ValhallaMMO skills, 64 custom <code>/swords</code>, and 10 ValhallaTrinkets artifacts.",
       "pillar3Title": "Gacha & Economy",
-      "pillar3Tag": "Wave $20k – Destiny $100k",
+      "pillar3Tag": "Wave $50k – Destiny $250k",
       "pillar3DescHtml": "5 Crate tiers featuring 150 curated rewards, a 10% VIP discount, player auctions (<code>/ah</code>), bounties, and daily Vote rewards granting random Gacha Keys.",
       "pillar4Title": "Cross-Play & Voice",
       "pillar4Tag": "Java & Bedrock Port 19132",
@@ -762,7 +762,7 @@ window.AMORFATI_LOCALES = {
       "dir03Title": "Combat & Equipment",
       "dir03Desc": "64 MoreSwords catalog, 10 Trinkets, and Anvil enchantment rules",
       "dir04Title": "Gacha & Crates",
-      "dir04Desc": "150 curated rewards across 5 Crates (Wave $20k to Destiny $100k)",
+      "dir04Desc": "179 active rewards across 5 Crates (Wave $50k to Destiny $250k)",
       "dir05Title": "Economy & VIP",
       "dir05Desc": "/shop, /ah auctions, bounties, Vote Keys, and 7 VIP perks",
       "dir07Title": "Dungeon & Boss",
@@ -857,7 +857,7 @@ window.AMORFATI_LOCALES = {
       "p3Li2Html": "Naturally spawned mobs in <code>minecraft:the_nether</code> are buffed to 3&times; HP and Attack Damage.",
       "p3Li3": "Quest Master (8 categories), 30-level Battle Pass, and an exploration Codex journal.",
       "p4Title": "Economy, Gacha & Vote Keys",
-      "p4Meta": "Wave ($20k) – Destiny ($100k)",
+      "p4Meta": "Wave ($50k) – Destiny ($250k)",
       "p4Li1Html": "Server <code>/shop</code>, player-driven <code>/ah</code> auction house, and <code>/bounty</code> hunting.",
       "p4Li2": "5 Crate tiers (150 curated rewards) plus daily Votes granting 1× random Gacha Key (weighted Wave > Amber > Echo > Lumina > Destiny).",
       "p4Li3Html": "31 AlonsoLeagues rank tiers from <em>No Ranked</em> all the way to <em>Conqueror</em>.",
@@ -897,7 +897,7 @@ window.AMORFATI_LOCALES = {
       "thStatus": "Status",
       "stAvailable": "Available",
       "stDisabled": "Temporarily Disabled",
-      "sc1Title": "Nether 3× & $20k–$100k Gacha",
+      "sc1Title": "Nether 3× & $50k–$250k Gacha",
       "sc1BodyHtml": "Updated Gacha Key prices, 150 Crate rewards, and 3&times; buffed natural mobs in <code>minecraft:the_nether</code> are live.",
       "sc2Title": "Vote Key Gacha & Chronicles // 14",
       "sc2Body": "Random Gacha Key Vote rewards (Wave > Destiny), Guidebook v2.0, Ender Dragon Damage Buff, non-admin Crate permissions & Bedrock Fishing fix went live after the 16:40 WIB restart.",
