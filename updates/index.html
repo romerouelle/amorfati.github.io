@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Updates &amp; Patch Notes — AMORFATI</title>
-  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 28: Ekosistem 4 Plugin Mob (EliteMobs 10%), Nametag Seragam, 3 Arena PvP Live, Sistem Ekonomi &amp; Bunga Bank Aktif, serta Admin Custom Item System." />
+  <meta name="description" content="Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 30: AlonsoLeagues MMR, Staff Prefix, Power Fix, Warden/Wither, Ore ×3, RP v3.7.0 &amp; Datapack Encyclopedia." />
   <link rel="icon" type="image/x-icon" href="../assets/favicon.ico" />
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -57,7 +57,7 @@
       </nav>
       <h1 class="display-title" style="font-size:clamp(1.9rem,4vw,2.65rem);" data-i18n="updates.title">Updates &amp; Patch Notes</h1>
       <p class="subhead-lead" style="max-width:640px;margin-top:8px;" data-i18n="updates.lead">
-        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 28 dengan status deploy aktual server.
+        Riwayat pembaruan Chronicles // 11 hingga Chronicles // 30 dengan status deploy aktual server.
       </p>
     </div>
   </header>
@@ -73,6 +73,22 @@
 
     <section class="patch-stack" id="patch-list" data-reveal-stagger="65">
       <article class="surface-card featured-rule" data-cats="economy combat visual bugfix" data-reveal="dive">
+        <div class="patch-top">
+          <div>
+            <h2 class="patch-title" data-i18n="updates.pC30Title">Chronicles // 30 — MMR Fix, Staff Prefix RP v3.7.0, Power Fix, Warden/Wither, Ore ×3 &amp; Datapack Wiki</h2>
+            <div class="meta-line" data-i18n="updates.pC30Meta">2026-12-26 • Full Maintenance • RP v3.7.0 • 15 Datapacks Wiki • DiscordSRV (Proses)</div>
+          </div>
+          <span class="status-badge status-pending" id="c30-status-badge" data-i18n="updates.badgeStaged">Siap Deploy</span>
+        </div>
+        <ul class="clean-list">
+          <li data-i18n-html="updates.pC30Li1Html"><strong>AlonsoLeagues MMR &amp; Power Fix:</strong> Menambahkan <code>AlonsoMmrRewardModule</code> (sumber tunggal hadiah MMR dari mob vanilla, Nether, Infernal, EliteMobs, MythicMobs &amp; Boss; anti double-count &amp; anti farm) serta memperbaiki deteksi Power <code>ValhallaTrinkets</code> melalui <code>getPersistentProfile</code>.</li>
+          <li data-i18n-html="updates.pC30Li2Html"><strong>Identitas Staff, Chat &amp; Resource Pack v3.7.0:</strong> Menghapus badge Class/Race di bawah nametag &amp; FakePlayers, menambahkan badge piksel eksklusif <code>[OWNER]</code>, <code>[ADMIN]</code>, <code>[DEV]</code>, dan <code>[HELPER]</code> (<code>StaffPrefixModule</code>), serta urutan TAB <code>OWNER &rarr; ADMIN &rarr; DEV &rarr; HELPER &rarr; VIP</code>.</li>
+          <li data-i18n-html="updates.pC30Li3Html"><strong>Boss, Ore ×3 &amp; Resep Batuan:</strong> Menyesuaikan <strong>Warden (10k–250k HP)</strong> &amp; <strong>Wither (200k–500k HP)</strong>, meningkatkan peluang hidden ore <code>OreControl</code> menjadi <strong>3&times; (Opsi B)</strong>, dan menambahkan resep crafting/Stonecutter Diorite, Andesite &amp; Granite untuk Java &amp; Bedrock.</li>
+          <li data-i18n-html="updates.pC30Li4Html"><strong>Datapack Encyclopedia &amp; Integrasi Tertunda:</strong> Merilis halaman dwibahasa <a href="../wiki/datapacks/">Datapack Encyclopedia</a> (15 datapack aktif + 1 content pack). Integrasi <strong>DiscordSRV</strong> (bot <em>ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs</em>) dan skematik <strong>Free Elite Shrines</strong> menunggu penyelesaian verifikasi/auth manual.</li>
+        </ul>
+      </article>
+
+      <article class="surface-card" data-cats="economy combat visual bugfix" data-reveal="dive">
         <div class="patch-top">
           <div>
             <h2 class="patch-title" data-i18n="updates.pC28Title">Chronicles // 27–28 — /vote, RP v3.6.0, MOTD RGB, Anti-Terrible &amp; EliteMobs Buff</h2>

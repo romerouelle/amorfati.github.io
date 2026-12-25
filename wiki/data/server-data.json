@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.6.0",
-    "updatedAt": "2026-12-24",
+    "version": "3.7.0",
+    "updatedAt": "2026-12-26",
     "autoUpdateNote": "Server menyediakan auto-download Resource Pack saat bergabung ke AMORFATI. Namun, jika Anda mengunduh paket ZIP manual di halaman ini, pembaruan versi baru tetap memerlukan unduhan ulang dan pemasangan manual dari Wiki ini.",
     "packages": [
       {
@@ -73,13 +73,13 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.6.0",
-        "date": "2026-12-24",
-        "sizeBytes": 7872589,
-        "sha256": "5453531872a77faa9394d681548db94745d0c8bab74eda41a54069ba5deeb871",
+        "version": "3.7.0",
+        "date": "2026-12-26",
+        "sizeBytes": 7764584,
+        "sha256": "0b060cdd84ad372558753e918b9fc49d088660ee0a666ddb0148f447e6834e6e",
         "status": "AVAILABLE",
         "contents": [
-          "46 Ikon Classic Pixel Square (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, Admin)",
+          "49 Ikon Classic Pixel Square (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, OWNER, ADMIN, DEV, HELPER)",
           "5 Set Armor 3D BBModel (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Helm) + Sword of Abyssal",
           "52 Ikon Trinkets (96 pemetaan enchanted_book.json) + 77 model/tekstur Custom Weapons ValhallaMMO",
           "21 Dungeon Key DnT + 5 Crate Key AMORFATI pixel-art + bundel aset Stellarity, MoreSwords & GUI"
@@ -97,27 +97,36 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.6.0",
-        "date": "2026-12-24",
-        "sizeBytes": 114312,
-        "sha256": "bb8bc19b093474d5559eb0d182eaa57964b0b154b7f002c09db85c8a535c8f87",
+        "version": "3.7.0",
+        "date": "2026-12-26",
+        "sizeBytes": 114818,
+        "sha256": "2c0231b4ddd60dd383a909a06ee87ea0ce0f166576e1650d72a0c85ddc3075d8",
         "status": "AVAILABLE",
         "contents": [
-          "Font Sprite glyph_E8.png skala 1x native (9 px) berisi 46 ikon Rank, Class, Race, VIP & Admin",
+          "Font Sprite glyph_E8.png skala 1x native (9 px) berisi 49 ikon Rank, Class, Race, VIP, OWNER, ADMIN, DEV & HELPER",
           "5 set Armor 3D BBModel native .geo.json + 16 ikon Relic Trinkets + Sword of Abyssal",
-          "21 Dungeon Key DnT + 5 Crate Key pixel-art & Geyser custom mappings v3.6.0"
+          "21 Dungeon Key DnT + 5 Crate Key pixel-art & Geyser custom mappings v3.7.0"
         ],
         "steps": [
           "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (gunakan ZArchiver/Files).",
           "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
           "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.6.0."
+          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.7.0."
         ],
-        "mcpackSizeBytes": 114312,
-        "mcpackSha256": "bb8bc19b093474d5559eb0d182eaa57964b0b154b7f002c09db85c8a535c8f87"
+        "mcpackSizeBytes": 114818,
+        "mcpackSha256": "2c0231b4ddd60dd383a909a06ee87ea0ce0f166576e1650d72a0c85ddc3075d8"
       }
     ],
     "changelog": [
+      {
+        "version": "3.7.0",
+        "date": "2026-12-26",
+        "notes": [
+          "Menambahkan 3 badge staff Classic Pixel Square 9px baru (total 49 ikon): \\uE842 OWNER (Amber Gold), \\uE843 DEV (Abyss Blue), \\uE844 HELPER (Ocean Cyan/Pearl White) serta memperbarui \\uE841 ADMIN (Mystic Purple) dan \\uE840 VIP.",
+          "Mempertahankan seluruh aset Armor 3D BBModel, Trinkets, senjata ValhallaMMO, serta 26 tekstur kunci pixel-art (21 DnT + 5 Crate Key).",
+          "Mempertahankan UUID Bedrock asli agar langsung menimpa versi sebelumnya dan sudah disinkronkan ke Google Drive."
+        ]
+      },
       {
         "version": "3.6.0",
         "date": "2026-12-24",
@@ -4707,6 +4716,11 @@
           "type": "cards",
           "heading": "Kronologi Pembaruan",
           "items": [
+            {
+              "title": "Chronicles // 30 — MMR Fix, Staff Prefix RP v3.7.0, Power Fix, Warden/Wither, Ore ×3 & Datapack Wiki (2026-12-26)",
+              "meta": "MAINTENANCE • RP v3.7.0 • 15 Datapacks Wiki • DiscordSRV & Elite Shrines (Pending Auth)",
+              "body": "1) AlonsoMmrRewardModule menjadi sumber tunggal hadiah MMR hostile mob (anti double-count & anti farm). 2) Penghapusan badge Class/Race di bawah nametag & FakePlayers, badge staff piksel eksklusif [OWNER]/[ADMIN]/[DEV]/[HELPER] (RP v3.7.0) serta urutan TAB OWNER -> ADMIN -> DEV -> HELPER -> VIP. 3) Perbaikan deteksi Power ValhallaTrinkets lewat getPersistentProfile. 4) Warden 10k-250k HP, Wither 200k-500k HP, OreControl 3x (Opsi B), dan resep crafting/Stonecutter Diorite/Andesite/Granite. 5) Rilis dwibahasa Datapack Encyclopedia (15 datapack aktif + 1 content pack). DiscordSRV (bot ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs) & skematik Free Elite Shrines menunggu otorisasi manual."
+            },
             {
               "title": "Chronicles // 27–28 — /vote, RP v3.6.0, MOTD RGB, Anti-Terrible & EliteMobs Buff (2026-12-24)",
               "meta": "LIVE • /vote • RP v3.6.0 • MOTD Violet–Ocean • ValhallaQualityGuard • EliteMobs ≥300 HP",

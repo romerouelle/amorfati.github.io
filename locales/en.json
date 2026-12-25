@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official AMORFATI patch notes from Chronicles // 11 to Chronicles // 28: /vote, RP v3.6.0, Violet–Ocean MOTD, Anti-Terrible ValhallaQualityGuard, EliteMobs ≥300 HP, and unified IP amorfati.raznar.net."
+      "description": "Official AMORFATI patch notes from Chronicles // 11 to Chronicles // 30: AlonsoLeagues MMR fix, staff prefixes, Power detection fix, Warden/Wither rebalance, 3x OreControl, RP v3.7.0, and the Datapack Encyclopedia."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -31,6 +31,10 @@
     "enchantments": {
       "title": "Enchantment Encyclopedia — AMORFATI Wiki",
       "description": "Official AMORFATI catalog of 314 verified enchantment definitions (297 player-facing + 17 technical markers) across SuperEnchants, Enchants Squared, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FMM."
+    },
+    "datapacks": {
+      "title": "Datapack Encyclopedia — AMORFATI Wiki",
+      "description": "Complete documentation for all 15 active datapacks inside /world/datapacks/ plus the Nightbreak Free Elite Shrines content pack on AMORFATI (Indonesian & English)."
     }
   },
   "nav": {
@@ -52,6 +56,7 @@
     "portLabel": "Port",
     "wiki": "Wiki",
     "enchantments": "Enchantments",
+    "datapacks": "Datapacks",
     "resourcePack": "Resource Pack",
     "vote": "Vote"
   },
@@ -279,6 +284,7 @@
     "hubBodyHtml": "Every official invite &mdash; the <strong>AMORFATI Discord Server</strong>, <strong>Player WhatsApp Group</strong>, and maintenance notices &mdash; is managed through one verified link to protect you from fake invites.",
     "hubCta1": "Open linktr.ee/amorfatimc",
     "hubCta2": "Vote on Minecraft-MP",
+    "hubCtaDiscord": "Join Official Discord",
     "qrAlt": "linktr.ee/amorfatimc QR Code",
     "addrTitle": "Server Connection Addresses",
     "socialTitle": "Instagram & Socials",
@@ -296,7 +302,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Changelog from Chronicles // 11 through Chronicles // 28 reflecting verified live server status.",
+    "lead": "Changelog from Chronicles // 11 through Chronicles // 30 reflecting verified live server status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -306,6 +312,12 @@
     "badgeLiveNow": "Live Now",
     "badgeLive": "Live",
     "badgeAvailable": "Available",
+    "pC30Title": "Chronicles // 30 — MMR Fix, Staff Prefixes RP v3.7.0, Power Fix, Warden/Wither, 3x Ores & Datapack Wiki",
+    "pC30Meta": "2026-12-26 • Full Maintenance • RP v3.7.0 • 15 Datapacks Wiki • DiscordSRV (Pending)",
+    "pC30Li1Html": "<strong>AlonsoLeagues MMR &amp; Power Fix:</strong> Added <code>AlonsoMmrRewardModule</code> (single authoritative MMR listener covering vanilla, Nether, Infernal, EliteMobs, MythicMobs &amp; Bosses; anti double-count &amp; anti-farm) and fixed <code>ValhallaTrinkets</code> Power detection via <code>getPersistentProfile</code>.",
+    "pC30Li2Html": "<strong>Staff Identity, Chat &amp; Resource Pack v3.7.0:</strong> Removed Class/Race tags below nametags &amp; FakePlayers, added exclusive pixel badges <code>[OWNER]</code>, <code>[ADMIN]</code>, <code>[DEV]</code>, and <code>[HELPER]</code> (<code>StaffPrefixModule</code>), and sorted TAB <code>OWNER &rarr; ADMIN &rarr; DEV &rarr; HELPER &rarr; VIP</code>.",
+    "pC30Li3Html": "<strong>Bosses, 3x Ores &amp; Stone Variants:</strong> Rebalanced <strong>Warden (10k–250k HP)</strong> &amp; <strong>Wither (200k–500k HP)</strong>, tripled <code>OreControl</code> hidden-ore rates (<strong>3&times;, Option B</strong>), and added Diorite, Andesite &amp; Granite crafting/Stonecutter recipes for Java &amp; Bedrock.",
+    "pC30Li4Html": "<strong>Datapack Encyclopedia &amp; Pending Integrations:</strong> Launched the bilingual <a href=\"../wiki/datapacks/\">Datapack Encyclopedia</a> (15 installed datapacks + 1 content pack). <strong>DiscordSRV</strong> (bot <em>ᴀᴍᴏʀꜰᴀᴛɪ ᴀᴇɢɪs</em>) and <strong>Free Elite Shrines</strong> schematics await manual verification/auth.",
     "p0Title": "Chronicles // 17 — Resource Pack v3.0.0, Gacha v5, FarmProtect & /bank",
     "p0Meta": "2026-12-20 • Live After 23:40 WIB Maintenance",
     "p0Li1Html": "<strong>Resource Pack v3.0.0 (Java &amp; Bedrock):</strong> Combined all 46 9px Square Classic Pixel icons with 5 C17 v3 3D Armor sets (20 textures, 5 Java 3D helmets, repainted 64&times;32 UVs), 16 Relic Trinket icons, and 96 <code>enchanted_book.json</code> entries.",
@@ -520,6 +532,7 @@
     "tutEnchanting": "Enchanting",
     "tutSmithing": "Smithing",
     "extraEncLabel": "Enchantment Encyclopedia",
+    "extraDpLabel": "Datapack Encyclopedia",
     "encBannerTitle": "Official Enchantment Encyclopedia (314 Verified Definitions)",
     "encBannerBody": "Explore the full cross-source catalog (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) with live search, status filters, compatibility matrix, and duplicate-effect audit.",
     "encBannerCta": "Open Enchantment Encyclopedia →"
@@ -578,5 +591,30 @@
     "dupAuditHeading": "Cross-Plugin Duplicate Effect Audit",
     "sec11Title": "Known Issues & Disabled Enchantments",
     "issuesIntro": "Transparent list of proven bugs, non-scaling YAML anomalies, live count mismatches, dimension/Elytra locks, and all 14 intentionally disabled enchantments. Existing player items are never auto-stripped."
+  },
+  "dp": {
+    "crumbHome": "Home",
+    "crumbWiki": "Wiki",
+    "crumbCurrent": "Datapack Encyclopedia",
+    "eyebrow": "Paper 26.3 · Verified Live Server Audit · 2026-12-26",
+    "titleRest": "Encyclopedia",
+    "heroSub": "Official documentation covering all 15 datapacks installed inside AMORFATI's world folder plus the Nightbreak Free Elite Shrines content pack, organized into 12 sections (official features vs server edits).",
+    "backWiki": "← Back to Wiki",
+    "openEnch": "Enchantment Encyclopedia",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "searchPlaceholder": "Search datapacks, developers, structures, mobs, items, or versions...",
+    "catAll": "All Categories",
+    "catWorldgen": "Worldgen",
+    "catDungeons": "Dungeons & Structures",
+    "catNether": "Nether",
+    "catEnd": "The End",
+    "catBosses": "Bosses",
+    "catUtility": "Utility",
+    "dimAll": "All Dimensions",
+    "dimMulti": "Multi-Dimension",
+    "resetBtn": "Reset Filters",
+    "creditNote": "Source: summarized from official developer docs & verified live AMORFATI configuration audits.",
+    "emptyTitle": "No datapacks match your search."
   }
 }

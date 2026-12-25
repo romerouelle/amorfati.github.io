@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datapack Encyclopedia — AMORFATI Wiki</title>
+  <meta name="description" content="Dokumentasi lengkap seluruh 15 datapack aktif dan 1 content pack Nightbreak di AMORFATI — A Song of Tide and Amber (Bahasa Indonesia &amp; English)." />
+  <link rel="icon" type="image/x-icon" href="../../assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/design-system.css" />
+  <link rel="stylesheet" href="../../assets/css/motion.css" />
+  <link rel="stylesheet" href="datapacks.css" />
+</head>
+<body data-base="../.." data-nav="wiki" data-page-i18n="datapacks">
+  <div id="am-header"></div>
+
+  <main class="wrap dp-page-wrap">
+    <nav class="dp-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../" data-i18n="dp.crumbHome">Home</a>
+      <span aria-hidden="true">&rsaquo;</span>
+      <a href="../" data-i18n="dp.crumbWiki">Wiki</a>
+      <span aria-hidden="true">&rsaquo;</span>
+      <span style="color:var(--dp-pearl)" data-i18n="dp.crumbCurrent">Datapack Encyclopedia</span>
+    </nav>
+
+    <header class="dp-hero">
+      <div class="dp-eyebrow" data-i18n="dp.eyebrow">Paper 26.3 · Live Server Verified Audit · 2026-12-26</div>
+      <h1 class="dp-title">Datapack <span data-i18n="dp.titleRest">Encyclopedia</span></h1>
+      <p class="dp-sub" data-i18n="dp.heroSub">Dokumentasi resmi seluruh 15 datapack yang benar-benar aktif di folder world AMORFATI beserta status integrasi paket konten Nightbreak Free Elite Shrines, lengkap dalam 12 bagian (fitur resmi vs modifikasi server).</p>
+      <div class="dp-hero-actions">
+        <a href="../" class="btn-secondary" data-i18n="dp.backWiki">&larr; Kembali ke Wiki</a>
+        <a href="../enchantments/" class="btn-primary" data-i18n="dp.openEnch">Enchantment Encyclopedia</a>
+        <button type="button" id="dp-expand-all" class="btn-secondary" data-i18n="dp.expandAll">Buka Semua</button>
+        <button type="button" id="dp-collapse-all" class="btn-secondary" data-i18n="dp.collapseAll">Tutup Semua</button>
+      </div>
+      <div id="dp-kpis" class="dp-kpi-grid" aria-live="polite"></div>
+    </header>
+
+    <section class="dp-toolbar" aria-label="Datapack search and filters">
+      <div class="dp-toolbar-row">
+        <div class="dp-search-wrap">
+          <svg class="dp-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="dp-search" class="dp-input" type="search" data-i18n-placeholder="dp.searchPlaceholder" placeholder="Cari datapack, developer, struktur, mob, item, atau versi..." autocomplete="off" />
+        </div>
+        <select id="dp-filter-cat" class="dp-select" aria-label="Filter by category">
+          <option value="all" data-i18n="dp.catAll">Semua Kategori</option>
+          <option value="worldgen" data-i18n="dp.catWorldgen">Worldgen</option>
+          <option value="dungeons" data-i18n="dp.catDungeons">Dungeons &amp; Structures</option>
+          <option value="nether" data-i18n="dp.catNether">Nether</option>
+          <option value="end" data-i18n="dp.catEnd">The End</option>
+          <option value="bosses" data-i18n="dp.catBosses">Bosses</option>
+          <option value="utility" data-i18n="dp.catUtility">Utility</option>
+        </select>
+        <select id="dp-filter-dim" class="dp-select" aria-label="Filter by dimension">
+          <option value="all" data-i18n="dp.dimAll">Semua Dimensi</option>
+          <option value="overworld">Overworld</option>
+          <option value="nether">The Nether</option>
+          <option value="end">The End</option>
+          <option value="lobby">Lobby (Pelabuhan)</option>
+          <option value="multi" data-i18n="dp.dimMulti">Multi-Dimensi</option>
+        </select>
+        <button type="button" id="dp-reset-btn" class="dp-reset-btn" data-i18n="dp.resetBtn">Reset Filter</button>
+      </div>
+      <div class="dp-toolbar-meta">
+        <span id="dp-result-count"></span>
+        <span data-i18n="dp.creditNote">Sumber: ringkasan ulang dari dokumentasi resmi developer &amp; audit konfigurasi live AMORFATI.</span>
+      </div>
+    </section>
+
+    <nav id="dp-jump-strip" class="dp-jump-strip" aria-label="Datapack quick jump"></nav>
+
+    <div id="dp-empty" class="dp-empty">
+      <p style="margin:0 0 12px;color:var(--dp-pearl);font-weight:600;" data-i18n="dp.emptyTitle">Tidak ada datapack yang cocok dengan pencarian.</p>
+      <button type="button" id="dp-empty-reset" class="dp-reset-btn" data-i18n="dp.resetBtn">Reset Filter</button>
+    </div>
+
+    <section id="dp-grid" class="dp-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="am-footer"></div>
+  <script src="../../assets/js/locales-bundle.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="../../assets/js/site-shell.js"></script>
+  <script src="../../assets/js/motion.js"></script>
+  <script src="data/datapacks-db.js"></script>
+  <script src="datapacks.js"></script>
+</body>
+</html>

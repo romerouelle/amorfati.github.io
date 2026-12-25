@@ -126,6 +126,13 @@
           <span>${esc(tr('wiki.extraEncLabel'))}</span>
         </a>
       </li>
+      <li>
+        <a href="datapacks/" class="nav-item-btn" style="text-decoration:none;color:var(--color-tide-cyan,#55C7D9);font-weight:500;">
+          <span class="nav-num">DP</span>
+          ${ICONS.compass}
+          <span>${esc(tr('wiki.extraDpLabel'))}</span>
+        </a>
+      </li>
     ` + extras.map((e) => `
       <li>
         <button type="button" class="nav-item-btn ${activeRoute === e.id ? 'active' : ''}" data-route="${esc(e.id)}">

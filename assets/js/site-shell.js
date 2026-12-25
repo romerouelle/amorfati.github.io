@@ -143,6 +143,7 @@
             <div class="footer-links">
               <a href="${base}/wiki/">${tr('footer.wiki', 'Wiki')}</a>
               <a href="${base}/wiki/enchantments/">${tr('footer.enchantments', 'Enchantments')}</a>
+              <a href="${base}/wiki/datapacks/">${tr('footer.datapacks', 'Datapacks')}</a>
               <a href="${base}/wiki/#downloads-resourcepack">${tr('footer.resourcePack', 'Resource Pack')}</a>
               <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener">linktr.ee/amorfatimc</a>
               <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener">${tr('footer.vote', 'Vote')}</a>

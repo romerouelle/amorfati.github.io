@@ -7,6 +7,7 @@ const HTML_FILES = [
   'index.html',
   'wiki/index.html',
   'wiki/enchantments/index.html',
+  'wiki/datapacks/index.html',
   'guide/index.html',
   'features/index.html',
   'community/index.html',
@@ -323,6 +324,33 @@ if (fs.existsSync(encDbPath)) {
   encDbLeaks.forEach((h) => warn(`[EN-leak] ${h}`));
 } else {
   fail('[enchantments] Missing wiki/enchantments/data/enchantments-db.json');
+}
+
+// 6a-2. Datapack Encyclopedia DB parity & EN leak scan
+const dpDbPath = path.join(ROOT, 'wiki/datapacks/data/datapacks-db.json');
+const dpDbLeaks = [];
+if (fs.existsSync(dpDbPath)) {
+  const dpDb = JSON.parse(fs.readFileSync(dpDbPath, 'utf8'));
+  const dpJs = evalBundle('wiki/datapacks/data/datapacks-db.js', 'AMORFATI_DATAPACKS_DB');
+  if (JSON.stringify(dpJs) !== JSON.stringify(dpDb)) fail('[bundle] datapacks-db.js mismatch with datapacks-db.json');
+  const seenSlugs = new Set();
+  const reqSections = ['overview', 'features', 'structures', 'mobsBosses', 'itemsEquipment', 'enchantments', 'lootRewards', 'recipes', 'abilities', 'howToObtain', 'knownIssues', 'compatibility'];
+  for (const d of dpDb.datapacks || []) {
+    if (seenSlugs.has(d.slug)) fail(`[datapacks] Duplicate slug: ${d.slug}`);
+    seenSlugs.add(d.slug);
+    for (const f of ['summary', 'officialFeatures', 'amorfatiChanges', 'disabledOrUntested']) {
+      if (!d.id?.[f] || !d.en?.[f]) fail(`[datapacks] Missing ${f} on ${d.slug}`);
+      else scanTextForLeaks(d.en[f], `datapacks-db.json:${d.slug}.en.${f}`, dpDbLeaks);
+    }
+    for (const sec of reqSections) {
+      if (!d.id?.sections?.[sec] || !d.en?.sections?.[sec]) fail(`[datapacks] Missing section ${sec} on ${d.slug}`);
+      else scanTextForLeaks(d.en.sections[sec], `datapacks-db.json:${d.slug}.en.sections.${sec}`, dpDbLeaks);
+    }
+  }
+  console.log(`Datapacks DB: active=${dpDb.meta.activeDatapacks}, contentPacks=${dpDb.meta.contentPacks}, total=${(dpDb.datapacks || []).length}, EN leaks=${dpDbLeaks.length}`);
+  dpDbLeaks.forEach((h) => warn(`[EN-leak] ${h}`));
+} else {
+  fail('[datapacks] Missing wiki/datapacks/data/datapacks-db.json');
 }
 
 console.log(`EN leftover hits: locales=${enLocaleLeaks.length}, server-data=${enDataLeaks.length}`);
