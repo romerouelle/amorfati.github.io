@@ -613,6 +613,7 @@
     "catBosses": "Bosses",
     "catUtility": "Utility",
     "dimAll": "All Dimensions",
+    "dimLobby": "Lobby (Harbor)",
     "dimMulti": "Multi-Dimension",
     "resetBtn": "Reset Filters",
     "creditNote": "Source: summarized from official developer docs & verified live AMORFATI configuration audits.",
