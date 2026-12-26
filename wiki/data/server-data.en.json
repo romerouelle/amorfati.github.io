@@ -75,8 +75,8 @@
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
         "version": "3.7.0",
         "date": "2026-12-26",
-        "sizeBytes": 7764584,
-        "sha256": "0b060cdd84ad372558753e918b9fc49d088660ee0a666ddb0148f447e6834e6e",
+        "sizeBytes": 12427921,
+        "sha256": "1bd66de23caa70a979e7cfcc75aab2f0659bee06f04454c83560395c7330cc92",
         "status": "AVAILABLE",
         "contents": [
           "49 Classic Pixel Square Icons (31 AlonsoLeagues Ranks, 3 Races, 10 Classes, VIP, OWNER, ADMIN, DEV, HELPER)",
@@ -99,8 +99,8 @@
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
         "version": "3.7.0",
         "date": "2026-12-26",
-        "sizeBytes": 114818,
-        "sha256": "2c0231b4ddd60dd383a909a06ee87ea0ce0f166576e1650d72a0c85ddc3075d8",
+        "sizeBytes": 9732293,
+        "sha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054",
         "status": "AVAILABLE",
         "contents": [
           "Native 1x glyph_E8.png font sprite (9px height) with all 49 Rank, Class, Race, VIP, OWNER, ADMIN, DEV & HELPER icons",
@@ -113,8 +113,8 @@
           "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
           "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.7.0."
         ],
-        "mcpackSizeBytes": 114818,
-        "mcpackSha256": "2c0231b4ddd60dd383a909a06ee87ea0ce0f166576e1650d72a0c85ddc3075d8"
+        "mcpackSizeBytes": 9732293,
+        "mcpackSha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054"
       }
     ],
     "changelog": [
@@ -4215,7 +4215,13 @@
           "type": "callout",
           "tone": "amber",
           "title": "The End: 1,000,000 HP Ender Dragon & Per-Target Endermen",
-          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 1,000,000 HP Ender Dragon (baseline 3.5× melee, 4.0× fireball, 3.5× breath, <= 40% HP Enrage). The Ender Dragon is never weakened by Beginner targets (>= 1.00× baseline) and rises up to 1.08× (Elite) / 1.15× (Top Player) with an 85.0 single-hit cap."
+          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 1,000,000 HP Ender Dragon (baseline 3.5× melee, 4.0× fireball, 3.5× breath, <= 40% HP Enrage). The Ender Dragon is never weakened by Beginner targets (>= 1.00× baseline) and rises up to 1.08× (Elite) / 1.15× (Top Player) with a 240.0 single-hit cap."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Complete Custom Mobs & Spawn Rules Reference",
+          "body": "Browse the dedicated Custom Mobs & Spawn Rules Encyclopedia at wiki/mobs/ for full profiles covering Ancient Blue Dragon (700k), Zelvadia, Stormrake Wyvern (Mountain Thunderstorm only), 7 MythicMobs Bosses, 50+ Free Elite Shrines Bosses, InfernalMobsPlus (10k–100k), LevelledMobs Lv 1–100, Warden (250k–450k), Wither (500k–700k), and spawner/chunk rules."
         },
         {
           "type": "table",
@@ -4264,7 +4270,7 @@
               "1.50× boost over Elite; Nether > OW always"
             ]
           ],
-          "note": "Movement speeds stay locked to true vanilla species bases: Overworld 1.00× (normal), Nether 1.20×, The End Endermen 1.00× (zero ValhallaMMO double-scaling). Replaced spawners remain excluded (1.0× XP & 0 bonus loot)."
+          "note": "Movement speeds stay locked to true vanilla species bases: Overworld 1.00× (normal), Nether 1.20×, The End Endermen 1.00× (zero ValhallaMMO double-scaling). Normal spawner limits are disabled, while relocated spawners remain excluded (1.0× XP, 0 bonus loot, and 0 MMR)."
         },
         {
           "type": "list",

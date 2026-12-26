@@ -75,8 +75,8 @@
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
         "version": "3.7.0",
         "date": "2026-12-26",
-        "sizeBytes": 7764584,
-        "sha256": "0b060cdd84ad372558753e918b9fc49d088660ee0a666ddb0148f447e6834e6e",
+        "sizeBytes": 12427921,
+        "sha256": "1bd66de23caa70a979e7cfcc75aab2f0659bee06f04454c83560395c7330cc92",
         "status": "AVAILABLE",
         "contents": [
           "49 Ikon Classic Pixel Square (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, OWNER, ADMIN, DEV, HELPER)",
@@ -99,8 +99,8 @@
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
         "version": "3.7.0",
         "date": "2026-12-26",
-        "sizeBytes": 114818,
-        "sha256": "2c0231b4ddd60dd383a909a06ee87ea0ce0f166576e1650d72a0c85ddc3075d8",
+        "sizeBytes": 9732293,
+        "sha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054",
         "status": "AVAILABLE",
         "contents": [
           "Font Sprite glyph_E8.png skala 1x native (9 px) berisi 49 ikon Rank, Class, Race, VIP, OWNER, ADMIN, DEV & HELPER",
@@ -113,8 +113,8 @@
           "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
           "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.7.0."
         ],
-        "mcpackSizeBytes": 114818,
-        "mcpackSha256": "2c0231b4ddd60dd383a909a06ee87ea0ce0f166576e1650d72a0c85ddc3075d8"
+        "mcpackSizeBytes": 9732293,
+        "mcpackSha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054"
       }
     ],
     "changelog": [
@@ -4225,7 +4225,13 @@
           "type": "callout",
           "tone": "amber",
           "title": "The End: Ender Dragon 1.000.000 HP & Enderman Per-Target",
-          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.000.000 HP (baseline Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage ≤ 40% HP). Ender Dragon tidak pernah diperlemah oleh target Beginner (tetap ≥ 1,00× baseline) dan meningkat hingga 1,08× (Elite) / 1,15× (Top Player) dengan cap aman 85,0 damage."
+          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.000.000 HP (baseline Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage ≤ 40% HP). Ender Dragon tidak pernah diperlemah oleh target Beginner (tetap ≥ 1,00× baseline) dan meningkat hingga 1,08× (Elite) / 1,15× (Top Player) dengan single-hit cap 240,0 damage."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Ensiklopedia Lengkap Custom Mobs & Spawn Rules",
+          "body": "Lihat daftar lengkap Ancient Blue Dragon (700k), Zelvadia, Stormrake Wyvern (hanya Mountain saat badai petir), 7 MythicMobs Bosses, 50+ Boss Free Elite Shrines, InfernalMobsPlus (10k–100k), LevelledMobs Lv 1–100, Warden (250k–450k), Wither (500k–700k), dan aturan spawn/spawner di halaman khusus wiki/mobs/."
         },
         {
           "type": "table",
@@ -4274,7 +4280,7 @@
               "Boost 1,50× atas Elite; Nether selalu > OW"
             ]
           ],
-          "note": "Kecepatan gerak terkunci dari base spesies vanilla: Overworld 1,00× (normal), Nether 1,20×, The End Enderman 1,00× (tanpa double-scaling ValhallaMMO). Spawner pindahan tetap dikecualikan (1,0× XP & 0 bonus loot)."
+          "note": "Kecepatan gerak terkunci dari base spesies vanilla: Overworld 1,00× (normal), Nether 1,20×, The End Enderman 1,00× (tanpa double-scaling ValhallaMMO). Batasan kecepatan spawner telah dihapus (spawner-limits nonaktif), namun spawner pindahan tetap terkunci pada 1,0× XP, 0 bonus loot, dan 0 MMR."
         },
         {
           "type": "list",

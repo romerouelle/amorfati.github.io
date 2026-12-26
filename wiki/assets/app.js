@@ -133,6 +133,13 @@
           <span>${esc(tr('wiki.extraDpLabel'))}</span>
         </a>
       </li>
+      <li>
+        <a href="mobs/" class="nav-item-btn" style="text-decoration:none;color:var(--color-tide-cyan,#55C7D9);font-weight:500;">
+          <span class="nav-num">MB</span>
+          ${ICONS.skull}
+          <span>${esc(tr('wiki.extraMobsLabel'))}</span>
+        </a>
+      </li>
     ` + extras.map((e) => `
       <li>
         <button type="button" class="nav-item-btn ${activeRoute === e.id ? 'active' : ''}" data-route="${esc(e.id)}">

@@ -35,6 +35,10 @@
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
       "description": "Dokumentasi lengkap seluruh 15 datapack aktif dan 6 content pack gratis BetterStructures (277 skematik aktif) di AMORFATI — A Song of Tide and Amber."
+    },
+    "mobs": {
+      "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
+      "description": "Panduan lengkap Custom Mobs, Boss Tiers hingga 1.000.000 HP (Legendary, MythicMobs, Elite Shrines, InfernalMobsPlus, LevelledMobs) serta Spawn Rules di AMORFATI."
     }
   },
   "nav": {
@@ -57,6 +61,7 @@
     "wiki": "Wiki",
     "enchantments": "Enchantments",
     "datapacks": "Datapacks",
+    "mobs": "Mobs & Spawns",
     "resourcePack": "Resource Pack",
     "vote": "Vote"
   },
@@ -540,6 +545,7 @@
     "tutSmithing": "Smithing",
     "extraEncLabel": "Enchantment Encyclopedia",
     "extraDpLabel": "Datapack Encyclopedia",
+    "extraMobsLabel": "Mobs & Spawn Rules",
     "encBannerTitle": "Enchantment Encyclopedia Resmi (314 Definisi Terverifikasi)",
     "encBannerBody": "Buka katalog lengkap lintas sumber (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) lengkap dengan pencarian, filter status, matriks kompatibilitas, dan audit duplikasi efek.",
     "encBannerCta": "Buka Enchantment Encyclopedia →"
@@ -624,5 +630,34 @@
     "resetBtn": "Reset Filter",
     "creditNote": "Sumber: ringkasan ulang dari dokumentasi resmi developer & audit konfigurasi live AMORFATI.",
     "emptyTitle": "Tidak ada datapack yang cocok dengan pencarian."
+  },
+  "mobs": {
+    "crumbHome": "Home",
+    "crumbWiki": "Wiki",
+    "crumbCurrent": "Mobs & Spawn Rules",
+    "eyebrow": "Paper 26.3 · Audit Live Config Terverifikasi · 2026-12-26",
+    "titleAccent": "Custom Mobs",
+    "titleRest": "Spawn Rules",
+    "heroSub": "Panduan resmi seluruh mob kustom, tier boss (hingga 1.000.000 HP), lokasi bioma & cuaca, peluang spawn, batas farm chunk/spawner, drop table, serta hadiah AlonsoLeagues MMR di AMORFATI.",
+    "backWiki": "← Kembali ke Wiki",
+    "openDp": "Datapack Encyclopedia",
+    "expandAll": "Buka Semua",
+    "collapseAll": "Tutup Semua",
+    "rulesHeading": "Aturan Spawn & Pembatasan Global Server",
+    "rulesSub": "Ringkasan aturan lintas dimensi, spawner, anti-farm chunk, skala Nether 3×, Strong Mob 1/3 HP, dan prioritas deteksi tunggal agar tidak terjadi double scaling.",
+    "searchPlaceholder": "Cari nama boss, bioma, cuaca, drop, skill, atau nilai MMR...",
+    "catAll": "Semua Sistem & Kategori",
+    "catLegendary": "Legendary Creatures (AmorfatiCore)",
+    "catMythic": "MythicMobs Bosses",
+    "catShrines": "Elite Shrines & Pack Bosses",
+    "catElite": "EliteMobs Natural & Spawns",
+    "catInfernal": "InfernalMobsPlus",
+    "catLevelledApex": "LevelledMobs & Apex Vanilla",
+    "dimAll": "Semua Dimensi / Spawn",
+    "dimSummon": "Boss Summon / Event",
+    "dimMulti": "Multi-Dimensi",
+    "resetBtn": "Reset Filter",
+    "verifiedNote": "Sumber: konfigurasi live server (AmorfatiCore, MythicMobs, LevelledMobs, InfernalMobsPlus, EliteMobs).",
+    "emptyTitle": "Tidak ada mob atau aturan spawn yang cocok dengan pencarian."
   }
 }

@@ -8,6 +8,7 @@ const HTML_FILES = [
   'wiki/index.html',
   'wiki/enchantments/index.html',
   'wiki/datapacks/index.html',
+  'wiki/mobs/index.html',
   'guide/index.html',
   'features/index.html',
   'community/index.html',
@@ -116,7 +117,7 @@ for (const rel of HTML_FILES) {
 }
 
 // 3. Check JS tr() keys in site-shell.js and wiki/assets/app.js
-for (const rel of ['assets/js/site-shell.js', 'wiki/assets/app.js', 'wiki/enchantments/enchantments.js']) {
+for (const rel of ['assets/js/site-shell.js', 'wiki/assets/app.js', 'wiki/enchantments/enchantments.js', 'wiki/mobs/mobs.js']) {
   const js = fs.readFileSync(path.join(ROOT, rel), 'utf8');
   for (const m of js.matchAll(/\btr\(\s*'([^']+)'/g)) {
     const k = m[1];
@@ -351,6 +352,37 @@ if (fs.existsSync(dpDbPath)) {
   dpDbLeaks.forEach((h) => warn(`[EN-leak] ${h}`));
 } else {
   fail('[datapacks] Missing wiki/datapacks/data/datapacks-db.json');
+}
+
+// 6a-3. Mobs & Spawn Rules Encyclopedia DB parity & EN leak scan
+const mobsDbPath = path.join(ROOT, 'wiki/mobs/data/mobs-db.json');
+const mobsDbLeaks = [];
+if (fs.existsSync(mobsDbPath)) {
+  const mobsDb = JSON.parse(fs.readFileSync(mobsDbPath, 'utf8'));
+  const mobsJs = evalBundle('wiki/mobs/data/mobs-db.js', 'AMORFATI_MOBS_DB');
+  if (JSON.stringify(mobsJs) !== JSON.stringify(mobsDb)) fail('[bundle] mobs-db.js mismatch with mobs-db.json');
+  const seenRuleSlugs = new Set();
+  for (const sr of mobsDb.spawnRules || []) {
+    if (seenRuleSlugs.has(sr.slug)) fail(`[mobs] Duplicate spawnRule slug: ${sr.slug}`);
+    seenRuleSlugs.add(sr.slug);
+    for (const f of ['title', 'summary', 'details']) {
+      if (!sr.id?.[f] || !sr.en?.[f]) fail(`[mobs] Missing ${f} on spawnRule ${sr.slug}`);
+      else scanTextForLeaks(sr.en[f], `mobs-db.json:spawnRules.${sr.slug}.en.${f}`, mobsDbLeaks);
+    }
+  }
+  const seenMobSlugs = new Set();
+  for (const mb of mobsDb.mobs || []) {
+    if (seenMobSlugs.has(mb.slug)) fail(`[mobs] Duplicate mob slug: ${mb.slug}`);
+    seenMobSlugs.add(mb.slug);
+    for (const f of ['summary', 'stats', 'spawnRules', 'abilities', 'dropsAndMmr', 'strategy', 'knownNotes']) {
+      if (!mb.id?.[f] || !mb.en?.[f]) fail(`[mobs] Missing ${f} on mob ${mb.slug}`);
+      else scanTextForLeaks(mb.en[f], `mobs-db.json:${mb.slug}.en.${f}`, mobsDbLeaks);
+    }
+  }
+  console.log(`Mobs DB: spawnRules=${(mobsDb.spawnRules || []).length}, mobs=${(mobsDb.mobs || []).length}, EN leaks=${mobsDbLeaks.length}`);
+  mobsDbLeaks.forEach((h) => warn(`[EN-leak] ${h}`));
+} else {
+  fail('[mobs] Missing wiki/mobs/data/mobs-db.json');
 }
 
 console.log(`EN leftover hits: locales=${enLocaleLeaks.length}, server-data=${enDataLeaks.length}`);

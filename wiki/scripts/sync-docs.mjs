@@ -158,6 +158,20 @@ function main() {
     console.log(`Locales bundled cleanly: ${idKeys.size} keys matched across ID & EN.`);
   }
 
+  const dpJsonPath = path.join(rootDir, 'datapacks', 'data', 'datapacks-db.json');
+  const dpJsOutPath = path.join(rootDir, 'datapacks', 'data', 'datapacks-db.js');
+  if (fs.existsSync(dpJsonPath)) {
+    const dpObj = JSON.parse(fs.readFileSync(dpJsonPath, 'utf8'));
+    fs.writeFileSync(dpJsOutPath, `window.AMORFATI_DATAPACKS_DB = ${JSON.stringify(dpObj, null, 2)};\n`, 'utf8');
+  }
+
+  const mobsJsonPath = path.join(rootDir, 'mobs', 'data', 'mobs-db.json');
+  const mobsJsOutPath = path.join(rootDir, 'mobs', 'data', 'mobs-db.js');
+  if (fs.existsSync(mobsJsonPath)) {
+    const mobsObj = JSON.parse(fs.readFileSync(mobsJsonPath, 'utf8'));
+    fs.writeFileSync(mobsJsOutPath, `window.AMORFATI_MOBS_DB = ${JSON.stringify(mobsObj, null, 2)};\n`, 'utf8');
+  }
+
   console.log(`Synced cleanly: ${data.sections.length} sections, ${data.dataTables.ranks.length} ranks, ${data.dataTables.moreSwordsCatalog.length} swords, ${data.guidebook.pages.length} guidebook pages (ID + EN).`);
 }
 

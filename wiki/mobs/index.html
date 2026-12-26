@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Mobs & Spawn Rules — AMORFATI Wiki</title>
+  <meta name="description" content="Dokumentasi resmi Custom Mobs, Boss Tiers (hingga 1.000.000 HP), dan Spawn Rules (Legendary Creatures, MythicMobs, Elite Shrines, InfernalMobsPlus, LevelledMobs) di AMORFATI." />
+  <link rel="icon" type="image/x-icon" href="../../assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/design-system.css" />
+  <link rel="stylesheet" href="../../assets/css/motion.css" />
+  <link rel="stylesheet" href="mobs.css" />
+</head>
+<body data-base="../.." data-nav="wiki" data-page-i18n="mobs">
+  <div id="am-header"></div>
+
+  <main class="wrap mb-page-wrap">
+    <nav class="mb-breadcrumb" aria-label="Breadcrumb">
+      <a href="../../" data-i18n="mobs.crumbHome">Home</a>
+      <span aria-hidden="true">&rsaquo;</span>
+      <a href="../" data-i18n="mobs.crumbWiki">Wiki</a>
+      <span aria-hidden="true">&rsaquo;</span>
+      <span style="color:var(--mb-pearl)" data-i18n="mobs.crumbCurrent">Mobs &amp; Spawn Rules</span>
+    </nav>
+
+    <header class="mb-hero">
+      <div class="mb-eyebrow" data-i18n="mobs.eyebrow">Paper 26.3 · Audit Live Config Terverifikasi · 2026-12-26</div>
+      <h1 class="mb-title"><span data-i18n="mobs.titleAccent">Custom Mobs</span> &amp; <span data-i18n="mobs.titleRest">Spawn Rules</span></h1>
+      <p class="mb-sub" data-i18n="mobs.heroSub">Panduan resmi seluruh mob kustom, tier boss (hingga 1.000.000 HP), lokasi bioma &amp; cuaca, peluang spawn, batas farm chunk/spawner, drop table, serta hadiah AlonsoLeagues MMR di AMORFATI.</p>
+      <div class="mb-hero-actions">
+        <a href="../" class="btn-secondary" data-i18n="mobs.backWiki">&larr; Kembali ke Wiki</a>
+        <a href="../datapacks/" class="btn-secondary" data-i18n="mobs.openDp">Datapack Encyclopedia</a>
+        <button type="button" id="mb-expand-all" class="btn-primary" data-i18n="mobs.expandAll">Buka Semua</button>
+        <button type="button" id="mb-collapse-all" class="btn-secondary" data-i18n="mobs.collapseAll">Tutup Semua</button>
+      </div>
+      <div id="mb-kpis" class="mb-kpi-grid" aria-live="polite"></div>
+    </header>
+
+    <section class="mb-rules-panel" aria-labelledby="mb-rules-heading">
+      <div class="mb-section-head">
+        <h2 id="mb-rules-heading" data-i18n="mobs.rulesHeading">Aturan Spawn &amp; Pembatasan Global Server</h2>
+        <p data-i18n="mobs.rulesSub">Ringkasan aturan lintas dimensi, spawner, anti-farm chunk, skala Nether 3×, Strong Mob 1/3 HP, dan prioritas deteksi tunggal agar tidak terjadi double scaling.</p>
+      </div>
+      <div id="mb-rules-grid" class="mb-rules-grid"></div>
+    </section>
+
+    <section class="mb-toolbar" aria-label="Custom mobs search and filters">
+      <div class="mb-toolbar-row">
+        <div class="mb-search-wrap">
+          <svg class="mb-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="mb-search" class="mb-input" type="search" data-i18n-placeholder="mobs.searchPlaceholder" placeholder="Cari nama boss, bioma, cuaca, drop, skill, atau nilai MMR..." autocomplete="off" />
+        </div>
+        <select id="mb-filter-cat" class="mb-select" aria-label="Filter by system category">
+          <option value="all" data-i18n="mobs.catAll">Semua Sistem &amp; Kategori</option>
+          <option value="legendary" data-i18n="mobs.catLegendary">Legendary Creatures (AmorfatiCore)</option>
+          <option value="mythic" data-i18n="mobs.catMythic">MythicMobs Bosses</option>
+          <option value="shrines" data-i18n="mobs.catShrines">Elite Shrines &amp; Pack Bosses</option>
+          <option value="elitemobs" data-i18n="mobs.catElite">EliteMobs Natural &amp; Spawns</option>
+          <option value="infernal" data-i18n="mobs.catInfernal">InfernalMobsPlus</option>
+          <option value="levelled-apex" data-i18n="mobs.catLevelledApex">LevelledMobs &amp; Apex Vanilla</option>
+        </select>
+        <select id="mb-filter-dim" class="mb-select" aria-label="Filter by dimension or spawn type">
+          <option value="all" data-i18n="mobs.dimAll">Semua Dimensi / Spawn</option>
+          <option value="overworld">Overworld</option>
+          <option value="end">The End</option>
+          <option value="summon" data-i18n="mobs.dimSummon">Boss Summon / Event</option>
+          <option value="multi" data-i18n="mobs.dimMulti">Multi-Dimensi</option>
+        </select>
+        <button type="button" id="mb-reset-btn" class="mb-reset-btn" data-i18n="mobs.resetBtn">Reset Filter</button>
+      </div>
+      <div class="mb-toolbar-meta">
+        <span id="mb-result-count"></span>
+        <span data-i18n="mobs.verifiedNote">Sumber: konfigurasi live server (AmorfatiCore, MythicMobs, LevelledMobs, InfernalMobsPlus, EliteMobs).</span>
+      </div>
+    </section>
+
+    <div id="mb-jump-strip" class="mb-jump-strip" aria-label="Quick mob index"></div>
+    <div id="mb-grid" class="mb-grid"></div>
+    <div id="mb-empty" class="mb-empty">
+      <p style="margin:0 0 12px;color:var(--mb-pearl);" data-i18n="mobs.emptyTitle">Tidak ada mob atau aturan spawn yang cocok dengan pencarian.</p>
+      <button type="button" id="mb-empty-reset" class="mb-reset-btn" data-i18n="mobs.resetBtn">Reset Filter</button>
+    </div>
+  </main>
+
+  <div id="am-footer"></div>
+  <script src="../../assets/js/locales-bundle.js"></script>
+  <script src="../../assets/js/i18n.js"></script>
+  <script src="../../assets/js/site-shell.js"></script>
+  <script src="data/mobs-db.js"></script>
+  <script src="mobs.js"></script>
+  <script src="../../assets/js/motion.js"></script>
+</body>
+</html>

@@ -35,6 +35,10 @@
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
       "description": "Complete documentation of all 15 active datapacks and 6 enabled BetterStructures free content packs (277 active schematics) on AMORFATI — A Song of Tide and Amber."
+    },
+    "mobs": {
+      "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
+      "description": "Complete reference covering custom mobs, boss tiers up to 1,000,000 HP (Legendary, MythicMobs, Elite Shrines, InfernalMobsPlus, LevelledMobs), and server spawn rules on AMORFATI."
     }
   },
   "nav": {
@@ -57,6 +61,7 @@
     "wiki": "Wiki",
     "enchantments": "Enchantments",
     "datapacks": "Datapacks",
+    "mobs": "Mobs & Spawns",
     "resourcePack": "Resource Pack",
     "vote": "Vote"
   },
@@ -540,6 +545,7 @@
     "tutSmithing": "Smithing",
     "extraEncLabel": "Enchantment Encyclopedia",
     "extraDpLabel": "Datapack Encyclopedia",
+    "extraMobsLabel": "Mobs & Spawn Rules",
     "encBannerTitle": "Official Enchantment Encyclopedia (314 Verified Definitions)",
     "encBannerBody": "Explore the full cross-source catalog (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) with live search, status filters, compatibility matrix, and duplicate-effect audit.",
     "encBannerCta": "Open Enchantment Encyclopedia →"
@@ -624,5 +630,34 @@
     "resetBtn": "Reset Filters",
     "creditNote": "Source: summarized from official developer docs & verified live AMORFATI configuration audits.",
     "emptyTitle": "No datapacks match your search."
+  },
+  "mobs": {
+    "crumbHome": "Home",
+    "crumbWiki": "Wiki",
+    "crumbCurrent": "Mobs & Spawn Rules",
+    "eyebrow": "Paper 26.3 · Verified Live Server Config Audit · 2026-12-26",
+    "titleAccent": "Custom Mobs",
+    "titleRest": "Spawn Rules",
+    "heroSub": "Official guide covering all custom mobs, boss tiers (up to 1,000,000 HP), biome and weather triggers, spawn chances, spawner/chunk limits, loot tables, and AlonsoLeagues MMR rewards on AMORFATI.",
+    "backWiki": "← Back to Wiki",
+    "openDp": "Datapack Encyclopedia",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "rulesHeading": "Global Spawn & Server Balancing Rules",
+    "rulesSub": "Overview of world whitelists, spawner tracking, chunk farm caps, Nether 3x scaling, Strong Mob 1/3 HP hits, and single-tier priority preventing double scaling.",
+    "searchPlaceholder": "Search bosses, biomes, weather, drops, skills, or MMR...",
+    "catAll": "All Systems & Categories",
+    "catLegendary": "Legendary Creatures (AmorfatiCore)",
+    "catMythic": "MythicMobs Bosses",
+    "catShrines": "Elite Shrines & Pack Bosses",
+    "catElite": "EliteMobs Natural & Spawns",
+    "catInfernal": "InfernalMobsPlus",
+    "catLevelledApex": "LevelledMobs & Apex Vanilla",
+    "dimAll": "All Dimensions / Spawns",
+    "dimSummon": "Boss Summon / Event",
+    "dimMulti": "Multi-Dimension",
+    "resetBtn": "Reset Filters",
+    "verifiedNote": "Source: live server configs (AmorfatiCore, MythicMobs, LevelledMobs, InfernalMobsPlus, EliteMobs).",
+    "emptyTitle": "No mobs or spawn rules match your search."
   }
 }

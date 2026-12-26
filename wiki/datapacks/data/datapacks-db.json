@@ -1010,13 +1010,13 @@
       "id": {
         "summary": "Paket konten resmi EliteMobs + BetterStructures versi 12 yang telah terunduh dan aktif: menambahkan 49 shrine boss dan 56 boss EliteMobs.",
         "officialFeatures": "Menambahkan 49 shrine arena tematik untuk bertarung melawan 56 mini-boss dan boss EliteMobs dengan hadiah khusus.",
-        "amorfatiChanges": "Diaktifkan bersama 5 content pack gratis BetterStructures lain (total 6 pack aktif, 277 skematik; pack musiman winterpack tetap nonaktif). Boss dikendalikan oleh EliteShrineBossModule dengan paritas penuh Ancient Blue Dragon (60.000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 / hard cap 80, incoming DR + cap 180 + cheese immunity). Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
+        "amorfatiChanges": "Diaktifkan bersama 5 content pack gratis BetterStructures lain (total 6 pack aktif, 277 skematik; pack musiman winterpack tetap nonaktif). Boss dikendalikan oleh EliteShrineBossModule: Flagship Shrine Boss 700.000 HP (paritas Blue Dragon), 50 Shrine Miniboss 450.000–650.000 HP, 26 armor, 16 toughness, adaptive dmg 85–185 / hard cap 220, incoming DR + cap 3.850 + cheese immunity. Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
         "disabledOrUntested": "4/4 shrine awal + 13/13 struktur permukaan multi-pack sudah ditempatkan aman di chunk Overworld lama (total 17/64 struktur, 0 overlap terhadap 113 klaim pemain; jarak terdekat 98b dari klaim 136.yml). 47 varian permukaan lain siap dilanjutkan setelah upgrade scanner tick-sliced. Generasi alami di chunk baru juga aktif.",
         "sections": {
           "overview": "Free Elite Shrines (v12) adalah content pack resmi MagmaGuy (di luar /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
           "features": "49 arena boss shrine terbuka dengan mekanik pertarungan EliteMobs dan 56 konfigurasi boss khusus.",
           "structures": "49 skematik shrine (.schem + .yml) terpasang di /plugins/BetterStructures/schematics/BetterStructures Free Elite Shrines/.",
-          "mobsBosses": "56 boss Elite Shrines diselaraskan ke paritas penuh Ancient Blue Dragon: 60.000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 (hard cap 80), dan incoming hit cap 180.",
+          "mobsBosses": "Boss Shrine diselaraskan oleh EliteShrineBossModule: Flagship Shrine Boss 700.000 HP (paritas Ancient Blue Dragon), 50 Shrine Miniboss 450.000–650.000 HP, 26 armor, 16 toughness, adaptive dmg 85–185 (hard cap 220), dan incoming hit cap 3.850.",
           "itemsEquipment": "Drop senjata, armor, dan item EliteMobs dari boss shrine.",
           "enchantments": "Tidak menambahkan enchantment datapack baru (menggunakan ekosistem enchant EliteMobs yang telah didokumentasikan).",
           "lootRewards": "Loot boss EliteMobs, EXP besar, koin, serta AlonsoLeagues MMR saat kill.",
@@ -1030,13 +1030,13 @@
       "en": {
         "summary": "Official EliteMobs + BetterStructures content pack (v12), now downloaded and active: adds 49 outdoor boss shrine arenas and 56 EliteMobs bosses.",
         "officialFeatures": "Adds 49 handcrafted shrine arenas built for 56 EliteMobs mini-boss and boss fights with exclusive loot.",
-        "amorfatiChanges": "Enabled alongside 5 additional BetterStructures free content packs (6 active packs total, 277 schematics; seasonal winterpack kept disabled). Bosses are governed by EliteShrineBossModule at exact Ancient Blue Dragon parity (60,000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 / hard cap 80, incoming DR + cap 180 + cheese immunity). Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
+        "amorfatiChanges": "Enabled alongside 5 additional BetterStructures free content packs (6 active packs total, 277 schematics; seasonal winterpack kept disabled). Bosses are governed by EliteShrineBossModule: Flagship Shrine Boss 700,000 HP (Ancient Blue Dragon parity), 50 Shrine Minibosses 450,000–650,000 HP, 26 armor, 16 toughness, adaptive dmg 85–185 / hard cap 220, incoming DR + cap 3,850 + cheese immunity. Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
         "disabledOrUntested": "4/4 initial shrines + 13/13 multi-pack surface structures are safely placed in existing Overworld chunks (17/64 total, 0 overlap across all 113 player claims; closest claim 98b at 136.yml). 47 more eligible surface variants are queued for the upgraded tick-sliced scanner. Natural generation on new chunks is also live.",
         "sections": {
           "overview": "Free Elite Shrines (v12) is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",
           "features": "49 outdoor shrine boss arenas featuring EliteMobs combat powers and 56 boss configs.",
           "structures": "49 shrine schematics (.schem + .yml) installed inside /plugins/BetterStructures/schematics/BetterStructures Free Elite Shrines/.",
-          "mobsBosses": "56 shrine bosses synced directly to Ancient Blue Dragon parity: 60,000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 (hard cap 80), and incoming hit cap 180.",
+          "mobsBosses": "Shrine bosses scaled by EliteShrineBossModule: Flagship Shrine Boss 700,000 HP (Ancient Blue Dragon parity), 50 Shrine Minibosses 450,000–650,000 HP, 26 armor, 16 toughness, adaptive dmg 85–185 (hard cap 220), and incoming hit cap 3,850.",
           "itemsEquipment": "EliteMobs weapon, armor, and boss drops from shrine encounters.",
           "enchantments": "Adds no datapack enchantments (uses EliteMobs gear enchantments documented elsewhere).",
           "lootRewards": "EliteMobs drops, bonus EXP, currency, and AlonsoLeagues MMR upon defeat.",
