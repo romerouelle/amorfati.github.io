@@ -1011,7 +1011,7 @@ window.AMORFATI_DATAPACKS_DB = {
         "summary": "Paket konten resmi EliteMobs + BetterStructures versi 12 yang telah terunduh dan aktif: menambahkan 49 shrine boss dan 56 boss EliteMobs.",
         "officialFeatures": "Menambahkan 49 shrine arena tematik untuk bertarung melawan 56 mini-boss dan boss EliteMobs dengan hadiah khusus.",
         "amorfatiChanges": "Diaktifkan bersama 5 content pack gratis BetterStructures lain (total 6 pack aktif, 277 skematik; pack musiman winterpack tetap nonaktif). Boss dikendalikan oleh EliteShrineBossModule dengan paritas penuh Ancient Blue Dragon (60.000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 / hard cap 80, incoming DR + cap 180 + cheese immunity). Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
-        "disabledOrUntested": "4/4 shrine sudah ditempatkan aman di Overworld tanpa overlap 113 klaim pemain: (-280,107,-408), (248,65,-520), (264,110,-1736), dan (1016,119,1528). Generasi alami di chunk baru juga aktif.",
+        "disabledOrUntested": "4/4 shrine awal + 8/8 struktur permukaan multi-pack sudah ditempatkan aman di chunk Overworld lama (total 12 struktur, 0 overlap terhadap 113 klaim pemain; jarak terdekat 98b dari klaim 136.yml). 56 varian permukaan lain siap di-deploy bertahap via /amorfati structures place. Generasi alami di chunk baru juga aktif.",
         "sections": {
           "overview": "Free Elite Shrines (v12) adalah content pack resmi MagmaGuy (di luar /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
           "features": "49 arena boss shrine terbuka dengan mekanik pertarungan EliteMobs dan 56 konfigurasi boss khusus.",
@@ -1022,16 +1022,16 @@ window.AMORFATI_DATAPACKS_DB = {
           "lootRewards": "Loot boss EliteMobs, EXP besar, koin, serta AlonsoLeagues MMR saat kill.",
           "recipes": "Tidak menambahkan resep crafting khusus.",
           "abilities": "Kekuatan 56 boss EliteMobs terintegrasi dengan EliteShrineBossModule.",
-          "howToObtain": "Jelajahi chunk Overworld baru atau tunggu penempatan terkendali admin via /amorfati shrines scan & place pada chunk bebas klaim.",
-          "knownIssues": "Seluruh 4 shrine yang terpasang telah lolos pemeriksaan AABB exact terhadap 113 klaim GriefPrevention (0 overlap). Pack musiman betterstructures_winterpack_free (7 .schem) sengaja tetap nonaktif.",
-          "compatibility": "Aktif bersama BetterStructures + EliteMobs pada Paper 26.3 dengan ResourcePackManager (2.609 mapping Bedrock)."
+          "howToObtain": "Jelajahi chunk Overworld baru atau temukan 12 struktur yang sudah ditempatkan aman via /amorfati shrines & /amorfati structures place pada chunk bebas klaim.",
+          "knownIssues": "Seluruh 4 shrine + 8 struktur permukaan tambahan telah lolos pemeriksaan AABB exact terhadap 113 klaim GriefPrevention (0 overlap; jarak terdekat 98b). Pack musiman betterstructures_winterpack_free (7 .schem) sengaja tetap nonaktif.",
+          "compatibility": "Aktif bersama BetterStructures + EliteMobs pada Paper 26.3 dengan ResourcePackManager (2.857 mapping Bedrock)."
         }
       },
       "en": {
         "summary": "Official EliteMobs + BetterStructures content pack (v12), now downloaded and active: adds 49 outdoor boss shrine arenas and 56 EliteMobs bosses.",
         "officialFeatures": "Adds 49 handcrafted shrine arenas built for 56 EliteMobs mini-boss and boss fights with exclusive loot.",
         "amorfatiChanges": "Enabled alongside 5 additional BetterStructures free content packs (6 active packs total, 277 schematics; seasonal winterpack kept disabled). Bosses are governed by EliteShrineBossModule at exact Ancient Blue Dragon parity (60,000 HP, 24 armor, 14 toughness, adaptive dmg 28–64 / hard cap 80, incoming DR + cap 180 + cheese immunity). Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
-        "disabledOrUntested": "4/4 shrines are safely placed in Overworld with 0 overlap against all 113 player claims: (-280,107,-408), (248,65,-520), (264,110,-1736), and (1016,119,1528). Natural generation on new chunks is also live.",
+        "disabledOrUntested": "4/4 initial shrines + 8/8 multi-pack surface structures are safely placed in existing Overworld chunks (12 total, 0 overlap across all 113 player claims; closest claim 98b at 136.yml). 56 more eligible surface variants are ready via /amorfati structures place. Natural generation on new chunks is also live.",
         "sections": {
           "overview": "Free Elite Shrines (v12) is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",
           "features": "49 outdoor shrine boss arenas featuring EliteMobs combat powers and 56 boss configs.",
@@ -1042,9 +1042,9 @@ window.AMORFATI_DATAPACKS_DB = {
           "lootRewards": "EliteMobs drops, bonus EXP, currency, and AlonsoLeagues MMR upon defeat.",
           "recipes": "Adds no custom crafting recipes.",
           "abilities": "56 EliteMobs boss power sets stabilized by EliteShrineBossModule.",
-          "howToObtain": "Explore newly generated Overworld chunks or await controlled admin placement via /amorfati shrines scan & place on unclaimed chunks.",
-          "knownIssues": "All 4 placed shrines passed exact AABB verification against all 113 GriefPrevention claims (0 overlap). Seasonal pack betterstructures_winterpack_free (7 .schem) stays intentionally disabled.",
-          "compatibility": "Active on BetterStructures + EliteMobs running on Paper 26.3 with ResourcePackManager (2,609 Bedrock mappings)."
+          "howToObtain": "Explore newly generated Overworld chunks or visit the 12 safely placed structures added via /amorfati shrines & /amorfati structures place on unclaimed chunks.",
+          "knownIssues": "All 4 shrines + 8 additional surface structures passed exact AABB checks against all 113 GriefPrevention claims (0 overlap; closest 98b). Seasonal pack betterstructures_winterpack_free (7 .schem) stays intentionally disabled.",
+          "compatibility": "Active on BetterStructures + EliteMobs running on Paper 26.3 with ResourcePackManager (2,857 Bedrock mappings)."
         }
       }
     },
@@ -1076,7 +1076,7 @@ window.AMORFATI_DATAPACKS_DB = {
         "summary": "Paket bawaan BetterStructures berisi 103 struktur permukaan, bawah tanah, dan landmark eksplorasi di seluruh bioma.",
         "officialFeatures": "Menambahkan 103 bangunan siap pakai untuk chunk baru lengkap dengan chest loot BetterStructures.",
         "amorfatiChanges": "Diaktifkan di Chronicles // 30 untuk memperkaya variasi eksplorasi (>60 skematik sesuai permintaan). Dinonaktifkan di world Lobby (fishing) dan pvp_arenas.",
-        "disabledOrUntested": "Hanya muncul alami pada chunk baru; gameplay menyeluruh tiap struktur belum diuji satu per satu.",
+        "disabledOrUntested": "Struktur permukaan yang aman juga mulai ditempatkan bertahap di chunk lama via /amorfati structures place (batch awal 8 struktur multi-pack selesai, 0 overlap klaim); gameplay tiap struktur belum diuji satu per satu.",
         "sections": {
           "overview": "Paket struktur inti BetterStructures (v5).",
           "features": "103 struktur tersebar di berbagai bioma.",
@@ -1096,7 +1096,7 @@ window.AMORFATI_DATAPACKS_DB = {
         "summary": "Core BetterStructures pack adding 103 surface, underground, and landmark exploration builds across biomes.",
         "officialFeatures": "Adds 103 handcrafted structures on newly generated chunks with BetterStructures loot chests.",
         "amorfatiChanges": "Enabled in Chronicles // 30 to expand exploration variety (>60 requested schematics). Disabled inside Lobby (fishing) and pvp_arenas.",
-        "disabledOrUntested": "Generates only on new chunks; individual gameplay testing of all 103 structures remains pending.",
+        "disabledOrUntested": "Safe surface structures are also rolling out into existing chunks via /amorfati structures place (initial batch of 8 multi-pack structures completed, 0 claim overlap); per-structure gameplay testing remains pending.",
         "sections": {
           "overview": "Core BetterStructures default structure collection (v5).",
           "features": "103 biome-distributed landmarks and ruins.",
@@ -1206,7 +1206,7 @@ window.AMORFATI_DATAPACKS_DB = {
         "summary": "Paket eksplorasi resmi BetterStructures berisi 49 bangunan permukaan dan landmark perjalanan.",
         "officialFeatures": "Menyajikan 49 struktur tematik baru di permukaan Overworld lengkap dengan variasi bioma.",
         "amorfatiChanges": "Diaktifkan di Chronicles // 30. Pack musiman winterpack_free (7 .schem) tetap dinonaktifkan.",
-        "disabledOrUntested": "Hanya ter-generate pada chunk baru di luar Lobby/PvP.",
+        "disabledOrUntested": "Struktur permukaan yang aman juga mulai ditempatkan bertahap di chunk lama via /amorfati structures place (batch awal 8 struktur multi-pack selesai, 0 overlap klaim).",
         "sections": {
           "overview": "Paket eksplorasi permukaan v6.",
           "features": "49 struktur perjalanan permukaan.",
@@ -1226,7 +1226,7 @@ window.AMORFATI_DATAPACKS_DB = {
         "summary": "Official BetterStructures exploration pack delivering 49 surface landmarks and journey stops.",
         "officialFeatures": "Adds 49 biome-matched surface structures across Overworld exploration routes.",
         "amorfatiChanges": "Enabled in Chronicles // 30. Seasonal winterpack_free (7 .schem) remains disabled.",
-        "disabledOrUntested": "Spawns exclusively on new chunks outside Lobby/PvP.",
+        "disabledOrUntested": "Safe surface structures are also rolling out into existing chunks via /amorfati structures place (initial batch of 8 multi-pack structures completed, 0 claim overlap).",
         "sections": {
           "overview": "Surface exploration structure pack (v6).",
           "features": "49 surface landmark builds.",
@@ -1374,4 +1374,5 @@ window.AMORFATI_DATAPACKS_DB = {
       }
     }
   ]
-};
+}
+;
