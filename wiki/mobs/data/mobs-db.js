@@ -18,13 +18,13 @@ window.AMORFATI_MOBS_DB = {
       },
       "id": {
         "title": "Whitelist Dimensi & Zona Aman",
-        "summary": "Natural EliteMobs dan boss Legendary hanya muncul di dunia survival aktif; Lobby & PvP bebas mob.",
-        "details": "ValidWorlds EliteMobs mengaktifkan world (Overworld), world_nether, dan world_the_end (saat ini The End masih dikunci sementara oleh DimensionalLock), sedangkan pvp_arenas dan fishing (Lobby Pelabuhan) disetel nonaktif. Legendary Creatures (Zelvadia & Stormrake Wyvern) memblokir spawn alami di fishing, pvp_arenas, serta region Spawn/Gacha/Arena."
+        "summary": "Seluruh boss (termasuk Ancient Blue Dragon & 5 MythicMobs World Boss) spawn alami di dunia survival aktif; Lobby & PvP bebas mob.",
+        "details": "ValidWorlds EliteMobs mengaktifkan world (Overworld), world_nether, dan world_the_end (saat ini The End masih dikunci sementara oleh DimensionalLock), sedangkan pvp_arenas dan fishing (Lobby Pelabuhan) disetel nonaktif. Seluruh 6 World Boss (Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden) spawn alami terkontrol di world atau world_nether dengan proteksi penuh: jarak >= 250 blok dari spawn world, bebas klaim GriefPrevention, bebas region Spawn/Gacha/Arena, skip pemain AFK, dan despawn bersih 180 detik jika ditinggalkan."
       },
       "en": {
         "title": "Dimension Whitelist & Safe Zones",
-        "summary": "Natural EliteMobs and Legendary bosses spawn strictly in survival worlds; Lobby Harbor and PvP arenas stay mob-free.",
-        "details": "EliteMobs ValidWorlds enables world (Overworld), world_nether, and world_the_end (The End remains temporarily gated behind DimensionalLock), while pvp_arenas and fishing (Harbor Lobby) are disabled. Legendary Creatures (Zelvadia & Stormrake Wyvern) also block natural spawns in fishing, pvp_arenas, and protected Spawn/Gacha/Arena regions."
+        "summary": "All world bosses (including Ancient Blue Dragon and 5 MythicMobs bosses) spawn naturally in survival worlds; Lobby Harbor and PvP arenas stay mob-free.",
+        "details": "EliteMobs ValidWorlds enables world (Overworld), world_nether, and world_the_end (The End remains temporarily gated behind DimensionalLock), while pvp_arenas and fishing (Harbor Lobby) are disabled. All 6 World Bosses (Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden) spawn naturally inside world or world_nether with strict safeguards: >= 250 blocks from world spawn, outside GriefPrevention claims, outside Spawn/Gacha/Arena regions, AFK players excluded, and clean 180s idle despawn."
       }
     },
     {
@@ -133,10 +133,10 @@ window.AMORFATI_MOBS_DB = {
         "id": "Legendary Creatures",
         "en": "Legendary Creatures"
       },
-      "dimension": "summon",
+      "dimension": "overworld",
       "dimensionLabel": {
-        "id": "Boss Summon / Arena",
-        "en": "Boss Summon / Arena"
+        "id": "Overworld (Es & Laut Dalam)",
+        "en": "Overworld (Ice & Deep Ocean)"
       },
       "hpRange": "700.000 HP",
       "mmr": "500.000 MMR",
@@ -144,20 +144,20 @@ window.AMORFATI_MOBS_DB = {
       "id": {
         "summary": "Boss naga samudra berkaliber penuh dengan HP 700.000 dan model 3D FreeMinecraftModels.",
         "stats": "Max HP 700.000 • Armor 28 • Toughness 18 • Hit masuk cap 3.850 • Melee adaptif maks 220,0 • Ice Breath maks 110,0 • Leash Arena 45 blok • Skala final hit 48%–68% HP pemain (Enrage <= 40%: 58%–78%).",
-        "spawnRules": "Tidak spawn alami sembarangan; muncul melalui summon resmi admin/event (/amorfati boss summon blue_dragon). Sistem otomatis mencegah double-summon dalam radius 80 blok kecuali memakai flag --force, serta memblokir dunia fishing dan pvp_arenas.",
+        "spawnRules": "Spawn alami SANGAT LANGKA (peluang 2% per cek) di 7 bioma asal: Deep Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Frozen Peaks, dan Jagged Peaks (langit terbuka). Dikunci tetap di bioma asalnya (tidak pindah bioma saat mengejar pemain). Cap global 1 ekor, radius area 200 blok, cooldown spawn 15 menit, cooldown kalah 30 menit, >= 250 blok dari spawn world, bebas klaim GriefPrevention & region Spawn/Gacha/Arena, serta despawn 180 detik jika ditinggalkan.",
         "abilities": "Ice Breath berbentuk cone setiap 12 detik yang memberi efek Slowness II serta pembekuan (Freeze ticks), ditambah serangan jarak dekat adaptif terhadap tier pemain target.",
         "dropsAndMmr": "Memberikan 500.000 MMR AlonsoLeagues kepada kontributor sah (setara hadiah MMR tertinggi server).",
-        "strategy": "Pertahankan pertarungan tetap di dalam radius 45 blok agar naga tidak kembali ke titik asal. Siapkan perlindungan dingin/potions, Totem, dan formasi /party.",
-        "knownNotes": "Menjadi acuan paritas kekuatan bagi Flagship Shrine Boss dan Tidebreaker Leviathan."
+        "strategy": "Pertahankan pertarungan tetap di dalam bioma asal dan radius 45 blok agar naga tidak kembali ke titik asal. Siapkan perlindungan dingin/potions, Totem, dan formasi /party.",
+        "knownNotes": "Menjadi acuan paritas kekuatan bagi Flagship Shrine Boss dan Tidebreaker Leviathan. Tidak meninggalkan bioma tempat ia muncul secara alami."
       },
       "en": {
         "summary": "Premier oceanic dragon boss at 700,000 HP rendered with a custom FreeMinecraftModels 3D model.",
         "stats": "Max HP 700,000 • Armor 28 • Toughness 18 • Incoming hit cap 3,850 • Adaptive Melee cap 220.0 • Ice Breath cap 110.0 • Arena leash 45 blocks • Calibrated hit 48%–68% player HP (<= 40% Enrage: 58%–78%).",
-        "spawnRules": "Does not spawn randomly in the wild; summoned via official admin/event command (/amorfati boss summon blue_dragon). Automatically prevents duplicate summons within 80 blocks unless --force is passed, and blocks fishing and pvp_arenas worlds.",
+        "spawnRules": "Rare natural spawn (2% roll per check) across 7 native cold/ocean biomes: Deep Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Frozen Peaks, and Jagged Peaks under open skies. Strictly tethered to its native biome (will not chase players into other biomes). Global cap 1, 200-block area cap, 15m spawn cooldown, 30m defeat cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims and protected Spawn/Gacha/Arena regions, despawns after 180s idle.",
         "abilities": "Telegraphed Ice Breath cone on a 12-second cooldown inflicting Slowness II and Freeze ticks, paired with target-adaptive melee strikes.",
         "dropsAndMmr": "Awards 500,000 AlonsoLeagues MMR across eligible contributors (top server MMR benchmark).",
-        "strategy": "Keep the fight within the 45-block tether radius so the boss stays engaged. Bring healing, Totems, and a coordinated /party.",
-        "knownNotes": "Serves as the flagship HP and damage parity tier for Flagship Shrine and Tidebreaker Leviathan."
+        "strategy": "Keep the fight inside the native biome and within the 45-block tether radius so the boss stays engaged. Bring healing, Totems, and a coordinated /party.",
+        "knownNotes": "Serves as the flagship HP and damage parity tier for Flagship Shrine and Tidebreaker Leviathan. Naturally spawned dragons stay strictly within their home biome."
       }
     },
     {
@@ -241,10 +241,10 @@ window.AMORFATI_MOBS_DB = {
         "id": "MythicMobs Bosses",
         "en": "MythicMobs Bosses"
       },
-      "dimension": "summon",
+      "dimension": "overworld",
       "dimensionLabel": {
-        "id": "Summon / Event Only",
-        "en": "Summon / Event Only"
+        "id": "Overworld (Laut Dalam)",
+        "en": "Overworld (Deep Ocean)"
       },
       "hpRange": "700.000 HP",
       "mmr": "500.000 MMR",
@@ -252,7 +252,7 @@ window.AMORFATI_MOBS_DB = {
       "id": {
         "summary": "Boss MythicMobs terkuat berwujud Leviathan samudra dalam dengan model 3D amorfati_deepcoil_leviathan.",
         "stats": "Max HP 700.000 • Base Damage 120 • Armor 28 • Toughness 18 • KBRes 0,90 • FollowRange 54 • Entity Scale 1,60× • BossBar Ungu (Range 64) • Hit final 48%–68% HP (Enrage <= 40%: 58%–78%).",
-        "spawnRules": "Saat ini tidak memiliki entri RandomSpawns maupun spawner otomatis (plugins/MythicMobs/spawners kosong). Muncul melalui summon Admin/Event resmi (/amorfati boss summon).",
+        "spawnRules": "Spawn alami terkontrol (peluang 6% per cek 10 detik) di permukaan laut terbuka pada bioma Deep Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, dan Deep Frozen Ocean. Cap global 1 ekor, radius area 180 blok, cooldown spawn 10 menit, cooldown kalah 20 menit, >= 250 blok dari spawn world, bebas klaim GriefPrevention & safezone, serta despawn 180 detik jika ditinggalkan.",
         "abilities": "AmorfatiAbyssalMaelstrom (tarikan pusaran radius 18 blok + 68 damage radius 8), AmorfatiRiptideSurge (terjangan 80 damage), AmorfatiDrownPrison (Slowness + Mining Fatigue + 42 damage radius 14), AmorfatiMaelstromWrath (buff Speed + lemparan area).",
         "dropsAndMmr": "Drop Table amorfati_leviathan_drops: Netherite Ingot 2–3 (100%), Heart of the Sea 1–2 (100%), Nautilus Shell 4–8 (100%), Echo Shard 6–12 (100%), Enchanted Golden Apple 2 (80%). Hadiah: 500.000 MMR.",
         "strategy": "Pertarungan wajib membawa /party, efek tahan air/mobilitas, dan healing karena kombinasi tarikan Maelstrom + Riptide sangat mematikan di fase Enrage <= 40%.",
@@ -261,7 +261,7 @@ window.AMORFATI_MOBS_DB = {
       "en": {
         "summary": "Apex MythicMobs boss forged as a deep-sea Leviathan using 3D model amorfati_deepcoil_leviathan.",
         "stats": "Max HP 700,000 • Base Damage 120 • Armor 28 • Toughness 18 • KBRes 0.90 • FollowRange 54 • Entity Scale 1.60x • Purple BossBar (Range 64) • Calibrated hit 48%–68% HP (<= 40% Enrage: 58%–78%).",
-        "spawnRules": "Currently has no automatic RandomSpawns or spawner file (plugins/MythicMobs/spawners is empty). Appears exclusively via Admin/Event summons (/amorfati boss summon).",
+        "spawnRules": "Controlled natural spawn (6% roll per 10s check) on open water surfaces across Deep Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, and Deep Frozen Ocean. Global cap 1, 180-block area cap, 10m spawn cooldown, 20m defeat cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims and safe zones, despawns after 180s idle.",
         "abilities": "AmorfatiAbyssalMaelstrom (18-block vortex pull + 68 damage in 8 blocks), AmorfatiRiptideSurge (80 damage leap), AmorfatiDrownPrison (Slowness + Mining Fatigue + 42 damage in 14 blocks), AmorfatiMaelstromWrath (Speed self-buff + knock-up).",
         "dropsAndMmr": "Drop table amorfati_leviathan_drops: Netherite Ingot 2–3 (100%), Heart of the Sea 1–2 (100%), Nautilus Shell 4–8 (100%), Echo Shard 6–12 (100%), Enchanted Golden Apple 2 (80%). Reward: 500,000 MMR.",
         "strategy": "Requires a full /party, strong burst sustain, and crowd-control recovery when Maelstrom pulls players under 40% Enrage.",
@@ -277,10 +277,10 @@ window.AMORFATI_MOBS_DB = {
         "id": "MythicMobs Bosses",
         "en": "MythicMobs Bosses"
       },
-      "dimension": "summon",
+      "dimension": "overworld",
       "dimensionLabel": {
-        "id": "Summon / Event Only",
-        "en": "Summon / Event Only"
+        "id": "Overworld (Puncak & Badai)",
+        "en": "Overworld (Peaks & Storms)"
       },
       "hpRange": "600.000 HP",
       "mmr": "425.000 MMR",
@@ -288,7 +288,7 @@ window.AMORFATI_MOBS_DB = {
       "id": {
         "summary": "Boss penyihir badai MythicMobs berbalut model 3D amorfati_tempest_magus dengan serangan petir berantai.",
         "stats": "Max HP 600.000 • Base Damage 105 • Armor 26 • Toughness 16 • KBRes 0,80 • FollowRange 50 • Entity Scale 1,35× • BossBar Putih (Range 60) • Calibrated hit 46%–66% (Enrage 56%–76%).",
-        "spawnRules": "Belum memiliki RandomSpawn atau spawner otomatis; muncul melalui summon Admin/Event (/amorfati boss summon).",
+        "spawnRules": "Spawn alami terkontrol di Jagged Peaks, Frozen Peaks, Stony Peaks, Windswept Hills/Gravelly Hills/Forest, Snowy Slopes, dan Meadow: peluang 12% saat hujan/badai (3% saat malam cerah). Cap global 2 ekor, radius area 180 blok, cooldown spawn 8 menit, cooldown kalah 15 menit, >= 250 blok dari spawn world, bebas klaim GriefPrevention, serta despawn 180 detik jika ditinggalkan.",
         "abilities": "AmorfatiStormStrike (petir langsung + 62 damage), AmorfatiGaleVortex (hempasan angin radius 10 blok + 50 damage), dan AmorfatiChainLightning (sambaran listrik radius 12 blok, 45 damage).",
         "dropsAndMmr": "Drop Table amorfati_archon_drops: Diamond Block 2–5 (100%), Echo Shard 4–8 (100%), Wind Charge 16–32 (100%), Totem of Undying 1 (70%). Hadiah: 425.000 MMR.",
         "strategy": "Jangan berkerumun terlalu rapat agar Chain Lightning tidak menjatuhkan banyak anggota party sekaligus.",
@@ -297,7 +297,7 @@ window.AMORFATI_MOBS_DB = {
       "en": {
         "summary": "MythicMobs tempest spellcaster boss rendered via 3D model amorfati_tempest_magus with chained lightning.",
         "stats": "Max HP 600,000 • Base Damage 105 • Armor 26 • Toughness 16 • KBRes 0.80 • FollowRange 50 • Entity Scale 1.35x • White BossBar (Range 60) • Calibrated hit 46%–66% (Enrage 56%–76%).",
-        "spawnRules": "No automatic RandomSpawn or spawner entry; summoned through official Admin/Event commands (/amorfati boss summon).",
+        "spawnRules": "Controlled natural spawn across Jagged Peaks, Frozen Peaks, Stony Peaks, Windswept Hills/Gravelly Hills/Forest, Snowy Slopes, and Meadow: 12% chance during rain/storms (3% on clear nights). Global cap 2, 180-block area cap, 8m spawn cooldown, 15m defeat cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims, despawns after 180s idle.",
         "abilities": "AmorfatiStormStrike (targeted lightning + 62 damage), AmorfatiGaleVortex (10-block wind knockback + 50 damage), and AmorfatiChainLightning (12-block lightning burst for 45 damage).",
         "dropsAndMmr": "Drop table amorfati_archon_drops: Diamond Block 2–5 (100%), Echo Shard 4–8 (100%), Wind Charge 16–32 (100%), Totem of Undying 1 (70%). Reward: 425,000 MMR.",
         "strategy": "Spread out between vortex cooldowns so Chain Lightning does not hit stacked party members.",
@@ -313,10 +313,10 @@ window.AMORFATI_MOBS_DB = {
         "id": "MythicMobs Bosses",
         "en": "MythicMobs Bosses"
       },
-      "dimension": "summon",
+      "dimension": "nether",
       "dimensionLabel": {
-        "id": "Summon / Event Only",
-        "en": "Summon / Event Only"
+        "id": "The Nether",
+        "en": "The Nether"
       },
       "hpRange": "550.000 HP",
       "mmr": "375.000 MMR",
@@ -324,7 +324,7 @@ window.AMORFATI_MOBS_DB = {
       "id": {
         "summary": "Penguasa Nether berwujud Piglin Brute berskala besar dengan armor Netherite-Emas dan kapak api.",
         "stats": "Max HP 550.000 • Base Damage 95 • Armor 26 • Toughness 16 • KBRes 0,80 • Entity Scale 1,30× • BossBar Merah (Range 58) • PreventZombification aktif • Hit 46%–65% (Enrage 55%–75%).",
-        "spawnRules": "Belum memiliki RandomSpawn atau spawner otomatis; muncul lewat summon Admin/Event (/amorfati boss summon).",
+        "spawnRules": "Spawn alami terkontrol (peluang 8% per cek 10 detik) di world_nether pada bioma Nether Wastes, Crimson Forest, Basalt Deltas, dan Soul Sand Valley di lantai aman Y 32–119 (bukan lava atau atap bedrock Nether). Cap global 2 ekor, radius area 180 blok, cooldown spawn 8 menit, cooldown kalah 15 menit, >= 250 blok dari spawn, bebas klaim GriefPrevention, serta despawn 180 detik jika ditinggalkan.",
         "abilities": "AmorfatiInfernoCleave (membakar 60 ticks + 65 damage), AmorfatiLavaGeyser (partikel lava + lemparan + 54 damage radius 6), AmorfatiSovereignRoar (buff Strength 6 detik).",
         "dropsAndMmr": "Drop Table amorfati_sovereign_drops: Netherite Ingot 1–2 (85%), Netherite Scrap 3–6 (100%), Blaze Rod 12–24 (100%), Enchanted Golden Apple 1–2 (50%). Hadiah: 375.000 MMR.",
         "strategy": "Gunakan potion Fire Resistance penuh untuk meredam burn Inferno Cleave serta jaga jarak saat Roar mengaktifkan Strength.",
@@ -333,7 +333,7 @@ window.AMORFATI_MOBS_DB = {
       "en": {
         "summary": "Upscaled Piglin Brute warlord clad in gold-netherite armor and wielding a Netherite Axe.",
         "stats": "Max HP 550,000 • Base Damage 95 • Armor 26 • Toughness 16 • KBRes 0.80 • Entity Scale 1.30x • Red BossBar (Range 58) • PreventZombification active • Hit 46%–65% (Enrage 55%–75%).",
-        "spawnRules": "No automatic RandomSpawn or spawner entry; appears via Admin/Event summons (/amorfati boss summon).",
+        "spawnRules": "Controlled natural spawn (8% roll per 10s check) inside world_nether across Nether Wastes, Crimson Forest, Basalt Deltas, and Soul Sand Valley on safe solid floors Y 32–119 (never lava or Nether roof). Global cap 2, 180-block area cap, 8m spawn cooldown, 15m defeat cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims, despawns after 180s idle.",
         "abilities": "AmorfatiInfernoCleave (60-tick ignite + 65 damage), AmorfatiLavaGeyser (6-block upward launch + 54 damage), AmorfatiSovereignRoar (6s Strength buff).",
         "dropsAndMmr": "Drop table amorfati_sovereign_drops: Netherite Ingot 1–2 (85%), Netherite Scrap 3–6 (100%), Blaze Rod 12–24 (100%), Enchanted Golden Apple 1–2 (50%). Reward: 375,000 MMR.",
         "strategy": "Maintain permanent Fire Resistance and kite during the Strength Roar window.",
@@ -349,10 +349,10 @@ window.AMORFATI_MOBS_DB = {
         "id": "MythicMobs Bosses",
         "en": "MythicMobs Bosses"
       },
-      "dimension": "summon",
+      "dimension": "overworld",
       "dimensionLabel": {
-        "id": "Summon / Event Only",
-        "en": "Summon / Event Only"
+        "id": "Overworld (Badlands & Savanna)",
+        "en": "Overworld (Badlands & Savanna)"
       },
       "hpRange": "450.000 HP",
       "mmr": "300.000 MMR",
@@ -360,7 +360,7 @@ window.AMORFATI_MOBS_DB = {
       "id": {
         "summary": "Golem kolosal amber berdaya tahan tinggi dengan model 3D amorfati_molten_colossus.",
         "stats": "Max HP 450.000 • Base Damage 75 • Armor 26 • Toughness 16 • KBRes 0,90 • FollowRange 46 • Entity Scale 1,20× • BossBar Kuning (Range 56) • Hit 45%–63% (Enrage 54%–72%).",
-        "spawnRules": "Belum memiliki RandomSpawn atau spawner otomatis; hadir lewat summon Admin/Event (/amorfati boss summon).",
+        "spawnRules": "Spawn alami terkontrol (peluang 10% per cek 10 detik) di Badlands, Eroded Badlands, Wooded Badlands, Desert, Savanna, Savanna Plateau, dan Windswept Savanna. Cap global 2 ekor, radius area 180 blok, cooldown spawn 8 menit, cooldown kalah 12 menit, >= 250 blok dari spawn world, bebas klaim GriefPrevention & safezone, serta despawn 180 detik jika ditinggalkan.",
         "abilities": "AmorfatiAmberQuake (ledakan area radius 8 blok + 48 damage), AmorfatiSolarSlam (hantaman target 60 damage), dan AmorfatiMoltenShield (Resistance II selama 5 detik).",
         "dropsAndMmr": "Drop Table amorfati_colossus_drops: Gold Block 4–8 (100%), Netherite Scrap 2–4 (100%), Golden Apple 4–8 (100%), Totem of Undying 1 (45%). Hadiah: 300.000 MMR.",
         "strategy": "Hentikan spam melee saat efek Resistance Molten Shield menyala dan manfaatkan jarak aman saat animasi Quake.",
@@ -369,7 +369,7 @@ window.AMORFATI_MOBS_DB = {
       "en": {
         "summary": "Heavy amber colossus tank rendered with 3D model amorfati_molten_colossus.",
         "stats": "Max HP 450,000 • Base Damage 75 • Armor 26 • Toughness 16 • KBRes 0.90 • FollowRange 46 • Entity Scale 1.20x • Yellow BossBar (Range 56) • Hit 45%–63% (Enrage 54%–72%).",
-        "spawnRules": "No automatic RandomSpawn or spawner entry; summoned through official Admin/Event commands (/amorfati boss summon).",
+        "spawnRules": "Controlled natural spawn (10% roll per 10s check) across Badlands, Eroded Badlands, Wooded Badlands, Desert, Savanna, Savanna Plateau, and Windswept Savanna. Global cap 2, 180-block area cap, 8m spawn cooldown, 12m defeat cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims and safe zones, despawns after 180s idle.",
         "abilities": "AmorfatiAmberQuake (8-block shockwave launch + 48 damage), AmorfatiSolarSlam (60-damage heavy strike), and AmorfatiMoltenShield (5s Resistance II buff).",
         "dropsAndMmr": "Drop table amorfati_colossus_drops: Gold Block 4–8 (100%), Netherite Scrap 2–4 (100%), Golden Apple 4–8 (100%), Totem of Undying 1 (45%). Reward: 300,000 MMR.",
         "strategy": "Save burst cooldowns until Molten Shield fades and step outside the 8-block Quake shockwave.",
@@ -385,10 +385,10 @@ window.AMORFATI_MOBS_DB = {
         "id": "MythicMobs Bosses",
         "en": "MythicMobs Bosses"
       },
-      "dimension": "summon",
+      "dimension": "overworld",
       "dimensionLabel": {
-        "id": "Summon / Event Only",
-        "en": "Summon / Event Only"
+        "id": "Overworld (Deep Dark & Malam)",
+        "en": "Overworld (Deep Dark & Night)"
       },
       "hpRange": "350.000 HP",
       "mmr": "225.000 MMR",
@@ -396,7 +396,7 @@ window.AMORFATI_MOBS_DB = {
       "id": {
         "summary": "Sentinel penjaga abyssal dengan kemampuan tarikan gravitasi air dan model 3D amorfati_abyssal_sentinel.",
         "stats": "Max HP 350.000 • Base Damage 60 • Armor 24 • Toughness 14 • KBRes 0,75 • FollowRange 44 • Entity Scale 1,30× • BossBar Biru (Range 52) • Hit 44%–60% (Enrage 52%–68%).",
-        "spawnRules": "Belum memiliki RandomSpawn atau spawner otomatis; muncul melalui summon Admin/Event (/amorfati boss summon).",
+        "spawnRules": "Spawn alami terkontrol (peluang 12% per cek 10 detik) kapan saja di Deep Dark, atau malam hari (13.000–23.000 ticks) di Swamp, Mangrove Swamp, Ocean, Deep Ocean, Cold Ocean, dan Deep Cold Ocean. Cap global 2 ekor, radius area 180 blok, cooldown spawn 6 menit, cooldown kalah 10 menit, >= 250 blok dari spawn world, bebas klaim GriefPrevention & safezone, serta despawn 180 detik jika ditinggalkan.",
         "abilities": "AmorfatiWardenPull (tarik pemain radius 18 blok + 35 damage), AmorfatiDepthCrusher (serangan kritis 52 damage), AmorfatiBrineNova (peluang 20% saat terpukul melempar pemain radius 6 + 40 damage).",
         "dropsAndMmr": "Drop Table amorfati_warden_drops: Diamond 8–16 (100%), Echo Shard 2–5 (100%), Heart of the Sea 1 (50%), Netherite Scrap 1–3 (75%), Enchanted Golden Apple 1 (35%). Hadiah: 225.000 MMR.",
         "strategy": "Jangan selalu menyerang terus-menerus di jarak ultra-dekat karena Brine Nova aktif ketika boss menerima damage.",
@@ -405,7 +405,7 @@ window.AMORFATI_MOBS_DB = {
       "en": {
         "summary": "Abyssal sentinel boss featuring water vortex pulls and 3D model amorfati_abyssal_sentinel.",
         "stats": "Max HP 350,000 • Base Damage 60 • Armor 24 • Toughness 14 • KBRes 0.75 • FollowRange 44 • Entity Scale 1.30x • Blue BossBar (Range 52) • Hit 44%–60% (Enrage 52%–68%).",
-        "spawnRules": "No automatic RandomSpawn or spawner entry; summoned through Admin/Event commands (/amorfati boss summon).",
+        "spawnRules": "Controlled natural spawn (12% roll per 10s check) anytime in Deep Dark, or at night (13,000–23,000 ticks) across Swamp, Mangrove Swamp, Ocean, Deep Ocean, Cold Ocean, and Deep Cold Ocean. Global cap 2, 180-block area cap, 6m spawn cooldown, 10m defeat cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims and safe zones, despawns after 180s idle.",
         "abilities": "AmorfatiWardenPull (18-block pull + 35 damage), AmorfatiDepthCrusher (52-damage heavy blow), AmorfatiBrineNova (20% counter on hit knocking players back within 6 blocks for 40 damage).",
         "dropsAndMmr": "Drop table amorfati_warden_drops: Diamond 8–16 (100%), Echo Shard 2–5 (100%), Heart of the Sea 1 (50%), Netherite Scrap 1–3 (75%), Enchanted Golden Apple 1 (35%). Reward: 225,000 MMR.",
         "strategy": "Expect frequent knockback pulses whenever melee hits trigger Brine Nova counters.",
