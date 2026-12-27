@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official patch notes from Chronicles // 11 through Chronicles // 32 (MT 15:30 WIB): Chief -80% MMR, 40% Sell, Bedrock Fixes, BUG-006, Wither Skull 5%/15%, 3M HP Final Boss."
+      "description": "Official patch notes from Chronicles // 11 through Chronicles // 33: Custom GUI v4, Tool Trims v3.0.8 by JoeFly, 109-spec Mob Rework, Sharpness+Smite LIVE & Party MMR."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -34,11 +34,11 @@
     },
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
-      "description": "Complete documentation of all 15 active datapacks and 6 enabled BetterStructures free content packs (277 active schematics) on AMORFATI — A Song of Tide and Amber."
+      "description": "Complete documentation of all 16 active datapacks (including Tool Trims v3.0.8 by JoeFly) and 6 enabled BetterStructures free content packs (277 active schematics) on AMORFATI — A Song of Tide and Amber."
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
-      "description": "Complete reference covering Custom Mobs, 3,000,000 HP Final Boss, Zelvadia/Stormrake swarms (5k–10k HP), Chief+ -80% MMR, and AMORFATI Spawn Rules."
+      "description": "Complete reference covering 109 Custom Mob specs, 1,500,000 HP Final Boss (The End locked), Zelvadia/Stormrake 5–7 swarms, 350k HP Blue Dragon, Chief+ -80% MMR, and AMORFATI Spawn Rules."
     }
   },
   "nav": {
@@ -114,7 +114,7 @@
     "pillar4DescHtml": "Play seamlessly across PC, Android, and iOS with proximity Voice Chat, compact 9px rank badges, and our in-game AI assistant <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Keys • Ender Dragon",
-    "pillar5Desc": "Delve into Dungeons & Taverns, face Zelvadia/Stormrake swarms, 3× Nether mobs, and the 3,000,000 HP Final Boss Ender Dragon (The End remains locked).",
+    "pillar5Desc": "Delve into Dungeons & Taverns, face Zelvadia/Stormrake swarms (5–7 pack), 3× Nether mobs, and the 1,500,000 HP Final Boss Ender Dragon (The End remains locked).",
     "learnMore": "Learn More",
     "showcaseAria": "Updates and Feature Overview",
     "featAlt": "Pine forests and fantasy towers of AMORFATI beneath dusk clouds",
@@ -261,7 +261,7 @@
     "partyCardDescHtml": "Form a crew with <code>/party create</code>, share combat EXP, and compete for Top Party in the Lobby.",
     "partyCardLink": "Party Details",
     "skillTitle": "What Happens When You Level ValhallaMMO Skills?",
-    "skillP1Html": "AMORFATI runs <strong>14 ValhallaMMO Skills</strong> (<code>Power</code> up to Lv.256 + 13 core skills up to Lv.100). Every level-up directly boosts your character &mdash; unlocking <strong>Skill Points</strong> for perks, <strong>damage &amp; attack speed</strong>, <strong>higher-quality smithing/enchanting/potions</strong>, and <strong>richer yields from mining, farming, fishing, digging, and woodcutting</strong>.",
+    "skillP1Html": "AMORFATI runs <strong>14 ValhallaMMO Skills</strong> (expanded up to <strong>Lv.1000</strong>). Every level-up directly boosts your character &mdash; unlocking <strong>Skill Points</strong> for perks, <strong>damage &amp; attack speed</strong>, <strong>higher-quality smithing/enchanting/potions</strong>, and <strong>richer yields from mining, farming, fishing, digging, and woodcutting</strong>.",
     "skillP2Html": "<strong>Why does Lv.0 feel tougher than vanilla?</strong> Several starter skills open with mild penalties (such as Mining <code>-15%</code> drops, Heavy/Light Weapons <code>-30%</code> damage, Archery <code>-20%</code> bow damage) so leveling genuinely matters. Past Lv.15–60, you surpass vanilla strength!",
     "skillCta": "View Full Race, Class & 14-Skill Tables",
     "worldTitle": "Custom World: Biomes, Structures & 182 Enchantments",
@@ -309,7 +309,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Changelog from Chronicles // 11 through Chronicles // 30 reflecting verified live server status.",
+    "lead": "Changelog from Chronicles // 11 through Chronicles // 33 reflecting verified live server status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -556,7 +556,7 @@
     "crumbHome": "Home",
     "crumbWiki": "Wiki",
     "crumbCurrent": "Enchantment Encyclopedia",
-    "eyebrow": "Paper 26.3 · Verified Read-Only Audit · 2026-12-24",
+    "eyebrow": "Paper 26.3 · Verified Read-Only Audit · 2026-12-28",
     "heroTitleAccent": "Enchantment",
     "heroTitleMain": "Encyclopedia",
     "heroSub": "Official catalog covering 314 verified enchantment definitions on AMORFATI (297 player-facing + 17 technical markers) with functionality status, conflicts, duplicate-effect notes, and separated custom gear.",
@@ -599,7 +599,7 @@
     "othersIntro": "Covers 17 Dungeons & Taverns treasure enchantments (+2 technical markers), 18 EliteMobs gear enchantments, and 14 unique FreeMinecraftModels Lua scripts (3 shared MagmaCore IDs deduplicated under EliteMobs).",
     "zeroHeading": "Verified Zero-Enchantment Datapacks & Plugins (0 Enchantments)",
     "sec09Title": "AMORFATI Custom Enchantment Systems",
-    "amorfatiIntro": "AmorfatiCore 1.0.0 adds zero standalone custom enchantment IDs. Instead it delivers 8 live management, economy, protection, and fix systems (+1 staged Auto Reel fix awaiting Maintenance), separated from custom gear abilities.",
+    "amorfatiIntro": "AmorfatiCore 1.0.0 adds zero standalone custom enchantment IDs. Instead it delivers 10 live management, economy, protection, Tool Trims guard, and fix systems (0 staged), separated from custom gear abilities.",
     "amorfatiNonEnchHeading": "AMORFATI Custom Equipment Abilities (Not Enchantments)",
     "sec10Title": "Compatibility & Conflicts",
     "compatIntro": "Conflict rules, stacking caps, Java vs Bedrock behavior differences, and cross-plugin duplicate-effect audit without altering server configs.",
@@ -611,9 +611,9 @@
     "crumbHome": "Home",
     "crumbWiki": "Wiki",
     "crumbCurrent": "Datapack Encyclopedia",
-    "eyebrow": "Paper 26.3 · Verified Live Server Audit · 2026-12-26",
+    "eyebrow": "Paper 26.3 · Verified Live Server Audit · 2026-12-28",
     "titleRest": "Encyclopedia",
-    "heroSub": "Official documentation covering all 15 active datapacks inside AMORFATI's world folder plus 6 enabled BetterStructures free content packs (277 active schematics including Free Elite Shrines v12), organized into 12 sections (official features vs server edits).",
+    "heroSub": "Official documentation covering all 16 active datapacks inside AMORFATI's world folder (including Tool Trims v3.0.8 by JoeFly) plus 6 enabled BetterStructures free content packs (277 active schematics including Free Elite Shrines v12), organized into 12 sections (official features vs server edits).",
     "backWiki": "Back to Wiki",
     "openEnch": "Enchantment Encyclopedia",
     "expandAll": "Expand All",
@@ -637,10 +637,10 @@
     "crumbHome": "Home",
     "crumbWiki": "Wiki",
     "crumbCurrent": "Mobs & Spawn Rules",
-    "eyebrow": "Paper 26.3 · Verified Live Server Config Audit · 2026-12-26",
+    "eyebrow": "Paper 26.3 · Verified Live Server Config Audit · 2026-12-28",
     "titleAccent": "Custom Mobs",
     "titleRest": "Spawn Rules",
-    "heroSub": "Official guide to every custom mob, boss (up to 3,000,000 HP), mountain swarms, Chief+ MMR (-80%), and live spawn rules.",
+    "heroSub": "Official guide to 109 custom mob & boss specs (1,500,000 HP Final Boss, The End locked), 5–7 Wyvern swarms, 350k HP Blue Dragon, Chief+ MMR (-80%), and live spawn rules.",
     "backWiki": "Back to Wiki",
     "openDp": "Datapack Encyclopedia",
     "expandAll": "Expand All",

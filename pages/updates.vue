@@ -99,15 +99,15 @@ const patches: PatchEntry[] = [
   {
     id: 'c33',
     featured: true,
-    cats: ['combat', 'visual', 'economy'],
-    rawTitle: 'Chronicles // 33: Custom GUI v4, Tool Trims v3.0.8, Mob Rework & Party MMR',
-    rawMeta: '2026-12-28 • Paper 26.3 • Java & Bedrock • Tool Trims by JoeFly',
-    rawBadge: 'Siap Deploy (MT)',
+    cats: ['combat', 'visual', 'economy', 'bugfix'],
+    rawTitle: 'Chronicles // 33: Custom GUI v4, Tool Trims v3.0.8, Mob Rework, Sharpness+Smite & Party MMR',
+    rawMeta: '2026-12-28 • Paper 26.3 • Java & Bedrock • RP v4.0.0 • Tool Trims by JoeFly',
+    rawBadge: 'Live Sekarang',
     rawItems: [
-      '<strong>Custom GUI Suite v4.0.0 (Poster Pixel Art):</strong> 26 skin DeluxeMenus &amp; AmorfatiCore (<code>1024&times;1024</code>, 4&times; HD) bergaya pixel art 16-bit gelap midnight navy &amp; double filigree emas antik, termasuk <strong>5 model kunci crate berbeda</strong> (Wave, Amber, Echo, Lumina, Destiny), menu Warp bersih (<code>Lobby</code>, <code>Home</code> picker, <code>Back</code>), dan dukungan <strong>Bedrock Floodgate Forms</strong>.',
-      '<strong>Tool Trims v3.0.8 (kredit <a href="https://modrinth.com/datapack/tool-trims" target="_blank" rel="noopener">JoeFly</a>):</strong> 4 Smithing Template kosmetik (<em>Linear</em>, <em>Tracks</em>, <em>Charge</em>, <em>Frost</em>) untuk 46 senjata/tool vanilla di Smithing Table dengan 11 warna material. Tersebar di <strong>chunk baru maupun chunk lama</strong> lewat chest struktur natural, drop mob/boss tematik non-spawner, dan memancing (<em>Luck of the Sea</em>). Senjata kustom AMORFATI dilindungi agar modelnya tetap aman.',
-      '<strong>Complete Mob Rework &amp; Boss Progression:</strong> Pendekatan Damage-First dengan 20 ability unik, proteksi Anti-Cage aman klaim, Wyvern Swarm <strong>5–7 ekor/pack</strong> (maks 15 global), Ancient Blue Dragon <strong>350.000 HP</strong>, serta Final Boss Ender Dragon <strong>1.500.000 HP</strong> dengan Anti-Vanish Watchdog (The End tetap <strong>TERKUNCI</strong>).',
-      '<strong>Party Boss MMR Share &amp; Multi-Home Picker:</strong> Pembagian MMR boss otomatis untuk anggota <code>/party</code> dalam radius 48 blok (<strong>65% killer / 35% party</strong>) dan pemilih chat klik untuk pemain multi-home (<code>/amorfati homegui</code>).'
+      '<strong>Custom GUI Suite v4.0.0 (176&times;224 Native Pixel-Art):</strong> 26 skin DeluxeMenus &amp; AmorfatiCore (pixel art 16-bit midnight navy &amp; double filigree emas antik, 100% bebas kotak tofu <code>[]</code> di Java), <strong>32 ikon</strong> termasuk <strong>5 model kunci crate berbeda</strong> (Wave, Amber, Echo, Lumina, Destiny), menu Warp bersih (<code>Lobby</code>, <code>Home</code> picker, <code>Back</code>), NPC <strong>Quest Master</strong> &amp; <strong>Battle Pass</strong> terhubung ke <code>battlepass_hub</code>, serta dukungan <strong>Bedrock Floodgate Forms</strong>.',
+      '<strong>Tool Trims v3.0.8 (kredit <a href="https://modrinth.com/datapack/tool-trims" target="_blank" rel="noopener">JoeFly</a>):</strong> 4 Smithing Template kosmetik (<em>Linear</em>, <em>Tracks</em>, <em>Charge</em>, <em>Frost</em>) untuk 46 senjata/tool vanilla di Smithing Table dengan 11 warna material. Aktif di <strong>chunk baru maupun chunk lama</strong> lewat chest struktur natural, drop mob/boss tematik non-spawner, dan memancing (<em>Luck of the Sea</em>). Senjata kustom AMORFATI dilindungi agar modelnya tetap aman.',
+      '<strong>Complete Mob Rework (109 Spec) &amp; Boss Progression:</strong> Pendekatan Damage-First dengan 20 ability unik, proteksi Anti-Cage aman klaim, Wyvern Swarm <strong>5–7 ekor/pack</strong> (maks 15 global), Ancient Blue Dragon <strong>350.000 HP</strong>, Tidebreaker Leviathan <strong>320.000 HP</strong>, Flagship Shrine <strong>350.000 HP</strong>, 50 Shrine Miniboss <strong>90k–135k HP</strong>, serta Final Boss Ender Dragon <strong>1.500.000 HP</strong> + Anti-Vanish Watchdog (The End tetap <strong>TERKUNCI</strong>).',
+      '<strong>Sharpness + Smite LIVE, Party Boss MMR Share &amp; RP v4.0.0:</strong> Kombinasi legal <strong>Sharpness + Smite</strong> kini aktif penuh di Anvil, Bedrock Chest Anvil, Drag &amp; Drop, dan <code>/alchemist</code>. Ditambah pembagian MMR boss otomatis untuk anggota <code>/party</code> dalam radius 48 blok (<strong>65% killer / 35% party</strong>), pemilih multi-home klik (<code>/amorfati homegui</code>), serta <strong>Resource Pack v4.0.0</strong> (Java &amp; Bedrock, <code>3.830</code> mapping) tersinkronisasi di Wiki &amp; Google Drive.'
     ]
   },
   {
@@ -118,12 +118,12 @@ const patches: PatchEntry[] = [
     rawMeta: '2026-12-27 • MT 15:30 WIB • End Restored (LOCKED) • ValhallaMMO Lv.1000 • World Border 35k/15k',
     rawBadge: 'Live Sekarang',
     rawItems: [
-      '<strong>Chief V+ MMR -80% &amp; BUG-006 Fix:</strong> Mulai rank <strong>Chief V (330.000+ poin)</strong> hingga Conqueror, MMR kill mob berkurang <strong>80%</strong> (batas 25 hostile mob / cooldown 10 menit tetap aktif). Prioritas MMR Legendary diperbaiki (<strong>Zelvadia 5k–8k HP / 1.000 MMR</strong>, <strong>Stormrake 7k–10k HP / 1.500 MMR</strong>, <strong>Blue Dragon 700k HP / 500k MMR</strong>).',
+      '<strong>Chief V+ MMR -80% &amp; BUG-006 Fix:</strong> Mulai rank <strong>Chief V (330.000+ poin)</strong> hingga Conqueror, MMR kill mob berkurang <strong>80%</strong> (batas 25 hostile mob / cooldown 10 menit tetap aktif). Prioritas MMR Legendary diperbaiki (<strong>Zelvadia 1.000 MMR</strong>, <strong>Stormrake 1.500 MMR</strong>, <strong>Blue Dragon 500k MMR</strong>).',
       '<strong>Rebalance Ekonomi 40% + Ore 7&times;:</strong> Rasio jual global diturunkan dari 70% ke <strong>40%</strong> (dihitung bersih dari baseline 100%, 0 exploit, <code>buy: -1</code> untuk ore), sinkron 100% di <code>/marketinfo</code>, <code>/checksell</code>, <code>/sell</code>, <code>/sellhand</code>, <code>/sellall</code> &amp; <code>/sellgui</code>.',
       '<strong>Drop Wither Skeleton Skull:</strong> <strong>5%</strong> (Looting 0–5), <strong>7%–13%</strong> (Looting 6–9), dan <strong>15%</strong> (Looting 10+).',
       '<strong>Audit &amp; Fix Cross-Play Bedrock + Visual:</strong> Fix double-open &amp; preview Chest Anvil Bedrock, drag/shift-click/updateInventory di <code>/enchanter</code>/<code>/tinkerer</code>/<code>/alchemist</code>, offhand Shield <strong>Hoe + Shovel + Axe</strong>, fix leak multi-jump Bedrock, carrier Ghast non-emissive (hapus siluet Phantom), &amp; skala Armor 3D <code>0.565</code>.',
-      '<strong>The End Restored (TETAP TERKUNCI):</strong> Dragon Fight State dipulihkan untuk Final Boss <strong>Ender Dragon 3.000.000 HP</strong> (kebal Peerless kecuali senjata admin), akses tetap terkunci penuh.',
-      '<strong>Staged (Restart Berikutnya):</strong> <strong>Sharpness + Smite</strong> diperbolehkan bersama di Anvil, Bedrock Chest Anvil, Drag &amp; Drop, dan <code>/alchemist</code>.'
+      '<strong>The End Restored (TETAP TERKUNCI):</strong> Dragon Fight State dipulihkan (awalnya 3.000.000 HP, lalu disetel ke <strong>1.500.000 HP</strong> pada Complete Mob Rework Chronicles // 33; kebal Peerless kecuali senjata admin), akses tetap terkunci penuh.',
+      '<strong>Sharpness + Smite (Sekarang LIVE di Chronicles // 33):</strong> Koeksistensi legal <strong>Sharpness + Smite</strong> yang disiapkan pada C32 kini sudah aktif penuh di Anvil, Bedrock Chest Anvil, Drag &amp; Drop, dan <code>/alchemist</code>.'
     ]
   },
   {

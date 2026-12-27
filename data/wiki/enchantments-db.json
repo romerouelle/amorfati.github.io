@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24",
+    "generatedAt": "2026-12-28",
     "serverVersion": "Paper 26.3-277",
     "auditMode": "READ-ONLY LIVE + EXACT MATCHED ARCHIVES",
     "totalRegistered": 314,
@@ -18,9 +18,9 @@
       "fmm": 14
     },
     "byStatus": {
-      "PASS": 76,
+      "PASS": 77,
       "WARNING": 15,
-      "FAILED": 1,
+      "FAILED": 0,
       "DISABLED": 14,
       "NOT TESTED": 208
     },
@@ -538,18 +538,24 @@
     },
     {
       "name": "AutoreelSkillFixModule",
-      "status": "STAGED",
-      "descEn": "Compiled & staged in c29_staged (pending next Maintenance) to make SuperEnchants Auto Reel fire real PlayerFishEvent(CAUGHT_FISH) for ValhallaMMO XP.",
-      "descId": "Terkompilasi di c29_staged (menunggu jadwal MT) agar Auto Reel memicu PlayerFishEvent(CAUGHT_FISH) asli bagi XP ValhallaMMO."
+      "status": "LIVE",
+      "descEn": "LIVE since Chronicles // 29 (250ms anti-dupe cooldown): triggers real PlayerFishEvent(CAUGHT_FISH) for ValhallaMMO Fishing XP and Tool Trims fishing drops.",
+      "descId": "AKTIF LIVE sejak Chronicles // 29 (cooldown anti-dupe 250ms): memicu PlayerFishEvent(CAUGHT_FISH) asli untuk XP Skill Fishing ValhallaMMO & drop memancing Tool Trims."
+    },
+    {
+      "name": "ToolTrimsModule",
+      "status": "LIVE",
+      "descEn": "LIVE in Chronicles // 33: protects custom/admin weapons from trimming, distributes JoeFly Tool Trims v3.0.8 templates in old & new structure chests + themed mobs + fishing, and hides 4 creative-menu helper enchants from /aenchant.",
+      "descId": "AKTIF LIVE di Chronicles // 33: melindungi senjata kustom/admin dari trim, menyebar template Tool Trims v3.0.8 (JoeFly) di chest struktur lama & baru + mob tematik + fishing, serta menyembunyikan 4 dummy enchant kreatif dari /aenchant."
     }
   ],
   "compatibilityMatrix": {
     "weapon": [
       {
-        "pair": "Sharpness vs Smite / BoA / Density / Breach",
-        "rule": "CONFLICT",
-        "en": "Mutually exclusive in Vanilla. Sword of Abyssal holds unsafe mythic overrides.",
-        "id": "Saling bertentangan di Vanilla. Sword of Abyssal memakai override mythic khusus."
+        "pair": "Sharpness + Smite (LIVE Coexistence) vs BoA / Density / Breach",
+        "rule": "STACKING",
+        "en": "Sharpness + Smite are now legally combinable on AMORFATI (Anvil, Bedrock Chest Anvil, Drag & Drop, /alchemist). Bane of Arthropods, Density, and Breach remain mutually exclusive.",
+        "id": "Sharpness + Smite kini legal digabungkan bersama di AMORFATI (Anvil, Bedrock Chest Anvil, Drag & Drop, /alchemist). Bane of Arthropods, Density, dan Breach tetap saling bertentangan."
       },
       {
         "pair": "Stellarity Critical Strike vs Vanilla Damage Set",
@@ -661,9 +667,9 @@
       },
       {
         "pair": "SE Auto Reel + ValhallaMMO Fishing",
-        "rule": "FAILED",
-        "en": "Live Auto Reel bypasses PlayerFishEvent(CAUGHT_FISH) -> 0 Fishing Skill XP. Pending fix in c29_staged.",
-        "id": "Auto Reel live melewati PlayerFishEvent(CAUGHT_FISH) -> 0 XP Skill Fishing. Menunggu perbaikan MT."
+        "rule": "STACKING",
+        "en": "FIXED LIVE via AutoreelSkillFixModule (Chronicles // 29): Auto Reel fires real PlayerFishEvent(CAUGHT_FISH) with 250ms anti-dupe cooldown, granting normal ValhallaMMO Fishing XP & Tool Trims drops.",
+        "id": "DIPERBAIKI LIVE lewat AutoreelSkillFixModule (Chronicles // 29): Auto Reel memicu PlayerFishEvent(CAUGHT_FISH) asli (cooldown 250ms) sehingga XP Skill Fishing ValhallaMMO & drop Tool Trims berjalan normal."
       },
       {
         "pair": "Bedrock Fishing Mechanics",
@@ -820,14 +826,6 @@
     }
   ],
   "knownIssues": [
-    {
-      "id": "superenchants:autoreel",
-      "severity": "FAILED",
-      "titleEn": "Auto Reel — 0 Fishing Skill Points (ValhallaMMO)",
-      "titleId": "Auto Reel — 0 Poin Skill Fishing (ValhallaMMO)",
-      "detailEn": "SuperEnchants UtilityActions$AUTO_REEL bypasses PlayerFishEvent(CAUGHT_FISH). Fix compiled in AutoreelSkillFixModule (staged in c29_staged for next Maintenance).",
-      "detailId": "UtilityActions$AUTO_REEL melewati PlayerFishEvent(CAUGHT_FISH). Perbaikan AutoreelSkillFixModule sudah terkompilasi di c29_staged menunggu jadwal MT."
-    },
     {
       "id": "superenchants:scaling_4",
       "severity": "WARNING",
@@ -1241,31 +1239,31 @@
       "category": "fishing",
       "subCategory": "Fishing",
       "maxLevel": 1,
-      "status": "FAILED",
+      "status": "PASS",
       "isTechnical": false,
       "weight": 3,
       "anvilCost": 4,
       "en": {
         "description": "Automatically reels in fish when biting and grants normal Fishing Skill XP.",
-        "effect": "UtilityActions$AUTO_REEL bypasses PlayerFishEvent(CAUGHT_FISH), awarding 0 ValhallaMMO Fishing Skill Points! Fix (AutoreelSkillFixModule) is compiled and staged for the next Maintenance.",
+        "effect": "Automatically reels in fish on bite and triggers genuine PlayerFishEvent(CAUGHT_FISH) via AutoreelSkillFixModule (250ms cooldown), awarding ValhallaMMO Fishing XP and Tool Trims rolls.",
         "intendedEffect": "Automatically reels in fish when biting and grants normal Fishing Skill XP.",
-        "actualEffect": "UtilityActions$AUTO_REEL bypasses PlayerFishEvent(CAUGHT_FISH), awarding 0 ValhallaMMO Fishing Skill Points! Fix (AutoreelSkillFixModule) is compiled and staged for the next Maintenance.",
+        "actualEffect": "Automatically reels in fish on bite and triggers genuine PlayerFishEvent(CAUGHT_FISH) via AutoreelSkillFixModule (250ms cooldown), awarding ValhallaMMO Fishing XP and Tool Trims rolls.",
         "trigger": "On Fish Bite",
         "compatibleItems": "Fishing Rods",
         "conflicts": "None listed",
         "obtainingMethod": "Enchanting Table, Librarian Trade (35%), Chest Loot (30%), /enchanter",
-        "notes": "High-priority bug verified via bytecode inspection. Pending MT deployment."
+        "notes": "FIXED LIVE since Chronicles // 29 (AutoreelSkillFixModule=true)."
       },
       "id": {
         "description": "Menarik kail otomatis saat ikan menggigit dan tetap memberi XP Skill Fishing normal.",
-        "effect": "Bytecode UtilityActions$AUTO_REEL melewati PlayerFishEvent(CAUGHT_FISH) sehingga memberi 0 Poin Skill Fishing ValhallaMMO! Perbaikan (AutoreelSkillFixModule) sudah terkompilasi dan siap pada Maintenance berikutnya.",
+        "effect": "Menarik kail otomatis saat ikan menggigit dan memicu PlayerFishEvent(CAUGHT_FISH) asli lewat AutoreelSkillFixModule (cooldown 250ms) untuk XP Fishing ValhallaMMO & peluang Tool Trims.",
         "intendedEffect": "Menarik kail otomatis saat ikan menggigit dan tetap memberi XP Skill Fishing normal.",
-        "actualEffect": "Bytecode UtilityActions$AUTO_REEL melewati PlayerFishEvent(CAUGHT_FISH) sehingga memberi 0 Poin Skill Fishing ValhallaMMO! Perbaikan (AutoreelSkillFixModule) sudah terkompilasi dan siap pada Maintenance berikutnya.",
+        "actualEffect": "Menarik kail otomatis saat ikan menggigit dan memicu PlayerFishEvent(CAUGHT_FISH) asli lewat AutoreelSkillFixModule (cooldown 250ms) untuk XP Fishing ValhallaMMO & peluang Tool Trims.",
         "trigger": "Saat Kail Digigit Ikan",
         "compatibleItems": "Fishing Rods",
         "conflicts": "Tidak tercatat",
         "obtainingMethod": "Meja Enchant, Trade Librarian (35%), Loot Chest (30%), /enchanter",
-        "notes": "Bug prioritas tinggi terverifikasi lewat inspeksi bytecode. Menunggu jadwal MT."
+        "notes": "DIPERBAIKI LIVE sejak Chronicles // 29 (AutoreelSkillFixModule=true)."
       }
     },
     {
@@ -7576,7 +7574,7 @@
         "actualEffect": "+0.5 + 0.5×level bonus melee damage (Java).",
         "trigger": "On Melee Hit",
         "compatibleItems": "Sword, Axe",
-        "conflicts": "Smite, Bane of Arthropods, Density, Breach",
+        "conflicts": "Bane of Arthropods, Density, Breach (Sharpness + Smite ALLOWED live in Chronicles // 33)",
         "obtainingMethod": "Table, Anvil, Villager, Loot",
         "notes": "ValhallaMMO Enchanting Skill amplifies this beyond Vanilla cap (Uncapped formula). Subject to live AmorfatiCore EnchantBalanceModule (0–25% combat bonus reduction for top progression)."
       },
@@ -7587,7 +7585,7 @@
         "actualEffect": "Bonus +0.5 + 0.5×level damage melee (Java).",
         "trigger": "On Melee Hit",
         "compatibleItems": "Sword, Axe",
-        "conflicts": "Smite, Bane of Arthropods, Density, Breach",
+        "conflicts": "Bane of Arthropods, Density, Breach (Sharpness + Smite DIIZINKAN live di Chronicles // 33)",
         "obtainingMethod": "Table, Anvil, Villager, Loot",
         "notes": "Skill Enchanting ValhallaMMO dapat mengangkat level di atas batas Vanilla (Uncapped formula). Tunduk pada EnchantBalanceModule live AmorfatiCore (reduksi bonus tempur 0–25% bagi progres tertinggi)."
       }
@@ -7610,7 +7608,7 @@
         "actualEffect": "+2.5×level bonus damage vs undead.",
         "trigger": "On Melee Hit",
         "compatibleItems": "Sword, Axe, Mace",
-        "conflicts": "Sharpness, Bane of Arthropods, Density, Breach",
+        "conflicts": "Bane of Arthropods, Density, Breach (Smite + Sharpness ALLOWED live in Chronicles // 33)",
         "obtainingMethod": "Table, Anvil, Villager, Loot",
         "notes": "ValhallaMMO Enchanting Skill amplifies this beyond Vanilla cap (Uncapped formula). Subject to live AmorfatiCore EnchantBalanceModule (0–25% combat bonus reduction for top progression)."
       },
@@ -7621,7 +7619,7 @@
         "actualEffect": "Bonus +2.5×level damage terhadap undead.",
         "trigger": "On Melee Hit",
         "compatibleItems": "Sword, Axe, Mace",
-        "conflicts": "Sharpness, Bane of Arthropods, Density, Breach",
+        "conflicts": "Bane of Arthropods, Density, Breach (Smite + Sharpness DIIZINKAN live di Chronicles // 33)",
         "obtainingMethod": "Table, Anvil, Villager, Loot",
         "notes": "Skill Enchanting ValhallaMMO dapat mengangkat level di atas batas Vanilla (Uncapped formula). Tunduk pada EnchantBalanceModule live AmorfatiCore (reduksi bonus tempur 0–25% bagi progres tertinggi)."
       }

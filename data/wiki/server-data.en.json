@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.7.0",
-    "chronicle": "Chronicles // 32 Live (MT 15:30 WIB)",
-    "lastUpdated": "2026-12-27",
+    "version": "2.8.0",
+    "chronicle": "Chronicles // 33 Live",
+    "lastUpdated": "2026-12-28",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -34,7 +34,7 @@
         {
           "id": "minecraft:the_end",
           "label": "The End",
-          "desc": "Final Boss Ender Dragon 3,000,000 HP arena (Dragon Fight State restored, access remains STRICTLY LOCKED via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
+          "desc": "Final Boss Ender Dragon 1,500,000 HP arena (Dragon Fight State restored + Anti-Vanish Watchdog; access remains STRICTLY LOCKED via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
         }
       ]
     },
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.7.0",
-    "updatedAt": "2026-12-26",
+    "version": "4.0.0",
+    "updatedAt": "2026-12-28",
     "autoUpdateNote": "The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.",
     "packages": [
       {
@@ -73,16 +73,16 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.7.0",
-        "date": "2026-12-26",
-        "sizeBytes": 12427921,
-        "sha256": "1bd66de23caa70a979e7cfcc75aab2f0659bee06f04454c83560395c7330cc92",
+        "version": "4.0.0",
+        "date": "2026-12-28",
+        "sizeBytes": 14739464,
+        "sha256": "f3462d4f10a5009a7853b7051af5fe4fbbb4b67757a00662ffcb08c9d3a9b8b3",
         "status": "AVAILABLE",
         "contents": [
           "49 Classic Pixel Square Icons (31 AlonsoLeagues Ranks, 3 Races, 10 Classes, VIP, OWNER, ADMIN, DEV, HELPER)",
-          "5 BBModel 3D Armor Sets (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Helm) + animated Sword of Abyssal",
-          "52 Trinket icons (96 enchanted_book.json mappings) + 77 ValhallaMMO Custom Weapon models/textures",
-          "21 DnT Dungeon Keys + 5 AMORFATI Crate Keys pixel-art + Stellarity, MoreSwords & GUI assets"
+          "Custom GUI Suite v4.0.0 (26 native 176×224 pixel-art skins, zero Java tofu [], 32 icons incl. 5 distinct crate keys)",
+          "Tool Trims v3.0.8 cosmetic overlay (credit JoeFly — modrinth.com/datapack/tool-trims) for 46 vanilla tools/weapons",
+          "5 BBModel 3D Armor Sets + Sword of Abyssal + 18 3D Boss Models + 52 Trinkets + 21 DnT Dungeon Keys + 5 Crate Keys"
         ],
         "steps": [
           "Download AMORFATI-Java-ResourcePack.zip using the button above.",
@@ -97,27 +97,36 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.7.0",
-        "date": "2026-12-26",
-        "sizeBytes": 9732293,
-        "sha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054",
+        "version": "4.0.0",
+        "date": "2026-12-28",
+        "sizeBytes": 9732294,
+        "sha256": "080fbb854f8afeccb68fe14840f4903eb98c180d1b38e877f2c8618628f505a8",
         "status": "AVAILABLE",
         "contents": [
           "Native 1x glyph_E8.png font sprite (9px height) with all 49 Rank, Class, Race, VIP, OWNER, ADMIN, DEV & HELPER icons",
-          "5 bone-rigged native .geo.json BBModel 3D Armor sets + 16 custom Trinkets + Sword of Abyssal",
-          "21 DnT Dungeon Keys + 5 Crate Keys pixel-art textures & Geyser custom mappings v3.7.0"
+          "5 bone-rigged native .geo.json BBModel 3D Armor sets + 16 custom Trinkets + Sword of Abyssal + 18 3D Boss models",
+          "21 DnT Dungeon Keys + 5 Crate Keys pixel-art textures & Geyser custom mappings v4.0.0"
         ],
         "steps": [
-          "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (using ZArchiver/Files).",
-          "Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
-          "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 3.7.0."
+          "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v4/ (using ZArchiver/Files).",
+          "Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v4\\.",
+          "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Unified Resource Pack (Bedrock) v4.0.0.",
+          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 4.0.0."
         ],
-        "mcpackSizeBytes": 9732293,
-        "mcpackSha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054"
+        "mcpackSizeBytes": 9732294,
+        "mcpackSha256": "080fbb854f8afeccb68fe14840f4903eb98c180d1b38e877f2c8618628f505a8"
       }
     ],
     "changelog": [
+      {
+        "version": "4.0.0",
+        "date": "2026-12-28",
+        "notes": [
+          "Added Custom GUI Suite v4.0.0 (26 native 176×224 pixel-art DeluxeMenus & AmorfatiCore skins with zero Java tofu [] boxes, plus 32 icons incl. 5 distinct crate key models).",
+          "Merged Tool Trims v3.0.8 Mixer Overlay (credit JoeFly — https://modrinth.com/datapack/tool-trims) for 46 vanilla tools/weapons without overwriting custom AMORFATI gear.",
+          "Retained all 49 Classic Pixel Square icons, 5 BBModel 3D Armor sets, 18 3D Boss models, 52 Trinkets, and original Bedrock UUIDs, synced in-place to Google Drive & Wiki."
+        ]
+      },
       {
         "version": "3.7.0",
         "date": "2026-12-26",
@@ -978,9 +987,51 @@
         "role": "player"
       },
       {
+        "cmd": "/menu",
+        "desc": "Open the AMORFATI v4.0.0 Main Menu (Boss Guide, Warp, Skills, Profile, Battlepass, Key Shop, PvP, Economy & Social).",
+        "cost": "Free",
+        "perm": "All Players",
+        "role": "player"
+      },
+      {
+        "cmd": "/warp",
+        "desc": "Open the Warp & Teleport menu (Lobby only, /amorfati homegui multi-home picker, and /back). Aliases: /warps, /teleport.",
+        "cost": "Lobby Free",
+        "perm": "All Players",
+        "role": "player"
+      },
+      {
         "cmd": "/warp lobby",
         "desc": "Teleport to the AMORFATI Lobby (fishing world).",
         "cost": "Free",
+        "perm": "All Players",
+        "role": "player"
+      },
+      {
+        "cmd": "/bossguide",
+        "desc": "Open the 7-page Boss Guide & Spawn Rules hub (aliases: /bosses, /boss).",
+        "cost": "Free",
+        "perm": "All Players",
+        "role": "player"
+      },
+      {
+        "cmd": "/keyshop",
+        "desc": "Open Gacha Key Shop v4.0.0 (Wave–Destiny + Legacy Key exchange).",
+        "cost": "$50k–$250k",
+        "perm": "All Players",
+        "role": "player"
+      },
+      {
+        "cmd": "/battlepass",
+        "desc": "Open the UltimateQuest Battlepass & Quest Hub (also via Quest Master & Battle Pass NPCs; alias: /bp).",
+        "cost": "Free",
+        "perm": "All Players",
+        "role": "player"
+      },
+      {
+        "cmd": "/amorfati homegui",
+        "desc": "Clickable chat picker for multi-home players (triggered via the Home button inside /warp).",
+        "cost": "$750 (VIP $712.50)",
         "perm": "All Players",
         "role": "player"
       },
@@ -1070,9 +1121,9 @@
       },
       {
         "cmd": "/guide",
-        "desc": "Claim the latest copy of the Player Guidebook (v2.0) — aliases /panduan, /wiki.",
+        "desc": "Claim the latest copy of the Player Guidebook (v2.1.0) — aliases /panduan, /wiki.",
         "cost": "Free",
-        "perm": "All Players (Staged Maintenance)",
+        "perm": "All Players",
         "role": "player"
       },
       {
@@ -3859,7 +3910,7 @@
           "type": "callout",
           "tone": "success",
           "title": "Anvil, Drag & Drop, Abiding & Sharpness + Smite",
-          "body": "• No \"Too Expensive\": Display cap 35 Lv (Java & Bedrock Chest Anvil).\n• Vanilla Enchant Merging: Equal levels +1 (Sharpness VII + VII = VIII), differing levels MAX(A,B) — works in Anvil, Drag & Drop, and /alchemist.\n• Sharpness + Smite: Legal coexistence enabled (other vanilla conflicts like Bane of Arthropods, Silk Touch vs Fortune stay blocked). [Staged in /plugins/update/ pending next restart]\n• Abiding: Fully functional & persistent across Java and Bedrock Chest Anvil."
+          "body": "• No \"Too Expensive\": Display cap 35 Lv (Java & Bedrock Chest Anvil).\n• Vanilla Enchant Merging: Equal levels +1 (Sharpness VII + VII = VIII), differing levels MAX(A,B) — works in Anvil, Drag & Drop, and /alchemist.\n• Sharpness + Smite (LIVE in Chronicles // 33): Legal coexistence enabled across Anvil, Bedrock Chest Anvil, Drag & Drop, and /alchemist (other vanilla conflicts like Bane of Arthropods, Silk Touch vs Fortune stay blocked).\n• Abiding: Fully functional & persistent across Java and Bedrock Chest Anvil."
         },
         {
           "type": "prose",
@@ -3977,12 +4028,12 @@
       "id": "05-economy",
       "num": "05",
       "title": "Economy",
-      "subtitle": "Currency ($), /ah Smart Auction House, /sell 20%, Dynamic Market & VIP Perks",
+      "subtitle": "Currency ($), /ah Smart Auction House, /sell 40% + 7× Ores, Dynamic Market & VIP Perks",
       "status": "AVAILABLE",
       "icon": "coins",
       "toc": [
         "Currency & Income",
-        "Smart Auction House (/ah) & /sell 20%",
+        "Smart Auction House (/ah) & /sell 40%",
         "Teleport & Death Fees",
         "VIP Benefits Table",
         "Dynamic Market & 12% Tax"
@@ -3999,7 +4050,7 @@
           "heading": "Balanced, Player-Driven Economy",
           "paragraphs": [
             "Every newcomer starts with $10,000. Starting Chronicles // 20, the Smart Auction House (/ah) is the primary player marketplace (One Seller, One Stall — merging identical items & unit prices into a single stall with partial buying 1x/8x/16x/32x/64x/All).",
-            "All /sell prices across the server are scaled to 20% of their previous normal value (EconomyShopGUI, Essentials worth.yml & AdminShop) so the economy thrives on player trade. Track 3-in-game-day market shifts via Mas Willy Bersabda (/marketinfo) — hard cap stays 100% — and use /checksell [item] to compare 100% normal, Market Info, and 20% /sell payouts with [▲ UP], [▼ DOWN], or [● STABLE] badges."
+            "All /sell prices across the server are scaled to 40% of the clean 100% baseline (EconomyShopGUI & Essentials worth.yml; Pasar Relik/AdminShop removed) with 7× ore payouts (buy: -1 anti-exploit). Track 3-in-game-day market shifts via Mas Willy Bersabda (/marketinfo) — hard cap stays 100% — and use /checksell [item] to compare 100% normal, Market Info, and 40% /sell payouts with [▲ UP], [▼ DOWN], or [● STABLE] badges."
           ]
         },
         {
@@ -4030,7 +4081,7 @@
         },
         {
           "type": "table",
-          "heading": "Smart Auction House (/ah) & /sell 20% Rebalance",
+          "heading": "Smart Auction House (/ah) & /sell 40% Rebalance",
           "headers": [
             "Economy Feature",
             "Active Rule",
@@ -4039,8 +4090,8 @@
           "rows": [
             [
               "/sell Payouts",
-              "20% × Normal Price",
-              "Applies server-wide (EconomyShopGUI, worth.yml, AdminShop). /essentials:sell & /esell redirect to /sell."
+              "40% × Normal Price (7× Ores)",
+              "Applies server-wide (EconomyShopGUI, worth.yml; buy: -1 for ores). /essentials:sell & /esell redirect to /sell."
             ],
             [
               "One Seller, One Stall (/ah)",
@@ -4211,13 +4262,13 @@
       "id": "07-dungeon-boss",
       "num": "07",
       "title": "Dungeon & Boss",
-      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & 1M HP Ender Dragon",
+      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & 1.5M HP Ender Dragon",
       "status": "AVAILABLE",
       "icon": "skull",
       "toc": [
         "Trial Chambers & 21 Custom Vault Keys",
         "Adaptive Mob Difficulty & Nether 3×",
-        "3,000,000 HP Ender Dragon & Endermen",
+        "1,500,000 HP Ender Dragon & Endermen",
         "5-Tier Adaptive Difficulty Table",
         "Boss Preparation Checklist"
       ],
@@ -4252,7 +4303,7 @@
           "type": "callout",
           "tone": "info",
           "title": "Complete Custom Mobs & Spawn Rules Reference",
-          "body": "Browse the dedicated Custom Mobs & Spawn Rules Encyclopedia at /wiki/mobs for full profiles covering Ancient Blue Dragon (350k), Zelvadia, Stormrake Wyvern (5–7 pack, max 15 global, Mountain Thunderstorm only), 7 MythicMobs Bosses, 50+ Free Elite Shrines Bosses, InfernalMobsPlus (10k–100k), LevelledMobs Lv 1–100, Warden, Wither, and spawner/chunk rules."
+          "body": "Browse the dedicated Custom Mobs & Spawn Rules Encyclopedia at /wiki/mobs for 109 mob specs covering Ancient Blue Dragon (350k), Zelvadia, Stormrake Wyvern (5–7 pack, max 15 global, Mountain Thunderstorm only), 7 MythicMobs Bosses, 50+ Free Elite Shrines Bosses (Flagship 350k / 50 Minibosses 90k–135k), InfernalMobsPlus (2.5k–25k), LevelledMobs Lv 1–100, Warden (100k–140k), Wither (250k–320k), and spawner/chunk rules."
         },
         {
           "type": "table",
@@ -4324,7 +4375,7 @@
       "icon": "wheat",
       "toc": [
         "Farming & Seasons (SeasonFlow)",
-        "Fishing & Bait (Bedrock Fix Staged)",
+        "Fishing & Bait (Bedrock & Autoreel Fix LIVE)",
         "Mining & Anti-Xray"
       ],
       "blocks": [
@@ -4703,8 +4754,8 @@
             },
             {
               "title": "Trinket Effects Inactive / Bedrock Multi-Jump",
-              "meta": "/trinkets Slot & Staged Fix",
-              "body": "Trinkets only activate when placed in a /trinkets slot (or right-clicked while held), not sitting loosely in your bag. Base permission (trinkets.allowtrinkets) is live; fixes for Arrow Velocity (Quiver/Artemis), Knockback Resistance (Bracer/Juggernaut), Bedrock Multi-Jump, and relog auto-sync are queued for the next maintenance restart."
+              "meta": "/trinkets Slot (LIVE)",
+              "body": "Trinkets only activate when placed in a /trinkets slot (or right-clicked while held), not sitting loosely in your bag. Base permission (trinkets.allowtrinkets), Arrow Velocity (Quiver/Artemis), Knockback Resistance (Bracer/Juggernaut), Bedrock Multi-Jump, and relog auto-sync fixes are all active live."
             }
           ]
         }
@@ -4714,10 +4765,12 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Chronicles // 11 – 25 History: Live Releases & Maintenance Records",
+      "subtitle": "Chronicles // 11 – 33 History: Live Releases & Maintenance Records",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 33 (GUI v4, Tool Trims & Mob Rework)",
+        "Chronicles // 32 (Chief -80%, Sell 40% & Bedrock)",
         "Chronicles // 25 (EliteMobs & AmGive)",
         "Chronicles // 24 (PvP, Eco & Clean)",
         "Chronicles // 22–23 (Speed, Ore & Fix)",
@@ -4732,8 +4785,14 @@
         {
           "type": "callout",
           "tone": "success",
+          "title": "Chronicles // 33 — LIVE (Dec 28, 2026)",
+          "body": "• Custom GUI Suite v4.0.0 (176×224 Native Pixel-Art): 26 DeluxeMenus & AmorfatiCore skins (zero Java tofu [] boxes), 32 icons including 5 distinct Crate Key models (Wave–Destiny), clean Warp menu (Lobby, Home picker, Back), Quest Master & Battle Pass NPCs linked to battlepass_hub, plus Bedrock Floodgate Forms.\n• Tool Trims v3.0.8 (credit JoeFly — modrinth.com/datapack/tool-trims): 4 cosmetic Smithing Templates (Linear, Tracks, Charge, Frost) for 46 vanilla tools/weapons in old & new chunks (structure chests, themed non-spawner mobs/bosses, fishing with Luck of the Sea). Custom AMORFATI weapons stay protected.\n• Complete Mob Rework (109 Specs): Damage-First combat with 20 unique abilities, claim-safe Anti-Cage, Wyvern Swarm 5–7/pack (max 15 global), Ancient Blue Dragon 350,000 HP, Tidebreaker Leviathan 320,000 HP, Flagship Shrine 350,000 HP, 50 Shrine Minibosses 90k–135k HP, and Final Boss Ender Dragon 1,500,000 HP + Anti-Vanish Watchdog (The End remains LOCKED).\n• Sharpness + Smite LIVE, Party Boss MMR Share & RP v4.0.0: Legal Sharpness + Smite coexistence live in Anvil, Bedrock Chest Anvil, Drag & Drop, and /alchemist. /party Boss MMR share within 48 blocks (65% killer / 35% party), /amorfati homegui multi-home picker, and Resource Pack v4.0.0 (3,830 Bedrock mappings) synced to Wiki & Google Drive."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
           "title": "Chronicles // 32 — MT 15:30 WIB (Dec 27, 2026)",
-          "body": "• Chief V+ MMR -80%: Starting at Chief V (330,000+ pts) through Conqueror, mob-kill MMR is reduced by 80%.\n• Economy 40% + 7× Ores: Global sell ratio tuned 70% → 40% (clean 100% baseline migration, 0 exploits), synced across /marketinfo, /checksell, /sell, /sellhand, /sellall & /sellgui.\n• BUG-006 Fixed: Priority 0 Legendary MMR (Zelvadia 1,000, Stormrake 1,500, Blue Dragon 500,000) & pre-spawn HP locking.\n• Wither Skeleton Skull: 5% flat (Looting 0–5) → 7%/9%/11%/13% (Looting 6–9) → 15% (Looting 10+).\n• Bedrock Fixes & Visuals: Non-emissive Ghast boss carrier (no phantom glow), 3D Armor scale fix (0.565), Shield-offhand Hoe/Shovel/Axe, Chest Anvil double-open fix & GUI drag/sync fixes.\n• The End Restored (LOCKED): Dragon Fight State restored for the 3,000,000 HP Final Boss; access stays strictly locked.\n• Staged Next Restart: Sharpness + Smite legal coexistence (/plugins/update/AmorfatiCore-1.0.0.jar)."
+          "body": "• Chief V+ MMR -80%: Starting at Chief V (330,000+ pts) through Conqueror, mob-kill MMR is reduced by 80%.\n• Economy 40% + 7× Ores: Global sell ratio tuned 70% → 40% (clean 100% baseline migration, 0 exploits), synced across /marketinfo, /checksell, /sell, /sellhand, /sellall & /sellgui.\n• BUG-006 Fixed: Priority 0 Legendary MMR (Zelvadia 1,000, Stormrake 1,500, Blue Dragon 500,000) & pre-spawn HP locking.\n• Wither Skeleton Skull: 5% flat (Looting 0–5) → 7%/9%/11%/13% (Looting 6–9) → 15% (Looting 10+).\n• Bedrock Fixes & Visuals: Non-emissive Ghast boss carrier (no phantom glow), 3D Armor scale fix (0.565), Shield-offhand Hoe/Shovel/Axe, Chest Anvil double-open fix & GUI drag/sync fixes.\n• The End Restored (LOCKED): Dragon Fight State restored (initially 3,000,000 HP, later tuned to 1,500,000 HP in Chronicles // 33).\n• Sharpness + Smite: Legal coexistence staged in C32 is now LIVE in Chronicles // 33."
         },
         {
           "type": "prose",

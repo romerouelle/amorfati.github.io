@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 32 (MT 15:30 WIB): Chief -80% MMR, Sell 40%, Fix Bedrock, BUG-006, Wither Skull 5%/15%, Final Boss 3M HP."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 33: Custom GUI v4, Tool Trims v3.0.8 by JoeFly, Mob Rework 109 spec, Sharpness+Smite LIVE & Party MMR."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -34,11 +34,11 @@
     },
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
-      "description": "Dokumentasi lengkap seluruh 15 datapack aktif dan 6 content pack gratis BetterStructures (277 skematik aktif) di AMORFATI — A Song of Tide and Amber."
+      "description": "Dokumentasi lengkap seluruh 16 datapack aktif (termasuk Tool Trims v3.0.8 oleh JoeFly) dan 6 content pack gratis BetterStructures (277 skematik aktif) di AMORFATI — A Song of Tide and Amber."
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
-      "description": "Panduan lengkap Custom Mobs, Final Boss 3.000.000 HP, Swarm Zelvadia/Stormrake (5k–10k HP), MMR Chief+ -80%, dan Spawn Rules resmi AMORFATI."
+      "description": "Panduan lengkap Custom Mobs (109 spec), Final Boss 1.500.000 HP (The End terkunci), Swarm Zelvadia/Stormrake 5–7 ekor, Blue Dragon 350k HP, MMR Chief+ -80%, dan Spawn Rules resmi AMORFATI."
     }
   },
   "nav": {
@@ -114,7 +114,7 @@
     "pillar4DescHtml": "Main bersama antara PC, Android, dan iOS lengkap dengan Voice Chat jarak dekat, ikon Rank 9px kompak, serta asisten AI <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Key • Ender Dragon",
-    "pillar5Desc": "Jelajahi Dungeons & Taverns, hadapi swarm Zelvadia/Stormrake, mob Nether 3×, dan Final Boss Ender Dragon 3.000.000 HP (The End masih terkunci).",
+    "pillar5Desc": "Jelajahi Dungeons & Taverns, hadapi swarm Zelvadia/Stormrake (5–7 ekor), mob Nether 3×, dan Final Boss Ender Dragon 1.500.000 HP (The End masih terkunci).",
     "learnMore": "Pelajari",
     "showcaseAria": "Ringkasan Pembaruan dan Fitur",
     "featAlt": "Pemandangan hutan pinus dan menara fantasi AMORFATI di bawah awan senja",
@@ -261,7 +261,7 @@
     "partyCardDescHtml": "Bentuk kru lewat <code>/party create</code>, bagi EXP pertempuran, dan bersaing di papan peringkat Top Party Lobby.",
     "partyCardLink": "Detail Party",
     "skillTitle": "Apa yang Terjadi Saat Menaikkan Skill ValhallaMMO?",
-    "skillP1Html": "Server AMORFATI mengaktifkan <strong>14 Skill ValhallaMMO</strong> (<code>Power</code> hingga Lv.256 + 13 skill utama hingga Lv.100). Setiap kali skill naik level, stat karaktermu meningkat langsung &mdash; mulai dari <strong>Skill Point</strong> untuk membuka perk, <strong>damage &amp; attack speed</strong>, <strong>kualitas tempaan/enchant/potion</strong>, hingga <strong>bonus hasil mining, farming, fishing, digging, &amp; woodcutting</strong>.",
+    "skillP1Html": "Server AMORFATI mengaktifkan <strong>14 Skill ValhallaMMO</strong> (diperluas hingga <strong>Lv.1000</strong>). Setiap kali skill naik level, stat karaktermu meningkat langsung &mdash; mulai dari <strong>Skill Point</strong> untuk membuka perk, <strong>damage &amp; attack speed</strong>, <strong>kualitas tempaan/enchant/potion</strong>, hingga <strong>bonus hasil mining, farming, fishing, digging, &amp; woodcutting</strong>.",
     "skillP2Html": "<strong>Kenapa Lv.0 terasa lebih berat dari vanilla?</strong> Beberapa skill awal dimulai dengan penalti ringan (misal Mining <code>-15%</code> drops, Heavy/Light Weapons <code>-30%</code> damage, Archery <code>-20%</code> bow damage) agar progres level benar-benar terasa. Di atas Lv.15–60, karaktermu melampaui kekuatan vanilla!",
     "skillCta": "Buka Tabel Lengkap Race, Class & 14 Skill",
     "worldTitle": "Dunia Kustom: Biome, Struktur & 182 Enchantment",
@@ -309,7 +309,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 30 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 33 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -556,7 +556,7 @@
     "crumbHome": "Home",
     "crumbWiki": "Wiki",
     "crumbCurrent": "Enchantment Encyclopedia",
-    "eyebrow": "Paper 26.3 · Audit Read-Only Terverifikasi · 2026-12-24",
+    "eyebrow": "Paper 26.3 · Audit Read-Only Terverifikasi · 2026-12-28",
     "heroTitleAccent": "Enchantment",
     "heroTitleMain": "Encyclopedia",
     "heroSub": "Pusat dokumentasi resmi seluruh 314 definisi enchantment terverifikasi di server AMORFATI (297 enchantment pemain + 17 penanda teknis) beserta status fungsi, konflik, duplikasi efek, serta pemisahan item kustom.",
@@ -599,7 +599,7 @@
     "othersIntro": "Mencakup 17 enchantment treasure Dungeons & Taverns (+2 penanda teknis), 18 enchantment khusus gear EliteMobs, dan 14 enchantment skrip Lua unik FreeMinecraftModels (3 ID MagmaCore bersama dideduplikasi ke EliteMobs).",
     "zeroHeading": "Datapack & Plugin Terverifikasi Tanpa Enchantment (0 Enchantment)",
     "sec09Title": "AMORFATI Custom Enchantment Systems",
-    "amorfatiIntro": "AmorfatiCore 1.0.0 tidak membuat ID enchantment custom fiktif tersendiri (0 ID baru). Sebaliknya, plugin inti menyediakan 8 sistem manajemen, ekonomi, perlindungan, dan perbaikan live (+1 perbaikan Auto Reel yang menunggu Maintenance), terpisah dari ability senjata dan set armor kustom.",
+    "amorfatiIntro": "AmorfatiCore 1.0.0 tidak membuat ID enchantment custom fiktif tersendiri (0 ID baru). Sebaliknya, plugin inti menyediakan 10 sistem manajemen, ekonomi, perlindungan, Tool Trims guard, dan perbaikan live (0 staged), terpisah dari ability senjata dan set armor kustom.",
     "amorfatiNonEnchHeading": "Ability Equipment Custom AMORFATI (Bukan Enchantment)",
     "sec10Title": "Compatibility & Conflicts",
     "compatIntro": "Matriks aturan konflik, batas stacking, perbedaan perilaku Java & Bedrock, serta audit duplikasi efek lintas plugin tanpa mengubah konfigurasi server.",
@@ -611,9 +611,9 @@
     "crumbHome": "Home",
     "crumbWiki": "Wiki",
     "crumbCurrent": "Datapack Encyclopedia",
-    "eyebrow": "Paper 26.3 · Audit Live Server Terverifikasi · 2026-12-26",
+    "eyebrow": "Paper 26.3 · Audit Live Server Terverifikasi · 2026-12-28",
     "titleRest": "Encyclopedia",
-    "heroSub": "Dokumentasi resmi seluruh 15 datapack yang aktif di folder world AMORFATI beserta 6 content pack gratis BetterStructures (277 skematik aktif termasuk Free Elite Shrines v12), lengkap dalam 12 bagian (fitur resmi vs modifikasi server).",
+    "heroSub": "Dokumentasi resmi seluruh 16 datapack yang aktif di folder world AMORFATI (termasuk Tool Trims v3.0.8 oleh JoeFly) beserta 6 content pack gratis BetterStructures (277 skematik aktif termasuk Free Elite Shrines v12), lengkap dalam 12 bagian (fitur resmi vs modifikasi server).",
     "backWiki": "Kembali ke Wiki",
     "openEnch": "Enchantment Encyclopedia",
     "expandAll": "Buka Semua",
@@ -637,10 +637,10 @@
     "crumbHome": "Home",
     "crumbWiki": "Wiki",
     "crumbCurrent": "Mobs & Spawn Rules",
-    "eyebrow": "Paper 26.3 · Audit Live Config Terverifikasi · 2026-12-26",
+    "eyebrow": "Paper 26.3 · Audit Live Config Terverifikasi · 2026-12-28",
     "titleAccent": "Custom Mobs",
     "titleRest": "Spawn Rules",
-    "heroSub": "Panduan resmi seluruh mob kustom, boss (hingga 3.000.000 HP), swarm pegunungan, MMR Chief+ (-80%), dan spawn rules live.",
+    "heroSub": "Panduan resmi 109 spec mob kustom & boss (Final Boss 1.500.000 HP, The End terkunci), swarm Wyvern 5–7 ekor, Blue Dragon 350k HP, MMR Chief+ (-80%), dan spawn rules live.",
     "backWiki": "Kembali ke Wiki",
     "openDp": "Datapack Encyclopedia",
     "expandAll": "Buka Semua",

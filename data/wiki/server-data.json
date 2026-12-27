@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.7.0",
-    "chronicle": "Chronicles // 32 Live (MT 15:30 WIB)",
-    "lastUpdated": "2026-12-27",
+    "version": "2.8.0",
+    "chronicle": "Chronicles // 33 Live",
+    "lastUpdated": "2026-12-28",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "3.7.0",
-    "updatedAt": "2026-12-26",
+    "version": "4.0.0",
+    "updatedAt": "2026-12-28",
     "autoUpdateNote": "Server menyediakan auto-download Resource Pack saat bergabung ke AMORFATI. Namun, jika Anda mengunduh paket ZIP manual di halaman ini, pembaruan versi baru tetap memerlukan unduhan ulang dan pemasangan manual dari Wiki ini.",
     "packages": [
       {
@@ -73,16 +73,16 @@
         "name": "AMORFATI-Java-ResourcePack.zip",
         "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "3.7.0",
-        "date": "2026-12-26",
-        "sizeBytes": 12427921,
-        "sha256": "1bd66de23caa70a979e7cfcc75aab2f0659bee06f04454c83560395c7330cc92",
+        "version": "4.0.0",
+        "date": "2026-12-28",
+        "sizeBytes": 14739464,
+        "sha256": "f3462d4f10a5009a7853b7051af5fe4fbbb4b67757a00662ffcb08c9d3a9b8b3",
         "status": "AVAILABLE",
         "contents": [
           "49 Ikon Classic Pixel Square (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, OWNER, ADMIN, DEV, HELPER)",
-          "5 Set Armor 3D BBModel (Tidewatcher, Ambercrest, Abyssal, Lumina, Destiny Helm) + Sword of Abyssal",
-          "52 Ikon Trinkets (96 pemetaan enchanted_book.json) + 77 model/tekstur Custom Weapons ValhallaMMO",
-          "21 Dungeon Key DnT + 5 Crate Key AMORFATI pixel-art + bundel aset Stellarity, MoreSwords & GUI"
+          "Custom GUI Suite v4.0.0 (26 skin 176×224 native pixel-art bebas tofu [], 32 ikon termasuk 5 kunci crate unik)",
+          "Tool Trims v3.0.8 overlay kosmetik (kredit JoeFly — modrinth.com/datapack/tool-trims) untuk 46 senjata/tool vanilla",
+          "5 Set Armor 3D BBModel + Sword of Abyssal + 18 Model 3D Boss + 52 Trinkets + 21 Dungeon Key DnT + 5 Crate Key"
         ],
         "steps": [
           "Unduh file AMORFATI-Java-ResourcePack.zip dari tombol download.",
@@ -97,27 +97,36 @@
         "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "3.7.0",
-        "date": "2026-12-26",
-        "sizeBytes": 9732293,
-        "sha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054",
+        "version": "4.0.0",
+        "date": "2026-12-28",
+        "sizeBytes": 9732294,
+        "sha256": "080fbb854f8afeccb68fe14840f4903eb98c180d1b38e877f2c8618628f505a8",
         "status": "AVAILABLE",
         "contents": [
           "Font Sprite glyph_E8.png skala 1x native (9 px) berisi 49 ikon Rank, Class, Race, VIP, OWNER, ADMIN, DEV & HELPER",
-          "5 set Armor 3D BBModel native .geo.json + 16 ikon Relic Trinkets + Sword of Abyssal",
-          "21 Dungeon Key DnT + 5 Crate Key pixel-art & Geyser custom mappings v3.7.0"
+          "5 set Armor 3D BBModel native .geo.json + 16 ikon Relic Trinkets + Sword of Abyssal + 18 Model 3D Boss",
+          "21 Dungeon Key DnT + 5 Crate Key pixel-art & Geyser custom mappings v4.0.0"
         ],
         "steps": [
-          "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v3/ (gunakan ZArchiver/Files).",
-          "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v3\\.",
-          "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Resource Pack (Bedrock).",
-          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 3.7.0."
+          "Android / iOS: Unduh .mcpack untuk impor otomatis saat dibuka dengan Minecraft, ATAU unduh AMORFATI-Bedrock-ResourcePack.zip lalu ekstrak foldernya ke Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v4/ (gunakan ZArchiver/Files).",
+          "Windows 10/11: Unduh .mcpack lalu klik dua kali agar Minecraft otomatis mengimpor, ATAU ekstrak ZIP ke %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v4\\.",
+          "Buka Settings -> Global Resources -> My Packs -> Activate AMORFATI Unified Resource Pack (Bedrock) v4.0.0.",
+          "Jika ikon atau armor lama masih nyangkut di cache, hapus pack AMORFATI lama dari Cached Data -> Resource Packs, lalu aktifkan versi 4.0.0."
         ],
-        "mcpackSizeBytes": 9732293,
-        "mcpackSha256": "e171aad87f12f80705f06f562792774aa6091d8515f39a2b381b9d72440a6054"
+        "mcpackSizeBytes": 9732294,
+        "mcpackSha256": "080fbb854f8afeccb68fe14840f4903eb98c180d1b38e877f2c8618628f505a8"
       }
     ],
     "changelog": [
+      {
+        "version": "4.0.0",
+        "date": "2026-12-28",
+        "notes": [
+          "Menambahkan Custom GUI Suite v4.0.0 (26 skin DeluxeMenus & AmorfatiCore 176×224 native pixel-art bebas kotak tofu [] di Java + 32 ikon termasuk 5 model kunci crate berbeda).",
+          "Menggabungkan Tool Trims v3.0.8 Mixer Overlay (kredit JoeFly — https://modrinth.com/datapack/tool-trims) untuk 46 senjata/tool vanilla tanpa menimpa senjata kustom AMORFATI.",
+          "Mempertahankan seluruh 49 ikon Classic Pixel Square, 5 set Armor 3D BBModel, 18 Model 3D Boss, 52 Trinkets, dan UUID Bedrock asli serta disinkronkan in-place ke Google Drive & Wiki."
+        ]
+      },
       {
         "version": "3.7.0",
         "date": "2026-12-26",
@@ -988,9 +997,51 @@
         "role": "player"
       },
       {
+        "cmd": "/menu",
+        "desc": "Membuka Menu Utama AMORFATI v4.0.0 (Boss Guide, Warp, Skills, Profile, Battlepass, Key Shop, PvP, Ekonomi & Sosial).",
+        "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
+        "cmd": "/warp",
+        "desc": "Membuka menu Warp & Teleport (khusus Lobby, /amorfati homegui multi-home picker, dan /back). Alias: /warps, /teleport.",
+        "cost": "Lobby Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
         "cmd": "/warp lobby",
         "desc": "Teleport ke Lobby AMORFATI (world fishing).",
         "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
+        "cmd": "/bossguide",
+        "desc": "Membuka panduan 7 halaman seluruh Boss & Spawn Rules AMORFATI (alias: /bosses, /boss).",
+        "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
+        "cmd": "/keyshop",
+        "desc": "Membuka Gacha Key Shop v4.0.0 (Wave–Destiny + tukar Legacy Key).",
+        "cost": "$50k–$250k",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
+        "cmd": "/battlepass",
+        "desc": "Membuka hub Battlepass & Quest UltimateQuest (juga via NPC Quest Master & Battle Pass; alias: /bp).",
+        "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
+      },
+      {
+        "cmd": "/amorfati homegui",
+        "desc": "Pemilih chat klik untuk pemain multi-home (dibuka lewat tombol Home di /warp).",
+        "cost": "$750 (VIP $712.50)",
         "perm": "Semua Pemain",
         "role": "player"
       },
@@ -1080,9 +1131,9 @@
       },
       {
         "cmd": "/guide",
-        "desc": "Mengambil salinan terbaru Player Guidebook (v2.0) — alias /panduan, /wiki.",
+        "desc": "Mengambil salinan terbaru Player Guidebook (v2.1.0) — alias /panduan, /wiki.",
         "cost": "Gratis",
-        "perm": "Semua Pemain (Staged Maintenance)",
+        "perm": "Semua Pemain",
         "role": "player"
       },
       {
@@ -3869,7 +3920,7 @@
           "type": "callout",
           "tone": "success",
           "title": "Anvil, Drag & Drop, Abiding & Sharpness + Smite",
-          "body": "• Bebas \"Too Expensive\": Biaya tampilan Anvil maks 35 Lv (Java & Bedrock Chest Anvil).\n• Vanilla Enchant Merging: Level sama naik +1 (Sharpness VII + VII = VIII), level berbeda ambil tertinggi MAX(A,B) — berlaku di Anvil, Drag & Drop, dan /alchemist.\n• Sharpness + Smite: Diperbolehkan terpasang bersama secara wajar (konflik vanilla lain seperti Bane of Arthropods, Silk Touch vs Fortune, dll tetap berlaku). [Staged di /plugins/update/ menunggu restart berikutnya]\n• Abiding: Berfungsi penuh & persisten di Java maupun Bedrock Chest Anvil."
+          "body": "• Bebas \"Too Expensive\": Biaya tampilan Anvil maks 35 Lv (Java & Bedrock Chest Anvil).\n• Vanilla Enchant Merging: Level sama naik +1 (Sharpness VII + VII = VIII), level berbeda ambil tertinggi MAX(A,B) — berlaku di Anvil, Drag & Drop, dan /alchemist.\n• Sharpness + Smite (LIVE di Chronicles // 33): Diperbolehkan terpasang bersama secara wajar di Anvil, Bedrock Chest Anvil, Drag & Drop, dan /alchemist (konflik vanilla lain seperti Bane of Arthropods, Silk Touch vs Fortune, dll tetap berlaku).\n• Abiding: Berfungsi penuh & persisten di Java maupun Bedrock Chest Anvil."
         },
         {
           "type": "prose",
@@ -3987,12 +4038,12 @@
       "id": "05-economy",
       "num": "05",
       "title": "Economy",
-      "subtitle": "Mata uang ($), /ah Smart Auction House, /sell 20%, Dynamic Market, & VIP Benefits",
+      "subtitle": "Mata uang ($), /ah Smart Auction House, /sell 40% + Ore 7×, Dynamic Market, & VIP Benefits",
       "status": "AVAILABLE",
       "icon": "coins",
       "toc": [
         "Mata Uang & Penghasilan",
-        "Smart Auction House (/ah) & /sell 20%",
+        "Smart Auction House (/ah) & /sell 40%",
         "Biaya Teleport & Kematian",
         "Tabel Benefit VIP",
         "Dynamic Market & Pajak 12%"
@@ -4009,7 +4060,7 @@
           "heading": "Ekonomi Seimbang & Anti-Inflasi",
           "paragraphs": [
             "Setiap pemain baru menerima saldo awal $10,000. Mulai Chronicles // 20, Auction House (/ah) menjadi pusat perdagangan utama antarpemain (One Seller, One Stall — menggabungkan item identik & harga sama menjadi satu lapak dengan beli parsial 1x/8x/16x/32x/64x/All).",
-            "Seluruh harga jual /sell di server disesuaikan ke 20% dari harga normal sebelumnya (berlaku juga pada EconomyShopGUI, Essentials worth.yml, dan AdminShop) agar ekonomi digerakkan oleh perdagangan pemain. Pantau kondisi pasar 3 hari in-game lewat Mas Willy Bersabda (/marketinfo) — hard cap harga tetap 100% — serta gunakan GUI /checksell [item] untuk membandingkan harga 100% normal, Market Info, dan payout /sell 20% dengan badge [▲ NAIK], [▼ TURUN], atau [● STABIL]."
+            "Seluruh harga jual /sell di server disesuaikan ke 40% dari baseline normal (dihitung bersih tanpa compounding; berlaku pada EconomyShopGUI dan Essentials worth.yml; Pasar Relik/AdminShop sudah dihapus) dengan ore 7× (buy: -1 anti-exploit). Pantau kondisi pasar 3 hari in-game lewat Mas Willy Bersabda (/marketinfo) — hard cap harga tetap 100% — serta gunakan GUI /checksell [item] untuk membandingkan harga 100% normal, Market Info, dan payout /sell 40% dengan badge [▲ NAIK], [▼ TURUN], atau [● STABIL]."
           ]
         },
         {
@@ -4040,7 +4091,7 @@
         },
         {
           "type": "table",
-          "heading": "Smart Auction House (/ah) & Rebalance /sell 20%",
+          "heading": "Smart Auction House (/ah) & Rebalance /sell 40%",
           "headers": [
             "Fitur Ekonomi",
             "Aturan Aktif",
@@ -4049,8 +4100,8 @@
           "rows": [
             [
               "Harga Jual /sell",
-              "20% × Harga Normal",
-              "Berlaku menyeluruh (EconomyShopGUI, worth.yml, AdminShop). Anti-bypass /essentials:sell & /esell dialihkan ke /sell."
+              "40% × Harga Normal (Ore 7×)",
+              "Berlaku menyeluruh (EconomyShopGUI, worth.yml; buy: -1 untuk ore). Anti-bypass /essentials:sell & /esell dialihkan ke /sell."
             ],
             [
               "One Seller, One Stall (/ah)",
@@ -4262,7 +4313,7 @@
           "type": "callout",
           "tone": "info",
           "title": "Ensiklopedia Lengkap Custom Mobs & Spawn Rules",
-          "body": "Lihat daftar lengkap Ancient Blue Dragon (350k), Zelvadia, Stormrake Wyvern (5–7 ekor/pack, maks 15 global, Stormrake hanya saat badai petir), 7 MythicMobs Bosses, 50+ Boss Free Elite Shrines, InfernalMobsPlus (10k–100k), LevelledMobs Lv 1–100, Warden, Wither, dan aturan spawn/spawner di halaman khusus /wiki/mobs."
+          "body": "Lihat daftar lengkap 109 spec mob: Ancient Blue Dragon (350k), Zelvadia, Stormrake Wyvern (5–7 ekor/pack, maks 15 global, Stormrake hanya saat badai petir), 7 MythicMobs Bosses, 50+ Boss Free Elite Shrines (Flagship 350k / 50 Miniboss 90k–135k), InfernalMobsPlus (2.5k–25k), LevelledMobs Lv 1–100, Warden (100k–140k), Wither (250k–320k), dan aturan spawn/spawner di halaman khusus /wiki/mobs."
         },
         {
           "type": "table",
@@ -4334,7 +4385,7 @@
       "icon": "wheat",
       "toc": [
         "Pertanian & Musim (SeasonFlow)",
-        "Memancing & Umpan (Bedrock Fix Staged)",
+        "Memancing & Umpan (Bedrock & Autoreel Fix LIVE)",
         "Tambang & Anti-Xray"
       ],
       "blocks": [
@@ -4713,8 +4764,8 @@
             },
             {
               "title": "Efek Trinkets Belum Aktif / Multi-Jump Bedrock",
-              "meta": "Slot /trinkets & Staged Maintenance",
-              "body": "Trinket hanya aktif apabila dipasang di slot /trinkets (atau klik kanan item saat dipegang), bukan sekadar disimpan di inventory. Izin dasar (trinkets.allowtrinkets) sudah aktif langsung di server; sementara perbaikan kecepatan panah (Quiver/Artemis), Knockback Resistance (Bracer/Juggernaut), Multi-Jump Bedrock, serta re-sync otomatis pasca-relog menunggu jendela maintenance restart berikutnya."
+              "meta": "Slot /trinkets (LIVE)",
+              "body": "Trinket hanya aktif apabila dipasang di slot /trinkets (atau klik kanan item saat dipegang), bukan sekadar disimpan di inventory. Izin dasar (trinkets.allowtrinkets), perbaikan kecepatan panah (Quiver/Artemis), Knockback Resistance (Bracer/Juggernaut), Multi-Jump Bedrock, serta re-sync otomatis pasca-relog seluruhnya sudah aktif live."
             }
           ]
         }
@@ -4724,10 +4775,12 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 25: Pembaruan Live & Catatan Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 33: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 33 (GUI v4, Tool Trims & Mob Rework)",
+        "Chronicles // 32 (Chief -80%, Sell 40% & Bedrock)",
         "Chronicles // 25 (EliteMobs & AmGive)",
         "Chronicles // 24 (PvP, Eco & Clean)",
         "Chronicles // 22–23 (Speed, Ore & Fix)",
@@ -4742,8 +4795,14 @@
         {
           "type": "callout",
           "tone": "success",
+          "title": "Chronicles // 33 — LIVE (28 Des 2026)",
+          "body": "• Custom GUI Suite v4.0.0 (176×224 Native Pixel-Art): 26 skin DeluxeMenus & AmorfatiCore (bebas kotak tofu [] di Java), 32 ikon termasuk 5 model kunci crate berbeda (Wave–Destiny), menu Warp bersih (Lobby, Home picker, Back), NPC Quest Master & Battle Pass terhubung ke battlepass_hub, dan Bedrock Floodgate Forms.\n• Tool Trims v3.0.8 (kredit JoeFly — modrinth.com/datapack/tool-trims): 4 Smithing Template kosmetik (Linear, Tracks, Charge, Frost) untuk 46 senjata/tool vanilla di chunk baru & lama (chest struktur, drop mob/boss non-spawner, memancing Luck of the Sea). Senjata kustom AMORFATI dilindungi.\n• Complete Mob Rework (109 Spec): Damage-First dengan 20 ability unik, Anti-Cage aman klaim, Wyvern Swarm 5–7 ekor/pack (maks 15 global), Ancient Blue Dragon 350.000 HP, Tidebreaker Leviathan 320.000 HP, Flagship Shrine 350.000 HP, 50 Shrine Miniboss 90k–135k HP, serta Final Boss Ender Dragon 1.500.000 HP + Anti-Vanish Watchdog (The End tetap TERKUNCI).\n• Sharpness + Smite LIVE, Party Boss MMR Share & RP v4.0.0: Koeksistensi Sharpness + Smite aktif penuh di Anvil, Bedrock Chest Anvil, Drag & Drop, dan /alchemist. Share MMR boss /party radius 48 blok (65% killer / 35% party), /amorfati homegui multi-home picker, dan Resource Pack v4.0.0 (3.830 mapping Bedrock) tersinkronisasi di Wiki & Google Drive."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
           "title": "Chronicles // 32 — MT 15:30 WIB (27 Des 2026)",
-          "body": "• Chief V+ MMR -80%: Mulai rank Chief V (330.000+ poin) hingga Conqueror, MMR kill mob berkurang 80%.\n• Ekonomi 40% + Ore 7×: Rasio jual global 70% → 40% (bersih dari baseline 100%, 0 exploit), sinkron penuh di /marketinfo, /checksell, /sell, /sellhand, /sellall & /sellgui.\n• BUG-006 Fixed: Prioritas MMR Legendary (Zelvadia 1.000, Stormrake 1.500, Blue Dragon 500.000) & kunci HP pre-spawn.\n• Wither Skeleton Skull: 5% flat (Looting 0–5) → 7%/9%/11%/13% (Looting 6–9) → 15% (Looting 10+).\n• Audit & Fix Bedrock + Visual Fix: Non-emissive Ghast carrier (hapus siluet Phantom), kalibrasi skala Armor 3D (0,565), Shield-offhand Hoe/Shovel/Axe, Chest Anvil double-open fix, & drag/sync GUI.\n• The End Restored (Tetap TERKUNCI): Dragon Fight State dipulihkan untuk Final Boss 3.000.000 HP, akses tetap tertutup rapat.\n• Staged Next Restart: Sharpness + Smite legal coexistence (/plugins/update/AmorfatiCore-1.0.0.jar)."
+          "body": "• Chief V+ MMR -80%: Mulai rank Chief V (330.000+ poin) hingga Conqueror, MMR kill mob berkurang 80%.\n• Ekonomi 40% + Ore 7×: Rasio jual global 70% → 40% (bersih dari baseline 100%, 0 exploit), sinkron penuh di /marketinfo, /checksell, /sell, /sellhand, /sellall & /sellgui.\n• BUG-006 Fixed: Prioritas MMR Legendary (Zelvadia 1.000, Stormrake 1.500, Blue Dragon 500.000) & kunci HP pre-spawn.\n• Wither Skeleton Skull: 5% flat (Looting 0–5) → 7%/9%/11%/13% (Looting 6–9) → 15% (Looting 10+).\n• Audit & Fix Bedrock + Visual Fix: Non-emissive Ghast carrier (hapus siluet Phantom), kalibrasi skala Armor 3D (0,565), Shield-offhand Hoe/Shovel/Axe, Chest Anvil double-open fix, & drag/sync GUI.\n• The End Restored (Tetap TERKUNCI): Dragon Fight State dipulihkan (awalnya 3.000.000 HP, lalu disetel ke 1.500.000 HP pada Chronicles // 33).\n• Sharpness + Smite: Koeksistensi legal yang disiapkan pada C32 kini sudah LIVE di Chronicles // 33."
         },
         {
           "type": "prose",

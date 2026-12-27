@@ -1,6 +1,9 @@
 $ErrorActionPreference = 'Stop'
 
-$DownloadsDir = Join-Path (Split-Path -Parent $PSScriptRoot) 'downloads'
+$DownloadsDir = Join-Path (Split-Path -Parent (Split-Path -Parent $PSScriptRoot)) 'public\wiki\downloads'
+if (-not (Test-Path $DownloadsDir)) {
+    $DownloadsDir = Join-Path (Split-Path -Parent $PSScriptRoot) 'downloads'
+}
 $Targets = @(
     @{
         Platform = 'Java ZIP'
