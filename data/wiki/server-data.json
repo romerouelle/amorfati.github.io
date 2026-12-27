@@ -34,7 +34,7 @@
         {
           "id": "minecraft:the_end",
           "label": "The End",
-          "desc": "Arena Final Boss Ender Dragon 3.000.000 HP (Dragon Fight State pulih, akses masih TERKUNCI via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
+          "desc": "Arena Final Boss Ender Dragon 1.500.000 HP (Dragon Fight State pulih + Anti-Vanish Watchdog, akses masih TERKUNCI via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
         }
       ]
     },
@@ -4221,13 +4221,13 @@
       "id": "07-dungeon-boss",
       "num": "07",
       "title": "Dungeon & Boss",
-      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & Ender Dragon 3.000.000 HP",
+      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & Ender Dragon 1.500.000 HP",
       "status": "AVAILABLE",
       "icon": "skull",
       "toc": [
         "Trial Chamber & 21 Custom Vault Keys",
         "Adaptive Mob Difficulty & Nether 3×",
-        "Ender Dragon 3.000.000 HP & Enderman",
+        "Ender Dragon 1.500.000 HP & Enderman",
         "Tabel 5 Tier Adaptive Difficulty",
         "Checklist Persiapan Boss"
       ],
@@ -4235,8 +4235,8 @@
         {
           "type": "callout",
           "tone": "warning",
-          "title": "Final Boss 3M HP, Swarm Wyvern & Drop Wither Skull (Live MT 15:30 WIB)",
-          "body": "• Ender Dragon (Final Boss): 3.000.000 HP, 500.000 MMR, kebal senjata Peerless (kecuali senjata admin), rekomendasi 10–20 player Lv.500+. The End masih TERKUNCI penuh!\n• Zelvadia (5.000–8.000 HP, swarm 10–20, 1.000 MMR/ekor) & Stormrake Wyvern (7.000–10.000 HP, swarm 10–20 saat badai, 1.500 MMR/ekor).\n• Ancient Blue Dragon: 700.000 HP (langka di bioma dingin tanpa pindah bioma, 500.000 MMR).\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+          "title": "Chronicles // 33 — Complete Mob Rework, Swarm Wyvern 5–7 & Final Boss 1.5M HP",
+          "body": "• Ender Dragon (Final Boss): 1.500.000 HP (Max In 1.100 | Solo 550), 500.000 MMR, kebal senjata Peerless (kecuali senjata admin), rekomendasi 10+ player Lv.500+. The End masih TERKUNCI penuh!\n• Zelvadia (4.500–6.500 HP, swarm 5–7, maks 15 global, 1.000 MMR/ekor) & Stormrake Wyvern (6.000–9.000 HP, swarm 5–7 saat badai, 1.500 MMR/ekor).\n• Ancient Blue Dragon: 350.000 HP (langka di bioma dingin tanpa pindah bioma, 500.000 MMR).\n• Party Boss MMR Share (65% killer / 35% party radius 48 blok) & Custom GUI v4.0.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
         },
         {
           "type": "prose",
@@ -4255,14 +4255,14 @@
         {
           "type": "callout",
           "tone": "amber",
-          "title": "The End: Ender Dragon 3.000.000 HP & Enderman Per-Target",
-          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 3.000.000 HP (baseline Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage ≤ 40% HP). Ender Dragon tidak pernah diperlemah oleh target Beginner (tetap ≥ 1,00× baseline) dan meningkat hingga 1,08× (Elite) / 1,15× (Top Player) dengan single-hit cap 240,0 damage."
+          "title": "The End: Ender Dragon 1.500.000 HP & Enderman Per-Target",
+          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.500.000 HP (Max Incoming 1.100, Solo 550, Enrage ≤ 40% HP / 600.000 HP, Anti-Vanish Persistence Watchdog)."
         },
         {
           "type": "callout",
           "tone": "info",
           "title": "Ensiklopedia Lengkap Custom Mobs & Spawn Rules",
-          "body": "Lihat daftar lengkap Ancient Blue Dragon (700k), Zelvadia, Stormrake Wyvern (hanya Mountain saat badai petir), 7 MythicMobs Bosses, 50+ Boss Free Elite Shrines, InfernalMobsPlus (10k–100k), LevelledMobs Lv 1–100, Warden (250k–450k), Wither (500k–700k), dan aturan spawn/spawner di halaman khusus wiki/mobs/."
+          "body": "Lihat daftar lengkap Ancient Blue Dragon (350k), Zelvadia, Stormrake Wyvern (5–7 ekor/pack, maks 15 global, Stormrake hanya saat badai petir), 7 MythicMobs Bosses, 50+ Boss Free Elite Shrines, InfernalMobsPlus (10k–100k), LevelledMobs Lv 1–100, Warden, Wither, dan aturan spawn/spawner di halaman khusus /wiki/mobs."
         },
         {
           "type": "table",
@@ -5886,7 +5886,7 @@
       "§6§l12. VOICE CHAT\n§8─────────────\n§1Java PC:\n§0Install mod §3Simple Voice Chat§0.\nTekan §3V §0di game.\n\n§1Bedrock HP/PC:\n§0Pakai app §3Bedrock Voice Chat§0.\nAlamat: §338.46.204.212:9040\n§8Info: /bvc <subcmd>",
       "§6§l13. HOME & BACK\n§8─────────────\n§1Set Rumah: §3/sethome <nm>\n§0(Normal max 5, VIP 15)\n\n§1Biaya Teleport:\n§3/home §0: §6$750 §8(VIP $712.5)\n§3/back §0: §6$500 §8(VIP $475)\n§3/spawn §0& §3/warp lobby §0gratis!",
       "§6§l14. FARM & FISH\n§8─────────────\n§1Pertanian:\n§0Tanaman Overworld dipengaruhi siklus musim §3SeasonFlow§0.\n\n§1Fishing & Mining:\n§0Gunakan Class §2Farmer §0/ §7Miner §0untuk drop ekstra!\nUmpan kustom memakai item khusus Valhalla.",
-      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Jelajahi §3Dungeons & Taverns §0berisi 21 Vault Key unik.\n\n§1Boss End:\n§0Arena §5Ender Dragon §0telah diperkuat (§63.000.000 HP§0) dan membutuhkan Party & gear terbaik!",
+      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Jelajahi §3Dungeons & Taverns §0berisi 21 Vault Key unik.\n\n§1Boss End:\n§0Arena §5Ender Dragon §0telah diperkuat (§61.500.000 HP§0) dan membutuhkan Party & gear terbaik!",
       "§6§l16. COMMANDS\n§8─────────────\n§3/bal §8- §0Cek saldo\n§3/skills §8- §0Skill Tree\n§3/swords §8- §064 Swords\n§3/codex §8- §0Jurnal dunia\n§3/keepinv §8- §0KeepInv\n§3/guide §8- §0Update buku\n§3@sophy §8- §0Tanya AI Sophy",
       "§6§l17. RULES\n§8─────────────\n§41. §0No cheat / X-Ray.\n§42. §0No dupe / exploit.\n§43. §0No grief / scam.\n§44. §0Hormati sesama pemain Java & Bedrock.\n\nAmbil ulang buku kapan saja: §3/guide",
       "§6§l18. WIKI & LINK\n§8─────────────\n§0Ensiklopedia lengkap & ZIP Resource Pack Manual tersedia di §3AMORFATI Wiki§0.\n\n§1Linktree Resmi:\n§3linktr.ee/amorfatimc\n\n§1Vote Harian:\n§3minecraft-mp.com/server-s368381"

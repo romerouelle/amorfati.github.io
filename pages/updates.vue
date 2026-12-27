@@ -97,8 +97,22 @@ interface PatchEntry {
 
 const patches: PatchEntry[] = [
   {
-    id: 'c32',
+    id: 'c33',
     featured: true,
+    cats: ['combat', 'visual', 'economy'],
+    rawTitle: 'Chronicles // 33: Custom GUI v4, Tool Trims v3.0.8, Mob Rework & Party MMR',
+    rawMeta: '2026-12-28 • Paper 26.3 • Java & Bedrock • Tool Trims by JoeFly',
+    rawBadge: 'Siap Deploy (MT)',
+    rawItems: [
+      '<strong>Custom GUI Suite v4.0.0 (Poster Pixel Art):</strong> 26 skin DeluxeMenus &amp; AmorfatiCore (<code>1024&times;1024</code>, 4&times; HD) bergaya pixel art 16-bit gelap midnight navy &amp; double filigree emas antik, termasuk <strong>5 model kunci crate berbeda</strong> (Wave, Amber, Echo, Lumina, Destiny), menu Warp bersih (<code>Lobby</code>, <code>Home</code> picker, <code>Back</code>), dan dukungan <strong>Bedrock Floodgate Forms</strong>.',
+      '<strong>Tool Trims v3.0.8 (kredit <a href="https://modrinth.com/datapack/tool-trims" target="_blank" rel="noopener">JoeFly</a>):</strong> 4 Smithing Template kosmetik (<em>Linear</em>, <em>Tracks</em>, <em>Charge</em>, <em>Frost</em>) untuk 46 senjata/tool vanilla di Smithing Table dengan 11 warna material. Tersebar di <strong>chunk baru maupun chunk lama</strong> lewat chest struktur natural, drop mob/boss tematik non-spawner, dan memancing (<em>Luck of the Sea</em>). Senjata kustom AMORFATI dilindungi agar modelnya tetap aman.',
+      '<strong>Complete Mob Rework &amp; Boss Progression:</strong> Pendekatan Damage-First dengan 20 ability unik, proteksi Anti-Cage aman klaim, Wyvern Swarm <strong>5–7 ekor/pack</strong> (maks 15 global), Ancient Blue Dragon <strong>350.000 HP</strong>, serta Final Boss Ender Dragon <strong>1.500.000 HP</strong> dengan Anti-Vanish Watchdog (The End tetap <strong>TERKUNCI</strong>).',
+      '<strong>Party Boss MMR Share &amp; Multi-Home Picker:</strong> Pembagian MMR boss otomatis untuk anggota <code>/party</code> dalam radius 48 blok (<strong>65% killer / 35% party</strong>) dan pemilih chat klik untuk pemain multi-home (<code>/amorfati homegui</code>).'
+    ]
+  },
+  {
+    id: 'c32',
+    featured: false,
     cats: ['combat', 'economy', 'bugfix', 'visual'],
     rawTitle: 'Chronicles // 32: Chief MMR -80%, Sell 40% + Ore 7×, BUG-006, Wither Skull & Bedrock Audit',
     rawMeta: '2026-12-27 • MT 15:30 WIB • End Restored (LOCKED) • ValhallaMMO Lv.1000 • World Border 35k/15k',

@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.2.0",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "serverVersion": "Paper 26.3",
     "totalEntries": 20,
     "categoriesCount": 6,
@@ -174,25 +174,25 @@
         "id": "Pegunungan (Badai Petir)",
         "en": "Mountains (Thunderstorm)"
       },
-      "hpRange": "7.000 – 10.000 HP (Swarm 10–20)",
+      "hpRange": "6.000 – 9.000 HP (Swarm 5–7)",
       "mmr": "1.500 MMR / ekor",
       "verifiedSource": "AmorfatiCore (LegendaryCreaturesModule) + FMM",
       "id": {
-        "summary": "Wyvern badai petir yang turun dalam kawanan (swarm) 10–20 ekor di pegunungan saat badai guntur aktif.",
-        "stats": "Max HP 7.000–10.000 per ekor (dikunci sebelum CreatureSpawnEvent) • Armor 20 • Toughness 12 • Hitbox size 5 • Leash 54 blok • Hit adaptif 18%–26% (spesial 14%–22%) • Non-emissive Ghast carrier.",
-        "spawnRules": "Spawn alami berbentuk kawanan 10–20 ekor HANYA di 9 bioma pegunungan SAAT BADAI PETIR (Thunderstorm) aktif melewati debounce 15 detik. Cap global 40 ekor, radius area 120 blok, cooldown spawn 120 detik, cooldown kalah 180 detik. Despawn 45 detik setelah badai reda atau 60 detik tanpa pemain.",
-        "abilities": "Lightning Strike jarak hingga 20 blok (peluang 15% per serangan eligible, cooldown 12 detik, nol api/kerusakan claim) dan Electric Shock pada serangan cakar (cooldown 10 detik, Slowness III + Mining Fatigue).",
-        "dropsAndMmr": "Memberikan tepat 1.500 MMR AlonsoLeagues per ekor (Priority 0). Rank Chief V+ menerima penyesuaian -80% MMR.",
-        "strategy": "Perhatikan lingkaran peringatan petir biru muda (1,2 detik) dan jangan terpojok oleh kawanan 10–20 ekor di tebing sempit.",
+        "summary": "Wyvern badai petir yang turun dalam kawanan (swarm) 5–7 ekor di pegunungan saat badai guntur aktif (pembaruan Chronicles // 33).",
+        "stats": "Max HP 6.000–9.000 per ekor (dikunci sebelum CreatureSpawnEvent) • Armor 20 • Toughness 12 • Hitbox size 5 • Leash 54 blok • Non-emissive Ghast carrier.",
+        "spawnRules": "Spawn alami berbentuk kawanan 5–7 ekor HANYA di 9 bioma pegunungan SAAT BADAI PETIR (Thunderstorm) aktif melewati debounce 15 detik. Cap global 15 ekor, radius area 120 blok, cooldown spawn 120 detik, cooldown kalah 180 detik. Despawn 45 detik setelah badai reda atau 60 detik tanpa pemain.",
+        "abilities": "Lightning Strike / Thunderstrike jarak hingga 20 blok (telah dikalibrasi dengan telegraph jelas, nol api/kerusakan claim) dan Electric Shock / Frostbite pada serangan cakar.",
+        "dropsAndMmr": "Memberikan tepat 1.500 MMR AlonsoLeagues per ekor (Priority 0). Mendukung Party Boss MMR Share (65% killer / 35% party dalam 48 blok). Rank Chief V+ menerima penyesuaian -80% MMR.",
+        "strategy": "Perhatikan lingkaran peringatan petir biru muda (1,2 detik) dan jangan terpojok oleh kawanan 5–7 ekor di tebing sempit.",
         "knownNotes": "Aman terhadap base pemain (tanpa api/hancur blok). Carrier diganti ke Ghast non-emissive agar bebas siluet Phantom."
       },
       "en": {
-        "summary": "Tempest wyvern descending in swarms of 10–20 over mountain biomes during active thunderstorms.",
-        "stats": "Max HP 7,000–10,000 each (stamped before CreatureSpawnEvent) • Armor 20 • Toughness 12 • Hitbox size 5 • Leash 54 blocks • Adaptive hit 18%–26% (special 14%–22%) • Non-emissive Ghast carrier.",
-        "spawnRules": "Natural swarm spawn (10–20 per wave) ONLY in the 9 mountain biomes DURING ACTIVE THUNDERSTORMS past a 15s debounce. Global cap 40, 120-block area cap, 120s spawn cooldown, 180s defeat cooldown. Despawns 45s after storms clear or 60s idle.",
-        "abilities": "Targeted Lightning Strike up to 20 blocks (15% roll, 12s CD, zero block/fire/claim damage) plus Electric Shock melee proc (10s CD, Slowness III + Mining Fatigue).",
-        "dropsAndMmr": "Awards exactly 1,500 AlonsoLeagues MMR per kill (Priority 0). Chief V+ players receive -80% MMR scaling.",
-        "strategy": "Dodge the 1.2s cyan telegraph ring and keep space when engaging a full storm swarm.",
+        "summary": "Tempest wyvern descending in packs of 5–7 over mountain biomes during active thunderstorms (Chronicles // 33).",
+        "stats": "Max HP 6,000–9,000 each (stamped before CreatureSpawnEvent) • Armor 20 • Toughness 12 • Hitbox size 5 • Leash 54 blocks • Non-emissive Ghast carrier.",
+        "spawnRules": "Natural pack spawn (5–7 per wave) ONLY in the 9 mountain biomes DURING ACTIVE THUNDERSTORMS past a 15s debounce. Global cap 15, 120-block area cap, 120s spawn cooldown, 180s defeat cooldown. Despawns 45s after storms clear or 60s idle.",
+        "abilities": "Targeted Thunderstrike up to 20 blocks (telegraphed, zero block/fire/claim damage) plus Electric Shock / Frostbite melee proc.",
+        "dropsAndMmr": "Awards exactly 1,500 AlonsoLeagues MMR per kill (Priority 0). Supports Party Boss MMR Share (65% killer / 35% party within 48 blocks). Chief V+ players receive -80% MMR scaling.",
+        "strategy": "Dodge the 1.2s cyan telegraph ring and keep space when engaging a 5–7 storm pack.",
         "knownNotes": "Base-safe by design. Switched to non-emissive Ghast carrier to eliminate phantom silhouettes."
       }
     },
@@ -210,25 +210,25 @@
         "id": "Pegunungan (Overworld)",
         "en": "Mountains (Overworld)"
       },
-      "hpRange": "5.000 – 8.000 HP (Swarm 10–20)",
+      "hpRange": "4.500 – 6.500 HP (Swarm 5–7)",
       "mmr": "1.000 MMR / ekor",
       "verifiedSource": "AmorfatiCore (LegendaryCreaturesModule) + FMM",
       "id": {
-        "summary": "Naga penjaga pegunungan yang menyerang dalam kawanan (swarm) 10–20 ekor di puncak Overworld.",
-        "stats": "Max HP 5.000–8.000 per ekor (dikunci sebelum CreatureSpawnEvent agar kebal override, fix BUG-006) • Armor 18 • Toughness 10 • Hitbox size 4 • Leash 48 blok • Skala hit adaptif 15%–24% HP target per ekor • Non-emissive Ghast carrier.",
-        "spawnRules": "Spawn alami berbentuk kawanan (10–20 ekor/gelombang) dengan peluang 55% di 9 bioma pegunungan Overworld (Windswept Hills/Gravelly Hills/Forest, Stony/Jagged/Frozen Peaks, Snowy Slopes, Grove, Meadow). Cap global 40 ekor, radius cap area 120 blok, cooldown spawn 120 detik, cooldown kalah 180 detik, despawn 60 detik tanpa pemain atau 90 detik AFK.",
-        "abilities": "Serangan cakar udara agresif secara berkelompok di lereng gunung.",
-        "dropsAndMmr": "Memberikan tepat 1.000 MMR AlonsoLeagues per ekor (Priority 0 — tidak lagi tertimpa metadata Mythic/Levelled). Bagi rank Chief V+ berlaku penyesuaian -80% MMR.",
-        "strategy": "Karena menyerang dalam kawanan 10–20 ekor sekaligus, wajib bawa senjata AoE/Sweeping, Totem, dan formasi /party di medan terbuka.",
+        "summary": "Naga penjaga pegunungan yang menyerang dalam kawanan (swarm) 5–7 ekor di puncak Overworld (pembaruan Chronicles // 33).",
+        "stats": "Max HP 4.500–6.500 per ekor (dikunci sebelum CreatureSpawnEvent agar kebal override, fix BUG-006) • Armor 18 • Toughness 10 • Hitbox size 4 • Leash 48 blok • Non-emissive Ghast carrier.",
+        "spawnRules": "Spawn alami berbentuk kawanan (5–7 ekor/pack) dengan peluang 55% di 9 bioma pegunungan Overworld (Windswept Hills/Gravelly Hills/Forest, Stony/Jagged/Frozen Peaks, Snowy Slopes, Grove, Meadow). Cap global 15 ekor, radius cap area 120 blok, cooldown spawn 120 detik, cooldown kalah 180 detik, despawn 60 detik tanpa pemain atau 90 detik AFK.",
+        "abilities": "Ambusher & Piercing Strike — serangan cakar udara agresif secara berkelompok di lereng gunung.",
+        "dropsAndMmr": "Memberikan tepat 1.000 MMR AlonsoLeagues per ekor (Priority 0). Mendukung Party Boss MMR Share (65% killer / 35% party dalam 48 blok). Bagi rank Chief V+ berlaku penyesuaian -80% MMR.",
+        "strategy": "Karena menyerang dalam kawanan 5–7 ekor sekaligus, bawa senjata AoE/Sweeping, Totem, dan formasi /party di medan terbuka.",
         "knownNotes": "BUG-006 (HP & MMR Zelvadia) diperbaiki penuh pada MT 15:30 WIB (27 Des 2026). Carrier Phantom telah diganti Ghast non-emissive agar bebas siluet hijau."
       },
       "en": {
-        "summary": "Mountain guardian wyvern attacking in natural swarms of 10–20 across Overworld highlands.",
-        "stats": "Max HP 5,000–8,000 each (stamped before CreatureSpawnEvent, BUG-006 fix) • Armor 18 • Toughness 10 • Hitbox size 4 • Leash 48 blocks • Calibrated hit 15%–24% target HP per wyvern • Non-emissive Ghast carrier.",
-        "spawnRules": "Natural swarm spawn (10–20 per wave, 55% roll) inside the 9 Overworld mountain biomes. Global cap 40, 120-block area cap, 120s spawn cooldown, 180s defeat cooldown, 60s idle / 90s AFK despawn.",
-        "abilities": "Coordinated aerial claw strikes across steep ridge terrain.",
-        "dropsAndMmr": "Awards exactly 1,000 AlonsoLeagues MMR per kill (Priority 0 override). Chief V+ players receive the -80% high-rank MMR multiplier.",
-        "strategy": "Bring AoE/Sweeping weapons, Totems, and /party backup when facing a full 10–20 swarm.",
+        "summary": "Mountain guardian wyvern attacking in natural packs of 5–7 across Overworld highlands (Chronicles // 33).",
+        "stats": "Max HP 4,500–6,500 each (stamped before CreatureSpawnEvent, BUG-006 fix) • Armor 18 • Toughness 10 • Hitbox size 4 • Leash 48 blocks • Non-emissive Ghast carrier.",
+        "spawnRules": "Natural pack spawn (5–7 per pack, 55% roll) inside the 9 Overworld mountain biomes. Global cap 15, 120-block area cap, 120s spawn cooldown, 180s defeat cooldown, 60s idle / 90s AFK despawn.",
+        "abilities": "Ambusher & Piercing Strike — coordinated aerial claw attacks across steep ridge terrain.",
+        "dropsAndMmr": "Awards exactly 1,000 AlonsoLeagues MMR per kill (Priority 0 override). Supports Party Boss MMR Share (65% killer / 35% party within 48 blocks). Chief V+ players receive the -80% high-rank MMR multiplier.",
+        "strategy": "Bring AoE/Sweeping weapons, Totems, and /party backup when facing a 5–7 mountain pack.",
         "knownNotes": "BUG-006 (Zelvadia HP & MMR mismatch) fixed in MT 15:30 WIB (Dec 27, 2026). Phantom carrier replaced with non-emissive Ghast."
       }
     },
@@ -750,25 +750,25 @@
         "id": "The End (TERKUNCI)",
         "en": "The End (LOCKED)"
       },
-      "hpRange": "3.000.000 HP",
+      "hpRange": "1.500.000 HP",
       "mmr": "500.000 MMR",
       "verifiedSource": "AmorfatiCore (config.yml & EnderDragonModule.java)",
       "id": {
-        "summary": "Final Boss tertinggi AMORFATI dengan 3.000.000 HP, kebal senjata Peerless, dan rekomendasi raid 10–20 player Lv.500+.",
-        "stats": "Max HP 3.000.000 • Damage Multiplier: Melee 6,5×, Fireball 7,5×, Breath 6,5× • Enrage <= 40% HP (1,75×) • Single-Hit Cap: 600,0 • Void-piercing raid balancing • Non-emissive Ghast carrier + partikel ungu.",
-        "spawnRules": "Boss resmi dimensi world_the_end (Dragon Fight State telah dipulihkan pada MT 15:30 WIB). Dimensi The End tetap TERKUNCI penuh bagi pemain biasa (`EndGuard=LOCKED`) hingga pengumuman pembukaan resmi dari Admin.",
-        "abilities": "Kebal terhadap senjata kualitas Peerless (kecuali senjata khusus admin Sword of Godness), anti-solo scaling, Fireball 7,5×, Breath 6,5×, serta Enrage ganas pada <= 1.200.000 HP.",
-        "dropsAndMmr": "Dragon Egg / EXP masif + 500.000 MMR AlonsoLeagues (min kontribusi 3% damage agar anggota raid 10–20 player kebagian; Chief V+ -80%).",
-        "strategy": "Wajib membentuk raid 10–20 player minimal Lv.500 dengan full max-enchant armor/non-Peerless senjata, hancurkan End Crystal terlebih dahulu, dan siapkan banyak Totem.",
-        "knownNotes": "The End TIDAK dibuka pada MT 15:30 WIB; akses dibatasi ketat untuk Java & Bedrock (`amorfati.end.bypass` khusus admin)."
+        "summary": "Final Boss tertinggi AMORFATI dengan 1.500.000 HP (Chronicles // 33), kebal senjata Peerless, dan rekomendasi raid 10+ player Lv.500+.",
+        "stats": "Max HP 1.500.000 • Max Incoming: 1.100 (Solo 550) • Anti-Vanish Persistence Watchdog • Enrage <= 40% HP (600.000 HP) • Non-emissive Ghast carrier + partikel ungu.",
+        "spawnRules": "Boss resmi dimensi world_the_end (Dragon Fight State telah dipulihkan & dilengkapi Anti-Vanish Watchdog). Dimensi The End tetap TERKUNCI penuh bagi pemain biasa (`EndGuard=LOCKED`) hingga pengumuman pembukaan resmi dari Admin.",
+        "abilities": "Kebal terhadap senjata kualitas Peerless (kecuali senjata khusus admin Sword of Godness), Void Nova, Dragon Breath, Soul Drain 8K, anti-solo Void Regen, serta Enrage ganas pada <= 600.000 HP.",
+        "dropsAndMmr": "Dragon Egg, $1.500.000, +100 Lv EXP, 2× Legendary Item + 2× Destiny Key + 500.000 MMR AlonsoLeagues (min kontribusi 3% damage; Party Boss MMR Share aktif; Chief V+ -80%).",
+        "strategy": "Wajib membentuk raid 10+ player minimal Lv.500 dengan full max-enchant armor/non-Peerless senjata, hancurkan End Crystal terlebih dahulu, dan siapkan banyak Totem.",
+        "knownNotes": "The End TIDAK dibuka; akses dibatasi ketat untuk Java & Bedrock (`amorfati.end.bypass` khusus admin)."
       },
       "en": {
-        "summary": "Ultimate AMORFATI Final Boss at 3,000,000 HP, immune to Peerless weapons, tuned for 10–20 Lv.500+ raiders.",
-        "stats": "Max HP 3,000,000 • Multipliers: Melee 6.5x, Fireball 7.5x, Breath 6.5x • <= 40% HP Enrage (1.75x) • Single-Hit Cap: 600.0 • Void-piercing raid tuning • Non-emissive Ghast carrier + purple particles.",
-        "spawnRules": "Native Final Boss of world_the_end (Dragon Fight State restored in MT 15:30 WIB). The End remains STRICTLY LOCKED for all normal Java & Bedrock players (`EndGuard=LOCKED`) until official admin opening.",
-        "abilities": "Immune to Peerless-quality weapons (except admin Sword of Godness), anti-solo defenses, 7.5x Fireball, 6.5x Breath, and 1.75x Enrage below 1,200,000 HP.",
-        "dropsAndMmr": "Massive XP, Dragon Egg + 500,000 AlonsoLeagues MMR (3% contributor threshold for 10–20 player raids; Chief V+ -80%).",
-        "strategy": "Requires 10–20 Lv.500+ players with maxed non-Peerless gear, coordinated End Crystal clears, and abundant Totems.",
+        "summary": "Ultimate AMORFATI Final Boss at 1,500,000 HP (Chronicles // 33), immune to Peerless weapons, tuned for 10+ Lv.500+ raiders.",
+        "stats": "Max HP 1,500,000 • Max Incoming: 1,100 (Solo 550) • Anti-Vanish Persistence Watchdog • <= 40% HP Enrage (600,000 HP) • Non-emissive Ghast carrier + purple particles.",
+        "spawnRules": "Native Final Boss of world_the_end (Dragon Fight State restored with Anti-Vanish Watchdog). The End remains STRICTLY LOCKED for all normal Java & Bedrock players (`EndGuard=LOCKED`) until official admin opening.",
+        "abilities": "Immune to Peerless-quality weapons (except admin Sword of Godness), Void Nova, Dragon Breath, 8K Soul Drain, anti-solo Void Regen, and Enrage below 600,000 HP.",
+        "dropsAndMmr": "Dragon Egg, $1,500,000, +100 Lv EXP, 2x Legendary Items + 2x Destiny Keys + 500,000 AlonsoLeagues MMR (3% contributor threshold; Party Boss MMR Share enabled; Chief V+ -80%).",
+        "strategy": "Requires 10+ Lv.500+ players with maxed non-Peerless gear, coordinated End Crystal clears, and abundant Totems.",
         "knownNotes": "The End stays closed until official admin announcement (`amorfati.end.bypass` staff only)."
       }
     },

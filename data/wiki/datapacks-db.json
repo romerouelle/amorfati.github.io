@@ -1,11 +1,12 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-28",
     "serverVersion": "Paper 26.3",
     "activeDatapacks": 15,
     "contentPacks": 6,
-    "totalEntries": 21
+    "stagedDatapacks": 1,
+    "totalEntries": 22
   },
   "datapacks": [
     {
@@ -1370,6 +1371,71 @@
           "howToObtain": "Discover modular mine networks in new Overworld chunks.",
           "knownIssues": "Existing chunks and all 113 player claims remain safe.",
           "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      }
+    },
+    {
+      "slug": "tool-trims",
+      "name": "Tool Trims",
+      "version": "3.0.8",
+      "developer": "JoeFly",
+      "fileName": "tool-trims-v3.0.8-for-1.21.11+.zip",
+      "fileSize": "2.22 MiB (2,326,357 B)",
+      "status": "STAGED",
+      "statusLabel": {
+        "id": "SIAP DEPLOY (MT)",
+        "en": "STAGED (MT)"
+      },
+      "category": "utility",
+      "categoryLabel": {
+        "id": "Utility & Cosmetics",
+        "en": "Utility & Cosmetics"
+      },
+      "dimension": "multi",
+      "dimensionLabel": {
+        "id": "Multi-Dimensi",
+        "en": "Multi-Dimension"
+      },
+      "sourceUrl": "https://modrinth.com/datapack/tool-trims",
+      "sourceLabel": "Modrinth — Tool Trims by JoeFly",
+      "id": {
+        "summary": "Memungkinkan pemain memasang motif trim kosmetik (Linear, Tracks, Charge, Frost) pada 46 tool & senjata vanilla di Smithing Table menggunakan 11 material ingot/kristal. Kredit penuh kepada kreator asli JoeFly.",
+        "officialFeatures": "4 Smithing Template baru (Linear, Tracks, Charge, Frost), dukungan 46 senjata/tool vanilla, 11 warna material trim, duplikasi template via Crafting Table (7 Diamond + blok tema), dan advancement khusus.",
+        "amorfatiChanges": "Diintegrasikan secara aman lewat AmorfatiCore (ToolTrimsModule): senjata kustom & admin (Sword of Godness, Sword of Abyssal, 64 senjata kustom, dan item ber-CMD kustom) diblokir dari trim agar modelnya tidak hilang; template disebar di chunk baru MAUPUN chunk lama melalui chest struktur natural (Dungeons & Taverns / BetterStructures, tanpa menyentuh chest pemain), drop mob/boss tematik (bukan spawner), dan memancing (fishing dengan bonus Luck of the Sea).",
+        "disabledOrUntested": "Status: disiapkan secara lokal untuk paket maintenance berikutnya (belum aktif di live server). 4 dummy enchantment menu kreatif Tool Trims disembunyikan dari /aenchant.",
+        "sections": {
+          "overview": "Tool Trims oleh JoeFly (https://modrinth.com/datapack/tool-trims) memperluas sistem Armor Trim vanilla ke senjata dan peralatan. Kredit lisensi resmi diberikan kepada JoeFly beserta kontributornya.",
+          "features": "4 pola trim (Linear, Tracks, Charge, Frost) dengan 11 pilihan material (Amethyst, Copper, Diamond, Emerald, Gold, Iron, Lapis, Netherite, Quartz, Redstone, Resin) — hampir 2.000 kombinasi visual.",
+          "structures": "Drop bawaan struktur vanilla: Linear (Trail Ruins / Mineshaft), Tracks (Pillager Outpost / Mansion), Charge (Ancient City), Frost (Igloo). AmorfatiCore memperluas injeksi ke struktur Dungeons & Taverns dan BetterStructures yang belum dibuka.",
+          "mobsBosses": "Drop langka (non-spawner, cooldown 180s/pemain): Linear (Cave Spider, Husk, Silverfish, gua y<32), Tracks (Pillager, Vindicator, Evoker, Ravager), Charge (Warden & Abyssal), Frost (Stray, Breeze, Blue Dragon, & mob salju).",
+          "itemsEquipment": "46 senjata/tool vanilla (Sword, Pickaxe, Axe, Shovel, Hoe, Spear, Bow, Crossbow, Trident, Mace) dan 4 Smithing Template. Senjata kustom AMORFATI dilindungi agar custom_model_data tetap aman.",
+          "enchantments": "0 enchantment gameplay baru. 4 enchantment internal Tool Trims hanya digunakan untuk icon kreatif dan difilter dari command admin.",
+          "lootRewards": "Chest struktur natural (chunk baru & lama yang belum dibuka), drop mob/boss tematik (1,5% + CD 180s), dan memancing CAUGHT_FISH (0,8% + 0,4%/level Luck of the Sea, maks 3,0% + CD 300s; bioma salju→Frost, Deep Dark→Charge, Dark Forest/Pale Garden→Tracks, umum→ke-4 tipe).",
+          "recipes": "Smithing Table: Template + Tool Vanilla + Ingot/Kristal. Duplikasi Crafting Table: 7 Diamond + Template + Terracotta (Linear) / Cobblestone (Tracks) / Cobbled Deepslate (Charge) / Snow Block (Frost).",
+          "abilities": "Murni kosmetik (tidak menambah damage atau stat tempur).",
+          "howToObtain": "Buka chest struktur natural di chunk lama/baru, buru mob/boss tematik non-spawner, atau memancing (termasuk dukungan Autoreel & Bedrock Fishing).",
+          "knownIssues": "Efek visual trim pada tool di tangan hanya terlihat di klien Java (komponen minecraft:trim Java 1.21.4+); pemain Bedrock tetap dapat mencari, menduplikasi, dan memasang template di Smithing Table dengan data lore tetap tersimpan.",
+          "compatibility": "Paper 26.3 dengan overlay data-26-3 & assets-26-3. Resource pack digabung aman ke AMORFATI Unified RP agar 64 senjata kustom dan ValhallaTrinkets tidak tertimpa. Kredit: Tool Trims oleh JoeFly — https://modrinth.com/datapack/tool-trims"
+        }
+      },
+      "en": {
+        "summary": "Lets players apply cosmetic trims (Linear, Tracks, Charge, Frost) to 46 vanilla tools and weapons on a Smithing Table using 11 ingots/crystals. Full credit to original creator JoeFly.",
+        "officialFeatures": "4 Smithing Templates (Linear, Tracks, Charge, Frost), 46 trimmable vanilla tools/weapons, 11 mineral trim colors, Crafting Table duplication (7 Diamonds + themed block), and custom advancements.",
+        "amorfatiChanges": "Safely integrated via AmorfatiCore (ToolTrimsModule): custom and admin weapons (Sword of Godness, Sword of Abyssal, 64 custom weapons, custom CMD/item_model gear) are blocked from trimming to preserve their models; templates are distributed across BOTH new and old chunks via natural structure chests (incl. Dungeons & Taverns / BetterStructures, zero player chests), themed non-spawner mob/boss drops, and fishing (Luck of the Sea bonus).",
+        "disabledOrUntested": "Status: staged locally for the upcoming maintenance package (not live yet). Tool Trims' 4 creative-menu helper enchantments are hidden from /aenchant.",
+        "sections": {
+          "overview": "Tool Trims by JoeFly (https://modrinth.com/datapack/tool-trims) brings vanilla Armor Trim mechanics to weapons and tools. Licensed public-server credit belongs to JoeFly and contributors.",
+          "features": "4 trim patterns (Linear, Tracks, Charge, Frost) across 11 mineral palettes (Amethyst, Copper, Diamond, Emerald, Gold, Iron, Lapis, Netherite, Quartz, Redstone, Resin).",
+          "structures": "Native vanilla structures: Linear (Trail Ruins / Mineshaft), Tracks (Pillager Outpost / Mansion), Charge (Ancient City), Frost (Igloo). Extended by AmorfatiCore to unopened Dungeons & Taverns and BetterStructures chests.",
+          "mobsBosses": "Rare non-spawner drops (180s player cooldown): Linear (Cave Spider, Husk, Silverfish, cave y<32), Tracks (Pillager, Vindicator, Evoker, Ravager), Charge (Warden & Abyssal), Frost (Stray, Breeze, Blue Dragon, snowy mobs).",
+          "itemsEquipment": "46 vanilla tools/weapons (Swords, Pickaxes, Axes, Shovels, Hoes, Spears, Bow, Crossbow, Trident, Mace) plus 4 Smithing Templates. AMORFATI custom weapons are protected.",
+          "enchantments": "0 gameplay enchantments added. 4 internal creative-menu placeholder enchantments are hidden from admin commands.",
+          "lootRewards": "Natural structure chests (old unopened & new chunks), themed mob/boss drops (1.5%, 180s CD), and fishing CAUGHT_FISH (0.8% + 0.4%/Luck level, max 3.0%, 300s CD; snow→Frost, Deep Dark→Charge, Dark Forest/Pale Garden→Tracks, general→all 4).",
+          "recipes": "Smithing Table: Template + Vanilla Tool + Ingot/Crystal. Crafting Table duplication: 7 Diamonds + Template + Terracotta (Linear) / Cobblestone (Tracks) / Cobbled Deepslate (Charge) / Snow Block (Frost).",
+          "abilities": "Cosmetic only — no combat stat changes.",
+          "howToObtain": "Loot natural structure chests in old or new chunks, defeat themed non-spawner mobs/bosses, or fish (manual, Bedrock, and Autoreel supported).",
+          "knownIssues": "Held-tool trim overlays render on Java clients only (Java 1.21.4+ minecraft:trim component); Bedrock players can still find, duplicate, and apply templates with lore preserved.",
+          "compatibility": "Paper 26.3 with native data-26-3 & assets-26-3 overlays, merged cleanly with AMORFATI's Unified RP so custom weapons and ValhallaTrinkets stay intact. Credit: Tool Trims by JoeFly — https://modrinth.com/datapack/tool-trims"
         }
       }
     }
