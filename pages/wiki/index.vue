@@ -306,95 +306,16 @@
             </ChronicleFrame>
 
             <section id="preview-buku" class="wiki-anchor grid gap-4">
-              <div class="flex flex-wrap items-center justify-between gap-3">
-                <h2 class="sec-h2 !mb-0">{{ t('wiki.bookHeading', { count: guidebookPages.length }) }}</h2>
-                <div class="flex flex-wrap items-center gap-2">
-                  <button
-                    type="button"
-                    class="wiki-tab-btn"
-                    :class="{ active: gbViewMode === 'single' }"
-                    @click="gbViewMode = 'single'"
-                  >
-                    {{ isEn ? 'Page Reader' : 'Mode Baca' }}
-                  </button>
-                  <button
-                    type="button"
-                    class="wiki-tab-btn"
-                    :class="{ active: gbViewMode === 'all' }"
-                    @click="gbViewMode = 'all'"
-                  >
-                    {{ isEn ? `All ${guidebookPages.length} Pages` : `Semua ${guidebookPages.length} Halaman` }}
-                  </button>
-                </div>
-              </div>
+              <h2 class="sec-h2 !mb-0">{{ t('wiki.bookHeading', { count: guidebookPages.length }) }}</h2>
 
-              <!-- Single-page interactive reader -->
-              <template v-if="gbViewMode === 'single'">
-                <div class="chronicle-panel p-5 sm:p-7 max-w-[760px] w-full mx-auto">
-                  <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-[rgba(212,175,55,0.22)]">
-                    <span class="font-mono text-[0.76rem] font-semibold text-amber-light">
-                      {{ t('wiki.bookPageBadge', { n: gbPage + 1, total: guidebookPages.length }) }}
-                    </span>
-                    <div class="flex items-center gap-2">
-                      <button
-                        type="button"
-                        class="btn-slate !min-h-[44px] !px-3.5 text-[0.82rem] font-semibold"
-                        :disabled="gbPage === 0"
-                        @click="gbPage = Math.max(0, gbPage - 1)"
-                      >
-                        <NavIcon name="chevron-left" :size="15" />
-                        <span>{{ isEn ? 'Prev' : 'Seb.' }}</span>
-                      </button>
-                      <button
-                        type="button"
-                        class="btn-amber !min-h-[44px] !px-3.5 text-[0.82rem] font-semibold"
-                        :disabled="gbPage >= guidebookPages.length - 1"
-                        @click="gbPage = Math.min(guidebookPages.length - 1, gbPage + 1)"
-                      >
-                        <span>{{ isEn ? 'Next' : 'Ber.' }}</span>
-                        <NavIcon name="chevron-right" :size="15" />
-                      </button>
-                    </div>
-                  </div>
-                  <div class="font-mono text-[0.84rem] leading-[1.72] text-ivory whitespace-pre-wrap break-words min-h-[260px]">
-                    {{ stripMc(guidebookPages[gbPage] || '') }}
-                  </div>
-                </div>
-
-                <!-- Page Jump Strip -->
-                <div class="flex flex-wrap items-center justify-center gap-1.5" role="group" :aria-label="isEn ? 'Jump to page' : 'Lompat ke halaman'">
-                  <button
-                    v-for="n in guidebookPages.length"
-                    :key="n"
-                    type="button"
-                    class="min-w-[40px] min-h-[40px] px-2 rounded-[3px] font-mono text-[0.78rem] font-semibold border transition-colors cursor-pointer"
-                    :class="gbPage === n - 1
-                      ? 'bg-[rgba(212,175,55,0.2)] border-amber-gold text-amber-light'
-                      : 'bg-[rgba(10,18,30,0.8)] border-[rgba(212,175,55,0.2)] text-mist hover:border-amber-light hover:text-ivory'"
-                    :aria-current="gbPage === n - 1 ? 'true' : undefined"
-                    @click="gbPage = n - 1"
-                  >
-                    {{ n }}
-                  </button>
-                </div>
-              </template>
-
-              <!-- All 18 pages grid -->
-              <div v-else class="grid md:grid-cols-2 gap-4">
+              <div class="grid md:grid-cols-2 gap-4">
                 <div
                   v-for="(page, idx) in guidebookPages"
                   :key="idx"
                   class="chronicle-panel p-5 font-mono text-[0.79rem] leading-relaxed text-ivory whitespace-pre-wrap break-words"
                 >
-                  <div class="font-sans text-[0.74rem] font-semibold text-amber-light pb-2 mb-2.5 border-b border-[rgba(212,175,55,0.2)] flex items-center justify-between gap-2">
-                    <span>{{ t('wiki.bookPageBadge', { n: idx + 1, total: guidebookPages.length }) }}</span>
-                    <button
-                      type="button"
-                      class="text-[0.72rem] font-semibold text-tide-mist hover:text-amber-light bg-transparent border-0 cursor-pointer"
-                      @click="gbPage = idx; gbViewMode = 'single'"
-                    >
-                      {{ isEn ? 'Focus' : 'Fokus' }}
-                    </button>
+                  <div class="font-sans text-[0.74rem] font-semibold text-amber-light pb-2 mb-2.5 border-b border-[rgba(212,175,55,0.2)]">
+                    {{ t('wiki.bookPageBadge', { n: idx + 1, total: guidebookPages.length }) }}
                   </div>
                   <div>{{ stripMc(page) }}</div>
                 </div>
@@ -1325,8 +1246,6 @@ const swordQuery = ref('')
 const cmdQuery = ref('')
 const trinketQuery = ref('')
 const selectedTrinket = ref<any>(null)
-const gbViewMode = ref<'single' | 'all'>('single')
-const gbPage = ref(0)
 
 const activeIndex = computed(() => sections.value.findIndex((s) => s.id === activeId.value))
 const activeSection = computed(() => sections.value[activeIndex.value] || sections.value[0])
