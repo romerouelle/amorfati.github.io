@@ -7,7 +7,7 @@ export default defineNuxtConfig({
   modules: ['@nuxtjs/tailwindcss'],
 
   app: {
-    baseURL: '/Amorfati/',
+    baseURL: '/amorfati.github.io/',
     head: {
       htmlAttrs: { lang: 'id' },
       title: 'AMORFATI: A Song of Tide and Amber',
@@ -22,8 +22,8 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#070D17' }
       ],
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/Amorfati/assets/favicon.ico' },
-        { rel: 'apple-touch-icon', href: '/Amorfati/assets/img/apple-touch-icon.png' },
+        { rel: 'icon', type: 'image/x-icon', href: '/amorfati.github.io/assets/favicon.ico' },
+        { rel: 'apple-touch-icon', href: '/amorfati.github.io/assets/img/apple-touch-icon.png' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

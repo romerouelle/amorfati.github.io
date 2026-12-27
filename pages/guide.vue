@@ -35,7 +35,7 @@
               <li v-html="t('guide.bedrockMobStep1Html')" />
               <li v-html="t('guide.bedrockMobStep2Html')" />
               <li v-html="t('guide.bedrockMobStep3Html')" />
-              <li v-html="t('guide.bedrockMobStep4Html').replace('../wiki/', '/Amorfati/wiki/')" />
+              <li v-html="t('guide.bedrockMobStep4Html').replace('../wiki/', '/amorfati.github.io/wiki/')" />
             </ul>
             <div class="mt-5">
               <button type="button" class="btn-slate w-full sm:w-auto" @click="copyByKey('amorfati.raznar.net:19132', 'toast.bedrockCopied')">
