@@ -1066,19 +1066,20 @@
       </div>
     </div>
 
-    <!-- Search Modal -->
+    <!-- Search Modal (Tide & Amber Command Palette) -->
     <Transition name="fade-fast">
       <div
         v-if="searchOpen"
-        class="fixed inset-0 z-[95] bg-[rgba(3,7,14,0.82)] backdrop-blur-sm flex items-start justify-center pt-20 px-4"
+        class="fixed inset-0 z-[95] bg-[rgba(3,7,14,0.78)] backdrop-blur-[6px] flex items-start justify-center pt-[10dvh] sm:pt-[12dvh] px-3 sm:px-5"
         role="dialog"
         aria-modal="true"
         :aria-label="t('wiki.searchLabel')"
         @click.self="searchOpen = false"
       >
-        <div class="chronicle-panel chronicle-panel-ornate w-full max-w-[640px] overflow-hidden bg-[#08101C]">
-          <div class="flex items-center gap-3 px-4 py-3 border-b border-[rgba(212,175,55,0.2)]">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="text-amber-light shrink-0" aria-hidden="true">
+        <div class="search-palette">
+          <!-- Header -->
+          <div class="search-palette-header">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" class="text-amber-light shrink-0" aria-hidden="true">
               <circle cx="11" cy="11" r="8" />
               <line x1="21" y1="21" x2="16.65" y2="16.65" />
             </svg>
@@ -1086,26 +1087,104 @@
               ref="searchInputRef"
               v-model="searchQuery"
               type="search"
-              class="flex-1 bg-transparent border-0 text-ivory outline-none text-[0.95rem]"
+              class="search-palette-input"
               :placeholder="t('wiki.searchPlaceholder')"
+              autocomplete="off"
+              spellcheck="false"
+              @keydown="onSearchInputKeydown"
             />
-            <button type="button" class="kbd cursor-pointer" @click="searchOpen = false">ESC</button>
+            <button
+              v-if="searchQuery"
+              type="button"
+              class="search-palette-clear"
+              :aria-label="isEn ? 'Clear search' : 'Hapus pencarian'"
+              @click="clearSearch"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="search-palette-esc"
+              :aria-label="isEn ? 'Close search' : 'Tutup pencarian'"
+              @click="searchOpen = false"
+            >
+              <kbd>ESC</kbd>
+            </button>
           </div>
 
-          <div class="max-h-[58dvh] overflow-y-auto p-2 grid gap-0.5">
+          <!-- Results List (Hidden native scrollbar + edge fade mask) -->
+          <div
+            ref="searchListRef"
+            class="search-palette-list"
+            :class="{
+              'fade-top': searchFadeTop,
+              'fade-bottom': searchFadeBottom
+            }"
+            role="listbox"
+            @scroll="updateSearchScrollFades"
+          >
             <button
               v-for="(hit, idx) in searchHits"
               :key="`${hit.route}-${hit.title}-${idx}`"
+              :ref="(el) => setHitRef(el as HTMLElement | null, idx)"
               type="button"
-              class="w-full text-left px-3 py-2.5 rounded-[3px] hover:bg-[rgba(212,175,55,0.1)] transition-colors block cursor-pointer border-0 bg-transparent"
+              role="option"
+              :aria-selected="idx === activeHitIdx ? 'true' : 'false'"
+              class="search-hit"
+              :class="{ 'is-active': idx === activeHitIdx }"
+              @mouseenter="activeHitIdx = idx"
               @click="jumpToHit(hit.route)"
             >
-              <div class="font-mono text-[0.68rem] text-amber-light/85 uppercase tracking-wider">{{ hit.category }}</div>
-              <div class="font-semibold text-ivory text-[0.9rem]">{{ hit.title }}</div>
-              <div v-if="hit.snippet" class="text-[0.78rem] text-muted truncate">{{ hit.snippet.slice(0, 110) }}</div>
+              <div class="min-w-0">
+                <div class="search-hit-cat">{{ hit.category }}</div>
+                <div class="search-hit-title">{{ hit.title }}</div>
+                <div v-if="hit.snippet" class="search-hit-snippet">{{ hit.snippet }}</div>
+              </div>
+              <NavIcon name="arrow-right" :size="15" class="search-hit-arrow" />
             </button>
-            <div v-if="!searchHits.length" class="p-6 text-center text-muted text-[0.88rem]">
-              {{ t('wiki.searchNoHits') }}
+
+            <div v-if="!searchHits.length" class="search-palette-empty">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" class="text-muted/70 mx-auto mb-2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16.2" y2="16.2" />
+                <line x1="8.5" y1="8.5" x2="13.5" y2="13.5" />
+              </svg>
+              <p class="text-[0.9rem] font-semibold text-ivory/90 mb-1">{{ t('wiki.searchNoHits') }}</p>
+              <p class="text-[0.78rem] text-muted mb-3">
+                {{ isEn ? 'Try another keyword or clear the search.' : 'Coba kata kunci lain atau bersihkan pencarian.' }}
+              </p>
+              <button
+                v-if="searchQuery"
+                type="button"
+                class="search-palette-reset"
+                @click="clearSearch"
+              >
+                {{ isEn ? 'Clear search' : 'Bersihkan pencarian' }}
+              </button>
+            </div>
+          </div>
+
+          <!-- Minimal Footer Hint Bar -->
+          <div class="search-palette-footer">
+            <span class="font-mono text-[0.71rem] text-muted">
+              {{ searchHits.length }} {{ isEn ? (searchHits.length === 1 ? 'result' : 'results') : 'hasil' }}
+            </span>
+            <div class="hidden sm:flex items-center gap-3.5 text-[0.71rem] text-muted">
+              <span class="inline-flex items-center gap-1">
+                <kbd class="search-hint-kbd">↑↓</kbd>
+                <span>{{ isEn ? 'Select' : 'Pilih' }}</span>
+              </span>
+              <span class="inline-flex items-center gap-1">
+                <kbd class="search-hint-kbd">↵</kbd>
+                <span>{{ isEn ? 'Open' : 'Buka' }}</span>
+              </span>
+              <span class="inline-flex items-center gap-1">
+                <kbd class="search-hint-kbd">ESC</kbd>
+                <span>{{ isEn ? 'Close' : 'Tutup' }}</span>
+              </span>
             </div>
           </div>
         </div>
@@ -1233,6 +1312,11 @@ const drawerBtnRef = ref<HTMLButtonElement | null>(null)
 const searchOpen = ref(false)
 const searchQuery = ref('')
 const searchInputRef = ref<HTMLInputElement | null>(null)
+const searchListRef = ref<HTMLElement | null>(null)
+const activeHitIdx = ref(0)
+const searchFadeTop = ref(false)
+const searchFadeBottom = ref(false)
+const hitEls: Array<HTMLElement | null> = []
 
 // Interactive filter states
 const activeCrateId = ref('wave')
@@ -1638,9 +1722,61 @@ function selectSection(id: string) {
   }
 }
 
+function setHitRef(el: HTMLElement | null, idx: number) {
+  hitEls[idx] = el
+}
+
+function updateSearchScrollFades() {
+  const el = searchListRef.value
+  if (!el) {
+    searchFadeTop.value = false
+    searchFadeBottom.value = false
+    return
+  }
+  searchFadeTop.value = el.scrollTop > 6
+  searchFadeBottom.value = el.scrollTop + el.clientHeight < el.scrollHeight - 6
+}
+
+watch(searchHits, () => {
+  activeHitIdx.value = 0
+  hitEls.length = 0
+  nextTick(updateSearchScrollFades)
+})
+
 function openSearch() {
   searchOpen.value = true
-  nextTick(() => searchInputRef.value?.focus())
+  activeHitIdx.value = 0
+  nextTick(() => {
+    searchInputRef.value?.focus()
+    updateSearchScrollFades()
+  })
+}
+
+function clearSearch() {
+  searchQuery.value = ''
+  activeHitIdx.value = 0
+  nextTick(() => {
+    searchInputRef.value?.focus()
+    updateSearchScrollFades()
+  })
+}
+
+function onSearchInputKeydown(ev: KeyboardEvent) {
+  const len = searchHits.value.length
+  if (!len) return
+  if (ev.key === 'ArrowDown') {
+    ev.preventDefault()
+    activeHitIdx.value = (activeHitIdx.value + 1) % len
+    nextTick(() => hitEls[activeHitIdx.value]?.scrollIntoView({ block: 'nearest' }))
+  } else if (ev.key === 'ArrowUp') {
+    ev.preventDefault()
+    activeHitIdx.value = (activeHitIdx.value - 1 + len) % len
+    nextTick(() => hitEls[activeHitIdx.value]?.scrollIntoView({ block: 'nearest' }))
+  } else if (ev.key === 'Enter') {
+    ev.preventDefault()
+    const target = searchHits.value[activeHitIdx.value]
+    if (target) jumpToHit(target.route)
+  }
 }
 
 function jumpToHit(id: string) {
@@ -1993,5 +2129,287 @@ onBeforeUnmount(() => {
 .fade-fast-enter-from,
 .fade-fast-leave-to {
   opacity: 0;
+}
+
+/* ==========================================================================
+   SEARCH PALETTE — Tide & Amber Command Palette (Hidden Native Scrollbars)
+   ========================================================================== */
+.search-palette {
+  width: 100%;
+  max-width: 640px;
+  max-height: 78dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  background-color: rgba(8, 15, 26, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  background-image:
+    linear-gradient(to right, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
+    linear-gradient(to bottom, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
+    linear-gradient(to left, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
+    linear-gradient(to bottom, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
+    linear-gradient(to right, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
+    linear-gradient(to top, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
+    linear-gradient(to left, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
+    linear-gradient(to top, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4));
+  background-position:
+    top left, top left,
+    top right, top right,
+    bottom left, bottom left,
+    bottom right, bottom right;
+  background-size: 16px 1.5px, 1.5px 16px;
+  background-repeat: no-repeat;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 243, 196, 0.08),
+    0 24px 60px rgba(2, 6, 14, 0.72);
+}
+
+.search-palette-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+  transition: border-color 160ms var(--ease-tide), box-shadow 160ms var(--ease-tide);
+}
+.search-palette-header:focus-within {
+  border-bottom-color: rgba(230, 194, 122, 0.48);
+  box-shadow: 0 1px 0 rgba(212, 175, 55, 0.16);
+}
+
+.search-palette-input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.search-palette-input::placeholder {
+  color: var(--text-muted);
+}
+.search-palette-input:focus,
+.search-palette-input:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+.search-palette-input::-webkit-search-cancel-button,
+.search-palette-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+.search-palette-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  min-height: 34px;
+  border: 0;
+  border-radius: 3px;
+  background: rgba(148, 174, 200, 0.08);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background-color 140ms var(--ease-tide), color 140ms var(--ease-tide);
+}
+.search-palette-clear:hover {
+  background: rgba(212, 175, 55, 0.16);
+  color: var(--gold-bright);
+}
+
+.search-palette-esc {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.search-palette-esc kbd {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  background: rgba(14, 27, 43, 0.85);
+  border: 1px solid rgba(148, 174, 200, 0.24);
+  border-radius: 3px;
+  padding: 4px 8px;
+  transition: border-color 140ms var(--ease-tide), color 140ms var(--ease-tide), background-color 140ms var(--ease-tide);
+}
+.search-palette-esc:hover kbd,
+.search-palette-esc:focus-visible kbd {
+  border-color: rgba(230, 194, 122, 0.56);
+  color: var(--gold-bright);
+  background: rgba(212, 175, 55, 0.12);
+}
+
+.search-palette-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.search-palette-list::-webkit-scrollbar {
+  display: none;
+}
+.search-palette-list.fade-bottom {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 28px), transparent 100%);
+}
+.search-palette-list.fade-top {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 24px, #000 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 24px, #000 100%);
+}
+.search-palette-list.fade-top.fade-bottom {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 24px, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 24px, #000 calc(100% - 28px), transparent 100%);
+}
+
+.search-hit {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 140ms var(--ease-tide), box-shadow 140ms var(--ease-tide);
+}
+.search-hit:hover,
+.search-hit.is-active {
+  background: rgba(212, 175, 55, 0.11);
+  box-shadow: inset 2px 0 0 var(--gold-light);
+}
+
+.search-hit-cat {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.search-hit:hover .search-hit-cat,
+.search-hit.is-active .search-hit-cat {
+  color: rgba(230, 194, 122, 0.85);
+}
+
+.search-hit-title {
+  font-size: 0.91rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.search-hit:hover .search-hit-title,
+.search-hit.is-active .search-hit-title {
+  color: var(--gold-bright);
+}
+
+.search-hit-snippet {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  opacity: 0.82;
+  line-height: 1.42;
+  margin-top: 2px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (min-width: 640px) {
+  .search-hit-snippet {
+    -webkit-line-clamp: 2;
+  }
+}
+
+.search-hit-arrow {
+  color: var(--gold-light);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 150ms var(--ease-tide), transform 150ms var(--ease-tide);
+}
+.search-hit:hover .search-hit-arrow,
+.search-hit.is-active .search-hit-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.search-palette-empty {
+  padding: 36px 20px;
+  text-align: center;
+}
+.search-palette-reset {
+  min-height: 38px;
+  padding: 6px 14px;
+  border-radius: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  background: rgba(14, 27, 43, 0.85);
+  color: var(--gold-light);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.search-palette-reset:hover {
+  border-color: var(--gold-bright);
+  background: rgba(212, 175, 55, 0.14);
+}
+
+.search-palette-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 18px;
+  border-top: 1px solid rgba(212, 175, 55, 0.14);
+  background: rgba(5, 10, 18, 0.65);
+}
+.search-hint-kbd {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(14, 27, 43, 0.9);
+  border: 1px solid rgba(148, 174, 200, 0.22);
+  border-radius: 2px;
+  padding: 1px 5px;
+  line-height: 1.3;
 }
 </style>
