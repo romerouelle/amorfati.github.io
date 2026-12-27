@@ -560,7 +560,7 @@
                         <td class="text-[#34D399] font-medium text-[0.84rem]">{{ r.benefit || '-' }}</td>
                         <td class="text-mist text-[0.82rem]">{{ r.challenge || '-' }}</td>
                         <td class="text-ivory/90 text-[0.82rem]">{{ r.trinketUnlock || '-' }}</td>
-                        <td>
+                        <td class="whitespace-nowrap">
                           <span v-if="glyphUrl(r.icon)" class="glyph-badge-wrap" :title="t('wiki.glyphTooltip', { code: normalizeGlyphKey(r.icon) })">
                             <img :src="glyphUrl(r.icon)" :alt="`Icon ${r.tier}`" class="glyph-badge-img" loading="lazy" />
                           </span>
@@ -1092,31 +1092,6 @@
               </section>
             </template>
 
-            <!-- Sub-Encyclopedia Quick Links -->
-            <div class="grid sm:grid-cols-3 gap-4 pt-2">
-              <NuxtLink to="/wiki/enchantments" class="chronicle-panel subwiki-link p-4">
-                <div class="font-mono text-[0.7rem] text-amber-light mb-1">314 ENTRIES</div>
-                <div class="font-semibold text-ivory inline-flex items-center gap-1.5">
-                  <span>Enchantment Encyclopedia</span>
-                  <NavIcon name="arrow-right" :size="14" class="text-amber-light" />
-                </div>
-              </NuxtLink>
-              <NuxtLink to="/wiki/datapacks" class="chronicle-panel subwiki-link p-4">
-                <div class="font-mono text-[0.7rem] text-tide-mist mb-1">15 + 6 PACKS</div>
-                <div class="font-semibold text-ivory inline-flex items-center gap-1.5">
-                  <span>Datapack Encyclopedia</span>
-                  <NavIcon name="arrow-right" :size="14" class="text-tide-mist" />
-                </div>
-              </NuxtLink>
-              <NuxtLink to="/wiki/mobs" class="chronicle-panel subwiki-link p-4">
-                <div class="font-mono text-[0.7rem] text-tide-mist mb-1">BOSS TIERS</div>
-                <div class="font-semibold text-ivory inline-flex items-center gap-1.5">
-                  <span>Mobs &amp; Spawn Rules</span>
-                  <NavIcon name="arrow-right" :size="14" class="text-tide-mist" />
-                </div>
-              </NuxtLink>
-            </div>
-
             <!-- Prev / Next Chapter Pager -->
             <nav class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-[rgba(212,175,55,0.2)]" :aria-label="t('wiki.pagerAria')">
               <button
@@ -1153,15 +1128,15 @@
 
         <!-- Right-side TOC Rail (Desktop XL) -->
         <aside class="hidden xl:block sticky top-[88px] max-h-[calc(100dvh-112px)] overflow-y-auto" aria-label="On this page">
-          <div class="border-l border-[rgba(212,175,55,0.2)] pl-4 grid gap-2">
-            <div class="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-amber-light/90 mb-1">
+          <div class="border-l border-[rgba(212,175,55,0.2)] grid gap-1">
+            <div class="pl-3.5 text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-amber-light/90 mb-1.5">
               {{ isEn ? 'On This Page' : 'Di Halaman Ini' }}
             </div>
             <a
               v-for="item in tocLinks"
               :key="item.href"
               :href="item.href"
-              class="text-[0.8rem] text-muted hover:text-amber-light transition-colors leading-snug"
+              class="toc-link"
             >
               {{ item.label }}
             </a>
@@ -1920,15 +1895,22 @@ onBeforeUnmount(() => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 3px 6px;
+  width: max-content;
+  max-width: none;
+  padding: 4px 8px;
   border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.26);
-  background: rgba(7, 13, 23, 0.85);
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  background: rgba(7, 13, 23, 0.9);
+  white-space: nowrap;
 }
 .glyph-badge-img {
-  height: 20px;
   width: auto;
+  height: auto;
+  max-height: 24px;
+  max-width: none;
+  object-fit: contain;
   image-rendering: pixelated;
+  image-rendering: crisp-edges;
   display: block;
 }
 
@@ -2066,12 +2048,24 @@ onBeforeUnmount(() => {
   line-height: 1.45;
 }
 
-.subwiki-link {
-  transition: border-color 160ms var(--ease-tide), transform 160ms var(--ease-tide);
+.toc-link {
+  position: relative;
+  display: block;
+  padding: 4px 4px 4px 14px;
+  margin-left: -1px;
+  border-left: 2px solid transparent;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text-muted);
+  transition: color 150ms var(--ease-tide), border-color 150ms var(--ease-tide), background-color 150ms var(--ease-tide);
 }
-.subwiki-link:hover {
-  border-color: var(--gold-primary);
-  transform: translateY(-2px);
+.toc-link:hover,
+.toc-link:focus-visible {
+  color: var(--gold-bright);
+  font-weight: 700;
+  border-left-color: var(--gold-primary);
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.12), transparent);
 }
 
 .fade-fast-enter-active,
