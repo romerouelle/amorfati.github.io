@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div ref="guideRootRef">
     <PageHeader
       :crumb="t('guide.crumb')"
       :title="t('guide.title')"
@@ -134,6 +134,13 @@ const { serverData } = useWikiData()
 useHead({ title: 'Guide & Player Handbook: AMORFATI' })
 
 const guidebookPages = computed<string[]>(() => serverData.value?.guidebook?.pages || [])
+
+const guideRootRef = ref<HTMLElement | null>(null)
+useChronicleMotion(guideRootRef, ({ revealOnScroll }) => {
+  revealOnScroll('#join-steps', '#join-steps article', { y: 18, duration: 0.58, stagger: 0.08 })
+  revealOnScroll('#first-minutes', '#first-minutes article', { y: 18, duration: 0.58, stagger: 0.08 })
+  revealOnScroll('#faq', '#faq details', { y: 14, duration: 0.55, stagger: 0.06 })
+})
 
 function stripMc(s: string): string {
   return String(s || '').replace(/§[0-9a-fk-or]/gi, '')

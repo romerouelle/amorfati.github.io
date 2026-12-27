@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div ref="featuresRootRef">
     <PageHeader
       :crumb="t('features.crumb')"
       :title="t('features.title')"
@@ -9,7 +9,7 @@
 
     <div class="w-[min(1180px,calc(100%-40px))] mx-auto py-12 grid gap-12">
       <!-- 6 Pillars -->
-      <section>
+      <section class="features-pillars">
         <h2 class="sec-heading">{{ t('features.pillarsTitle') }}</h2>
         <div class="grid md:grid-cols-2 gap-5">
           <ChronicleFrame
@@ -48,7 +48,7 @@
       </section>
 
       <!-- ValhallaMMO Skills -->
-      <section>
+      <section class="features-skills">
         <h2 class="sec-heading">{{ t('features.skillTitle') }}</h2>
         <ChronicleFrame ornate accent-left>
           <p class="text-mist text-[0.95rem] mb-3" v-html="t('features.skillP1Html')" />
@@ -61,7 +61,7 @@
       </section>
 
       <!-- Custom World & Enchants -->
-      <section>
+      <section class="features-world">
         <h2 class="sec-heading">{{ t('features.worldTitle') }}</h2>
         <ChronicleFrame ornate accent-left>
           <p class="text-mist text-[0.95rem] mb-5" v-html="t('features.worldPHtml')" />
@@ -129,6 +129,13 @@ import type { CarouselItem } from '~/components/DiveCarousel.vue'
 
 const { t } = useI18n()
 const { serverData } = useWikiData()
+
+const featuresRootRef = ref<HTMLElement | null>(null)
+useChronicleMotion(featuresRootRef, ({ revealOnScroll }) => {
+  revealOnScroll('.features-pillars', '.features-pillars article', { y: 18, duration: 0.58, stagger: 0.07 })
+  revealOnScroll('.features-skills', '.features-skills .chronicle-panel', { y: 18, duration: 0.58 })
+  revealOnScroll('.features-world', '.features-world .chronicle-panel', { y: 18, duration: 0.58 })
+})
 
 useHead({ title: 'Features & RPG Systems: AMORFATI' })
 

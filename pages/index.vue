@@ -233,7 +233,7 @@
     </section>
 
     <!-- 3 Bottom Info Cards (Elevated Hover & Focus-Within) -->
-    <section class="w-[min(1180px,calc(100%-40px))] mx-auto pt-14">
+    <section class="home-info-section w-[min(1180px,calc(100%-40px))] mx-auto pt-14">
       <div class="grid md:grid-cols-3 gap-5">
         <article class="info-card chronicle-panel chronicle-panel-ornate">
           <h3 class="info-card-title">{{ t('home.addrTitle') }}</h3>
@@ -370,89 +370,77 @@ const wikiDirs = [
   { num: 'RP', to: '/wiki#downloads-resourcepack', titleKey: 'home.dirRpTitle', descKey: 'home.dirRpDesc' }
 ]
 
-let gsapCtx: { revert: () => void } | null = null
+useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
+  // 1. Hero opening entrance
+  if (heroRef.value) {
+    revealOnLoad(Array.from(heroRef.value.querySelectorAll('.hero-anim')), {
+      y: 18,
+      duration: 0.72,
+      stagger: 0.08
+    })
+  }
 
-onMounted(async () => {
-  if (!import.meta.client) return
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-  if (!homeRootRef.value) return
+  // 2. "Our World" ScrollTrigger staggered reveal
+  if (ourWorldRef.value) {
+    revealOnScroll(
+      ourWorldRef.value,
+      Array.from(ourWorldRef.value.querySelectorAll('.our-world-item')),
+      { y: 22, duration: 0.68, stagger: 0.12, start: 'top 84%' }
+    )
+  }
 
-  const { gsap } = await import('gsap')
-  const { ScrollTrigger } = await import('gsap/ScrollTrigger')
-  gsap.registerPlugin(ScrollTrigger)
-
-  gsapCtx = gsap.context(() => {
-    // 1. Hero opening entrance
-    if (heroRef.value) {
-      gsap.from(heroRef.value.querySelectorAll('.hero-anim'), {
-        opacity: 0,
-        y: 18,
-        duration: 0.72,
-        stagger: 0.08,
-        ease: 'power3.out',
-        clearProps: 'opacity,transform'
-      })
-    }
-
-    // 2. "Our World" ScrollTrigger staggered reveal
-    if (ourWorldRef.value) {
-      gsap.from(ourWorldRef.value.querySelectorAll('.our-world-item'), {
-        opacity: 0,
-        y: 22,
-        duration: 0.68,
-        stagger: 0.12,
-        ease: 'power2.out',
-        clearProps: 'opacity,transform',
-        scrollTrigger: {
-          trigger: ourWorldRef.value,
-          start: 'top 84%',
-          once: true
-        }
-      })
-    }
-
-    // 3. 3 Alternating Showcase Blocks ScrollTrigger reveals
-    const blocks = gsap.utils.toArray<HTMLElement>('.showcase-block')
-    blocks.forEach((block) => {
-      const media = block.querySelector('.showcase-media')
-      const copy = block.querySelector('.showcase-copy')
-      const tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: block,
-          start: 'top 85%',
-          once: true
-        }
-      })
-      if (media) {
-        tl.from(media, {
-          opacity: 0,
-          y: 20,
-          scale: 0.985,
-          duration: 0.62,
-          ease: 'power2.out',
-          clearProps: 'opacity,transform'
-        })
-      }
-      if (copy) {
-        tl.from(
-          copy,
-          {
-            opacity: 0,
-            y: 20,
-            duration: 0.58,
-            ease: 'power2.out',
-            clearProps: 'opacity,transform'
-          },
-          '-=0.42'
-        )
+  // 3. 3 Alternating Showcase Blocks ScrollTrigger reveals
+  const blocks = gsap.utils.toArray('.showcase-block', homeRootRef.value) as HTMLElement[]
+  blocks.forEach((block) => {
+    const media = block.querySelector('.showcase-media')
+    const copy = block.querySelector('.showcase-copy')
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: block,
+        start: 'top 85%',
+        once: true
       }
     })
-  }, homeRootRef.value)
-})
+    if (media) {
+      tl.from(media, {
+        opacity: 0,
+        y: 20,
+        scale: 0.985,
+        duration: 0.62,
+        ease: 'power2.out',
+        clearProps: 'transform,opacity'
+      })
+    }
+    if (copy) {
+      tl.from(
+        copy,
+        {
+          opacity: 0,
+          y: 20,
+          duration: 0.58,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity'
+        },
+        '-=0.42'
+      )
+    }
+  })
 
-onUnmounted(() => {
-  gsapCtx?.revert()
-  gsapCtx = null
+  // 4. Ensiklopedia Server rows (light editorial stagger)
+  revealOnScroll('.wiki-dir-row', '.wiki-dir-row', {
+    y: 14,
+    duration: 0.55,
+    stagger: 0.045,
+    start: 'top 88%'
+  })
+
+  // 5. 3 Bottom Info Cards
+  revealOnScroll('.home-info-section', '.home-info-section .info-card', {
+    y: 18,
+    duration: 0.58,
+    stagger: 0.08,
+    start: 'top 88%'
+  })
 })
 </script>
 

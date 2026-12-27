@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div ref="aboutRootRef">
     <PageHeader
       :crumb="t('about.crumb')"
       :title="t('about.title')"
@@ -9,7 +9,7 @@
     />
 
     <div class="w-[min(1180px,calc(100%-40px))] mx-auto py-12 grid gap-10">
-      <div class="grid md:grid-cols-2 gap-5">
+      <div class="about-story grid md:grid-cols-2 gap-5">
         <ChronicleFrame tag="article" ornate accent-left>
           <h2 class="text-[1.1rem] font-semibold text-ivory mb-3">{{ t('about.philTitle') }}</h2>
           <p class="text-mist text-[0.94rem] mb-3" v-html="t('about.philP1Html')" />
@@ -27,7 +27,7 @@
         </ChronicleFrame>
       </div>
 
-      <section>
+      <section class="about-worlds">
         <h2 class="sec-heading">{{ t('about.worldsTitle') }}</h2>
         <div class="grid md:grid-cols-2 gap-5">
           <ChronicleFrame v-for="w in worlds" :key="w.id" tag="article" ornate>
@@ -49,6 +49,12 @@ const { serverData } = useWikiData()
 useHead({ title: 'About AMORFATI: A Song of Tide and Amber' })
 
 const worlds = computed<any[]>(() => serverData.value?.meta?.server?.worlds || [])
+
+const aboutRootRef = ref<HTMLElement | null>(null)
+useChronicleMotion(aboutRootRef, ({ revealOnScroll }) => {
+  revealOnScroll('.about-story', '.about-story article', { y: 18, duration: 0.58, stagger: 0.08 })
+  revealOnScroll('.about-worlds', '.about-worlds article', { y: 18, duration: 0.58, stagger: 0.08 })
+})
 </script>
 
 <style scoped>

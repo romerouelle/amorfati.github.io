@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div ref="updatesRootRef">
     <PageHeader
       :crumb="t('updates.crumb')"
       :title="t('updates.title')"
@@ -64,6 +64,10 @@ const { t } = useI18n()
 const { baseUrl } = useAssetUrl()
 
 useHead({ title: 'Updates & Patch Notes: AMORFATI' })
+
+// Header entrance only; filtered patch cards stay instant to avoid opacity:0 bugs on filter change.
+const updatesRootRef = ref<HTMLElement | null>(null)
+useChronicleMotion(updatesRootRef)
 
 type CatId = 'all' | 'economy' | 'combat' | 'visual' | 'bugfix'
 

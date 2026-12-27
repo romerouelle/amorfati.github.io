@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div ref="communityRootRef">
     <PageHeader
       :crumb="t('community.crumb')"
       :title="t('community.title')"
@@ -46,7 +46,7 @@
         </a>
       </ChronicleFrame>
 
-      <div class="grid md:grid-cols-3 gap-5">
+      <div class="community-channels grid md:grid-cols-3 gap-5">
         <ChronicleFrame tag="article" ornate>
           <h3 class="text-[1.04rem] font-semibold text-ivory mb-3">{{ t('community.addrTitle') }}</h3>
           <ul class="clean-list text-[0.9rem]">
@@ -68,7 +68,7 @@
         </ChronicleFrame>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-5">
+      <div class="community-rules grid md:grid-cols-2 gap-5">
         <ChronicleFrame tag="article" ornate>
           <h3 class="text-[1.05rem] font-semibold text-ivory mb-3">{{ t('community.rulesTitle') }}</h3>
           <ul class="clean-list text-[0.9rem]">
@@ -96,4 +96,10 @@ const { t } = useI18n()
 const { assetUrl } = useAssetUrl()
 
 useHead({ title: 'Community & Official Links: AMORFATI' })
+
+const communityRootRef = ref<HTMLElement | null>(null)
+useChronicleMotion(communityRootRef, ({ revealOnScroll }) => {
+  revealOnScroll('.community-channels', '.community-channels article', { y: 18, duration: 0.58, stagger: 0.08 })
+  revealOnScroll('.community-rules', '.community-rules article', { y: 18, duration: 0.58, stagger: 0.08 })
+})
 </script>
