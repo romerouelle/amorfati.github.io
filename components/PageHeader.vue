@@ -9,13 +9,13 @@
     <div class="subpage-scrim" aria-hidden="true" />
     <div class="relative z-10 w-[min(1180px,calc(100%-40px))] mx-auto">
       <nav class="flex flex-wrap items-center gap-2 text-[0.82rem] text-muted mb-3" aria-label="Breadcrumb">
-        <NuxtLink to="/" class="text-mist hover:text-amber-light">{{ t('common.home') }}</NuxtLink>
-        <span aria-hidden="true">&rsaquo;</span>
-        <NuxtLink v-if="parentTo && parentLabel" :to="parentTo" class="text-mist hover:text-amber-light">
+        <NuxtLink to="/" class="text-mist hover:text-amber-light font-semibold">{{ t('common.home') }}</NuxtLink>
+        <NavIcon name="chevron-right" :size="13" class="text-muted/70" />
+        <NuxtLink v-if="parentTo && parentLabel" :to="parentTo" class="text-mist hover:text-amber-light font-semibold">
           {{ parentLabel }}
         </NuxtLink>
-        <span v-if="parentTo && parentLabel" aria-hidden="true">&rsaquo;</span>
-        <span class="text-ivory">{{ crumb }}</span>
+        <NavIcon v-if="parentTo && parentLabel" name="chevron-right" :size="13" class="text-muted/70" />
+        <span class="text-ivory font-semibold">{{ crumb }}</span>
       </nav>
 
       <div v-if="eyebrow" class="chronicle-eyebrow mb-2.5">{{ eyebrow }}</div>

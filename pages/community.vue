@@ -81,8 +81,9 @@
         <ChronicleFrame tag="article" ornate>
           <h3 class="text-[1.05rem] font-semibold text-ivory mb-3">{{ t('community.bugTitle') }}</h3>
           <p class="text-mist text-[0.9rem] mb-5">{{ t('community.bugBody') }}</p>
-          <NuxtLink to="/wiki#11-troubleshooting" class="btn-slate">
-            {{ t('community.bugCta') }}
+          <NuxtLink to="/wiki#11-troubleshooting" class="btn-slate font-semibold">
+            <span>{{ t('community.bugCta') }}</span>
+            <NavIcon name="arrow-right" :size="15" />
           </NuxtLink>
         </ChronicleFrame>
       </div>

@@ -74,8 +74,8 @@
     "langSwitched": "Language switched to English"
   },
   "common": {
-    "prev": "‹ Previous",
-    "next": "Next ›",
+    "prev": "Previous",
+    "next": "Next",
     "prevAria": "Previous pillar",
     "nextAria": "Next pillar",
     "dotsAria": "Slide indicators",
@@ -253,20 +253,20 @@
     "identityTitle": "Player Identity: Race, Class & Party",
     "raceCardTitle": "3 Core Races",
     "raceCardDesc": "Each race grants distinct passive strengths and trade-offs displayed right beneath your nametag.",
-    "raceCardLink": "Race Details ›",
+    "raceCardLink": "Race Details",
     "classCardTitle": "9 Combat & Craft Classes",
     "classCardDescHtml": "Three RPG specialization paths from ValhallaRaces. Choose which badge displays in TAB &amp; chat via <code>/classdisplay</code>.",
-    "classCardLink": "Class Details ›",
+    "classCardLink": "Class Details",
     "partyCardTitle": "Party System",
     "partyCardDescHtml": "Form a crew with <code>/party create</code>, share combat EXP, and compete for Top Party in the Lobby.",
-    "partyCardLink": "Party Details ›",
+    "partyCardLink": "Party Details",
     "skillTitle": "What Happens When You Level ValhallaMMO Skills?",
     "skillP1Html": "AMORFATI runs <strong>14 ValhallaMMO Skills</strong> (<code>Power</code> up to Lv.256 + 13 core skills up to Lv.100). Every level-up directly boosts your character &mdash; unlocking <strong>Skill Points</strong> for perks, <strong>damage &amp; attack speed</strong>, <strong>higher-quality smithing/enchanting/potions</strong>, and <strong>richer yields from mining, farming, fishing, digging, and woodcutting</strong>.",
     "skillP2Html": "<strong>Why does Lv.0 feel tougher than vanilla?</strong> Several starter skills open with mild penalties (such as Mining <code>-15%</code> drops, Heavy/Light Weapons <code>-30%</code> damage, Archery <code>-20%</code> bow damage) so leveling genuinely matters. Past Lv.15–60, you surpass vanilla strength!",
-    "skillCta": "View Full Race, Class & 14-Skill Tables →",
+    "skillCta": "View Full Race, Class & 14-Skill Tables",
     "worldTitle": "Custom World: Biomes, Structures & 182 Enchantments",
     "worldPHtml": "The Overworld, Nether, and End have been overhauled with <strong>custom biomes</strong>, hundreds of <strong>structures &amp; dungeons</strong>, and <strong>182 active custom enchantments</strong> (Timber, Veinminer, Bleed, Chain Lightning, and more) &mdash; zero client mods required.",
-    "worldCta": "Explore Custom World & Enchants →",
+    "worldCta": "Explore Custom World & Enchants",
     "vipTitle": "VIP Rank Perks & Server Feature Status",
     "thVipBenefit": "VIP Perk",
     "thNormal": "Standard Player",
@@ -304,7 +304,7 @@
     "rule3": "Keep chat respectful between PC and Mobile players across every community channel.",
     "bugTitle": "Bug Reports & Troubleshooting",
     "bugBody": "Check our Wiki troubleshooting guide first, then include your username, platform (Java/Bedrock), and screenshots when reporting on Discord or WhatsApp.",
-    "bugCta": "Open Troubleshooting Wiki →"
+    "bugCta": "Open Troubleshooting Wiki"
   },
   "updates": {
     "crumb": "Updates & Patch Notes",
@@ -550,7 +550,7 @@
     "extraMobsLabel": "Mobs & Spawn Rules",
     "encBannerTitle": "Official Enchantment Encyclopedia (314 Verified Definitions)",
     "encBannerBody": "Explore the full cross-source catalog (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) with live search, status filters, compatibility matrix, and duplicate-effect audit.",
-    "encBannerCta": "Open Enchantment Encyclopedia →"
+    "encBannerCta": "Open Enchantment Encyclopedia"
   },
   "enc": {
     "crumbHome": "Home",

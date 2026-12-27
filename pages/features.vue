@@ -54,7 +54,8 @@
           <p class="text-mist text-[0.95rem] mb-3" v-html="t('features.skillP1Html')" />
           <p class="text-mist text-[0.95rem] mb-5" v-html="t('features.skillP2Html')" />
           <NuxtLink to="/wiki#02-player-progression" class="btn-amber">
-            {{ t('features.skillCta') }}
+            <span>{{ t('features.skillCta') }}</span>
+            <NavIcon name="arrow-right" :size="15" />
           </NuxtLink>
         </ChronicleFrame>
       </section>
@@ -65,7 +66,8 @@
         <ChronicleFrame ornate accent-left>
           <p class="text-mist text-[0.95rem] mb-5" v-html="t('features.worldPHtml')" />
           <NuxtLink to="/wiki#13-custom-content" class="btn-amber">
-            {{ t('features.worldCta') }}
+            <span>{{ t('features.worldCta') }}</span>
+            <NavIcon name="arrow-right" :size="15" />
           </NuxtLink>
         </ChronicleFrame>
       </section>

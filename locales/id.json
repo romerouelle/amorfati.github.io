@@ -74,8 +74,8 @@
     "langSwitched": "Bahasa diubah ke Bahasa Indonesia"
   },
   "common": {
-    "prev": "‹ Sebelumnya",
-    "next": "Berikutnya ›",
+    "prev": "Sebelumnya",
+    "next": "Berikutnya",
     "prevAria": "Pilar sebelumnya",
     "nextAria": "Pilar berikutnya",
     "dotsAria": "Indikator slide",
@@ -253,20 +253,20 @@
     "identityTitle": "Identitas Pemain: Race, Class & Party",
     "raceCardTitle": "3 Ras Utama",
     "raceCardDesc": "Masing-masing membawa keunggulan & kelemahan pasif yang tampil langsung pada belowname pemain.",
-    "raceCardLink": "Detail Ras ›",
+    "raceCardLink": "Detail Ras",
     "classCardTitle": "9 Class Tempur",
     "classCardDescHtml": "Tiga cabang spesialisasi RPG dari ValhallaRaces. Atur badge tampilannya di TAB &amp; chat lewat <code>/classdisplay</code>.",
-    "classCardLink": "Detail Class ›",
+    "classCardLink": "Detail Class",
     "partyCardTitle": "Sistem Regu Party",
     "partyCardDescHtml": "Bentuk kru lewat <code>/party create</code>, bagi EXP pertempuran, dan bersaing di papan peringkat Top Party Lobby.",
-    "partyCardLink": "Detail Party ›",
+    "partyCardLink": "Detail Party",
     "skillTitle": "Apa yang Terjadi Saat Menaikkan Skill ValhallaMMO?",
     "skillP1Html": "Server AMORFATI mengaktifkan <strong>14 Skill ValhallaMMO</strong> (<code>Power</code> hingga Lv.256 + 13 skill utama hingga Lv.100). Setiap kali skill naik level, stat karaktermu meningkat langsung &mdash; mulai dari <strong>Skill Point</strong> untuk membuka perk, <strong>damage &amp; attack speed</strong>, <strong>kualitas tempaan/enchant/potion</strong>, hingga <strong>bonus hasil mining, farming, fishing, digging, &amp; woodcutting</strong>.",
     "skillP2Html": "<strong>Kenapa Lv.0 terasa lebih berat dari vanilla?</strong> Beberapa skill awal dimulai dengan penalti ringan (misal Mining <code>-15%</code> drops, Heavy/Light Weapons <code>-30%</code> damage, Archery <code>-20%</code> bow damage) agar progres level benar-benar terasa. Di atas Lv.15–60, karaktermu melampaui kekuatan vanilla!",
-    "skillCta": "Buka Tabel Lengkap Race, Class & 14 Skill →",
+    "skillCta": "Buka Tabel Lengkap Race, Class & 14 Skill",
     "worldTitle": "Dunia Kustom: Biome, Struktur & 182 Enchantment",
     "worldPHtml": "Overworld, Nether, dan End telah dirombak dengan <strong>custom biome</strong>, ratusan <strong>struktur &amp; dungeon</strong>, serta <strong>182 custom enchantment aktif</strong> (Timber, Veinminer, Bleed, Chain Lightning, dan banyak lagi) &mdash; semuanya tanpa perlu mod di sisi pemain.",
-    "worldCta": "Jelajahi Custom World & Enchants →",
+    "worldCta": "Jelajahi Custom World & Enchants",
     "vipTitle": "Keuntungan Rank VIP & Status Fitur Server",
     "thVipBenefit": "Keuntungan VIP",
     "thNormal": "Pemain Normal",
@@ -304,7 +304,7 @@
     "rule3": "Jaga ketertiban chat antara pemain PC dan Mobile di semua kanal komunitas.",
     "bugTitle": "Pelaporan Bug & Troubleshooting",
     "bugBody": "Cek daftar solusi cepat pada Wiki terlebih dahulu, lalu sertakan username, platform (Java/Bedrock), serta tangkapan layar saat melapor di Discord atau WhatsApp resmi.",
-    "bugCta": "Buka Troubleshooting Wiki →"
+    "bugCta": "Buka Troubleshooting Wiki"
   },
   "updates": {
     "crumb": "Updates & Patch Notes",
@@ -550,7 +550,7 @@
     "extraMobsLabel": "Mobs & Spawn Rules",
     "encBannerTitle": "Enchantment Encyclopedia Resmi (314 Definisi Terverifikasi)",
     "encBannerBody": "Buka katalog lengkap lintas sumber (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) lengkap dengan pencarian, filter status, matriks kompatibilitas, dan audit duplikasi efek.",
-    "encBannerCta": "Buka Enchantment Encyclopedia →"
+    "encBannerCta": "Buka Enchantment Encyclopedia"
   },
   "enc": {
     "crumbHome": "Home",
