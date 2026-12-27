@@ -54,7 +54,9 @@
     "join": "Cara Gabung",
     "language": "Bahasa",
     "langSwitcherAria": "Pilih bahasa website",
-    "menuAria": "Buka menu navigasi"
+    "menuAria": "Buka menu navigasi",
+    "menuLabel": "Menu",
+    "skipToContent": "Lewati ke konten utama"
   },
   "footer": {
     "portLabel": "Port",

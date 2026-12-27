@@ -1,0 +1,396 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   AMORFATI — "A Song of Tide and Amber"
+   LOCKED DISPLAY FONT: Cinzel (weights 500, 600, 700) — exact original repo font
+   Metallic gold gradient preserved on AMORFATI, SEASON 2 • CHRONICLES, brand logo.
+   Palette: Abyssal Navy + Burnished Antique Gold/Amber + Misty Oceanic Teal.
+   ========================================================================== */
+
+:root {
+  --font-display: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  --bg-abyss: #070D17;
+  --bg-navy: #0E1B2B;
+  --bg-card: rgba(10, 18, 30, 0.82);
+  --bg-card-solid: #0A121E;
+  --bg-raised: #132238;
+
+  --gold-bright: #FFF3C4;
+  --gold-light: #E6C27A;
+  --gold-primary: #D4AF37;
+  --gold-dark: #9A7432;
+
+  --tide-deep: #1D3A4F;
+  --tide-slate: #3B6E8C;
+  --tide-mist: #7EB6CC;
+  --tide-teal: #5C8EA6;
+
+  --text-primary: #F4EFE6;
+  --text-secondary: #A9B7C6;
+  --text-muted: #8A9BB0;
+
+  --border-gold: rgba(212, 175, 55, 0.48);
+  --border-gold-hairline: rgba(212, 175, 55, 0.26);
+  --border-gold-inner: rgba(212, 175, 55, 0.09);
+  --border-subtle: rgba(169, 183, 198, 0.16);
+
+  --gradient-gold-text: linear-gradient(180deg, #FFF3C4 0%, #D8B05B 55%, #9E762E 100%);
+  --gradient-gold-btn: linear-gradient(180deg, #E8C77B 0%, #CFA646 52%, #A67B28 100%);
+
+  --nav-h-top: 76px;
+  --nav-h-scrolled: 64px;
+  --ease-tide: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  color-scheme: dark;
+  background-color: var(--bg-abyss);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg-abyss);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  font-variant-numeric: tabular-nums;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--tide-mist);
+  text-decoration: none;
+  transition: color 150ms var(--ease-tide);
+}
+a:hover {
+  color: var(--gold-light);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  color: var(--tide-mist);
+  background: rgba(29, 58, 79, 0.45);
+  padding: 2px 7px;
+  border-radius: 3px;
+  border: 1px solid rgba(59, 110, 140, 0.45);
+}
+
+kbd, .keycap {
+  font-family: var(--font-mono);
+  font-size: 0.74em;
+  color: var(--gold-light);
+  background: #0B1526;
+  padding: 2px 6px;
+  border-radius: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.42);
+}
+
+p {
+  text-wrap: pretty;
+}
+
+/* ==========================================================================
+   LOCKED DISPLAY TYPOGRAPHY (Cinzel + Metallic Gold Gradient)
+   ========================================================================== */
+.font-display-gold {
+  font-family: var(--font-display);
+  background: var(--gradient-gold-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-wrap: balance;
+}
+
+.chronicle-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+.chronicle-eyebrow::after {
+  content: '';
+  width: 28px;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.65), transparent);
+}
+
+.season-rule {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+.season-rule::before,
+.season-rule::after {
+  content: '';
+  width: 44px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.72), transparent);
+}
+
+/* ==========================================================================
+   CHRONICLE FRAME — Double-Hairline Antique Gold + Geometric Corner Ticks
+   ========================================================================== */
+.chronicle-panel {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold-hairline);
+  border-radius: 4px;
+  box-shadow:
+    inset 0 0 0 1px var(--border-gold-inner),
+    0 14px 36px rgba(2, 6, 14, 0.48);
+}
+
+.chronicle-panel-ornate {
+  background-image:
+    linear-gradient(to right, rgba(230, 194, 122, 0.62) 12px, transparent 12px),
+    linear-gradient(to bottom, rgba(230, 194, 122, 0.62) 12px, transparent 12px),
+    linear-gradient(to left, rgba(230, 194, 122, 0.62) 12px, transparent 12px),
+    linear-gradient(to bottom, rgba(230, 194, 122, 0.62) 12px, transparent 12px),
+    linear-gradient(to right, rgba(230, 194, 122, 0.62) 12px, transparent 12px),
+    linear-gradient(to top, rgba(230, 194, 122, 0.62) 12px, transparent 12px),
+    linear-gradient(to left, rgba(230, 194, 122, 0.62) 12px, transparent 12px),
+    linear-gradient(to top, rgba(230, 194, 122, 0.62) 12px, transparent 12px);
+  background-position:
+    top left, top left,
+    top right, top right,
+    bottom left, bottom left,
+    bottom right, bottom right;
+  background-size: 12px 1px, 1px 12px;
+  background-repeat: no-repeat;
+}
+
+/* ==========================================================================
+   BUTTONS — Burnished Gold Primary + Hairline Slate Secondary
+   ========================================================================== */
+.btn-amber {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 22px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 243, 196, 0.55);
+  background: var(--gradient-gold-btn);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 243, 196, 0.45),
+    inset 0 -1px 0 rgba(90, 62, 16, 0.5),
+    0 6px 20px rgba(7, 13, 23, 0.55);
+  color: #070D17;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  overflow: hidden;
+  transition: filter 160ms var(--ease-tide), transform 120ms var(--ease-tide), box-shadow 180ms var(--ease-tide);
+}
+.btn-amber::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 243, 196, 0.32) 50%, transparent 75%);
+  transform: translateX(-110%);
+  transition: transform 520ms var(--ease-tide);
+  pointer-events: none;
+}
+.btn-amber:hover {
+  filter: brightness(1.06);
+  color: #070D17;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 243, 196, 0.6),
+    0 8px 26px rgba(212, 175, 55, 0.22);
+}
+.btn-amber:hover::after {
+  transform: translateX(110%);
+}
+.btn-amber:active {
+  transform: scale(0.985);
+}
+
+.btn-slate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  background: rgba(14, 27, 43, 0.82);
+  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.08);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 160ms var(--ease-tide), background-color 160ms var(--ease-tide), color 160ms var(--ease-tide);
+}
+.btn-slate:hover {
+  border-color: rgba(230, 194, 122, 0.72);
+  background: rgba(22, 38, 58, 0.94);
+  color: var(--gold-light);
+}
+
+/* ==========================================================================
+   LISTS, TABLES, MEDALLIONS, SKIP LINK
+   ========================================================================== */
+.clean-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 9px;
+}
+.clean-list li {
+  position: relative;
+  padding-left: 16px;
+  color: var(--text-secondary);
+}
+.clean-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.68em;
+  width: 5px;
+  height: 5px;
+  transform: rotate(45deg);
+  background: var(--gold-primary);
+}
+.clean-list strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.mc-pixel {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 120;
+  padding: 10px 16px;
+  border-radius: 3px;
+  border: 1px solid var(--gold-primary);
+  background: var(--bg-abyss);
+  color: var(--gold-light);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: top 140ms var(--ease-tide);
+}
+.skip-link:focus {
+  top: 12px;
+}
+
+.status-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.status-dot::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.status-ok { color: #4ADE80; }
+.status-warn { color: #E6C27A; }
+.status-err { color: #F87171; }
+.status-dev { color: #A78BFA; }
+
+/* Table Wrap */
+.am-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 4px;
+  border: 1px solid var(--border-gold-hairline);
+  background: var(--bg-card-solid);
+}
+.am-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.89rem;
+}
+.am-table th,
+.am-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+.am-table th {
+  background: var(--bg-navy);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.am-table tr:last-child td {
+  border-bottom: none;
+}
+.am-table tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-amber::after {
+    display: none;
+  }
+}

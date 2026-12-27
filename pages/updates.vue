@@ -1,0 +1,333 @@
+<template>
+  <div>
+    <PageHeader
+      :crumb="t('updates.crumb')"
+      :title="t('updates.title')"
+      :lead="t('updates.lead')"
+      eyebrow="Chronicles Archive"
+    />
+
+    <div class="w-[min(1180px,calc(100%-40px))] mx-auto py-10">
+      <!-- Category Filter Bar -->
+      <div class="flex flex-wrap gap-2 mb-7" role="group" :aria-label="t('updates.filterAria')">
+        <button
+          v-for="cat in categories"
+          :key="cat.id"
+          type="button"
+          class="filter-pill"
+          :class="{ active: activeCat === cat.id }"
+          :aria-pressed="activeCat === cat.id ? 'true' : 'false'"
+          @click="activeCat = cat.id"
+        >
+          {{ t(cat.key) }}
+        </button>
+      </div>
+
+      <div class="grid gap-5">
+        <ChronicleFrame
+          v-for="patch in filteredPatches"
+          :key="patch.id"
+          tag="article"
+          ornate
+          :accent-left="patch.featured"
+        >
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div class="min-w-0">
+              <h2 class="text-[1.08rem] font-semibold text-ivory leading-snug">
+                {{ patch.rawTitle ? patch.rawTitle : t(patch.titleKey!) }}
+              </h2>
+              <div class="font-mono text-[0.76rem] text-muted mt-1">
+                {{ patch.rawMeta ? patch.rawMeta : t(patch.metaKey!) }}
+              </div>
+            </div>
+            <span class="status-dot status-ok whitespace-nowrap">
+              {{ patch.rawBadge ? patch.rawBadge : t(patch.badgeKey!) }}
+            </span>
+          </div>
+
+          <ul class="clean-list text-[0.91rem]">
+            <template v-if="patch.rawItems">
+              <li v-for="(html, i) in patch.rawItems" :key="i" v-html="html" />
+            </template>
+            <template v-else>
+              <li v-for="(item, i) in patch.items" :key="i" v-html="fixLinks(t(item.key))" />
+            </template>
+          </ul>
+        </ChronicleFrame>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+const { t } = useI18n()
+const { baseUrl } = useAssetUrl()
+
+useHead({ title: 'Updates & Patch Notes: AMORFATI' })
+
+type CatId = 'all' | 'economy' | 'combat' | 'visual' | 'bugfix'
+
+const activeCat = ref<CatId>('all')
+
+const categories: { id: CatId; key: string }[] = [
+  { id: 'all', key: 'updates.catAll' },
+  { id: 'economy', key: 'updates.catEconomy' },
+  { id: 'combat', key: 'updates.catCombat' },
+  { id: 'visual', key: 'updates.catVisual' },
+  { id: 'bugfix', key: 'updates.catBugfix' }
+]
+
+interface PatchEntry {
+  id: string
+  cats: CatId[]
+  featured?: boolean
+  rawTitle?: string
+  rawMeta?: string
+  rawBadge?: string
+  rawItems?: string[]
+  titleKey?: string
+  metaKey?: string
+  badgeKey?: string
+  items?: { key: string }[]
+}
+
+const patches: PatchEntry[] = [
+  {
+    id: 'c32',
+    featured: true,
+    cats: ['combat', 'economy', 'bugfix', 'visual'],
+    rawTitle: 'Chronicles // 32: Chief MMR -80%, Sell 40% + Ore 7×, BUG-006, Wither Skull & Bedrock Audit',
+    rawMeta: '2026-12-27 • MT 15:30 WIB • End Restored (LOCKED) • ValhallaMMO Lv.1000 • World Border 35k/15k',
+    rawBadge: 'Live Sekarang',
+    rawItems: [
+      '<strong>Chief V+ MMR -80% &amp; BUG-006 Fix:</strong> Mulai rank <strong>Chief V (330.000+ poin)</strong> hingga Conqueror, MMR kill mob berkurang <strong>80%</strong> (batas 25 hostile mob / cooldown 10 menit tetap aktif). Prioritas MMR Legendary diperbaiki (<strong>Zelvadia 5k–8k HP / 1.000 MMR</strong>, <strong>Stormrake 7k–10k HP / 1.500 MMR</strong>, <strong>Blue Dragon 700k HP / 500k MMR</strong>).',
+      '<strong>Rebalance Ekonomi 40% + Ore 7&times;:</strong> Rasio jual global diturunkan dari 70% ke <strong>40%</strong> (dihitung bersih dari baseline 100%, 0 exploit, <code>buy: -1</code> untuk ore), sinkron 100% di <code>/marketinfo</code>, <code>/checksell</code>, <code>/sell</code>, <code>/sellhand</code>, <code>/sellall</code> &amp; <code>/sellgui</code>.',
+      '<strong>Drop Wither Skeleton Skull:</strong> <strong>5%</strong> (Looting 0–5), <strong>7%–13%</strong> (Looting 6–9), dan <strong>15%</strong> (Looting 10+).',
+      '<strong>Audit &amp; Fix Cross-Play Bedrock + Visual:</strong> Fix double-open &amp; preview Chest Anvil Bedrock, drag/shift-click/updateInventory di <code>/enchanter</code>/<code>/tinkerer</code>/<code>/alchemist</code>, offhand Shield <strong>Hoe + Shovel + Axe</strong>, fix leak multi-jump Bedrock, carrier Ghast non-emissive (hapus siluet Phantom), &amp; skala Armor 3D <code>0.565</code>.',
+      '<strong>The End Restored (TETAP TERKUNCI):</strong> Dragon Fight State dipulihkan untuk Final Boss <strong>Ender Dragon 3.000.000 HP</strong> (kebal Peerless kecuali senjata admin), akses tetap terkunci penuh.',
+      '<strong>Staged (Restart Berikutnya):</strong> <strong>Sharpness + Smite</strong> diperbolehkan bersama di Anvil, Bedrock Chest Anvil, Drag &amp; Drop, dan <code>/alchemist</code>.'
+    ]
+  },
+  {
+    id: 'c30',
+    cats: ['economy', 'combat', 'visual', 'bugfix'],
+    titleKey: 'updates.pC30Title',
+    metaKey: 'updates.pC30Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC30Li1Html' },
+      { key: 'updates.pC30Li2Html' },
+      { key: 'updates.pC30Li3Html' },
+      { key: 'updates.pC30Li4Html' }
+    ]
+  },
+  {
+    id: 'c29',
+    cats: ['economy', 'combat', 'visual', 'bugfix'],
+    titleKey: 'updates.pC29Title',
+    metaKey: 'updates.pC29Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC29Li1Html' },
+      { key: 'updates.pC29Li2Html' },
+      { key: 'updates.pC29Li3Html' },
+      { key: 'updates.pC29Li4Html' }
+    ]
+  },
+  {
+    id: 'c28',
+    cats: ['economy', 'combat', 'visual', 'bugfix'],
+    titleKey: 'updates.pC28Title',
+    metaKey: 'updates.pC28Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC28Li1Html' },
+      { key: 'updates.pC28Li2Html' },
+      { key: 'updates.pC28Li3Html' },
+      { key: 'updates.pC28Li4Html' }
+    ]
+  },
+  {
+    id: 'c25',
+    cats: ['economy', 'combat', 'visual', 'bugfix'],
+    titleKey: 'updates.pC25Title',
+    metaKey: 'updates.pC25Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC25Li1Html' },
+      { key: 'updates.pC25Li2Html' },
+      { key: 'updates.pC25Li3Html' },
+      { key: 'updates.pC25Li4Html' }
+    ]
+  },
+  {
+    id: 'c24',
+    cats: ['economy', 'combat', 'visual', 'bugfix'],
+    titleKey: 'updates.pC24Title',
+    metaKey: 'updates.pC24Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC24Li1Html' },
+      { key: 'updates.pC24Li2Html' },
+      { key: 'updates.pC24Li3Html' },
+      { key: 'updates.pC24Li4Html' }
+    ]
+  },
+  {
+    id: 'c23',
+    cats: ['economy', 'combat', 'visual', 'bugfix'],
+    titleKey: 'updates.pC23Title',
+    metaKey: 'updates.pC23Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC23Li1Html' },
+      { key: 'updates.pC23Li2Html' },
+      { key: 'updates.pC23Li3Html' },
+      { key: 'updates.pC23Li4Html' }
+    ]
+  },
+  {
+    id: 'c21',
+    cats: ['combat', 'bugfix'],
+    titleKey: 'updates.pC21Title',
+    metaKey: 'updates.pC21Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC21Li1Html' },
+      { key: 'updates.pC21Li2Html' },
+      { key: 'updates.pC21Li3Html' },
+      { key: 'updates.pC21Li4Html' }
+    ]
+  },
+  {
+    id: 'c20',
+    cats: ['economy', 'combat', 'bugfix'],
+    titleKey: 'updates.pC20Title',
+    metaKey: 'updates.pC20Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC20Li1Html' },
+      { key: 'updates.pC20Li2Html' },
+      { key: 'updates.pC20Li3Html' },
+      { key: 'updates.pC20Li4Html' }
+    ]
+  },
+  {
+    id: 'c19',
+    cats: ['economy', 'combat', 'bugfix'],
+    titleKey: 'updates.pC19Title',
+    metaKey: 'updates.pC19Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.pC19Li1Html' },
+      { key: 'updates.pC19Li2Html' },
+      { key: 'updates.pC19Li3Html' }
+    ]
+  },
+  {
+    id: 'c17',
+    cats: ['economy', 'combat', 'visual', 'bugfix'],
+    titleKey: 'updates.p0Title',
+    metaKey: 'updates.p0Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.p0Li1Html' },
+      { key: 'updates.p0Li2Html' },
+      { key: 'updates.p0Li3Html' },
+      { key: 'updates.p0Li4Html' }
+    ]
+  },
+  {
+    id: 'c15',
+    cats: ['economy', 'combat', 'bugfix'],
+    titleKey: 'updates.p1Title',
+    metaKey: 'updates.p1Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.p1Li1Html' },
+      { key: 'updates.p1Li2Html' },
+      { key: 'updates.p1Li3Html' }
+    ]
+  },
+  {
+    id: 'c15m',
+    cats: ['economy', 'visual', 'bugfix'],
+    titleKey: 'updates.p2Title',
+    metaKey: 'updates.p2Meta',
+    badgeKey: 'updates.badgeLiveNow',
+    items: [
+      { key: 'updates.p2Li1Html' },
+      { key: 'updates.p2Li2Html' },
+      { key: 'updates.p2Li3Html' },
+      { key: 'updates.p2Li4Html' }
+    ]
+  },
+  {
+    id: 'c14',
+    cats: ['visual', 'bugfix'],
+    titleKey: 'updates.p3Title',
+    metaKey: 'updates.p3Meta',
+    badgeKey: 'updates.badgeLive',
+    items: [
+      { key: 'updates.p3Li1Html' },
+      { key: 'updates.p3Li2Html' }
+    ]
+  },
+  {
+    id: 'c13',
+    cats: ['economy', 'combat', 'bugfix'],
+    titleKey: 'updates.p4Title',
+    metaKey: 'updates.p4Meta',
+    badgeKey: 'updates.badgeAvailable',
+    items: [
+      { key: 'updates.p4Li1Html' },
+      { key: 'updates.p4Li2' }
+    ]
+  },
+  {
+    id: 'c11',
+    cats: ['visual', 'combat', 'bugfix'],
+    titleKey: 'updates.p5Title',
+    metaKey: 'updates.p5Meta',
+    badgeKey: 'updates.badgeAvailable',
+    items: [
+      { key: 'updates.p5Li1' },
+      { key: 'updates.p5Li2Html' }
+    ]
+  }
+]
+
+const filteredPatches = computed(() =>
+  activeCat.value === 'all'
+    ? patches
+    : patches.filter((p) => p.cats.includes(activeCat.value))
+)
+
+function fixLinks(html: string): string {
+  return html.replace(/href="\.\.\/wiki\//g, `href="${baseUrl.value}/wiki/`)
+}
+</script>
+
+<style scoped>
+.filter-pill {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  background: rgba(10, 18, 30, 0.82);
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 160ms var(--ease-tide), color 160ms var(--ease-tide), background-color 160ms var(--ease-tide);
+}
+.filter-pill:hover {
+  border-color: rgba(212, 175, 55, 0.48);
+  color: var(--text-primary);
+}
+.filter-pill.active {
+  border-color: var(--gold-primary);
+  background: rgba(212, 175, 55, 0.14);
+  color: var(--gold-light);
+}
+</style>

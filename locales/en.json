@@ -54,7 +54,9 @@
     "join": "How to Join",
     "language": "Language",
     "langSwitcherAria": "Select website language",
-    "menuAria": "Toggle navigation menu"
+    "menuAria": "Toggle navigation menu",
+    "menuLabel": "Menu",
+    "skipToContent": "Skip to main content"
   },
   "footer": {
     "portLabel": "Port",

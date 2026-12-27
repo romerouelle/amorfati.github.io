@@ -1,6 +1,6 @@
 # AMORFATI Website — Project Structure
 
-Website dibangun sebagai arsitektur statis Multi-Page terintegrasi pada **GitHub Pages** (`https://romerouelle.github.io/amorfati.github.io/`) dengan satu sumber desain (`assets/css/design-system.css` + `assets/js/site-shell.js`) dan satu sumber data server (`wiki/data/server-data.json`).
+Website dibangun sebagai arsitektur statis Multi-Page terintegrasi pada **GitHub Pages** (`https://larpip.github.io/Amorfati/`) dengan satu sumber desain (`assets/css/design-system.css` + `assets/js/site-shell.js`) dan satu sumber data server (`wiki/data/server-data.json`).
 
 ```text
 amorfati.github.io/
