@@ -99,14 +99,6 @@
         </button>
       </div>
     </div>
-
-    <!-- Scroll Reading Progress Hairline -->
-    <div
-      class="header-progress"
-      :class="{ 'is-visible': isScrolled && scrollProgress > 0.01 }"
-      :style="{ transform: `scaleX(${scrollProgress})` }"
-      aria-hidden="true"
-    />
   </header>
 
   <!-- Mobile Slide-Over Drawer -->
@@ -204,7 +196,6 @@ const { showToast } = useToast()
 const { assetUrl } = useAssetUrl()
 
 const isScrolled = ref(false)
-const scrollProgress = ref(0)
 const drawerOpen = ref(false)
 const burgerRef = ref<HTMLButtonElement | null>(null)
 const drawerCloseRef = ref<HTMLButtonElement | null>(null)
@@ -242,8 +233,6 @@ function closeDrawer(restoreFocus: boolean) {
 function onScroll() {
   const y = window.scrollY || 0
   isScrolled.value = y > 24
-  const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight)
-  scrollProgress.value = Math.min(1, Math.max(0, y / max))
 }
 
 function onKeydown(ev: KeyboardEvent) {
@@ -490,22 +479,6 @@ onBeforeUnmount(() => {
 }
 .burger-label {
   display: inline;
-}
-
-.header-progress {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -1px;
-  height: 1.5px;
-  background: linear-gradient(90deg, var(--tide-slate), var(--gold-primary), var(--gold-bright));
-  transform-origin: 0 50%;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 180ms var(--ease-tide);
-}
-.header-progress.is-visible {
-  opacity: 0.9;
 }
 
 /* Mobile Slide-Over Drawer */

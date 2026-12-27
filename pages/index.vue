@@ -1,6 +1,6 @@
 <template>
-  <div>
-    <!-- HERO — Architectural Tide & Amber Poster Frame -->
+  <div ref="homeRootRef">
+    <!-- HERO — Clean, Open Atmospheric Composition (No Outer Box Frame) -->
     <section class="hero-stage" ref="heroRef">
       <div
         class="hero-bg"
@@ -9,37 +9,35 @@
       />
       <div class="hero-scrim" aria-hidden="true" />
 
-      <div class="hero-poster-frame">
-        <div class="hero-content">
-          <img
-            :src="assetUrl('assets/img/amorfati-logo.png')"
-            :alt="t('nav.logoAlt')"
-            width="86"
-            height="74"
-            class="mx-auto mb-5 hero-anim"
-          />
+      <div class="hero-open-wrap">
+        <img
+          :src="assetUrl('assets/img/amorfati-logo.png')"
+          :alt="t('nav.logoAlt')"
+          width="88"
+          height="76"
+          class="mx-auto mb-5 hero-anim"
+        />
 
-          <div class="season-rule mb-4 hero-anim">
-            {{ t('home.tagline') }}
-          </div>
+        <div class="season-rule mb-4 hero-anim">
+          {{ t('home.tagline') }}
+        </div>
 
-          <!-- LOCKED Cinzel Display Font + Metallic Gold Gradient -->
-          <h1 class="hero-title font-display-gold hero-anim">
-            AMORFATI
-          </h1>
+        <!-- LOCKED Cinzel Display Font + Metallic Gold Gradient -->
+        <h1 class="hero-title font-display-gold hero-anim">
+          AMORFATI
+        </h1>
 
-          <p class="mt-4 max-w-[580px] mx-auto text-[1.03rem] sm:text-[1.1rem] leading-relaxed text-ivory/95 hero-anim">
-            {{ t('home.subtitle').replace(' — ', ': ') }}
-          </p>
+        <p class="mt-4 max-w-[580px] mx-auto text-[1.03rem] sm:text-[1.12rem] leading-relaxed text-ivory/95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] hero-anim">
+          {{ t('home.subtitle').replace(' — ', ': ') }}
+        </p>
 
-          <div class="mt-8 flex flex-wrap items-center justify-center gap-3 hero-anim">
-            <NuxtLink to="/wiki" class="btn-amber">
-              {{ t('home.ctaWiki') }}
-            </NuxtLink>
-            <NuxtLink to="/guide" class="btn-slate">
-              {{ t('home.ctaJoin') }}
-            </NuxtLink>
-          </div>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 hero-anim">
+          <NuxtLink to="/wiki" class="btn-amber">
+            {{ t('home.ctaWiki') }}
+          </NuxtLink>
+          <NuxtLink to="/guide" class="btn-slate">
+            {{ t('home.ctaJoin') }}
+          </NuxtLink>
         </div>
       </div>
 
@@ -54,27 +52,30 @@
     <!-- Integrated Server Connection Plaque -->
     <ServerConnectBar />
 
-    <!-- Our World Narrative Band -->
+    <!-- Our World Narrative Band (GSAP ScrollTrigger reveal) -->
     <section class="ocean-band">
       <div class="ocean-sheen" aria-hidden="true" />
-      <div class="relative z-10 w-[min(1180px,calc(100%-40px))] mx-auto pt-16 pb-10 text-center">
-        <div class="chronicle-eyebrow">{{ t('home.ourWorld') }}</div>
+      <div
+        ref="ourWorldRef"
+        class="relative z-10 w-[min(1180px,calc(100%-40px))] mx-auto pt-16 pb-10 text-center"
+      >
+        <div class="chronicle-eyebrow our-world-item">{{ t('home.ourWorld') }}</div>
         <p
-          class="mt-4 max-w-[780px] mx-auto text-[clamp(1.18rem,0.95rem+1.1vw,1.62rem)] leading-[1.5] font-medium text-ivory"
+          class="our-world-item mt-4 max-w-[780px] mx-auto text-[clamp(1.18rem,0.95rem+1.1vw,1.62rem)] leading-[1.5] font-medium text-ivory"
           v-html="t('home.narrativeHtml')"
         />
         <NuxtLink
           to="/about"
-          class="inline-flex items-center gap-2 mt-6 text-[0.84rem] font-semibold tracking-[0.12em] uppercase text-amber-light hover:text-amber-bright"
+          class="our-world-item inline-flex items-center gap-2 mt-6 text-[0.84rem] font-semibold tracking-[0.12em] uppercase text-amber-light hover:text-amber-bright transition-colors"
         >
           <span>{{ t('home.diveStory') }}</span>
           <span aria-hidden="true">&raquo;</span>
         </NuxtLink>
       </div>
 
-      <!-- 5 Pillars Focus Carousel -->
-      <div class="relative z-10 w-[min(1180px,calc(100%-40px))] mx-auto pt-6 pb-20">
-        <div class="text-center max-w-[620px] mx-auto mb-8">
+      <!-- 5 Pillars Spotlight Auto-Loop Carousel -->
+      <div class="relative z-10 w-full max-w-[1380px] mx-auto pt-6 pb-20 px-3 sm:px-6">
+        <div class="text-center max-w-[620px] mx-auto mb-6">
           <h2 class="font-display text-[clamp(1.45rem,1.1rem+1.4vw,2rem)] font-medium text-ivory">
             {{ t('home.pillarsHeading') }}
           </h2>
@@ -84,15 +85,17 @@
         <DiveCarousel
           :items="pillarItems"
           :initial-index="1"
+          :auto-play="true"
+          :interval-ms="4800"
           :aria-label="t('home.pillarsTablistAria')"
         />
       </div>
     </section>
 
-    <!-- Featured Update & Alternating Showcases -->
+    <!-- 3 Alternating Showcase Blocks (GSAP ScrollTrigger reveal) -->
     <section class="w-[min(1180px,calc(100%-40px))] mx-auto py-16">
-      <article class="chronicle-panel chronicle-panel-ornate overflow-hidden grid lg:grid-cols-[1.35fr_1fr] mb-8">
-        <div class="min-h-[260px] lg:min-h-[320px] bg-abyss-navy">
+      <article class="showcase-block chronicle-panel chronicle-panel-ornate overflow-hidden grid lg:grid-cols-[1.35fr_1fr] mb-8">
+        <div class="showcase-media min-h-[260px] lg:min-h-[320px] bg-abyss-navy overflow-hidden">
           <img
             :src="assetUrl('assets/img/old/demo-image-02.jpg')"
             :alt="t('home.featAlt')"
@@ -103,7 +106,7 @@
             class="w-full h-full object-cover"
           />
         </div>
-        <div class="p-7 sm:p-9 flex flex-col justify-center border-t-[3px] lg:border-t-0 lg:border-l-[3px] border-amber-gold">
+        <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center border-t-[3px] lg:border-t-0 lg:border-l-[3px] border-amber-gold">
           <div class="chronicle-eyebrow mb-2">Chronicles // 15</div>
           <h2 class="font-display text-[1.45rem] sm:text-[1.6rem] font-medium text-ivory leading-snug">
             {{ t('home.featTitle') }}
@@ -120,8 +123,8 @@
         </div>
       </article>
 
-      <div class="chronicle-panel overflow-hidden grid md:grid-cols-2">
-        <div class="min-h-[240px] md:min-h-[290px]">
+      <div class="showcase-block chronicle-panel overflow-hidden grid md:grid-cols-2">
+        <div class="showcase-media min-h-[240px] md:min-h-[290px] overflow-hidden">
           <img
             :src="assetUrl('assets/img/backdrop-harbor.jpg')"
             :alt="t('home.split1Alt')"
@@ -132,7 +135,7 @@
             class="w-full h-full object-cover"
           />
         </div>
-        <div class="p-7 sm:p-9 flex flex-col justify-center">
+        <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center">
           <h3 class="font-display text-[1.32rem] font-medium text-ivory">
             {{ t('home.split1Title') }}
           </h3>
@@ -146,8 +149,8 @@
         </div>
       </div>
 
-      <div class="chronicle-panel overflow-hidden grid md:grid-cols-2 border-t-0">
-        <div class="p-7 sm:p-9 flex flex-col justify-center order-2 md:order-1">
+      <div class="showcase-block chronicle-panel overflow-hidden grid md:grid-cols-2 border-t-0">
+        <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center order-2 md:order-1">
           <h3 class="font-display text-[1.32rem] font-medium text-ivory">
             {{ t('home.split2Title') }}
           </h3>
@@ -159,7 +162,7 @@
             </NuxtLink>
           </div>
         </div>
-        <div class="min-h-[240px] md:min-h-[290px] order-1 md:order-2">
+        <div class="showcase-media min-h-[240px] md:min-h-[290px] order-1 md:order-2 overflow-hidden">
           <img
             :src="assetUrl('assets/img/old/bg-signup.jpg')"
             :alt="t('home.split2Alt')"
@@ -173,7 +176,7 @@
       </div>
     </section>
 
-    <!-- Wiki Directory -->
+    <!-- Wiki Directory (Elevated Interactive Row Hover) -->
     <section class="w-[min(1180px,calc(100%-40px))] mx-auto py-8 pb-20">
       <div class="flex flex-wrap items-end justify-between gap-4 pb-4 mb-6 border-b border-[rgba(212,175,55,0.2)]">
         <div>
@@ -185,18 +188,19 @@
         <NuxtLink to="/wiki" class="btn-slate">{{ t('home.dirSearchCta') }}</NuxtLink>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-x-10">
+      <div class="grid md:grid-cols-2 gap-x-8">
         <NuxtLink
           v-for="dir in wikiDirs"
           :key="dir.num"
           :to="dir.to"
-          class="group grid grid-cols-[40px_minmax(0,1fr)] gap-3 py-4 border-b border-[rgba(169,183,198,0.12)] hover:border-[rgba(212,175,55,0.34)] transition-colors"
+          class="wiki-dir-row"
         >
-          <span class="font-mono text-[0.8rem] font-medium text-amber-light pt-0.5">{{ dir.num }}</span>
-          <span>
-            <span class="block font-medium text-ivory group-hover:text-amber-light transition-colors">{{ t(dir.titleKey) }}</span>
-            <span class="block text-[0.85rem] text-muted mt-0.5">{{ t(dir.descKey) }}</span>
+          <span class="wiki-dir-num">{{ dir.num }}</span>
+          <span class="min-w-0">
+            <span class="wiki-dir-title">{{ t(dir.titleKey) }}</span>
+            <span class="wiki-dir-desc">{{ t(dir.descKey) }}</span>
           </span>
+          <span class="wiki-dir-arrow" aria-hidden="true">&rarr;</span>
         </NuxtLink>
       </div>
     </section>
@@ -224,19 +228,23 @@
       </div>
     </section>
 
-    <!-- Address / Community / Vote Trio -->
+    <!-- 3 Bottom Info Cards (Elevated Hover & Focus-Within) -->
     <section class="w-[min(1180px,calc(100%-40px))] mx-auto pt-14">
       <div class="grid md:grid-cols-3 gap-5">
-        <ChronicleFrame ornate>
-          <h3 class="text-[1rem] font-semibold text-ivory mb-3">{{ t('home.addrTitle') }}</h3>
-          <p class="text-mist text-[0.9rem] mb-2">Java: <code>amorfati.raznar.net</code></p>
-          <p class="text-mist text-[0.9rem]">Bedrock: <code>amorfati.raznar.net</code> (Port <code>19132</code>)</p>
-        </ChronicleFrame>
+        <article class="info-card chronicle-panel chronicle-panel-ornate">
+          <h3 class="info-card-title">{{ t('home.addrTitle') }}</h3>
+          <p class="text-mist text-[0.9rem] mb-2.5">
+            Java: <code class="info-code">amorfati.raznar.net</code>
+          </p>
+          <p class="text-mist text-[0.9rem]">
+            Bedrock: <code class="info-code">amorfati.raznar.net</code> (Port <code class="info-code">19132</code>)
+          </p>
+        </article>
 
-        <ChronicleFrame ornate>
-          <h3 class="text-[1rem] font-semibold text-ivory mb-3">{{ t('home.commTitle') }}</h3>
-          <p class="text-mist text-[0.9rem]" v-html="t('home.commBodyHtml')" />
-          <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="inline-block mt-3" aria-label="QR Code Linktree AMORFATI">
+        <article class="info-card chronicle-panel chronicle-panel-ornate">
+          <h3 class="info-card-title">{{ t('home.commTitle') }}</h3>
+          <p class="text-mist text-[0.9rem] info-links" v-html="t('home.commBodyHtml')" />
+          <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="info-qr-link inline-block mt-3" aria-label="QR Code Linktree AMORFATI">
             <img
               :src="assetUrl('assets/img/qr-linktree.svg')"
               :alt="t('home.qrAlt')"
@@ -247,15 +255,17 @@
               class="w-[88px] h-[88px] p-1.5 bg-white rounded-[3px]"
             />
           </a>
-        </ChronicleFrame>
+        </article>
 
-        <ChronicleFrame ornate>
-          <h3 class="text-[1rem] font-semibold text-ivory mb-3">{{ t('home.voteTitle') }}</h3>
-          <p class="text-mist text-[0.9rem] mb-4">{{ t('home.voteBody') }}</p>
-          <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-slate">
-            {{ t('home.voteCta') }}
-          </a>
-        </ChronicleFrame>
+        <article class="info-card chronicle-panel chronicle-panel-ornate flex flex-col">
+          <h3 class="info-card-title">{{ t('home.voteTitle') }}</h3>
+          <p class="text-mist text-[0.9rem] mb-5 flex-1">{{ t('home.voteBody') }}</p>
+          <div>
+            <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-slate info-vote-btn">
+              {{ t('home.voteCta') }}
+            </a>
+          </div>
+        </article>
       </div>
     </section>
   </div>
@@ -266,7 +276,9 @@ import type { CarouselItem } from '~/components/DiveCarousel.vue'
 
 const { t } = useI18n()
 const { assetUrl } = useAssetUrl()
+const homeRootRef = ref<HTMLElement | null>(null)
 const heroRef = ref<HTMLElement | null>(null)
+const ourWorldRef = ref<HTMLElement | null>(null)
 
 useHead({
   title: 'AMORFATI: A Song of Tide and Amber'
@@ -276,6 +288,7 @@ const pillarItems = computed<CarouselItem[]>(() => [
   {
     num: '01',
     code: 'WORLD',
+    icon: 'compass',
     title: t('home.pillar1Title'),
     tag: t('home.pillar1Tag'),
     descHtml: t('home.pillar1Desc'),
@@ -285,6 +298,7 @@ const pillarItems = computed<CarouselItem[]>(() => [
   {
     num: '02',
     code: 'RPG',
+    icon: 'sword',
     title: t('home.pillar2Title'),
     tag: t('home.pillar2Tag'),
     descHtml: t('home.pillar2DescHtml'),
@@ -294,6 +308,7 @@ const pillarItems = computed<CarouselItem[]>(() => [
   {
     num: '03',
     code: 'ECON',
+    icon: 'sparkles',
     title: t('home.pillar3Title'),
     tag: t('home.pillar3Tag'),
     descHtml: t('home.pillar3DescHtml'),
@@ -303,6 +318,7 @@ const pillarItems = computed<CarouselItem[]>(() => [
   {
     num: '04',
     code: 'VOICE',
+    icon: 'voice',
     title: t('home.pillar4Title'),
     tag: t('home.pillar4Tag'),
     descHtml: t('home.pillar4DescHtml'),
@@ -312,6 +328,7 @@ const pillarItems = computed<CarouselItem[]>(() => [
   {
     num: '05',
     code: 'BOSS',
+    icon: 'skull',
     title: t('home.pillar5Title'),
     tag: t('home.pillar5Tag'),
     descHtml: t('home.pillar5Desc'),
@@ -332,28 +349,101 @@ const wikiDirs = [
   { num: 'RP', to: '/wiki#downloads-resourcepack', titleKey: 'home.dirRpTitle', descKey: 'home.dirRpDesc' }
 ]
 
+let gsapCtx: { revert: () => void } | null = null
+
 onMounted(async () => {
   if (!import.meta.client) return
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  if (!homeRootRef.value) return
+
   const { gsap } = await import('gsap')
-  if (!heroRef.value) return
-  const items = heroRef.value.querySelectorAll('.hero-anim')
-  gsap.fromTo(
-    items,
-    { opacity: 0, y: 18 },
-    { opacity: 1, y: 0, duration: 0.72, stagger: 0.08, ease: 'power3.out', clearProps: 'transform' }
-  )
+  const { ScrollTrigger } = await import('gsap/ScrollTrigger')
+  gsap.registerPlugin(ScrollTrigger)
+
+  gsapCtx = gsap.context(() => {
+    // 1. Hero opening entrance
+    if (heroRef.value) {
+      gsap.from(heroRef.value.querySelectorAll('.hero-anim'), {
+        opacity: 0,
+        y: 18,
+        duration: 0.72,
+        stagger: 0.08,
+        ease: 'power3.out',
+        clearProps: 'opacity,transform'
+      })
+    }
+
+    // 2. "Our World" ScrollTrigger staggered reveal
+    if (ourWorldRef.value) {
+      gsap.from(ourWorldRef.value.querySelectorAll('.our-world-item'), {
+        opacity: 0,
+        y: 22,
+        duration: 0.68,
+        stagger: 0.12,
+        ease: 'power2.out',
+        clearProps: 'opacity,transform',
+        scrollTrigger: {
+          trigger: ourWorldRef.value,
+          start: 'top 84%',
+          once: true
+        }
+      })
+    }
+
+    // 3. 3 Alternating Showcase Blocks ScrollTrigger reveals
+    const blocks = gsap.utils.toArray<HTMLElement>('.showcase-block')
+    blocks.forEach((block) => {
+      const media = block.querySelector('.showcase-media')
+      const copy = block.querySelector('.showcase-copy')
+      const tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: block,
+          start: 'top 85%',
+          once: true
+        }
+      })
+      if (media) {
+        tl.from(media, {
+          opacity: 0,
+          y: 20,
+          scale: 0.985,
+          duration: 0.62,
+          ease: 'power2.out',
+          clearProps: 'opacity,transform'
+        })
+      }
+      if (copy) {
+        tl.from(
+          copy,
+          {
+            opacity: 0,
+            y: 20,
+            duration: 0.58,
+            ease: 'power2.out',
+            clearProps: 'opacity,transform'
+          },
+          '-=0.42'
+        )
+      }
+    })
+  }, homeRootRef.value)
+})
+
+onUnmounted(() => {
+  gsapCtx?.revert()
+  gsapCtx = null
 })
 </script>
 
 <style scoped>
+/* OPEN HERO — no outer box or rectangular border */
 .hero-stage {
   position: relative;
   min-height: min(84dvh, 760px);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: calc(var(--nav-h-top) + 28px) 16px 84px;
+  padding: calc(var(--nav-h-top) + 32px) 20px 88px;
   overflow: hidden;
 }
 
@@ -369,31 +459,25 @@ onMounted(async () => {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 50% 42%, rgba(14, 27, 43, 0.22) 0%, rgba(7, 13, 23, 0.62) 72%),
-    linear-gradient(180deg, rgba(7, 13, 23, 0.56) 0%, rgba(7, 13, 23, 0.28) 42%, rgba(7, 13, 23, 0.92) 94%, #070D17 100%);
+    radial-gradient(ellipse at 50% 42%, rgba(7, 13, 23, 0.2) 0%, rgba(7, 13, 23, 0.56) 72%),
+    linear-gradient(180deg, rgba(7, 13, 23, 0.54) 0%, rgba(7, 13, 23, 0.26) 44%, rgba(7, 13, 23, 0.92) 94%, #070D17 100%);
 }
 
-/* Architectural Poster Frame — NO crosshair +, NO heavy black box */
-.hero-poster-frame {
+.hero-open-wrap {
   position: relative;
   z-index: 2;
-  width: min(880px, 100%);
-  padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px);
-  border: 1px solid rgba(212, 175, 55, 0.28);
-  border-radius: 6px;
-  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.08);
-  background: radial-gradient(ellipse at 50% 35%, rgba(7, 13, 23, 0.34), rgba(7, 13, 23, 0.54));
+  width: min(820px, 100%);
   text-align: center;
 }
 
 .hero-title {
   margin: 0;
-  font-size: clamp(2.45rem, 1.5rem + 4.4vw, 4.35rem);
+  font-size: clamp(2.55rem, 1.55rem + 4.5vw, 4.5rem);
   font-weight: 700;
   letter-spacing: 0.1em;
   line-height: 1.08;
   text-transform: uppercase;
-  filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 6px 26px rgba(0, 0, 0, 0.52));
 }
 
 .waterline-cut {
@@ -419,6 +503,162 @@ onMounted(async () => {
   pointer-events: none;
 }
 
+/* Ensiklopedia Server — Tangible Hover & Focus Feedback */
+.wiki-dir-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 22px;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 14px;
+  margin-inline: -14px;
+  border-radius: 4px;
+  border-bottom: 1px solid rgba(169, 183, 198, 0.12);
+  color: inherit;
+  overflow: hidden;
+  transition:
+    background-color 200ms var(--ease-tide),
+    border-color 200ms var(--ease-tide),
+    transform 200ms var(--ease-tide);
+}
+.wiki-dir-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  bottom: 10px;
+  width: 2.5px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--gold-bright), var(--gold-primary));
+  opacity: 0;
+  transform: scaleY(0.35);
+  transition: opacity 200ms var(--ease-tide), transform 220ms var(--ease-tide);
+}
+.wiki-dir-num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: rgba(230, 194, 122, 0.82);
+  transition: color 200ms var(--ease-tide), transform 200ms var(--ease-tide);
+}
+.wiki-dir-title {
+  display: block;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 200ms var(--ease-tide), transform 200ms var(--ease-tide);
+}
+.wiki-dir-desc {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+  transition: color 200ms var(--ease-tide);
+}
+.wiki-dir-arrow {
+  font-size: 1rem;
+  color: var(--gold-light);
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: opacity 200ms var(--ease-tide), transform 220ms var(--ease-tide);
+}
+.wiki-dir-row:hover,
+.wiki-dir-row:focus-visible {
+  background: rgba(19, 34, 56, 0.72);
+  border-bottom-color: rgba(212, 175, 55, 0.45);
+  transform: translateX(4px);
+}
+.wiki-dir-row:hover::before,
+.wiki-dir-row:focus-visible::before {
+  opacity: 1;
+  transform: scaleY(1);
+}
+.wiki-dir-row:hover .wiki-dir-num,
+.wiki-dir-row:focus-visible .wiki-dir-num {
+  color: var(--gold-bright);
+}
+.wiki-dir-row:hover .wiki-dir-title,
+.wiki-dir-row:focus-visible .wiki-dir-title {
+  color: var(--gold-light);
+}
+.wiki-dir-row:hover .wiki-dir-desc,
+.wiki-dir-row:focus-visible .wiki-dir-desc {
+  color: var(--text-secondary);
+}
+.wiki-dir-row:hover .wiki-dir-arrow,
+.wiki-dir-row:focus-visible .wiki-dir-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* 3 Bottom Info Cards — Elevated Hover & Focus-Within Feedback */
+.info-card {
+  position: relative;
+  padding: 26px 24px;
+  overflow: hidden;
+  transition:
+    transform 240ms var(--ease-tide),
+    border-color 240ms var(--ease-tide),
+    box-shadow 260ms var(--ease-tide);
+}
+.info-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.1), transparent 68%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 260ms var(--ease-tide);
+}
+.info-card > * {
+  position: relative;
+  z-index: 1;
+}
+.info-card-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  transition: color 200ms var(--ease-tide);
+}
+.info-code {
+  transition: border-color 180ms var(--ease-tide), color 180ms var(--ease-tide), background-color 180ms var(--ease-tide);
+}
+.info-qr-link {
+  border-radius: 4px;
+  transition: transform 200ms var(--ease-tide), box-shadow 200ms var(--ease-tide);
+}
+.info-card:hover,
+.info-card:focus-within {
+  transform: translateY(-4px);
+  border-color: rgba(230, 194, 122, 0.62);
+  box-shadow:
+    inset 0 0 0 1px rgba(230, 194, 122, 0.22),
+    0 0 28px rgba(212, 175, 55, 0.11),
+    0 18px 36px rgba(2, 6, 14, 0.62);
+}
+.info-card:hover::after,
+.info-card:focus-within::after {
+  opacity: 1;
+}
+.info-card:hover .info-card-title,
+.info-card:focus-within .info-card-title {
+  color: var(--gold-light);
+}
+.info-card:hover .info-code,
+.info-card:focus-within .info-code {
+  border-color: rgba(212, 175, 55, 0.5);
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--gold-bright);
+}
+.info-qr-link:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 22px rgba(212, 175, 55, 0.2);
+}
+.info-card:hover .info-vote-btn {
+  border-color: rgba(230, 194, 122, 0.72);
+  color: var(--gold-light);
+}
+
 .horizon-band {
   position: relative;
   overflow: hidden;
@@ -442,7 +682,22 @@ onMounted(async () => {
 @media (max-width: 720px) {
   .hero-stage {
     min-height: 74dvh;
-    padding: calc(64px + 18px) 14px 66px;
+    padding: calc(64px + 22px) 16px 68px;
+  }
+  .wiki-dir-row {
+    margin-inline: 0;
+    padding-inline: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wiki-dir-row,
+  .wiki-dir-row::before,
+  .wiki-dir-arrow,
+  .info-card,
+  .info-card::after,
+  .info-qr-link {
+    transition: none !important;
   }
 }
 </style>
