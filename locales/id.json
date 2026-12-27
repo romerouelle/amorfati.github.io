@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 30: AlonsoLeagues MMR, Staff Prefix, Power Fix, Warden/Wither, Ore ×3, RP v3.7.0 & Datapack Encyclopedia."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 32 (MT 15:30 WIB): Chief -80% MMR, Sell 40%, Fix Bedrock, BUG-006, Wither Skull 5%/15%, Final Boss 3M HP."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -38,7 +38,7 @@
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
-      "description": "Panduan lengkap Custom Mobs, Boss Tiers hingga 1.000.000 HP (Legendary, MythicMobs, Elite Shrines, InfernalMobsPlus, LevelledMobs) serta Spawn Rules di AMORFATI."
+      "description": "Panduan lengkap Custom Mobs, Final Boss 3.000.000 HP, Swarm Zelvadia/Stormrake (5k–10k HP), MMR Chief+ -80%, dan Spawn Rules resmi AMORFATI."
     }
   },
   "nav": {
@@ -112,7 +112,7 @@
     "pillar4DescHtml": "Main bersama antara PC, Android, dan iOS lengkap dengan Voice Chat jarak dekat, ikon Rank 9px kompak, serta asisten AI <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Key • Ender Dragon",
-    "pillar5Desc": "Jelajahi Dungeons & Taverns, taklukkan mob Nether 3× lebih kuat, dan siapkan party menghadapi Ender Dragon bermode enrage.",
+    "pillar5Desc": "Jelajahi Dungeons & Taverns, hadapi swarm Zelvadia/Stormrake, mob Nether 3×, dan Final Boss Ender Dragon 3.000.000 HP (The End masih terkunci).",
     "learnMore": "Pelajari",
     "showcaseAria": "Ringkasan Pembaruan dan Fitur",
     "featAlt": "Pemandangan hutan pinus dan menara fantasi AMORFATI di bawah awan senja",
@@ -638,7 +638,7 @@
     "eyebrow": "Paper 26.3 · Audit Live Config Terverifikasi · 2026-12-26",
     "titleAccent": "Custom Mobs",
     "titleRest": "Spawn Rules",
-    "heroSub": "Panduan resmi seluruh mob kustom, tier boss (hingga 1.000.000 HP), lokasi bioma & cuaca, peluang spawn, batas farm chunk/spawner, drop table, serta hadiah AlonsoLeagues MMR di AMORFATI.",
+    "heroSub": "Panduan resmi seluruh mob kustom, boss (hingga 3.000.000 HP), swarm pegunungan, MMR Chief+ (-80%), dan spawn rules live.",
     "backWiki": "← Kembali ke Wiki",
     "openDp": "Datapack Encyclopedia",
     "expandAll": "Buka Semua",

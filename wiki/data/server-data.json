@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.6.0",
-    "chronicle": "Chronicles // 30 Live (Maintenance)",
-    "lastUpdated": "2026-12-26",
+    "version": "2.7.0",
+    "chronicle": "Chronicles // 32 Live (MT 15:30 WIB)",
+    "lastUpdated": "2026-12-27",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -34,7 +34,7 @@
         {
           "id": "minecraft:the_end",
           "label": "The End",
-          "desc": "Arena Ender Dragon 1.000.000 HP (sementara ditutup via DimensionalLock), Stellarity, & Tru.e-Ending."
+          "desc": "Arena Final Boss Ender Dragon 3.000.000 HP (Dragon Fight State pulih, akses masih TERKUNCI via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
         }
       ]
     },
@@ -514,7 +514,7 @@
         "icon": "\\uE814",
         "band": 5,
         "benefit": "hingga 10% Diskon*",
-        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP",
+        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 6 (Knight I+)"
       },
       {
@@ -524,7 +524,7 @@
         "icon": "\\uE815",
         "band": 5,
         "benefit": "hingga 10% Diskon*",
-        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP",
+        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 6 (Knight I+)"
       },
       {
@@ -534,7 +534,7 @@
         "icon": "\\uE816",
         "band": 6,
         "benefit": "hingga 12% Diskon*",
-        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP",
+        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 6 (Knight I+)"
       },
       {
@@ -544,7 +544,7 @@
         "icon": "\\uE817",
         "band": 6,
         "benefit": "hingga 12% Diskon*",
-        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP",
+        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 6 (Knight I+)"
       },
       {
@@ -554,7 +554,7 @@
         "icon": "\\uE818",
         "band": 7,
         "benefit": "hingga 15% Diskon*",
-        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 7 (Chief I+)"
       },
       {
@@ -564,7 +564,7 @@
         "icon": "\\uE819",
         "band": 7,
         "benefit": "hingga 15% Diskon*",
-        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 7 (Chief I+)"
       },
       {
@@ -574,7 +574,7 @@
         "icon": "\\uE81A",
         "band": 7,
         "benefit": "hingga 15% Diskon*",
-        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 7 (Chief I+)"
       },
       {
@@ -584,7 +584,7 @@
         "icon": "\\uE81B",
         "band": 8,
         "benefit": "hingga 20% Diskon*",
-        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 7 (Chief I+)"
       },
       {
@@ -594,7 +594,7 @@
         "icon": "\\uE81C",
         "band": 8,
         "benefit": "hingga 20% Diskon*",
-        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 7 (Chief I+)"
       },
       {
@@ -604,7 +604,7 @@
         "icon": "\\uE81D",
         "band": 8,
         "benefit": "hingga 20% Diskon*",
-        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 7 (Chief I+)"
       },
       {
@@ -614,7 +614,7 @@
         "icon": "\\uE81E",
         "band": 9,
         "benefit": "hingga 25% Diskon* (Cap)",
-        "challenge": "2.50x HP/Dmg • 5.00x EXP",
+        "challenge": "2.50x HP/Dmg • 5.00x EXP • MMR Kill -80%",
         "trinketUnlock": "Syarat Slot 7 (Chief I+)"
       }
     ],
@@ -1184,8 +1184,8 @@
         "role": "staff"
       },
       {
-        "cmd": "/ah sell <harga>",
-        "desc": "Memasang item di tangan utama ke Smart Auction House (otomatis digabung jika item & harga satuan sama).",
+        "cmd": "/ah sell [harga]",
+        "desc": "Smart Pricing 3 opsi tanpa argumen (Harga Saran, Harga Pasaran anti-manipulasi, Harga Pribadi) atau langsung listing dengan harga tertentu.",
         "cost": "Listing $0 / Jual 5%",
         "perm": "amorfati.ah (Default)",
         "role": "player"
@@ -1206,14 +1206,14 @@
       },
       {
         "cmd": "/applyenchant",
-        "desc": "Memasang buku pure-custom enchant ke gear (Main Hand: gear, Offhand: buku) — wajib dipakai untuk klien Bedrock.",
+        "desc": "Memasang buku pure-custom enchant ke gear (Main Hand: gear, Offhand: buku). Mendukung Sharpness + Smite bersama & bypass client Bedrock.",
         "cost": "1 Buku",
         "perm": "Semua Pemain",
         "role": "player"
       },
       {
         "cmd": "/checksell [item]",
-        "desc": "GUI pembanding harga 100% normal, harga Market Info, & payout /sell 20% lengkap dengan badge tren [▲ NAIK], [▼ TURUN], [● STABIL].",
+        "desc": "GUI 6 kategori harga asli bersih per 1 biji & 1 stack (rasio dasar shop 40%, Ores 7×), sinkron 100% dengan /marketinfo, /sell, /sellhand, /sellall & /sellgui.",
         "cost": "Gratis",
         "perm": "amorfati.checksell",
         "role": "player"
@@ -1238,134 +1238,141 @@
         "cost": "Gratis",
         "perm": "Semua Pemain",
         "role": "player"
+      },
+      {
+        "cmd": "/marketinfo",
+        "desc": "Menampilkan Rasio Jual Dasar Shop (40% • Ores 7×), rotasi tren pasar 3 hari MC (cap 100%), modifier saldo & pajak, sinkron dengan /checksell & /sell.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain",
+        "role": "player"
       }
     ],
     "skills": [
       {
         "name": "Power",
         "category": "Core",
-        "maxLv": 256,
+        "maxLv": 1000,
         "whatItDoes": "Level utama yang otomatis naik saat kamu menaikkan skill lainnya. Memberikan Skill Point untuk membuka perk di pohon skill mana pun.",
         "startEffect": "Mulai dengan 3 Skill Point, +50% Crit Damage, +2 Bleed Damage (4 dtk), serta proteksi one-shot dasar (10%).",
         "perLevel": "+1 Skill Point per level",
-        "example": "Lv.50: 53 SP • Lv.100: 103 SP • Lv.256: 259 SP total"
+        "example": "Lv.50: 53 SP • Lv.100: 103 SP • Lv.1000: 1.003 SP (+ milestone tiap 10 level)"
       },
       {
         "name": "Heavy Weapons",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Senjata berat (axe, greathammer, dll.) — pukulan lebih keras & efektif menembus zirah, tetapi agak lambat untuk menangkis.",
         "startEffect": "-30% Damage & -30% Attack Speed di Lv.0",
         "perLevel": "+0,5% Damage & +0,5% Attack Speed per level",
-        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Damage & +20% Attack Speed"
+        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Damage & +20% Attack Speed • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Light Weapons",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Pedang & senjata ringan — serang lebih cepat, pengurangan immunity frame musuh (+20%), dan dapat membuka parry/deflect.",
         "startEffect": "-30% Damage & -30% Knockback di Lv.0",
         "perLevel": "+0,5% Damage & +0,5% Attack Speed per level",
-        "example": "Lv.60: Damage normal (0%) • Lv.100: +20% Damage & +50% Attack Speed"
+        "example": "Lv.60: Damage normal (0%) • Lv.100: +20% Damage & +50% Attack Speed • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Archery",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Meningkatkan damage busur & akurasi tembakan jarak jauh. Salah satu skill tempur terkuat saat sudah tinggi.",
         "startEffect": "-20% Bow Damage, +5 Inaccuracy, -30% Infinity Damage",
         "perLevel": "+0,4% Bow Damage per level",
-        "example": "Lv.50: balik normal (0%) • Lv.100: +20% Bow Damage"
+        "example": "Lv.50: balik normal (0%) • Lv.100: +20% Bow Damage • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Heavy Armor",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Memaksimalkan perlindungan zirah berat (iron/diamond/netherite) untuk menahan serangan besar dengan pengorbanan mobilitas.",
         "startEffect": "-30% Armor Multiplier, -5% Speed/piece, +3 Archery Inaccuracy",
         "perLevel": "+0,5% Armor Multiplier per level",
-        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Armor Multiplier"
+        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Armor Multiplier • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Light Armor",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Zirah ringan (leather/chain/gold) — fokus menghindar (dodge) & menjaga kelincahan gerak.",
         "startEffect": "-30% Armor Multiplier, -2,5% Speed/piece, +2,5% Dodge/piece",
         "perLevel": "+0,5% Armor Multiplier per level",
-        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Armor Multiplier"
+        "example": "Lv.60: balik normal (0%) • Lv.100: +20% Armor Multiplier • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Smithing",
         "category": "Crafting",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Menempa senjata, alat, dan zirah dengan kualitas stat & durability yang semakin jauh di atas barang vanilla.",
         "startEffect": "Penalti EXP tempa awal: Stone/Iron/Gold/Diamond/Netherite (-50% s.d. -100%)",
         "perLevel": "+1,5 Crafting Skill per level",
-        "example": "Lv.50: +75 Crafting Skill • Lv.100: +150 Crafting Skill"
+        "example": "Lv.50: +75 Crafting Skill • Lv.100: +150 Crafting Skill • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Enchanting",
         "category": "Crafting",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Memperkuat Enchanting Table & Anvil sehingga mampu menembus batas level enchantment vanilla.",
         "startEffect": "-30% Essence Multiplier, +1% Refund & +1% Amplification Chance",
         "perLevel": "+1 Enchanting Skill & +1 Anvil Skill per level",
-        "example": "Lv.50: +50 Enchant/Anvil Skill • Lv.100: +100 Enchant/Anvil Skill"
+        "example": "Lv.50: +50 Enchant/Anvil Skill • Lv.100: +100 Enchant/Anvil Skill • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Alchemy",
         "category": "Crafting",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Meracik potion/poison berkhasiat ekstrem serta membuka kemampuan transmutasi material.",
         "startEffect": "Tidak ada penalti awal",
         "perLevel": "+1,5 Brewing Skill per level",
-        "example": "Lv.50: +75 Brewing Skill • Lv.100: +150 Brewing Skill"
+        "example": "Lv.50: +75 Brewing Skill • Lv.100: +150 Brewing Skill • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Mining",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Meningkatkan hasil tambang ore, efektivitas blast mining, dan peluang mineral langka untuk crafting.",
         "startEffect": "-15% Mining Drops di Lv.0",
         "perLevel": "+1% Mining Drops & +1% Blast Mining Drops per level",
-        "example": "Lv.15: balik normal (0%) • Lv.100: +85% Mining Drops & +100% Blast Drops"
+        "example": "Lv.15: balik normal (0%) • Lv.100: +85% Mining Drops & +100% Blast Drops • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Woodcutting",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Meningkatkan kecepatan menebang kayu serta hasil drop kayu untuk kebutuhan bangunan & crafting.",
         "startEffect": "Tidak ada penalti awal",
         "perLevel": "+1% Wood Drops & +0,5% Woodcutting Speed per level",
-        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed"
+        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Digging",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Meningkatkan hasil galian tanah/pasir/gravel, peluang harta arkeologi, dan kemampuan menyaring item langka.",
         "startEffect": "Tidak ada penalti awal",
         "perLevel": "+1% Digging Drops & +0,5% Digging Speed per level",
-        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed"
+        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Farming",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Memperbanyak hasil panen & ternak, memanen madu dengan aman, serta peluang bahan tanaman langka.",
         "startEffect": "Tidak ada penalti awal",
         "perLevel": "+1% Farming Drops per level",
-        "example": "Lv.50: +50% Drops • Lv.100: +100% Drops"
+        "example": "Lv.50: +50% Drops • Lv.100: +100% Drops • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       },
       {
         "name": "Fishing",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Mempercepat pancingan, memperbanyak hasil ikan, dan menaikkan peluang harta karun tenggelam (pakai bait untuk item langka).",
         "startEffect": "Tidak ada penalti awal",
         "perLevel": "+2% Fishing Speed & +2% Fishing Drops per level",
-        "example": "Lv.50: +100% Speed & +100% Drops • Lv.100: +200% Speed & +200% Drops"
+        "example": "Lv.50: +100% Speed & +100% Drops • Lv.100: +200% Speed & +200% Drops • Cap baru: Lv.1000 (+ milestone tiap 10 Lv)"
       }
     ],
     "customEnchants": [
@@ -3702,6 +3709,12 @@
       ],
       "blocks": [
         {
+          "type": "callout",
+          "tone": "info",
+          "title": "Batas MMR, Penalti Chief+ -80%, & ValhallaMMO Cap LV 1000",
+          "body": "• AlonsoLeagues MMR Rate Limit: Maks 25 hostile/levelled/infernal/normal-elite mob per periode sebelum cooldown 10 menit (tersimpan persisten per UUID; Boss & passive bebas limit).\n• Chief V+ Reduction: Mulai rank Chief V (330.000+ poin) hingga Conqueror, perolehan MMR dari membunuh mob berkurang 80% (× 0,20).\n• World Border Permanen: Overworld 35.000 & Nether 15.000 (tersimpan SQLite).\n• Spawner: Tanpa batasan radius (unlimited).\n• ValhallaMMO: Seluruh 14 skill memiliki cap LV 1000 dengan milestone bonus setiap 10 level."
+        },
+        {
           "type": "prose",
           "heading": "Bagaimana Identitas & Progres Bekerja?",
           "paragraphs": [
@@ -3853,6 +3866,12 @@
       ],
       "blocks": [
         {
+          "type": "callout",
+          "tone": "success",
+          "title": "Anvil, Drag & Drop, Abiding & Sharpness + Smite",
+          "body": "• Bebas \"Too Expensive\": Biaya tampilan Anvil maks 35 Lv (Java & Bedrock Chest Anvil).\n• Vanilla Enchant Merging: Level sama naik +1 (Sharpness VII + VII = VIII), level berbeda ambil tertinggi MAX(A,B) — berlaku di Anvil, Drag & Drop, dan /alchemist.\n• Sharpness + Smite: Diperbolehkan terpasang bersama secara wajar (konflik vanilla lain seperti Bane of Arthropods, Silk Touch vs Fortune, dll tetap berlaku). [Staged di /plugins/update/ menunggu restart berikutnya]\n• Abiding: Berfungsi penuh & persisten di Java maupun Bedrock Chest Anvil."
+        },
+        {
           "type": "prose",
           "heading": "Persenjataan, Armor Signature & Aksesori Karakter",
           "paragraphs": [
@@ -3979,6 +3998,12 @@
         "Dynamic Market & Pajak 12%"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "Rebalance Rasio Jual 40% & Ore 7× (Live MT 15:30 WIB)",
+          "body": "Rasio jual global /sell diturunkan dari 70% menjadi 40% (dihitung bersih dari baseline 100% tanpa compounding). Seluruh ore & mineral tetap menikmati pengali 7× dengan pembelian ore di shop dinonaktifkan (buy: -1 anti-exploit). /marketinfo, /checksell, /sell, /sellhand, /sellall, /sellgui, dan Harga Saran /ah sell tersinkronisasi 100%. Fitur /ah sell kini menyediakan 3 opsi: Harga Saran, Harga Pasaran (median terjual anti-manipulasi), dan Harga Pribadi."
+        },
         {
           "type": "prose",
           "heading": "Ekonomi Seimbang & Anti-Inflasi",
@@ -4196,17 +4221,23 @@
       "id": "07-dungeon-boss",
       "num": "07",
       "title": "Dungeon & Boss",
-      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & Ender Dragon 1.000.000 HP",
+      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & Ender Dragon 3.000.000 HP",
       "status": "AVAILABLE",
       "icon": "skull",
       "toc": [
         "Trial Chamber & 21 Custom Vault Keys",
         "Adaptive Mob Difficulty & Nether 3×",
-        "Ender Dragon 1.000.000 HP & Enderman",
+        "Ender Dragon 3.000.000 HP & Enderman",
         "Tabel 5 Tier Adaptive Difficulty",
         "Checklist Persiapan Boss"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "Final Boss 3M HP, Swarm Wyvern & Drop Wither Skull (Live MT 15:30 WIB)",
+          "body": "• Ender Dragon (Final Boss): 3.000.000 HP, 500.000 MMR, kebal senjata Peerless (kecuali senjata admin), rekomendasi 10–20 player Lv.500+. The End masih TERKUNCI penuh!\n• Zelvadia (5.000–8.000 HP, swarm 10–20, 1.000 MMR/ekor) & Stormrake Wyvern (7.000–10.000 HP, swarm 10–20 saat badai, 1.500 MMR/ekor).\n• Ancient Blue Dragon: 700.000 HP (langka di bioma dingin tanpa pindah bioma, 500.000 MMR).\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+        },
         {
           "type": "prose",
           "heading": "Eksplorasi Struktur & Tantangan Boss",
@@ -4224,8 +4255,8 @@
         {
           "type": "callout",
           "tone": "amber",
-          "title": "The End: Ender Dragon 1.000.000 HP & Enderman Per-Target",
-          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.000.000 HP (baseline Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage ≤ 40% HP). Ender Dragon tidak pernah diperlemah oleh target Beginner (tetap ≥ 1,00× baseline) dan meningkat hingga 1,08× (Elite) / 1,15× (Top Player) dengan single-hit cap 240,0 damage."
+          "title": "The End: Ender Dragon 3.000.000 HP & Enderman Per-Target",
+          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 3.000.000 HP (baseline Melee 3,5×, Fireball 4,0×, Breath 3,5×, Enrage ≤ 40% HP). Ender Dragon tidak pernah diperlemah oleh target Beginner (tetap ≥ 1,00× baseline) dan meningkat hingga 1,08× (Elite) / 1,15× (Top Player) dengan single-hit cap 240,0 damage."
         },
         {
           "type": "callout",
@@ -4641,6 +4672,12 @@
       ],
       "blocks": [
         {
+          "type": "callout",
+          "tone": "info",
+          "title": "Audit & Perbaikan Cross-Play Bedrock (Java + Bedrock Setara)",
+          "body": "Sudah Di-Fix di Server: (1) Chest Anvil GUI khusus Bedrock bebas \"Too Expensive\" & support Abiding + fix double-open saat pegang Shield; (2) Sinkronisasi drag/shift-click/updateInventory di /enchanter, /tinkerer, /alchemist & GUI lain; (3) Offhand Shield kini mendukung Hoe (cangkul), Shovel (jalan tanah), & Axe (strip kayu); (4) Fix leak multi-jump Bedrock saat teleport/mati; (5) Resolusi nama .Bedrock fleksibel di command admin/bank.\nKeterbatasan Wajar Platform (Upstream): beberapa ikon menu EliteMobs tampil vanilla di Bedrock (banner/redstone), peringatan tinggi dunia > Y=512 (no-build-limit), peringatan waypoint Locator Bar Geyser 2.12.2, animasi FMM anim0 (RSPM), dan keterbatasan native client Bedrock (offhand slot, crouch-shield, tanpa sweep attack)."
+        },
+        {
           "type": "cards",
           "heading": "Panduan Mengatasi Masalah Umum",
           "items": [
@@ -4702,6 +4739,12 @@
         "Chronicles // 14 – 11"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "success",
+          "title": "Chronicles // 32 — MT 15:30 WIB (27 Des 2026)",
+          "body": "• Chief V+ MMR -80%: Mulai rank Chief V (330.000+ poin) hingga Conqueror, MMR kill mob berkurang 80%.\n• Ekonomi 40% + Ore 7×: Rasio jual global 70% → 40% (bersih dari baseline 100%, 0 exploit), sinkron penuh di /marketinfo, /checksell, /sell, /sellhand, /sellall & /sellgui.\n• BUG-006 Fixed: Prioritas MMR Legendary (Zelvadia 1.000, Stormrake 1.500, Blue Dragon 500.000) & kunci HP pre-spawn.\n• Wither Skeleton Skull: 5% flat (Looting 0–5) → 7%/9%/11%/13% (Looting 6–9) → 15% (Looting 10+).\n• Audit & Fix Bedrock + Visual Fix: Non-emissive Ghast carrier (hapus siluet Phantom), kalibrasi skala Armor 3D (0,565), Shield-offhand Hoe/Shovel/Axe, Chest Anvil double-open fix, & drag/sync GUI.\n• The End Restored (Tetap TERKUNCI): Dragon Fight State dipulihkan untuk Final Boss 3.000.000 HP, akses tetap tertutup rapat.\n• Staged Next Restart: Sharpness + Smite legal coexistence (/plugins/update/AmorfatiCore-1.0.0.jar)."
+        },
         {
           "type": "prose",
           "heading": "Transparansi Pembaruan Server",
@@ -5843,7 +5886,7 @@
       "§6§l12. VOICE CHAT\n§8─────────────\n§1Java PC:\n§0Install mod §3Simple Voice Chat§0.\nTekan §3V §0di game.\n\n§1Bedrock HP/PC:\n§0Pakai app §3Bedrock Voice Chat§0.\nAlamat: §338.46.204.212:9040\n§8Info: /bvc <subcmd>",
       "§6§l13. HOME & BACK\n§8─────────────\n§1Set Rumah: §3/sethome <nm>\n§0(Normal max 5, VIP 15)\n\n§1Biaya Teleport:\n§3/home §0: §6$750 §8(VIP $712.5)\n§3/back §0: §6$500 §8(VIP $475)\n§3/spawn §0& §3/warp lobby §0gratis!",
       "§6§l14. FARM & FISH\n§8─────────────\n§1Pertanian:\n§0Tanaman Overworld dipengaruhi siklus musim §3SeasonFlow§0.\n\n§1Fishing & Mining:\n§0Gunakan Class §2Farmer §0/ §7Miner §0untuk drop ekstra!\nUmpan kustom memakai item khusus Valhalla.",
-      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Jelajahi §3Dungeons & Taverns §0berisi 21 Vault Key unik.\n\n§1Boss End:\n§0Arena §5Ender Dragon §0telah diperkuat (§61.000.000 HP§0) dan membutuhkan Party & gear terbaik!",
+      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Jelajahi §3Dungeons & Taverns §0berisi 21 Vault Key unik.\n\n§1Boss End:\n§0Arena §5Ender Dragon §0telah diperkuat (§63.000.000 HP§0) dan membutuhkan Party & gear terbaik!",
       "§6§l16. COMMANDS\n§8─────────────\n§3/bal §8- §0Cek saldo\n§3/skills §8- §0Skill Tree\n§3/swords §8- §064 Swords\n§3/codex §8- §0Jurnal dunia\n§3/keepinv §8- §0KeepInv\n§3/guide §8- §0Update buku\n§3@sophy §8- §0Tanya AI Sophy",
       "§6§l17. RULES\n§8─────────────\n§41. §0No cheat / X-Ray.\n§42. §0No dupe / exploit.\n§43. §0No grief / scam.\n§44. §0Hormati sesama pemain Java & Bedrock.\n\nAmbil ulang buku kapan saja: §3/guide",
       "§6§l18. WIKI & LINK\n§8─────────────\n§0Ensiklopedia lengkap & ZIP Resource Pack Manual tersedia di §3AMORFATI Wiki§0.\n\n§1Linktree Resmi:\n§3linktr.ee/amorfatimc\n\n§1Vote Harian:\n§3minecraft-mp.com/server-s368381"

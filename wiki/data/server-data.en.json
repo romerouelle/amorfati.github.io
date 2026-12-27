@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.6.0",
-    "chronicle": "Chronicles // 30 Live (Maintenance)",
-    "lastUpdated": "2026-12-26",
+    "version": "2.7.0",
+    "chronicle": "Chronicles // 32 Live (MT 15:30 WIB)",
+    "lastUpdated": "2026-12-27",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -34,7 +34,7 @@
         {
           "id": "minecraft:the_end",
           "label": "The End",
-          "desc": "Ender Dragon arena, Stellarity biomes, and Tru.e-Ending content."
+          "desc": "Final Boss Ender Dragon 3,000,000 HP arena (Dragon Fight State restored, access remains STRICTLY LOCKED via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
         }
       ]
     },
@@ -504,7 +504,7 @@
         "icon": "\\uE814",
         "band": 5,
         "benefit": "up to 10% Discount*",
-        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP",
+        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
@@ -514,7 +514,7 @@
         "icon": "\\uE815",
         "band": 5,
         "benefit": "up to 10% Discount*",
-        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP",
+        "challenge": "1.70x HP • 1.55x Dmg • 2.50x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
@@ -524,7 +524,7 @@
         "icon": "\\uE816",
         "band": 6,
         "benefit": "up to 12% Discount*",
-        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP",
+        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
@@ -534,7 +534,7 @@
         "icon": "\\uE817",
         "band": 6,
         "benefit": "up to 12% Discount*",
-        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP",
+        "challenge": "1.90x HP • 1.75x Dmg • 3.00x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 6 Req. (Knight I+)"
       },
       {
@@ -544,7 +544,7 @@
         "icon": "\\uE818",
         "band": 7,
         "benefit": "up to 15% Discount*",
-        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
@@ -554,7 +554,7 @@
         "icon": "\\uE819",
         "band": 7,
         "benefit": "up to 15% Discount*",
-        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
@@ -564,7 +564,7 @@
         "icon": "\\uE81A",
         "band": 7,
         "benefit": "up to 15% Discount*",
-        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP",
+        "challenge": "2.10x HP • 2.00x Dmg • 3.60x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
@@ -574,7 +574,7 @@
         "icon": "\\uE81B",
         "band": 8,
         "benefit": "up to 20% Discount*",
-        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
@@ -584,7 +584,7 @@
         "icon": "\\uE81C",
         "band": 8,
         "benefit": "up to 20% Discount*",
-        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
@@ -594,7 +594,7 @@
         "icon": "\\uE81D",
         "band": 8,
         "benefit": "up to 20% Discount*",
-        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP",
+        "challenge": "2.30x HP • 2.25x Dmg • 4.30x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 7 Req. (Chief I+)"
       },
       {
@@ -604,7 +604,7 @@
         "icon": "\\uE81E",
         "band": 9,
         "benefit": "up to 25% Discount* (Cap)",
-        "challenge": "2.50x HP/Dmg • 5.00x EXP",
+        "challenge": "2.50x HP/Dmg • 5.00x EXP • Kill MMR -80%",
         "trinketUnlock": "Slot 7 Req. (Chief I+)"
       }
     ],
@@ -1174,8 +1174,8 @@
         "role": "staff"
       },
       {
-        "cmd": "/ah sell <price>",
-        "desc": "List the item in your main hand on the Smart Auction House (auto-merges if item & unit price match).",
+        "cmd": "/ah sell [harga]",
+        "desc": "3-option Smart Pricing GUI without args (Suggested, Market Median, Custom Price) or direct listing with price.",
         "cost": "Listing $0 / 5% Sale",
         "perm": "amorfati.ah (Default)",
         "role": "player"
@@ -1196,14 +1196,14 @@
       },
       {
         "cmd": "/applyenchant",
-        "desc": "Apply a pure custom-only enchanted book onto gear (Main Hand: gear, Offhand: book) — required for Bedrock clients.",
+        "desc": "Applies custom enchant books to gear (Main Hand: gear, Offhand: book). Supports Sharpness + Smite coexistence & Bedrock bypass.",
         "cost": "1 Book",
         "perm": "All Players",
         "role": "player"
       },
       {
         "cmd": "/checksell [item]",
-        "desc": "GUI comparing 100% normal price, Market Info price, and 20% /sell payout with [▲ NAIK], [▼ TURUN], [● STABIL] badges.",
+        "desc": "6-category net payout inspector (40% base sell ratio, 7× Ores), synced 100% with /marketinfo, /sell, /sellhand, /sellall & /sellgui.",
         "cost": "Free",
         "perm": "amorfati.checksell",
         "role": "player"
@@ -1228,134 +1228,141 @@
         "cost": "Free",
         "perm": "All Players",
         "role": "player"
+      },
+      {
+        "cmd": "/marketinfo",
+        "desc": "Shows Global Base Sell Ratio (40% • 7× Ores), 3-MC-day market rotation (100% cap), balance modifier & tax, synced with /checksell & /sell.",
+        "cost": "Free",
+        "perm": "All Players",
+        "role": "player"
       }
     ],
     "skills": [
       {
         "name": "Power",
         "category": "Core",
-        "maxLv": 256,
+        "maxLv": 1000,
         "whatItDoes": "Your master level that rises automatically as you train any other skill. Grants Skill Points to unlock perks across any tree.",
         "startEffect": "Starts with 3 Skill Points, +50% Crit Damage, +2 Bleed Damage (4s), and basic one-shot protection (10%).",
         "perLevel": "+1 Skill Point per level",
-        "example": "Lv.50: 53 SP • Lv.100: 103 SP • Lv.256: 259 SP total"
+        "example": "Lv.50: 53 SP • Lv.100: 103 SP • Lv.1000: 1,003 SP (+ milestone every 10 levels)"
       },
       {
         "name": "Heavy Weapons",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Heavy weapons (axes, greathammers, etc.) — harder hits that shred armor, though slower to parry.",
         "startEffect": "-30% Damage & -30% Attack Speed at Lv.0",
         "perLevel": "+0.5% Damage & +0.5% Attack Speed per level",
-        "example": "Lv.60: back to normal (0%) • Lv.100: +20% Damage & +20% Attack Speed"
+        "example": "Lv.60: back to normal (0%) • Lv.100: +20% Damage & +20% Attack Speed • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Light Weapons",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Swords and agile blades — faster swings, shorter enemy immunity frames (+20%), and unlockable parry/deflect.",
         "startEffect": "-30% Damage & -30% Knockback at Lv.0",
         "perLevel": "+0.5% Damage & +0.5% Attack Speed per level",
-        "example": "Lv.60: normal Damage (0%) • Lv.100: +20% Damage & +50% Attack Speed"
+        "example": "Lv.60: normal Damage (0%) • Lv.100: +20% Damage & +50% Attack Speed • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Archery",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Boosts bow damage and ranged accuracy. One of the strongest combat trees at high levels.",
         "startEffect": "-20% Bow Damage, +5 Inaccuracy, -30% Infinity Damage",
         "perLevel": "+0.4% Bow Damage per level",
-        "example": "Lv.50: back to normal (0%) • Lv.100: +20% Bow Damage"
+        "example": "Lv.50: back to normal (0%) • Lv.100: +20% Bow Damage • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Heavy Armor",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Maximizes heavy armor defense (iron/diamond/netherite) to soak massive hits at the cost of mobility.",
         "startEffect": "-30% Armor Multiplier, -5% Speed/piece, +3 Archery Inaccuracy",
         "perLevel": "+0.5% Armor Multiplier per level",
-        "example": "Lv.60: back to normal (0%) • Lv.100: +20% Armor Multiplier"
+        "example": "Lv.60: back to normal (0%) • Lv.100: +20% Armor Multiplier • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Light Armor",
         "category": "Combat",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Light armor (leather/chain/gold) — built around dodging attacks and keeping high movement speed.",
         "startEffect": "-30% Armor Multiplier, -2.5% Speed/piece, +2.5% Dodge/piece",
         "perLevel": "+0.5% Armor Multiplier per level",
-        "example": "Lv.60: back to normal (0%) • Lv.100: +20% Armor Multiplier"
+        "example": "Lv.60: back to normal (0%) • Lv.100: +20% Armor Multiplier • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Smithing",
         "category": "Crafting",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Forge weapons, tools, and armor with stats and durability far surpassing vanilla gear.",
         "startEffect": "Early forging EXP penalty: Stone/Iron/Gold/Diamond/Netherite (-50% to -100%)",
         "perLevel": "+1.5 Crafting Skill per level",
-        "example": "Lv.50: +75 Crafting Skill • Lv.100: +150 Crafting Skill"
+        "example": "Lv.50: +75 Crafting Skill • Lv.100: +150 Crafting Skill • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Enchanting",
         "category": "Crafting",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Empowers your Enchanting Table and Anvil so enchantments can exceed vanilla level caps.",
         "startEffect": "-30% Essence Multiplier, +1% Refund & +1% Amplification Chance",
         "perLevel": "+1 Enchanting Skill & +1 Anvil Skill per level",
-        "example": "Lv.50: +50 Enchant/Anvil Skill • Lv.100: +100 Enchant/Anvil Skill"
+        "example": "Lv.50: +50 Enchant/Anvil Skill • Lv.100: +100 Enchant/Anvil Skill • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Alchemy",
         "category": "Crafting",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Brew potent potions and poisons while unlocking material transmutation recipes.",
         "startEffect": "No starter penalty",
         "perLevel": "+1.5 Brewing Skill per level",
-        "example": "Lv.50: +75 Brewing Skill • Lv.100: +150 Brewing Skill"
+        "example": "Lv.50: +75 Brewing Skill • Lv.100: +150 Brewing Skill • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Mining",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Increases ore yields, blast-mining returns, and rare mineral chances for high-tier crafting.",
         "startEffect": "-15% Mining Drops at Lv.0",
         "perLevel": "+1% Mining Drops & +1% Blast Mining Drops per level",
-        "example": "Lv.15: back to normal (0%) • Lv.100: +85% Mining Drops & +100% Blast Drops"
+        "example": "Lv.15: back to normal (0%) • Lv.100: +85% Mining Drops & +100% Blast Drops • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Woodcutting",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Boosts chopping speed and timber yields for building and crafting.",
         "startEffect": "No starter penalty",
         "perLevel": "+1% Wood Drops & +0.5% Woodcutting Speed per level",
-        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed"
+        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Digging",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Improves dirt/sand/gravel yields, archaeology treasure odds, and rare material sifting.",
         "startEffect": "No starter penalty",
         "perLevel": "+1% Digging Drops & +0.5% Digging Speed per level",
-        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed"
+        "example": "Lv.50: +50% Drops & +25% Speed • Lv.100: +100% Drops & +50% Speed • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Farming",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Multiplies crop and livestock harvests, enables safe honey collection, and yields rare botanicals.",
         "startEffect": "No starter penalty",
         "perLevel": "+1% Farming Drops per level",
-        "example": "Lv.50: +50% Drops • Lv.100: +100% Drops"
+        "example": "Lv.50: +50% Drops • Lv.100: +100% Drops • New cap: Lv.1000 (+ milestone every 10 Lv)"
       },
       {
         "name": "Fishing",
         "category": "Gathering",
-        "maxLv": 100,
+        "maxLv": 1000,
         "whatItDoes": "Speeds up catches, boosts fish hauls, and raises sunken treasure chances (pair with Valhalla bait for rare loot).",
         "startEffect": "No starter penalty",
         "perLevel": "+2% Fishing Speed & +2% Fishing Drops per level",
-        "example": "Lv.50: +100% Speed & +100% Drops • Lv.100: +200% Speed & +200% Drops"
+        "example": "Lv.50: +100% Speed & +100% Drops • Lv.100: +200% Speed & +200% Drops • New cap: Lv.1000 (+ milestone every 10 Lv)"
       }
     ],
     "customEnchants": [
@@ -3692,6 +3699,12 @@
       ],
       "blocks": [
         {
+          "type": "callout",
+          "tone": "info",
+          "title": "MMR Rate Limit, Chief+ -80% Scaling & ValhallaMMO Lv.1000 Cap",
+          "body": "• AlonsoLeagues MMR Rate Limit: Max 25 hostile/levelled/infernal/normal-elite kills before a 10-minute cooldown (persisted per UUID; Bosses & passives exempt).\n• Chief V+ Reduction: From Chief V (330,000+ pts) through Conqueror, mob-kill MMR is reduced by 80% (× 0.20).\n• Persistent World Borders: Overworld 35,000 & Nether 15,000 (SQLite-backed).\n• Spawners: Unlimited (no radius cap).\n• ValhallaMMO: All 14 skills cap at Lv.1000 with milestone bonuses every 10 levels."
+        },
+        {
           "type": "prose",
           "heading": "How Identity & Progression Work",
           "paragraphs": [
@@ -3843,6 +3856,12 @@
       ],
       "blocks": [
         {
+          "type": "callout",
+          "tone": "success",
+          "title": "Anvil, Drag & Drop, Abiding & Sharpness + Smite",
+          "body": "• No \"Too Expensive\": Display cap 35 Lv (Java & Bedrock Chest Anvil).\n• Vanilla Enchant Merging: Equal levels +1 (Sharpness VII + VII = VIII), differing levels MAX(A,B) — works in Anvil, Drag & Drop, and /alchemist.\n• Sharpness + Smite: Legal coexistence enabled (other vanilla conflicts like Bane of Arthropods, Silk Touch vs Fortune stay blocked). [Staged in /plugins/update/ pending next restart]\n• Abiding: Fully functional & persistent across Java and Bedrock Chest Anvil."
+        },
+        {
           "type": "prose",
           "heading": "Weapons, Signature Armor & Character Accessories",
           "paragraphs": [
@@ -3969,6 +3988,12 @@
         "Dynamic Market & 12% Tax"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "info",
+          "title": "40% Sell Ratio & 7× Ores Rebalance (Live MT 15:30 WIB)",
+          "body": "Global /sell base ratio is tuned from 70% down to 40% (migrated cleanly from the 100% baseline with zero compounding). All ores/minerals retain the 7× multiplier with shop ore buying disabled (buy: -1 anti-exploit). /marketinfo, /checksell, /sell, /sellhand, /sellall, /sellgui, and /ah sell Suggested Price are 100% synchronized. /ah sell now offers 3 choices: Suggested Price, Market Price (anti-manipulation sold median), and Custom Price."
+        },
         {
           "type": "prose",
           "heading": "Balanced, Player-Driven Economy",
@@ -4192,11 +4217,17 @@
       "toc": [
         "Trial Chambers & 21 Custom Vault Keys",
         "Adaptive Mob Difficulty & Nether 3×",
-        "1,000,000 HP Ender Dragon & Endermen",
+        "3,000,000 HP Ender Dragon & Endermen",
         "5-Tier Adaptive Difficulty Table",
         "Boss Preparation Checklist"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "warning",
+          "title": "3M HP Final Boss, Wyvern Swarms & Wither Skull Drop (Live MT 15:30 WIB)",
+          "body": "• Ender Dragon (Final Boss): 3,000,000 HP, 500,000 MMR, Peerless-immune (except admin weapon), tuned for 10–20 Lv.500+ players. The End remains STRICTLY LOCKED!\n• Zelvadia (5,000–8,000 HP, 10–20 swarm, 1,000 MMR each) & Stormrake Wyvern (7,000–10,000 HP, 10–20 storm swarm, 1,500 MMR each).\n• Ancient Blue Dragon: 700,000 HP (rare cold-biome spawn, home-biome tethered, 500,000 MMR).\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+        },
         {
           "type": "prose",
           "heading": "Structured Dungeons & Boss Encounters",
@@ -4214,8 +4245,8 @@
         {
           "type": "callout",
           "tone": "amber",
-          "title": "The End: 1,000,000 HP Ender Dragon & Per-Target Endermen",
-          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 1,000,000 HP Ender Dragon (baseline 3.5× melee, 4.0× fireball, 3.5× breath, <= 40% HP Enrage). The Ender Dragon is never weakened by Beginner targets (>= 1.00× baseline) and rises up to 1.08× (Elite) / 1.15× (Top Player) with a 240.0 single-hit cap."
+          "title": "The End: 3,000,000 HP Ender Dragon & Per-Target Endermen",
+          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 3,000,000 HP Ender Dragon (baseline 3.5× melee, 4.0× fireball, 3.5× breath, <= 40% HP Enrage). The Ender Dragon is never weakened by Beginner targets (>= 1.00× baseline) and rises up to 1.08× (Elite) / 1.15× (Top Player) with a 240.0 single-hit cap."
         },
         {
           "type": "callout",
@@ -4631,6 +4662,12 @@
       ],
       "blocks": [
         {
+          "type": "callout",
+          "tone": "info",
+          "title": "Bedrock Cross-Play Audit & Fixes",
+          "body": "Fixed Server-Side: (1) Bedrock Chest Anvil GUI bypassing \"Too Expensive\" & supporting Abiding + double-open fix with Shield; (2) Drag/shift-click/updateInventory fixes across /enchanter, /tinkerer, /alchemist & Chest GUIs; (3) Shield-offhand fix expanded to Hoe (till), Shovel (dirt path), and Axe (log stripping); (4) Bedrock multi-jump flight-leak fix on teleport/death; (5) Flexible .Bedrock name matching in commands.\nUpstream / Platform Limitations: some EliteMobs UI icons show vanilla bases, > Y=512 build-height warning (no-build-limit), Geyser 2.12.2 Locator Bar waypoint warning, FMM anim0 property warning, and native Bedrock client limits."
+        },
+        {
           "type": "cards",
           "heading": "Common Issues & Quick Fixes",
           "items": [
@@ -4692,6 +4729,12 @@
         "Chronicles // 14 – 11"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "success",
+          "title": "Chronicles // 32 — MT 15:30 WIB (Dec 27, 2026)",
+          "body": "• Chief V+ MMR -80%: Starting at Chief V (330,000+ pts) through Conqueror, mob-kill MMR is reduced by 80%.\n• Economy 40% + 7× Ores: Global sell ratio tuned 70% → 40% (clean 100% baseline migration, 0 exploits), synced across /marketinfo, /checksell, /sell, /sellhand, /sellall & /sellgui.\n• BUG-006 Fixed: Priority 0 Legendary MMR (Zelvadia 1,000, Stormrake 1,500, Blue Dragon 500,000) & pre-spawn HP locking.\n• Wither Skeleton Skull: 5% flat (Looting 0–5) → 7%/9%/11%/13% (Looting 6–9) → 15% (Looting 10+).\n• Bedrock Fixes & Visuals: Non-emissive Ghast boss carrier (no phantom glow), 3D Armor scale fix (0.565), Shield-offhand Hoe/Shovel/Axe, Chest Anvil double-open fix & GUI drag/sync fixes.\n• The End Restored (LOCKED): Dragon Fight State restored for the 3,000,000 HP Final Boss; access stays strictly locked.\n• Staged Next Restart: Sharpness + Smite legal coexistence (/plugins/update/AmorfatiCore-1.0.0.jar)."
+        },
         {
           "type": "prose",
           "heading": "Transparent Server Updates",

@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official AMORFATI patch notes from Chronicles // 11 to Chronicles // 30: AlonsoLeagues MMR fix, staff prefixes, Power detection fix, Warden/Wither rebalance, 3x OreControl, RP v3.7.0, and the Datapack Encyclopedia."
+      "description": "Official patch notes from Chronicles // 11 through Chronicles // 32 (MT 15:30 WIB): Chief -80% MMR, 40% Sell, Bedrock Fixes, BUG-006, Wither Skull 5%/15%, 3M HP Final Boss."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -38,7 +38,7 @@
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
-      "description": "Complete reference covering custom mobs, boss tiers up to 1,000,000 HP (Legendary, MythicMobs, Elite Shrines, InfernalMobsPlus, LevelledMobs), and server spawn rules on AMORFATI."
+      "description": "Complete reference covering Custom Mobs, 3,000,000 HP Final Boss, Zelvadia/Stormrake swarms (5k–10k HP), Chief+ -80% MMR, and AMORFATI Spawn Rules."
     }
   },
   "nav": {
@@ -112,7 +112,7 @@
     "pillar4DescHtml": "Play seamlessly across PC, Android, and iOS with proximity Voice Chat, compact 9px rank badges, and our in-game AI assistant <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Keys • Ender Dragon",
-    "pillar5Desc": "Delve into Dungeons & Taverns, brave Nether mobs buffed to 3× strength, and rally your party against an enraged Ender Dragon.",
+    "pillar5Desc": "Delve into Dungeons & Taverns, face Zelvadia/Stormrake swarms, 3× Nether mobs, and the 3,000,000 HP Final Boss Ender Dragon (The End remains locked).",
     "learnMore": "Learn More",
     "showcaseAria": "Updates and Feature Overview",
     "featAlt": "Pine forests and fantasy towers of AMORFATI beneath dusk clouds",
@@ -638,7 +638,7 @@
     "eyebrow": "Paper 26.3 · Verified Live Server Config Audit · 2026-12-26",
     "titleAccent": "Custom Mobs",
     "titleRest": "Spawn Rules",
-    "heroSub": "Official guide covering all custom mobs, boss tiers (up to 1,000,000 HP), biome and weather triggers, spawn chances, spawner/chunk limits, loot tables, and AlonsoLeagues MMR rewards on AMORFATI.",
+    "heroSub": "Official guide to every custom mob, boss (up to 3,000,000 HP), mountain swarms, Chief+ MMR (-80%), and live spawn rules.",
     "backWiki": "← Back to Wiki",
     "openDp": "Datapack Encyclopedia",
     "expandAll": "Expand All",
