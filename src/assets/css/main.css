@@ -121,6 +121,15 @@ p {
   text-wrap: pretty;
 }
 
+.narrative-accent {
+  color: var(--gold-light);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(230, 194, 122, 0.35);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
 /* ==========================================================================
    LOCKED DISPLAY TYPOGRAPHY (Cinzel + Metallic Gold Gradient)
    ========================================================================== */
