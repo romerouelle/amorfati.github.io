@@ -66,10 +66,10 @@
         />
         <NuxtLink
           to="/about"
-          class="our-world-item inline-flex items-center gap-2 mt-6 text-[0.84rem] font-semibold tracking-[0.12em] uppercase text-amber-light hover:text-amber-bright transition-colors"
+          class="our-world-item redirect-link inline-flex items-center gap-2 mt-6 text-[0.86rem] font-bold tracking-[0.12em] uppercase text-amber-light hover:text-amber-bright transition-colors"
         >
           <span>{{ t('home.diveStory') }}</span>
-          <span aria-hidden="true">&raquo;</span>
+          <NavIcon name="arrow-right" :size="15" class="redirect-icon-right" />
         </NuxtLink>
       </div>
 
@@ -86,7 +86,7 @@
           :items="pillarItems"
           :initial-index="1"
           :auto-play="true"
-          :interval-ms="4800"
+          :interval-ms="3500"
           :aria-label="t('home.pillarsTablistAria')"
         />
       </div>
@@ -115,9 +115,9 @@
             {{ t('home.featBody') }}
           </p>
           <div class="mt-5">
-            <NuxtLink to="/updates" class="inline-flex items-center gap-2 text-amber-light hover:text-amber-bright font-medium text-[0.9rem]">
+            <NuxtLink to="/updates" class="redirect-link inline-flex items-center gap-2 text-amber-light hover:text-amber-bright font-bold text-[0.91rem]">
               <span>{{ t('home.featCta') }}</span>
-              <span aria-hidden="true">&rarr;</span>
+              <NavIcon name="arrow-right" :size="15" class="redirect-icon-right" />
             </NuxtLink>
           </div>
         </div>
@@ -141,9 +141,9 @@
           </h3>
           <p class="mt-3 text-mist text-[0.93rem]" v-html="t('home.split1BodyHtml')" />
           <div class="mt-5">
-            <NuxtLink to="/features" class="inline-flex items-center gap-2 text-tide-mist hover:text-amber-light font-medium text-[0.9rem]">
+            <NuxtLink to="/features" class="redirect-link inline-flex items-center gap-2 text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
               <span>{{ t('home.split1Cta') }}</span>
-              <span aria-hidden="true">&rarr;</span>
+              <NavIcon name="arrow-right" :size="15" class="redirect-icon-right" />
             </NuxtLink>
           </div>
         </div>
@@ -156,9 +156,9 @@
           </h3>
           <p class="mt-3 text-mist text-[0.93rem]" v-html="t('home.split2BodyHtml')" />
           <div class="mt-5">
-            <NuxtLink to="/guide" class="inline-flex items-center gap-2 text-tide-mist hover:text-amber-light font-medium text-[0.9rem]">
+            <NuxtLink to="/guide" class="redirect-link inline-flex items-center gap-2 text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
               <span>{{ t('home.split2Cta') }}</span>
-              <span aria-hidden="true">&rarr;</span>
+              <NavIcon name="arrow-right" :size="15" class="redirect-icon-right" />
             </NuxtLink>
           </div>
         </div>
@@ -200,7 +200,9 @@
             <span class="wiki-dir-title">{{ t(dir.titleKey) }}</span>
             <span class="wiki-dir-desc">{{ t(dir.descKey) }}</span>
           </span>
-          <span class="wiki-dir-arrow" aria-hidden="true">&rarr;</span>
+          <span class="wiki-dir-arrow" aria-hidden="true">
+            <NavIcon name="arrow-right" :size="16" />
+          </span>
         </NuxtLink>
       </div>
     </section>
@@ -243,7 +245,18 @@
 
         <article class="info-card chronicle-panel chronicle-panel-ornate">
           <h3 class="info-card-title">{{ t('home.commTitle') }}</h3>
-          <p class="text-mist text-[0.9rem] info-links" v-html="t('home.commBodyHtml')" />
+          <p class="text-mist text-[0.9rem] info-links">
+            WhatsApp, Discord &amp; Instagram (<code>@amorfati_mc</code>) {{ isEn ? 'via' : 'melalui' }}
+            <a
+              href="https://linktr.ee/amorfatimc"
+              target="_blank"
+              rel="noopener"
+              class="redirect-ext inline-flex items-center gap-1 font-bold text-amber-light hover:text-amber-bright"
+            >
+              <span>linktr.ee/amorfatimc</span>
+              <NavIcon name="external" :size="13" class="redirect-icon-ext" />
+            </a>.
+          </p>
           <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="info-qr-link inline-block mt-3" aria-label="QR Code Linktree AMORFATI">
             <img
               :src="assetUrl('assets/img/qr-linktree.svg')"
@@ -261,8 +274,14 @@
           <h3 class="info-card-title">{{ t('home.voteTitle') }}</h3>
           <p class="text-mist text-[0.9rem] mb-5 flex-1">{{ t('home.voteBody') }}</p>
           <div>
-            <a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="btn-slate info-vote-btn">
-              {{ t('home.voteCta') }}
+            <a
+              href="https://minecraft-mp.com/server-s368381"
+              target="_blank"
+              rel="noopener"
+              class="btn-slate info-vote-btn redirect-ext inline-flex items-center gap-2 font-bold"
+            >
+              <span>{{ t('home.voteCta') }}</span>
+              <NavIcon name="external" :size="15" class="redirect-icon-ext" />
             </a>
           </div>
         </article>
@@ -274,7 +293,7 @@
 <script setup lang="ts">
 import type { CarouselItem } from '~/components/DiveCarousel.vue'
 
-const { t } = useI18n()
+const { t, isEn } = useI18n()
 const { assetUrl } = useAssetUrl()
 const homeRootRef = ref<HTMLElement | null>(null)
 const heroRef = ref<HTMLElement | null>(null)
@@ -543,7 +562,7 @@ onUnmounted(() => {
 }
 .wiki-dir-title {
   display: block;
-  font-weight: 500;
+  font-weight: 700;
   color: var(--text-primary);
   transition: color 200ms var(--ease-tide), transform 200ms var(--ease-tide);
 }
@@ -555,11 +574,23 @@ onUnmounted(() => {
   transition: color 200ms var(--ease-tide);
 }
 .wiki-dir-arrow {
-  font-size: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: var(--gold-light);
   opacity: 0;
   transform: translateX(-8px);
   transition: opacity 200ms var(--ease-tide), transform 220ms var(--ease-tide);
+}
+
+/* Micro-animations for SVG redirect arrows */
+.redirect-link:hover .redirect-icon-right,
+.redirect-link:focus-visible .redirect-icon-right {
+  transform: translateX(4px);
+}
+.redirect-ext:hover .redirect-icon-ext,
+.redirect-ext:focus-visible .redirect-icon-ext {
+  transform: translate(2px, -2px);
 }
 .wiki-dir-row:hover,
 .wiki-dir-row:focus-visible {

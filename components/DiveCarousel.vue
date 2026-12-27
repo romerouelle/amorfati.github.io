@@ -75,23 +75,24 @@
         </div>
 
         <div class="spotlight-foot">
-          <NuxtLink :to="item.to" class="spotlight-link" @click.stop>
+          <NuxtLink :to="item.to" class="spotlight-link group" @click.stop>
             <span>{{ item.cta }}</span>
-            <span aria-hidden="true">&rsaquo;</span>
+            <NavIcon name="chevron-right" :size="14" class="spotlight-link-icon" />
           </NuxtLink>
         </div>
       </article>
     </div>
 
-    <!-- Controls Rail -->
+    <!-- Controls Rail (Sebelumnya • Indicators • Berikutnya — No Pause button) -->
     <div class="spotlight-controls">
       <button
         type="button"
-        class="spotlight-ctrl-btn"
+        class="spotlight-ctrl-btn spotlight-ctrl-prev"
         :aria-label="t('common.prevAria')"
         @click="prev"
       >
-        {{ t('common.prev') }}
+        <NavIcon name="chevron-left" :size="15" class="ctrl-icon-prev" />
+        <span>{{ cleanLabel(t('common.prev')) }}</span>
       </button>
 
       <div class="spotlight-dots" role="tablist" :aria-label="t('common.dotsAria')">
@@ -109,27 +110,12 @@
 
       <button
         type="button"
-        class="spotlight-ctrl-btn"
+        class="spotlight-ctrl-btn spotlight-ctrl-next"
         :aria-label="t('common.nextAria')"
         @click="next"
       >
-        {{ t('common.next') }}
-      </button>
-
-      <button
-        v-if="autoPlay && !prefersReduced"
-        type="button"
-        class="spotlight-pause-btn"
-        :aria-label="userPaused ? (isEn ? 'Play autoplay' : 'Putar otomatis') : (isEn ? 'Pause autoplay' : 'Jeda otomatis')"
-        @click="userPaused = !userPaused"
-      >
-        <svg v-if="userPaused" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <polygon points="6 4 20 12 6 20 6 4" />
-        </svg>
-        <svg v-else width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <rect x="6" y="4" width="4" height="16" />
-          <rect x="14" y="4" width="4" height="16" />
-        </svg>
+        <span>{{ cleanLabel(t('common.next')) }}</span>
+        <NavIcon name="chevron-right" :size="15" class="ctrl-icon-next" />
       </button>
     </div>
 
@@ -164,21 +150,24 @@ const props = withDefaults(
     initialIndex: 1,
     ariaLabel: 'Feature Pillars',
     autoPlay: true,
-    intervalMs: 4800
+    intervalMs: 3500
   }
 )
 
-const { t, isEn } = useI18n()
+const { t } = useI18n()
 const activeIndex = ref(Math.min(props.initialIndex, Math.max(0, props.items.length - 1)))
 const isHovered = ref(false)
 const isFocused = ref(false)
 const isTouching = ref(false)
-const userPaused = ref(false)
 const prefersReduced = ref(false)
 const statusText = ref('')
 
 let timer: ReturnType<typeof setInterval> | null = null
 let touchStartX = 0
+
+function cleanLabel(raw: string): string {
+  return String(raw || '').replace(/[‹›«»←→]/g, '').trim()
+}
 
 function circularOffset(idx: number): number {
   const len = props.items.length
@@ -257,7 +246,7 @@ function onTouchEnd(ev: TouchEvent) {
 }
 
 const isPaused = computed(
-  () => !props.autoPlay || prefersReduced.value || userPaused.value || isHovered.value || isFocused.value || isTouching.value
+  () => !props.autoPlay || prefersReduced.value || isHovered.value || isFocused.value || isTouching.value
 )
 
 function stopTimer() {
@@ -478,14 +467,17 @@ onBeforeUnmount(() => {
   border: 1px solid rgba(59, 110, 140, 0.48);
   background: rgba(29, 58, 79, 0.36);
   color: var(--tide-mist);
-  font-size: 0.83rem;
-  font-weight: 500;
+  font-size: 0.84rem;
+  font-weight: 700;
   transition: border-color 180ms var(--ease-tide), background-color 180ms var(--ease-tide), color 180ms var(--ease-tide);
 }
 .spotlight-link:hover {
   border-color: var(--gold-light);
   background: rgba(212, 175, 55, 0.14);
   color: var(--ivory);
+}
+.spotlight-link:hover .spotlight-link-icon {
+  transform: translateX(3px);
 }
 
 /* Controls Rail */
@@ -499,14 +491,18 @@ onBeforeUnmount(() => {
 }
 
 .spotlight-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   min-height: 44px;
   padding: 0 18px;
   border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.3);
-  background: rgba(10, 18, 30, 0.86);
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  background: rgba(10, 18, 30, 0.88);
   color: var(--text-primary);
-  font-size: 0.84rem;
-  font-weight: 500;
+  font-size: 0.85rem;
+  font-weight: 700;
   cursor: pointer;
   touch-action: manipulation;
   transition: border-color 180ms var(--ease-tide), color 180ms var(--ease-tide), background-color 180ms var(--ease-tide);
@@ -514,7 +510,13 @@ onBeforeUnmount(() => {
 .spotlight-ctrl-btn:hover {
   border-color: var(--gold-light);
   color: var(--gold-light);
-  background: rgba(212, 175, 55, 0.1);
+  background: rgba(212, 175, 55, 0.12);
+}
+.spotlight-ctrl-prev:hover .ctrl-icon-prev {
+  transform: translateX(-3px);
+}
+.spotlight-ctrl-next:hover .ctrl-icon-next {
+  transform: translateX(3px);
 }
 
 .spotlight-dots {
@@ -545,23 +547,6 @@ onBeforeUnmount(() => {
 }
 .spotlight-dot.active::before {
   background: linear-gradient(90deg, var(--tide-slate), var(--gold-primary), var(--gold-bright));
-}
-
-.spotlight-pause-btn {
-  display: inline-grid;
-  place-items: center;
-  min-width: 44px;
-  min-height: 44px;
-  border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.24);
-  background: rgba(10, 18, 30, 0.82);
-  color: var(--mist);
-  cursor: pointer;
-  transition: border-color 180ms var(--ease-tide), color 180ms var(--ease-tide);
-}
-.spotlight-pause-btn:hover {
-  border-color: var(--gold-light);
-  color: var(--gold-light);
 }
 
 @media (max-width: 1120px) {

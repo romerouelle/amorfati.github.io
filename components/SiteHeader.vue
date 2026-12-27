@@ -449,7 +449,7 @@ onBeforeUnmount(() => {
   background: rgba(14, 27, 43, 0.58);
   color: var(--gold-light);
   font-size: 0.84rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.02em;
   white-space: nowrap;
   overflow: hidden;
