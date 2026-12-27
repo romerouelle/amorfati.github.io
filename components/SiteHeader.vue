@@ -7,10 +7,11 @@
       <!-- Brand (Left) — LOCKED Cinzel display font -->
       <NuxtLink to="/" class="brand-link" @click="closeDrawer(false)">
         <img
-          :src="assetUrl('assets/img/amorfati-logo.png')"
+          :src="assetUrl('assets/img/amorfati-logo.webp')"
           :alt="t('nav.logoAlt')"
           width="36"
           height="31"
+          decoding="async"
           class="brand-logo"
         />
         <span class="brand-wordmark font-display-gold">AMORFATI</span>
@@ -118,10 +119,12 @@
         <div class="drawer-head">
           <div class="flex items-center gap-2.5">
             <img
-              :src="assetUrl('assets/img/amorfati-logo.png')"
+              :src="assetUrl('assets/img/amorfati-logo.webp')"
               :alt="t('nav.logoAlt')"
               width="30"
               height="26"
+              loading="lazy"
+              decoding="async"
               class="object-contain"
             />
             <span class="font-display-gold font-semibold tracking-[0.08em] text-sm">AMORFATI</span>

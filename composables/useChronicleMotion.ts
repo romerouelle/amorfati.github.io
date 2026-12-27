@@ -36,8 +36,10 @@ export function useChronicleMotion(
     if (!import.meta.client || !rootRef.value) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
 
-    const { gsap } = await import('gsap')
-    const { ScrollTrigger } = await import('gsap/ScrollTrigger')
+    const [{ gsap }, { ScrollTrigger }] = await Promise.all([
+      import('gsap'),
+      import('gsap/ScrollTrigger')
+    ])
     gsap.registerPlugin(ScrollTrigger)
 
     mm = gsap.matchMedia()

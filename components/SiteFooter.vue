@@ -4,10 +4,12 @@
       <div>
         <div class="flex items-center gap-2.5">
           <img
-            :src="assetUrl('assets/img/amorfati-logo.png')"
+            :src="assetUrl('assets/img/amorfati-logo.webp')"
             :alt="t('nav.logoAlt')"
             width="28"
             height="24"
+            loading="lazy"
+            decoding="async"
             class="object-contain opacity-90"
           />
           <span class="font-display-gold font-semibold tracking-[0.1em] text-sm">

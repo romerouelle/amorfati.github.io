@@ -5,7 +5,7 @@
       :title="t('about.title')"
       :lead="t('about.lead')"
       eyebrow="Our Story"
-      :bg-image="assetUrl('assets/img/old/bg-masthead.jpg')"
+      :bg-image="assetUrl('assets/img/old/bg-masthead.webp')"
     />
 
     <div class="w-[min(1180px,calc(100%-40px))] mx-auto py-12 grid gap-10">

@@ -343,7 +343,7 @@
             >
               <div
                 class="absolute inset-0 bg-cover bg-center opacity-25 pointer-events-none"
-                :style="{ backgroundImage: `url(${assetUrl('assets/img/old/bg-masthead.jpg')})` }"
+                :style="{ backgroundImage: `url(${assetUrl('assets/img/old/bg-masthead.webp')})` }"
               />
               <div class="absolute inset-0 bg-gradient-to-t from-[#070D17] via-[rgba(7,13,23,0.82)] to-[rgba(7,13,23,0.58)] pointer-events-none" />
               <div class="relative z-10 grid gap-3">

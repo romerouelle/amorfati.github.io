@@ -2,19 +2,27 @@
   <div ref="homeRootRef">
     <!-- HERO — Clean, Open Atmospheric Composition (No Outer Box Frame) -->
     <section class="hero-stage" ref="heroRef">
-      <div
-        class="hero-bg"
-        :style="{ backgroundImage: `url(${assetUrl('assets/img/old/bg-masthead.jpg')})` }"
+      <img
+        :src="assetUrl('assets/img/old/bg-masthead.webp')"
+        alt=""
         aria-hidden="true"
+        width="1293"
+        height="713"
+        fetchpriority="high"
+        loading="eager"
+        decoding="async"
+        class="hero-bg w-full h-full object-cover"
       />
       <div class="hero-scrim" aria-hidden="true" />
 
       <div class="hero-open-wrap">
         <img
-          :src="assetUrl('assets/img/amorfati-logo.png')"
+          :src="assetUrl('assets/img/amorfati-logo.webp')"
           :alt="t('nav.logoAlt')"
           width="88"
           height="76"
+          fetchpriority="high"
+          decoding="async"
           class="mx-auto mb-5 hero-anim"
         />
 
@@ -98,10 +106,10 @@
         <article class="showcase-block">
           <div class="showcase-media bg-abyss-navy overflow-hidden">
             <img
-              :src="assetUrl('assets/img/old/demo-image-02.jpg')"
+              :src="assetUrl('assets/img/old/demo-image-02.webp')"
               :alt="t('home.featAlt')"
               width="1080"
-              height="600"
+              height="595"
               loading="lazy"
               decoding="async"
               class="w-full h-full object-cover"
@@ -127,19 +135,19 @@
         <article class="showcase-block">
           <div class="showcase-media bg-abyss-navy overflow-hidden">
             <img
-              :src="assetUrl('assets/img/backdrop-harbor.jpg')"
+              :src="assetUrl('assets/img/backdrop-harbor.webp')"
               :alt="t('home.split1Alt')"
-              width="900"
-              height="560"
+              width="1440"
+              height="810"
               loading="lazy"
               decoding="async"
               class="w-full h-full object-cover"
             />
           </div>
           <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center">
-            <h3 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
+            <h2 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
               {{ t('home.split1Title') }}
-            </h3>
+            </h2>
             <p class="mt-3 text-mist text-[0.93rem] leading-relaxed" v-html="t('home.split1BodyHtml')" />
             <div class="mt-5">
               <NuxtLink to="/features" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
@@ -152,9 +160,9 @@
 
         <article class="showcase-block">
           <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center order-2 md:order-1">
-            <h3 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
+            <h2 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
               {{ t('home.split2Title') }}
-            </h3>
+            </h2>
             <p class="mt-3 text-mist text-[0.93rem] leading-relaxed" v-html="t('home.split2BodyHtml')" />
             <div class="mt-5">
               <NuxtLink to="/guide" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
@@ -165,10 +173,10 @@
           </div>
           <div class="showcase-media bg-abyss-navy overflow-hidden order-1 md:order-2">
             <img
-              :src="assetUrl('assets/img/old/bg-signup.jpg')"
+              :src="assetUrl('assets/img/old/bg-signup.webp')"
               :alt="t('home.split2Alt')"
               width="800"
-              height="500"
+              height="450"
               loading="lazy"
               decoding="async"
               class="w-full h-full object-cover"
@@ -211,10 +219,15 @@
 
     <!-- Horizon Closing CTA -->
     <section class="horizon-band">
-      <div
-        class="horizon-bg"
-        :style="{ backgroundImage: `url(${assetUrl('assets/img/backdrop-harbor.jpg')})` }"
+      <img
+        :src="assetUrl('assets/img/backdrop-harbor.webp')"
+        alt=""
         aria-hidden="true"
+        width="1440"
+        height="810"
+        loading="lazy"
+        decoding="async"
+        class="horizon-bg w-full h-full object-cover"
       />
       <div class="horizon-scrim" aria-hidden="true" />
       <div class="relative z-10 w-[min(740px,calc(100%-40px))] mx-auto text-center">
@@ -302,7 +315,15 @@ const heroRef = ref<HTMLElement | null>(null)
 const ourWorldRef = ref<HTMLElement | null>(null)
 
 useHead({
-  title: 'AMORFATI: A Song of Tide and Amber'
+  title: 'AMORFATI: A Song of Tide and Amber',
+  link: [
+    {
+      rel: 'preload',
+      as: 'image',
+      href: assetUrl('assets/img/old/bg-masthead.webp'),
+      fetchpriority: 'high'
+    }
+  ]
 })
 
 const pillarItems = computed<CarouselItem[]>(() => [
