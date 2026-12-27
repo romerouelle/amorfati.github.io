@@ -43,9 +43,8 @@ withDefaults(
 
 <style scoped>
 .nav-icon {
-  display: inline-block;
+  display: block;
   flex-shrink: 0;
-  vertical-align: middle;
   transition: transform 200ms var(--ease-tide);
 }
 @media (prefers-reduced-motion: reduce) {

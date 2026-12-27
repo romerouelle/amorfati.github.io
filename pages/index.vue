@@ -92,87 +92,89 @@
       </div>
     </section>
 
-    <!-- 3 Alternating Showcase Blocks (GSAP ScrollTrigger reveal) -->
+    <!-- 3 Unified Alternating Showcase Blocks (GSAP ScrollTrigger reveal) -->
     <section class="w-[min(1180px,calc(100%-40px))] mx-auto py-16">
-      <article class="showcase-block chronicle-panel chronicle-panel-ornate overflow-hidden grid lg:grid-cols-[1.35fr_1fr] mb-8">
-        <div class="showcase-media min-h-[260px] lg:min-h-[320px] bg-abyss-navy overflow-hidden">
-          <img
-            :src="assetUrl('assets/img/old/demo-image-02.jpg')"
-            :alt="t('home.featAlt')"
-            width="1080"
-            height="600"
-            loading="lazy"
-            decoding="async"
-            class="w-full h-full object-cover"
-          />
-        </div>
-        <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center border-t-[3px] lg:border-t-0 lg:border-l-[3px] border-amber-gold">
-          <div class="chronicle-eyebrow mb-2">Chronicles // 15</div>
-          <h2 class="font-display text-[1.45rem] sm:text-[1.6rem] font-medium text-ivory leading-snug">
-            {{ t('home.featTitle') }}
-          </h2>
-          <p class="mt-3 text-mist text-[0.94rem] leading-relaxed">
-            {{ t('home.featBody') }}
-          </p>
-          <div class="mt-5">
-            <NuxtLink to="/updates" class="redirect-link inline-flex items-center gap-2 text-amber-light hover:text-amber-bright font-bold text-[0.91rem]">
-              <span>{{ t('home.featCta') }}</span>
-              <NavIcon name="arrow-right" :size="15" class="redirect-icon-right" />
-            </NuxtLink>
+      <div class="showcase-stack chronicle-panel overflow-hidden">
+        <article class="showcase-block">
+          <div class="showcase-media bg-abyss-navy overflow-hidden">
+            <img
+              :src="assetUrl('assets/img/old/demo-image-02.jpg')"
+              :alt="t('home.featAlt')"
+              width="1080"
+              height="600"
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full object-cover"
+            />
           </div>
-        </div>
-      </article>
+          <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center">
+            <div class="chronicle-eyebrow mb-2">Chronicles // 15</div>
+            <h2 class="font-display text-[1.45rem] sm:text-[1.6rem] font-medium text-ivory leading-snug">
+              {{ t('home.featTitle') }}
+            </h2>
+            <p class="mt-3 text-mist text-[0.94rem] leading-relaxed">
+              {{ t('home.featBody') }}
+            </p>
+            <div class="mt-5">
+              <NuxtLink to="/updates" class="redirect-link text-amber-light hover:text-amber-bright font-bold text-[0.91rem]">
+                <span class="leading-none">{{ t('home.featCta') }}</span>
+                <NavIcon name="arrow-right" :size="15" :stroke-width="2" class="redirect-icon-right" />
+              </NuxtLink>
+            </div>
+          </div>
+        </article>
 
-      <div class="showcase-block chronicle-panel overflow-hidden grid md:grid-cols-2">
-        <div class="showcase-media min-h-[240px] md:min-h-[290px] overflow-hidden">
-          <img
-            :src="assetUrl('assets/img/backdrop-harbor.jpg')"
-            :alt="t('home.split1Alt')"
-            width="900"
-            height="560"
-            loading="lazy"
-            decoding="async"
-            class="w-full h-full object-cover"
-          />
-        </div>
-        <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center">
-          <h3 class="font-display text-[1.32rem] font-medium text-ivory">
-            {{ t('home.split1Title') }}
-          </h3>
-          <p class="mt-3 text-mist text-[0.93rem]" v-html="t('home.split1BodyHtml')" />
-          <div class="mt-5">
-            <NuxtLink to="/features" class="redirect-link inline-flex items-center gap-2 text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
-              <span>{{ t('home.split1Cta') }}</span>
-              <NavIcon name="arrow-right" :size="15" class="redirect-icon-right" />
-            </NuxtLink>
+        <article class="showcase-block">
+          <div class="showcase-media bg-abyss-navy overflow-hidden">
+            <img
+              :src="assetUrl('assets/img/backdrop-harbor.jpg')"
+              :alt="t('home.split1Alt')"
+              width="900"
+              height="560"
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full object-cover"
+            />
           </div>
-        </div>
-      </div>
+          <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center">
+            <h3 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
+              {{ t('home.split1Title') }}
+            </h3>
+            <p class="mt-3 text-mist text-[0.93rem] leading-relaxed" v-html="t('home.split1BodyHtml')" />
+            <div class="mt-5">
+              <NuxtLink to="/features" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
+                <span class="leading-none">{{ t('home.split1Cta') }}</span>
+                <NavIcon name="arrow-right" :size="15" :stroke-width="2" class="redirect-icon-right" />
+              </NuxtLink>
+            </div>
+          </div>
+        </article>
 
-      <div class="showcase-block chronicle-panel overflow-hidden grid md:grid-cols-2 border-t-0">
-        <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center order-2 md:order-1">
-          <h3 class="font-display text-[1.32rem] font-medium text-ivory">
-            {{ t('home.split2Title') }}
-          </h3>
-          <p class="mt-3 text-mist text-[0.93rem]" v-html="t('home.split2BodyHtml')" />
-          <div class="mt-5">
-            <NuxtLink to="/guide" class="redirect-link inline-flex items-center gap-2 text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
-              <span>{{ t('home.split2Cta') }}</span>
-              <NavIcon name="arrow-right" :size="15" class="redirect-icon-right" />
-            </NuxtLink>
+        <article class="showcase-block">
+          <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center order-2 md:order-1">
+            <h3 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
+              {{ t('home.split2Title') }}
+            </h3>
+            <p class="mt-3 text-mist text-[0.93rem] leading-relaxed" v-html="t('home.split2BodyHtml')" />
+            <div class="mt-5">
+              <NuxtLink to="/guide" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
+                <span class="leading-none">{{ t('home.split2Cta') }}</span>
+                <NavIcon name="arrow-right" :size="15" :stroke-width="2" class="redirect-icon-right" />
+              </NuxtLink>
+            </div>
           </div>
-        </div>
-        <div class="showcase-media min-h-[240px] md:min-h-[290px] order-1 md:order-2 overflow-hidden">
-          <img
-            :src="assetUrl('assets/img/old/bg-signup.jpg')"
-            :alt="t('home.split2Alt')"
-            width="800"
-            height="500"
-            loading="lazy"
-            decoding="async"
-            class="w-full h-full object-cover"
-          />
-        </div>
+          <div class="showcase-media bg-abyss-navy overflow-hidden order-1 md:order-2">
+            <img
+              :src="assetUrl('assets/img/old/bg-signup.jpg')"
+              :alt="t('home.split2Alt')"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </article>
       </div>
     </section>
 
@@ -583,7 +585,42 @@ onUnmounted(() => {
   transition: opacity 200ms var(--ease-tide), transform 220ms var(--ease-tide);
 }
 
-/* Micro-animations for SVG redirect arrows */
+/* Unified 3-Row Showcase Container (0 gap, consistent 50/50 split) */
+.showcase-stack {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  border-radius: 6px;
+}
+.showcase-block {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin: 0;
+}
+.showcase-block + .showcase-block {
+  border-top: 1px solid rgba(212, 175, 55, 0.18);
+}
+.showcase-media {
+  min-height: 290px;
+}
+@media (max-width: 767px) {
+  .showcase-block {
+    grid-template-columns: 1fr;
+  }
+  .showcase-media {
+    min-height: 220px;
+  }
+}
+
+/* Precision Optical Alignment for SVG Redirect Links */
+.redirect-link,
+.redirect-ext {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  line-height: 1.2;
+}
 .redirect-link:hover .redirect-icon-right,
 .redirect-link:focus-visible .redirect-icon-right {
   transform: translateX(4px);
