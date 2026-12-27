@@ -1897,16 +1897,15 @@ onBeforeUnmount(() => {
   justify-content: center;
   width: max-content;
   max-width: none;
-  padding: 4px 8px;
+  padding: 5px 9px;
   border-radius: 3px;
   border: 1px solid rgba(212, 175, 55, 0.34);
   background: rgba(7, 13, 23, 0.9);
   white-space: nowrap;
 }
 .glyph-badge-img {
+  height: 18px;
   width: auto;
-  height: auto;
-  max-height: 24px;
   max-width: none;
   object-fit: contain;
   image-rendering: pixelated;
