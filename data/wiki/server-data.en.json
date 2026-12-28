@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.1.1",
+    "version": "4.2.0",
     "updatedAt": "2026-12-28",
     "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Use /pack or /packs in-game anytime to switch between No Pack, Lite, or Full (Bedrock receives direct .mcpack links). Manual ZIP/.mcpack downloads still require re-downloading on future updates.",
     "packages": [
@@ -73,13 +73,14 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "date": "2026-12-28",
-        "sizeBytes": 6902528,
-        "sha1": "c9ee5f7156c339978f9c75c6a5c917b7ef6f6005",
-        "sha256": "cf4f47b34bcfbb533d0dbb6e7fe647adbe5c8d23b508281cce47dd0cd332ab3f",
+        "sizeBytes": 6922144,
+        "sha1": "a71ca722b6181f3b44b5e2076ef8e3354916392b",
+        "sha256": "c57c595945d21d19025911c42e2318ed775f466ab00c8061f74e36051adae129",
         "status": "AVAILABLE",
         "contents": [
+          "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.2.0)",
           "52.6% smaller & high compatibility — recommended for lower-end PCs or strict connections",
           "100% Custom Armor, Weapons, Trinkets, 49 Rank/Class/Race/Staff Icons & 26 Key Textures",
           "Custom GUI Suite v4.1.0 (27 native 176×224 skins incl. /packs selector U+E645, zero tofu [])",
@@ -98,13 +99,14 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.1.1",
+        "version": "4.2.0",
         "date": "2026-12-28",
-        "sizeBytes": 14590372,
-        "sha1": "0a4eebc26d2d8d2eb42774f205e0186237d28a26",
-        "sha256": "82fb59f912f51e7e5847a1dc6fa46902cad5afb382ac8e9acbb479328fc427b2",
+        "sizeBytes": 14609974,
+        "sha1": "c5908f3d033f322f7787cac4cdc920d82dd25e1e",
+        "sha256": "51a988c0b0ce0d35716beb9d4b19b65390685b061df2e06e7a1103196ca4761c",
         "status": "AVAILABLE",
         "contents": [
+          "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.2.0)",
           "Everything in AMORFATI Java Lite v4.1.0 (all items, armor, GUI v4.1, Tool Trims JoeFly)",
           "All 19 FreeMinecraftModels 3D Boss Models & Animations including Colossal Skeletal Void Horror Ender Dragon v3 (24 bones, 512×512 atlas, 6-segment whipping tail)",
           "Full Stellarity, Incendium, EliteMobs & MoreSwords visuals and audio",
@@ -123,16 +125,17 @@
         "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-        "mcpackSizeBytes": 7790513,
-        "mcpackSha1": "ed52991411837f4d298d2fb690189b9a89a0721d",
-        "mcpackSha256": "2e8d69ef47e8ce39b4b0cea6c3f3792db8324511f5b17bac15eef1bf08172a90",
-        "version": "4.1.0",
+        "mcpackSizeBytes": 7799502,
+        "mcpackSha1": "d5d6b1afe9c96af5c4829feb26ed20760af1c1b4",
+        "mcpackSha256": "07874ca85440b48d051732b741e94c717ee02a84d67fd3a96d861d2443a90f2a",
+        "version": "4.2.0",
         "date": "2026-12-28",
-        "sizeBytes": 7790513,
-        "sha1": "ed52991411837f4d298d2fb690189b9a89a0721d",
-        "sha256": "2e8d69ef47e8ce39b4b0cea6c3f3792db8324511f5b17bac15eef1bf08172a90",
+        "sizeBytes": 7799502,
+        "sha1": "d5d6b1afe9c96af5c4829feb26ed20760af1c1b4",
+        "sha256": "07874ca85440b48d051732b741e94c717ee02a84d67fd3a96d861d2443a90f2a",
         "status": "AVAILABLE",
         "contents": [
+          "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.2.0 + Geyser v2)",
           "Distinct UUIDs (can coexist cleanly alongside Full) — optimized for mobile RAM",
           "100% 49 Rank/Class/Race/Staff icons (glyph_E8.png), 3D Armor/Wings, Trinkets, Keys & Weapons",
           "Strips 100 heavy 3D boss geometry/animation files to minimize crashes on phones"
@@ -149,16 +152,17 @@
         "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-        "mcpackSizeBytes": 8782911,
-        "mcpackSha1": "48a65650e257f20197ef117ea03e1ad7539ab2ff",
-        "mcpackSha256": "4e78b2880d61b26c64d94971581a5248062dec27156b1d1638eb889ce1694d27",
-        "version": "4.1.0",
+        "mcpackSizeBytes": 8791904,
+        "mcpackSha1": "44b1422d75bf51436089d63018100f07a208b56b",
+        "mcpackSha256": "d7bcca0bbdb9a8ddb2cdb0d4ae7e08b86574aca6c78e86f2b66354ea32b88821",
+        "version": "4.2.0",
         "date": "2026-12-28",
-        "sizeBytes": 8782911,
-        "sha1": "48a65650e257f20197ef117ea03e1ad7539ab2ff",
-        "sha256": "4e78b2880d61b26c64d94971581a5248062dec27156b1d1638eb889ce1694d27",
+        "sizeBytes": 8791904,
+        "sha1": "44b1422d75bf51436089d63018100f07a208b56b",
+        "sha256": "d7bcca0bbdb9a8ddb2cdb0d4ae7e08b86574aca6c78e86f2b66354ea32b88821",
         "status": "AVAILABLE",
         "contents": [
+          "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.2.0 + Geyser v2)",
           "Preserves original Bedrock UUIDs (seamless upgrade from v4.0.0) & ~1 MB smaller via JSON minification",
           "100% 49 Icons + 5 BBModel 3D Armor Sets + 16 Trinkets + 26 Keys + Weapons",
           "All 18 3D Boss Models & Animations (JSON comments stripped cleanly)"
@@ -171,6 +175,15 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.2.0",
+        "date": "2026-12-28",
+        "notes": [
+          "Added 16 strictly unique 32×32 pixel-art Boss Exclusive weapon textures (0 duplicates, 0 collisions across 2,179 existing PNGs) + Geyser v2 custom mappings.",
+          "Equalized all 5 Crate reward probabilities (Wave 3.45%, Amber/Echo/Lumina 3.125%, Destiny 3.03%; Sword of Abyssal locked at 0.10%) and general boss loot pools.",
+          "Added 30-minute in-game /packs reminder broadcast (clickable on Java, plain text on Bedrock)."
+        ]
+      },
       {
         "version": "4.1.0",
         "date": "2026-12-28",
@@ -4328,6 +4341,7 @@
       "status": "AVAILABLE",
       "icon": "skull",
       "toc": [
+        "16 Boss Exclusive Drops (25% Flat Equal Chance)",
         "Trial Chambers & 21 Custom Vault Keys",
         "Adaptive Mob Difficulty & Nether 3×",
         "1,500,000 HP Ender Dragon & Endermen",
@@ -4340,6 +4354,115 @@
           "tone": "warning",
           "title": "Chronicles // 35 — Complete Mob Rework, 2-Hour Global Boss CD & 1.5M HP Final Boss",
           "body": "• Ender Dragon (Final Boss): 1,500,000 HP (Max In 1,100 | Solo 550), 500,000 MMR, Peerless-immune (except admin weapon), tuned for 10+ Lv.500+ players. The End remains STRICTLY LOCKED!\n• Anti-Grind Global World Boss CD: Max 1 natural World Boss spawn every 2 hours (SQLite-persisted across restarts, max-global: 1 per boss across Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, and Abyssal Warden).\n• Zelvadia (4,500–6,500 HP, 5–7 pack, max 15 global, 30m CD, 1,000 MMR each) & Stormrake Wyvern (6,000–9,000 HP, 5–7 storm pack, 30m CD, 1,500 MMR each).\n• Wither Apex Reward Cooldown: 2 hours (120 minutes) per player.\n• Party Boss MMR Share (65% killer / 35% party within 48 blocks) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+        },
+        {
+          "type": "table",
+          "heading": "16 Boss Exclusive Drops (25% Flat Equal Chance)",
+          "headers": [
+            "Exclusive Item",
+            "Boss Source",
+            "Active Ability",
+            "CD"
+          ],
+          "rows": [
+            [
+              "Voidrend Greatsword",
+              "Ender Dragon",
+              "Void Rift Cleave (5.5-block AoE + knockback)",
+              "14s"
+            ],
+            [
+              "Witherbone Scythe",
+              "Wither (Apex)",
+              "Wither Nova (Wither II 5-block AoE)",
+              "12s"
+            ],
+            [
+              "Sculk Resonance Hammer",
+              "Warden (Apex)",
+              "Sonic Shockwave (10-block piercing line)",
+              "14s"
+            ],
+            [
+              "Abyssal Prism Trident",
+              "Elder Guardian",
+              "Guardian Beam (12-block focused laser)",
+              "12s"
+            ],
+            [
+              "Frostscale Glaive",
+              "Ancient Blue Dragon",
+              "Glacial Breath (7-block cone + Slowness III)",
+              "13s"
+            ],
+            [
+              "Leviathan Anchor Blade",
+              "Tidebreaker Leviathan",
+              "Maelstrom Surge (6-block pull vortex)",
+              "13s"
+            ],
+            [
+              "Stormcaller Staff",
+              "Tempest Archon",
+              "Chain Tempest (4-target visual lightning)",
+              "11s"
+            ],
+            [
+              "Sovereign Hellcleaver",
+              "Nether Sovereign",
+              "Magma Eruption (5-block AoE, zero grief)",
+              "12s"
+            ],
+            [
+              "Amberheart Bulwark",
+              "Amber Colossus",
+              "Tectonic Bastion (Absorption II + Resistance I)",
+              "15s"
+            ],
+            [
+              "Trenchfang Katana",
+              "Abyssal Warden",
+              "Abyssal Dash (forward dash + slash)",
+              "10s"
+            ],
+            [
+              "Mortician's Soul Lantern",
+              "Flagship Shrine Boss",
+              "Soul Harvest (drain aura, up to +10 HP)",
+              "14s"
+            ],
+            [
+              "Shrinekeeper's Relic Blade",
+              "Elite Shrine Miniboss",
+              "Sanctum Slash (bonus vs undead & boss)",
+              "11s"
+            ],
+            [
+              "Broodmother Fang Bow",
+              "Modular Dungeon Flesh Egg",
+              "Venom Volley (fan shot + Poison II)",
+              "10s"
+            ],
+            [
+              "Stormrake Wingblade",
+              "Stormrake Wyvern",
+              "Thunder Dive (leap + visual strike)",
+              "10s"
+            ],
+            [
+              "Zelvadia Windtalon",
+              "Zelvadia",
+              "Gale Rend (6-block wind cone)",
+              "9s"
+            ],
+            [
+              "Gravecrown Executioner",
+              "Skeleton King & Pack Bosses",
+              "Spectral Cleave (+50% DMG vs <40% HP)",
+              "10s"
+            ]
+          ],
+          "note": "All 16 exclusives carry 16 strictly unique 32×32 pixel-art textures (0 duplicates), RP v4.2.0 + Geyser v2 Bedrock mappings, and are excluded from generic uniform boss pools."
         },
         {
           "type": "prose",
@@ -5767,16 +5890,16 @@
           "rows": [
             [
               "Arena Kit",
-              "Full Netherite Protection IV Unbreaking III, weapon choice (/pvp weapon sword|axe|mace + 32 Wind Charges for Mace), 12 Golden Apples, & 3 Totems of Undying.",
+              "Full Netherite Protection IV Unbreaking III, 7 weapon choices, 4 Golden Apples, 3 Totems, & 3 balanced Arena Potions. Stats Lv.50 equalized, Trinkets OFF.",
               "All participants must select /pvp kit arena."
             ],
             [
               "Personal Kit",
-              "Bring your own armor, weapons, enchantments, and trinkets. Zero Arena Kit items are granted.",
-              "All participants must select /pvp kit personal."
+              "Own armor & enchants + EXACT SAME main-hand weapon across all fighters (mid-match swap blocked). Stats Lv.50 equalized, Trinkets OFF.",
+              "All participants must select /pvp kit personal with identical main-hand weapon."
             ]
           ],
-          "note": "MISMATCH: If one fighter selects Arena Kit and another selects Personal Kit, the match will not start until everyone agrees."
+          "note": "STRICT RULES: (1) If any fighter chooses Arena Kit while another chooses Personal Kit, PvP is CANCELLED immediately. (2) In Personal Kit, ALL fighters must hold the EXACT SAME weapon in their main hand (else PvP cancels; mid-match weapon swapping is blocked). (3) Stats are equalized to Lv.50 for all fighters and ALL Trinket/Race/Class bonuses are disabled during PvP without removing any items."
         },
         {
           "type": "list",
@@ -5795,7 +5918,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "Inventory, Balance Safety & Anti-Exploit",
-          "body": "Inventories and return locations are snapshotted before the match and restored fully afterward (zero item loss or duplication). Teleport commands (/tp, /home, /spawn, /warp, /back) are blocked during active matches, spectators cannot hit or pick up items, and every Match ID pays out strictly once."
+          "body": "Inventories and return locations are snapshotted before the match and restored fully afterward (zero item loss or duplication). Spectators in FFA, 2v2, and 1v1 are strictly contained by both barrier curtains and server move/teleport guards. Admins can repair arenas via /pvp build [on|off] and /pvp tp <1v1|2v2|ffa>."
         },
         {
           "type": "list",

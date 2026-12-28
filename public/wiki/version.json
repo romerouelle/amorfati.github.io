@@ -1,54 +1,54 @@
 {
-  "wikiVersion": "2.9.0",
-  "chronicle": "Chronicles // 35 Restoration",
+  "wikiVersion": "2.10.0",
+  "chronicle": "Chronicles // 36 Boss Exclusives & PvP Overhaul",
   "lastUpdated": "2026-12-28",
   "guidebookVersion": "2.1.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "4.1.1",
+  "resourcePackVersion": "4.2.0",
   "packages": [
     {
       "id": "java-lite",
       "name": "AMORFATI-Java-Lite.zip",
       "file": "downloads/AMORFATI-Java-Lite.zip",
-      "version": "4.1.0",
-      "sizeBytes": 6902528,
-      "sha1": "c9ee5f7156c339978f9c75c6a5c917b7ef6f6005",
-      "sha256": "cf4f47b34bcfbb533d0dbb6e7fe647adbe5c8d23b508281cce47dd0cd332ab3f"
+      "version": "4.2.0",
+      "sizeBytes": 6922144,
+      "sha1": "a71ca722b6181f3b44b5e2076ef8e3354916392b",
+      "sha256": "c57c595945d21d19025911c42e2318ed775f466ab00c8061f74e36051adae129"
     },
     {
       "id": "java-full",
       "name": "AMORFATI-Java-Full.zip",
       "file": "downloads/AMORFATI-Java-Full.zip",
-      "version": "4.1.1",
-      "sizeBytes": 14590372,
-      "sha1": "0a4eebc26d2d8d2eb42774f205e0186237d28a26",
-      "sha256": "82fb59f912f51e7e5847a1dc6fa46902cad5afb382ac8e9acbb479328fc427b2"
+      "version": "4.2.0",
+      "sizeBytes": 14609974,
+      "sha1": "c5908f3d033f322f7787cac4cdc920d82dd25e1e",
+      "sha256": "51a988c0b0ce0d35716beb9d4b19b65390685b061df2e06e7a1103196ca4761c"
     },
     {
       "id": "bedrock-lite",
       "name": "AMORFATI-Bedrock-Lite.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Lite.zip",
-      "version": "4.1.0",
-      "sizeBytes": 7790513,
-      "sha1": "ed52991411837f4d298d2fb690189b9a89a0721d",
-      "sha256": "2e8d69ef47e8ce39b4b0cea6c3f3792db8324511f5b17bac15eef1bf08172a90",
+      "version": "4.2.0",
+      "sizeBytes": 7799502,
+      "sha1": "d5d6b1afe9c96af5c4829feb26ed20760af1c1b4",
+      "sha256": "07874ca85440b48d051732b741e94c717ee02a84d67fd3a96d861d2443a90f2a",
       "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-      "mcpackSizeBytes": 7790513,
-      "mcpackSha1": "ed52991411837f4d298d2fb690189b9a89a0721d",
-      "mcpackSha256": "2e8d69ef47e8ce39b4b0cea6c3f3792db8324511f5b17bac15eef1bf08172a90"
+      "mcpackSizeBytes": 7799502,
+      "mcpackSha1": "d5d6b1afe9c96af5c4829feb26ed20760af1c1b4",
+      "mcpackSha256": "07874ca85440b48d051732b741e94c717ee02a84d67fd3a96d861d2443a90f2a"
     },
     {
       "id": "bedrock-full",
       "name": "AMORFATI-Bedrock-Full.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Full.zip",
-      "version": "4.1.0",
-      "sizeBytes": 8782911,
-      "sha1": "48a65650e257f20197ef117ea03e1ad7539ab2ff",
-      "sha256": "4e78b2880d61b26c64d94971581a5248062dec27156b1d1638eb889ce1694d27",
+      "version": "4.2.0",
+      "sizeBytes": 8791904,
+      "sha1": "44b1422d75bf51436089d63018100f07a208b56b",
+      "sha256": "d7bcca0bbdb9a8ddb2cdb0d4ae7e08b86574aca6c78e86f2b66354ea32b88821",
       "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-      "mcpackSizeBytes": 8782911,
-      "mcpackSha1": "48a65650e257f20197ef117ea03e1ad7539ab2ff",
-      "mcpackSha256": "4e78b2880d61b26c64d94971581a5248062dec27156b1d1638eb889ce1694d27"
+      "mcpackSizeBytes": 8791904,
+      "mcpackSha1": "44b1422d75bf51436089d63018100f07a208b56b",
+      "mcpackSha256": "d7bcca0bbdb9a8ddb2cdb0d4ae7e08b86574aca6c78e86f2b66354ea32b88821"
     }
   ]
 }
