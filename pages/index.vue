@@ -40,12 +40,18 @@
           {{ t('home.subtitle').replace(' — ', ': ') }}
         </p>
 
-        <!-- Integrated Server Connection Plaque (Centered inside Hero) -->
-        <div class="hero-anim">
-          <ServerConnectBar />
-        </div>
-
-        <div class="mt-6 flex flex-wrap items-center justify-center gap-3 hero-anim">
+        <!-- 3 Uniform-Height Hero Actions in 1 Horizontal Row -->
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 hero-anim">
+          <button
+            type="button"
+            class="btn-amber hero-ip-btn"
+            :aria-label="copiedAddr === 'hero' ? (isEn ? 'Copied' : 'Tersalin') : (isEn ? 'Copy server IP amorfati.raznar.net' : 'Salin IP server amorfati.raznar.net')"
+            :title="copiedAddr === 'hero' ? (isEn ? 'Copied' : 'Tersalin') : (isEn ? 'Copy server IP amorfati.raznar.net' : 'Salin IP server amorfati.raznar.net')"
+            @click="copyAddress('hero', 'amorfati.raznar.net', 'toast.javaCopied')"
+          >
+            <NavIcon :name="copiedAddr === 'hero' ? 'check' : 'copy'" :size="15" :stroke-width="2" />
+            <span class="font-mono text-[0.84rem] tracking-tight">amorfati.raznar.net</span>
+          </button>
           <NuxtLink to="/wiki" class="btn-amber">
             {{ t('home.ctaWiki') }}
           </NuxtLink>
@@ -354,10 +360,10 @@ const homeRootRef = ref<HTMLElement | null>(null)
 const heroRef = ref<HTMLElement | null>(null)
 const ourWorldRef = ref<HTMLElement | null>(null)
 
-const copiedAddr = ref<'java' | 'bedrock' | null>(null)
+const copiedAddr = ref<'hero' | 'java' | 'bedrock' | null>(null)
 let addrCopyTimer: ReturnType<typeof setTimeout> | null = null
 
-async function copyAddress(side: 'java' | 'bedrock', addr: string, key: string) {
+async function copyAddress(side: 'hero' | 'java' | 'bedrock', addr: string, key: string) {
   await copyByKey(addr, key)
   copiedAddr.value = side
   if (addrCopyTimer) clearTimeout(addrCopyTimer)
@@ -578,6 +584,10 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
   filter:
     drop-shadow(0 0 1px rgba(255, 243, 196, 0.45))
     drop-shadow(0 8px 22px rgba(2, 6, 14, 0.68));
+}
+
+.hero-ip-btn {
+  padding-inline: 18px;
 }
 
 .hero-title {

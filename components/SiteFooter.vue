@@ -29,11 +29,11 @@
           <button
             type="button"
             class="btn-amber footer-ip-pill"
-            :aria-label="copiedSide === 'quick' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
-            :title="copiedSide === 'quick' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
-            @click="copyIp('quick', 'amorfati.raznar.net', 'toast.javaCopied')"
+            :aria-label="copiedQuick ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
+            :title="copiedQuick ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
+            @click="copyQuickIp"
           >
-            <NavIcon :name="copiedSide === 'quick' ? 'check' : 'copy'" :size="15" :stroke-width="2" />
+            <NavIcon :name="copiedQuick ? 'check' : 'copy'" :size="15" :stroke-width="2" />
             <span class="font-mono text-[0.8rem] tracking-tight">amorfati.raznar.net</span>
           </button>
 
@@ -72,47 +72,11 @@
 
       <!-- Row 2: 4-Column Structured Grid (Existing Routes & Links Only) -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] gap-8 lg:gap-10">
-        <!-- Col 1: Server Summary + Java / Bedrock Chips with Copy Icon -->
-        <div class="space-y-4">
+        <!-- Col 1: Server Summary -->
+        <div>
           <p class="text-[0.86rem] leading-relaxed text-mist max-w-[380px]">
             {{ t('home.subtitle').replace(' — ', ': ') }}
           </p>
-
-          <div class="space-y-2">
-            <div class="footer-ip-chip">
-              <div class="min-w-0">
-                <span class="text-muted text-[0.72rem] uppercase tracking-[0.06em] block">Java (1.21.11–26.4)</span>
-                <span class="font-mono text-[0.8rem] text-ivory">amorfati.raznar.net</span>
-              </div>
-              <button
-                type="button"
-                class="btn-bevel-icon footer-copy-mini"
-                :class="{ 'is-copied': copiedSide === 'java' }"
-                :aria-label="copiedSide === 'java' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
-                :title="copiedSide === 'java' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
-                @click="copyIp('java', 'amorfati.raznar.net', 'toast.javaCopied')"
-              >
-                <NavIcon :name="copiedSide === 'java' ? 'check' : 'copy'" :size="14" />
-              </button>
-            </div>
-
-            <div class="footer-ip-chip">
-              <div class="min-w-0">
-                <span class="text-muted text-[0.72rem] uppercase tracking-[0.06em] block">Bedrock ({{ t('footer.portLabel') }} 19132)</span>
-                <span class="font-mono text-[0.8rem] text-ivory">amorfati.raznar.net</span>
-              </div>
-              <button
-                type="button"
-                class="btn-bevel-icon footer-copy-mini"
-                :class="{ 'is-copied': copiedSide === 'bedrock' }"
-                :aria-label="copiedSide === 'bedrock' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyBedrock')"
-                :title="copiedSide === 'bedrock' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyBedrock')"
-                @click="copyIp('bedrock', 'amorfati.raznar.net:19132', 'toast.bedrockCopied')"
-              >
-                <NavIcon :name="copiedSide === 'bedrock' ? 'check' : 'copy'" :size="14" />
-              </button>
-            </div>
-          </div>
         </div>
 
         <!-- Col 2: Wiki -->
@@ -164,15 +128,15 @@ const { t, isEn } = useI18n()
 const { assetUrl } = useAssetUrl()
 const { copyByKey } = useToast()
 
-const copiedSide = ref<'quick' | 'java' | 'bedrock' | null>(null)
+const copiedQuick = ref(false)
 let timer: ReturnType<typeof setTimeout> | null = null
 
-async function copyIp(side: 'quick' | 'java' | 'bedrock', addr: string, key: string) {
-  await copyByKey(addr, key)
-  copiedSide.value = side
+async function copyQuickIp() {
+  await copyByKey('amorfati.raznar.net', 'toast.javaCopied')
+  copiedQuick.value = true
   if (timer) clearTimeout(timer)
   timer = setTimeout(() => {
-    copiedSide.value = null
+    copiedQuick.value = false
   }, 1600)
 }
 </script>
@@ -196,26 +160,6 @@ async function copyIp(side: 'quick' | 'java' | 'bedrock', addr: string, key: str
 .footer-social-btn {
   width: 38px;
   height: 38px;
-}
-.footer-ip-chip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 9px 12px;
-  border-radius: 6px;
-  border: 1px solid rgba(148, 174, 200, 0.16);
-  background: var(--bg-card-solid);
-  max-width: 340px;
-}
-.footer-copy-mini {
-  width: 32px;
-  height: 32px;
-}
-.footer-copy-mini.is-copied {
-  border-color: #4ADE80;
-  color: #4ADE80;
-  background: rgba(74, 222, 128, 0.14);
 }
 .footer-col-heading {
   font-family: var(--font-mono);
