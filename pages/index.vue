@@ -17,10 +17,10 @@
 
       <div class="hero-open-wrap">
         <img
-          :src="assetUrl('assets/img/amorfati-mc.webp')"
+          :src="assetUrl('assets/img/amorfati-logo.webp')"
           :alt="t('nav.logoAlt')"
           width="124"
-          height="124"
+          height="108"
           fetchpriority="high"
           loading="eager"
           decoding="async"
@@ -581,9 +581,8 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
 .hero-emblem {
   width: clamp(98px, 10vw, 124px);
   height: auto;
-  filter:
-    drop-shadow(0 0 1px rgba(255, 243, 196, 0.45))
-    drop-shadow(0 8px 22px rgba(2, 6, 14, 0.68));
+  object-fit: contain;
+  filter: drop-shadow(0 8px 24px rgba(2, 6, 14, 0.58));
 }
 
 .hero-ip-btn {
