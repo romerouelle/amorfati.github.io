@@ -256,7 +256,7 @@
               <div class="grid md:grid-cols-2 gap-4">
                 <ChronicleFrame v-for="pkg in rp.packages || []" :key="`steps-${pkg.id}`" padding-class="p-5">
                   <h3 class="text-[0.98rem] font-semibold text-ivory mb-3">
-                    {{ t('wiki.rpGuideTitle', { platform: pkg.id === 'java' ? 'Java Edition' : 'Bedrock Edition' }) }}
+                    {{ t('wiki.rpGuideTitle', { platform: pkg.platform || (String(pkg.id || '').startsWith('java') ? 'Java Edition' : 'Bedrock Edition') }) }}
                   </h3>
                   <ol class="pl-5 grid gap-2 text-[0.88rem] text-mist list-decimal">
                     <li v-for="(s, idx) in pkg.steps || []" :key="idx">{{ s }}</li>

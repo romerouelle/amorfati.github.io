@@ -64,60 +64,122 @@
     }
   },
   "resourcePacks": {
-    "version": "4.0.0",
+    "version": "4.1.0",
     "updatedAt": "2026-12-28",
-    "autoUpdateNote": "The server delivers Resource Packs automatically when you join AMORFATI. However, if you install the manual ZIP packages from this page, future version updates will require re-downloading and reinstalling manually from this Wiki.",
+    "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Use /pack or /packs in-game anytime to switch between No Pack, Lite, or Full (Bedrock receives direct .mcpack links). Manual ZIP/.mcpack downloads still require re-downloading on future updates.",
     "packages": [
       {
-        "id": "java",
-        "name": "AMORFATI-Java-ResourcePack.zip",
-        "platform": "Minecraft Java Edition (1.21.11 – 26.4)",
-        "file": "downloads/AMORFATI-Java-ResourcePack.zip",
-        "version": "4.0.0",
+        "id": "java-lite",
+        "name": "AMORFATI-Java-Lite.zip",
+        "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
+        "file": "downloads/AMORFATI-Java-Lite.zip",
+        "version": "4.1.0",
         "date": "2026-12-28",
-        "sizeBytes": 14739464,
-        "sha256": "f3462d4f10a5009a7853b7051af5fe4fbbb4b67757a00662ffcb08c9d3a9b8b3",
+        "sizeBytes": 6902528,
+        "sha1": "c9ee5f7156c339978f9c75c6a5c917b7ef6f6005",
+        "sha256": "cf4f47b34bcfbb533d0dbb6e7fe647adbe5c8d23b508281cce47dd0cd332ab3f",
         "status": "AVAILABLE",
         "contents": [
-          "49 Classic Pixel Square Icons (31 AlonsoLeagues Ranks, 3 Races, 10 Classes, VIP, OWNER, ADMIN, DEV, HELPER)",
-          "Custom GUI Suite v4.0.0 (26 native 176×224 pixel-art skins, zero Java tofu [], 32 icons incl. 5 distinct crate keys)",
-          "Tool Trims v3.0.8 cosmetic overlay (credit JoeFly — modrinth.com/datapack/tool-trims) for 46 vanilla tools/weapons",
-          "5 BBModel 3D Armor Sets + Sword of Abyssal + 18 3D Boss Models + 52 Trinkets + 21 DnT Dungeon Keys + 5 Crate Keys"
+          "52.6% smaller & high compatibility — recommended for lower-end PCs or strict connections",
+          "100% Custom Armor, Weapons, Trinkets, 49 Rank/Class/Race/Staff Icons & 26 Key Textures",
+          "Custom GUI Suite v4.1.0 (27 native 176×224 skins incl. /packs selector U+E645, zero tofu [])",
+          "Tool Trims v3.0.8 overlay (credit JoeFly — modrinth.com/datapack/tool-trims)",
+          "Excludes heavy audio, extra translations, skyboxes & 3D FMM boss models"
         ],
         "steps": [
-          "Download AMORFATI-Java-ResourcePack.zip using the button above.",
-          "Open Minecraft Java Edition -> Options -> Resource Packs -> Open Pack Folder.",
-          "Copy or move the ZIP archive directly into your resourcepacks folder (do NOT extract it).",
-          "Enable AMORFATI Resource Pack on the Selected (right) side, place it at the top, and click Done."
+          "Use /packs in-game to auto-apply Lite, OR download AMORFATI-Java-Lite.zip above.",
+          "Open Options -> Resource Packs -> Open Pack Folder.",
+          "Drop the ZIP directly into resourcepacks (do NOT extract).",
+          "Move AMORFATI Lite to Selected (top) and click Done (press F3+T if needed)."
         ]
       },
       {
-        "id": "bedrock",
-        "name": "AMORFATI-Bedrock-ResourcePack.zip",
-        "platform": "Minecraft Bedrock Edition (Android / iOS / Windows)",
-        "file": "downloads/AMORFATI-Bedrock-ResourcePack.zip",
-        "mcpackFile": "downloads/AMORFATI-Bedrock-ResourcePack.mcpack",
-        "version": "4.0.0",
+        "id": "java-full",
+        "name": "AMORFATI-Java-Full.zip",
+        "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
+        "file": "downloads/AMORFATI-Java-Full.zip",
+        "version": "4.1.0",
         "date": "2026-12-28",
-        "sizeBytes": 9732294,
-        "sha256": "080fbb854f8afeccb68fe14840f4903eb98c180d1b38e877f2c8618628f505a8",
+        "sizeBytes": 14559790,
+        "sha1": "f9fc64d34f34ea31ecb40b594d8149409f2a97b1",
+        "sha256": "64eab959eb55ea0c3afcc9ba9fb239e772c658f02a285f3a6552194d28282749",
         "status": "AVAILABLE",
         "contents": [
-          "Native 1x glyph_E8.png font sprite (9px height) with all 49 Rank, Class, Race, VIP, OWNER, ADMIN, DEV & HELPER icons",
-          "5 bone-rigged native .geo.json BBModel 3D Armor sets + 16 custom Trinkets + Sword of Abyssal + 18 3D Boss models",
-          "21 DnT Dungeon Keys + 5 Crate Keys pixel-art textures & Geyser custom mappings v4.0.0"
+          "Everything in AMORFATI Java Lite v4.1.0 (all items, armor, GUI v4.1, Tool Trims JoeFly)",
+          "All 18 FreeMinecraftModels 3D Boss Models & Animations (Blue Dragon, Leviathan, etc.)",
+          "Full Stellarity, Incendium, EliteMobs & MoreSwords visuals and audio",
+          "Cleaned of 4 invalid asset paths, broken core shaders, duplicate atlases & minified JSON (zero FAILED_RELOAD)"
         ],
         "steps": [
-          "Android / iOS: Download the .mcpack to auto-import when opened with Minecraft, OR download AMORFATI-Bedrock-ResourcePack.zip and extract its folder into Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v4/ (using ZArchiver/Files).",
-          "Windows 10/11: Download the .mcpack and double-click to import automatically, OR extract the ZIP into %LocalAppData%\\Packages\\Microsoft.MinecraftUWP_8wekyb3d8bbwe\\LocalState\\games\\com.mojang\\resource_packs\\AMORFATI_v4\\.",
-          "Go to Settings -> Global Resources -> My Packs -> Activate AMORFATI Unified Resource Pack (Bedrock) v4.0.0.",
-          "If old icons or armor textures persist from cache, delete the old AMORFATI pack under Cached Data -> Resource Packs, then re-activate version 4.0.0."
+          "Use /packs in-game to auto-apply Full, OR download AMORFATI-Java-Full.zip above.",
+          "Open Options -> Resource Packs -> Open Pack Folder.",
+          "Drop the ZIP directly into resourcepacks (do NOT extract).",
+          "Move AMORFATI Full to Selected (top) and click Done (press F3+T if needed)."
+        ]
+      },
+      {
+        "id": "bedrock-lite",
+        "name": "AMORFATI-Bedrock-Lite.mcpack",
+        "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
+        "file": "downloads/AMORFATI-Bedrock-Lite.zip",
+        "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
+        "mcpackSizeBytes": 7790513,
+        "mcpackSha1": "ed52991411837f4d298d2fb690189b9a89a0721d",
+        "mcpackSha256": "2e8d69ef47e8ce39b4b0cea6c3f3792db8324511f5b17bac15eef1bf08172a90",
+        "version": "4.1.0",
+        "date": "2026-12-28",
+        "sizeBytes": 7790513,
+        "sha1": "ed52991411837f4d298d2fb690189b9a89a0721d",
+        "sha256": "2e8d69ef47e8ce39b4b0cea6c3f3792db8324511f5b17bac15eef1bf08172a90",
+        "status": "AVAILABLE",
+        "contents": [
+          "Distinct UUIDs (can coexist cleanly alongside Full) — optimized for mobile RAM",
+          "100% 49 Rank/Class/Race/Staff icons (glyph_E8.png), 3D Armor/Wings, Trinkets, Keys & Weapons",
+          "Strips 100 heavy 3D boss geometry/animation files to minimize crashes on phones"
         ],
-        "mcpackSizeBytes": 9732294,
-        "mcpackSha256": "080fbb854f8afeccb68fe14840f4903eb98c180d1b38e877f2c8618628f505a8"
+        "steps": [
+          "Tap/open AMORFATI-Bedrock-Lite.mcpack with Minecraft to auto-import (easiest).",
+          "Or extract AMORFATI-Bedrock-Lite.zip into resource_packs/AMORFATI_Lite_v4_1/.",
+          "Activate under Settings -> Global Resources -> My Packs."
+        ]
+      },
+      {
+        "id": "bedrock-full",
+        "name": "AMORFATI-Bedrock-Full.mcpack",
+        "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
+        "file": "downloads/AMORFATI-Bedrock-Full.zip",
+        "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
+        "mcpackSizeBytes": 8782911,
+        "mcpackSha1": "48a65650e257f20197ef117ea03e1ad7539ab2ff",
+        "mcpackSha256": "4e78b2880d61b26c64d94971581a5248062dec27156b1d1638eb889ce1694d27",
+        "version": "4.1.0",
+        "date": "2026-12-28",
+        "sizeBytes": 8782911,
+        "sha1": "48a65650e257f20197ef117ea03e1ad7539ab2ff",
+        "sha256": "4e78b2880d61b26c64d94971581a5248062dec27156b1d1638eb889ce1694d27",
+        "status": "AVAILABLE",
+        "contents": [
+          "Preserves original Bedrock UUIDs (seamless upgrade from v4.0.0) & ~1 MB smaller via JSON minification",
+          "100% 49 Icons + 5 BBModel 3D Armor Sets + 16 Trinkets + 26 Keys + Weapons",
+          "All 18 3D Boss Models & Animations (JSON comments stripped cleanly)"
+        ],
+        "steps": [
+          "Tap/open AMORFATI-Bedrock-Full.mcpack with Minecraft to auto-import (overwrites v4.0.0 cleanly).",
+          "Or extract AMORFATI-Bedrock-Full.zip into resource_packs/AMORFATI_Full_v4_1/.",
+          "Activate under Settings -> Global Resources -> My Packs (clear Cached Data if old icons stick)."
+        ]
       }
     ],
     "changelog": [
+      {
+        "version": "4.1.0",
+        "date": "2026-12-28",
+        "notes": [
+          "Split distribution into Dual Resource Packs (Lite + Full) for both Java & Bedrock with self-select /pack & /packs commands (default No Pack, zero forced download, tofu-free vanilla UI fallback).",
+          "Fixed root causes of FAILED_RELOAD: removed 4 invalid asset paths, broken Stellarity & overlay core shaders, deduplicated gui.json/items.json atlases, migrated legacy trim palette refs, and minified all JSON.",
+          "Added 27th Custom GUI skin resource_packs (U+E645) and snapped all 22 DeluxeMenus layouts to exact 1:1 chest slot hitboxes with dual-mode vanilla fallback icons."
+        ]
+      },
       {
         "version": "4.0.0",
         "date": "2026-12-28",

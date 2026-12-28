@@ -1,44 +1,47 @@
-# AMORFATI Resource Pack — Panduan Pemasangan Manual (v4.0.0)
+# AMORFATI Dual Resource Pack — Lite & Full (v4.1.0)
 **AMORFATI — A Song of Tide and Amber**  
-Diperbarui: `2026-12-28` (`Chronicles // 33 Live`)
+Diperbarui: `2026-12-28` (`Chronicles // 35 Restoration`)
 
 Alamat Server Resmi:
 - **Java Edition:** `amorfati.raznar.net` (Versi: `1.21.11 – 26.4`)
 - **Bedrock Edition:** `amorfati.raznar.net` | Port: `19132` (Versi: `latest`)
 
-Paket ini berisi Resource Pack resmi AMORFATI **v4.0.0** yang menggabungkan:
-- **49 ikon Classic Pixel Square** (31 Rank AlonsoLeagues, 3 Race, 10 Class, VIP, OWNER, ADMIN, DEV, HELPER) + font PUA `\uE800 – \uE844`
-- **Custom GUI Suite v4.0.0 (`176×224` native pixel-art, Java):** 26 skin DeluxeMenus & AmorfatiCore bergaya midnight navy & double filigree emas antik, 32 ikon GUI (termasuk 5 model kunci crate berbeda: Wave, Amber, Echo, Lumina, Destiny) — 100% bebas kotak tofu `[]`
-- **Tool Trims v3.0.8 (Java, kredit [JoeFly](https://modrinth.com/datapack/tool-trims)):** overlay visual 4 motif trim (`Linear`, `Tracks`, `Charge`, `Frost`) untuk 46 senjata/tool vanilla dengan 11 warna material tanpa menimpa senjata kustom AMORFATI
-- **5 set Armor Full 3D BBModel** (`Tidewatcher`, `Ambercrest`, `Abyssal`, `Lumina`, `Destiny Helm`) + **Sword of Abyssal** + **18 Model 3D Boss**
-- **52 ikon Trinkets** (`16` AMORFATI + `36` ValhallaTrinkets, `96` pemetaan `enchanted_book.json`) & **77 model/tekstur senjata ValhallaMMO**
-- **26 tekstur kunci pixel-art 16×16** (**21 Dungeon Key DnT** + **5 AMORFATI Crate Key**: Wave, Amber, Echo, Lumina, Destiny)
-- Bundel aset server (`Stellarity`, `MoreSwords`, `ValhallaMMO`, `Fantasy Weapons`, `EliteMobs`, `FreeMinecraftModels`)
+---
+
+## Self-Select di Dalam Game (`/pack` atau `/packs`)
+Server **tidak lagi memaksa** download Resource Pack saat join:
+- **Default = No Pack (Vanilla):** GUI teks vanilla bersih tanpa kotak putih tofu `[]`.
+- Ketik **`/pack`** atau **`/packs`** kapan saja di game untuk memilih **No Pack**, **Lite Pack**, atau **Full Experience Pack**.
+- Pilihan tersimpan permanen di server; untuk **Bedrock**, `/packs` menampilkan form download langsung `.mcpack`.
 
 ---
 
-## Kebijakan Update Manual ZIP
-- Server menyediakan auto-resourcepack (`ResourcePackManager` + Geyser) bagi pemain yang mengizinkan download otomatis saat bergabung.
-- Untuk pemasangan manual dari ZIP/`.mcpack` ini, pembaruan versi mendatang **harus diunduh ulang dan dipasang secara manual** melalui halaman Download resmi di **AMORFATI Wiki** atau Google Drive resmi.
+## Perbandingan Paket v4.1.0
+
+| Paket | Platform | Ukuran | Isi Utama | SHA-1 |
+|---|---|---|---|---|
+| `AMORFATI-Java-Lite.zip` | Java `1.21.11 – 26.4` | `6.58 MB` | Ringan (52.6% lebih kecil): 100% Armor, Senjata, Trinkets, GUI v4.1 (27 skin), 49 ikon rank/class/race, Tool Trims v3.0.8 ([JoeFly](https://modrinth.com/datapack/tool-trims)). Tanpa audio besar & 3D Boss FreeMinecraftModels. | `c9ee5f7156c339978f9c75c6a5c917b7ef6f6005` |
+| `AMORFATI-Java-Full.zip` | Java `1.21.11 – 26.4` | `13.89 MB` | Lengkap: seluruh isi Lite + 18 Model & Animasi Boss 3D, audio & efek visual penuh. | `f9fc64d34f34ea31ecb40b594d8149409f2a97b1` |
+| `AMORFATI-Bedrock-Lite.mcpack` / `.zip` | Bedrock `latest` | `7.43 MB` | Ringan (UUID terpisah): 49 ikon `glyph_E8.png`, 3D Armor/Wings, Trinkets, Kunci & Senjata. Tanpa animasi/geometri boss 3D berat (hemat memori HP). | `ed52991411837f4d298d2fb690189b9a89a0721d` |
+| `AMORFATI-Bedrock-Full.mcpack` / `.zip` | Bedrock `latest` | `8.38 MB` | Lengkap (UUID asli dipertahankan): seluruh isi Lite + 18 Model & Animasi Boss 3D (JSON terminifikasi, 100% bebas error komentar). | `48a65650e257f20197ef117ea03e1ad7539ab2ff` |
+
+### Perbaikan Teknis v4.1.0 (`FAILED_RELOAD` Fix)
+- Menghapus 4 path aset ilegal (`LICENSE.txt`, 2 file `" - Copy"`, dan huruf besar `T_revenants_gravecleaver.png`).
+- Menghapus shader inti bermasalah (`stellarity/shaders/**` & `overlay_assets_*/assets/minecraft/shaders/**`).
+- Deduplikasi `atlases/gui.json` & `atlases/items.json`, serta migrasi referensi `minecraft:trim_base` / `minecraft:trim/*` ke `minecraft:trims/color_palettes/*`.
+- Menambahkan skin GUI ke-27 **`resource_packs` (`U+E645`)** serta penyelarasan 1:1 seluruh 22 menu DeluxeMenus.
+- Minifikasi 100% JSON Java & Bedrock (menghapus komentar JSON pada Bedrock).
 
 ---
 
-## A. Cara Pasang — Minecraft Java Edition (`1.21.11 – 26.4`)
-1. Unduh file **`AMORFATI-Java-ResourcePack.zip`**.
-2. Jalankan Minecraft Java Edition, masuk ke menu **Options -> Resource Packs -> Open Pack Folder**.
-3. Pindahkan file **`AMORFATI-Java-ResourcePack.zip`** ke dalam folder `resourcepacks` (**JANGAN diekstrak**).
-4. Kembali ke game, klik ikon panah pada **AMORFATI** untuk memindahkannya ke daftar **Selected** di bagian paling atas, lalu klik **Done**.
-5. **Jika ikon atau GUI belum berubah**: Pastikan `pack.mcmeta` terdeteksi di daftar pack, lalu tekan `F3 + T` di dalam game untuk memuat ulang tekstur.
+## A. Cara Pasang Manual — Minecraft Java Edition (`1.21.11 – 26.4`)
+1. Unduh **`AMORFATI-Java-Lite.zip`** atau **`AMORFATI-Java-Full.zip`**.
+2. Buka **Options -> Resource Packs -> Open Pack Folder**.
+3. Pindahkan file `.zip` ke folder `resourcepacks` (**jangan diekstrak**).
+4. Geser ke sisi **Selected** (paling atas), klik **Done**, atau tekan `F3 + T` jika tekstur belum termuat.
 
----
-
-## B. Cara Pasang — Minecraft Bedrock Edition (`latest` · `Android / iOS / Windows`)
-1. **Opsi Termudah (`.mcpack`)**: Unduh **`AMORFATI-Bedrock-ResourcePack.mcpack`** lalu ketuk/klik dua kali file tersebut dan pilih **Buka dengan Minecraft** untuk impor otomatis (UUID dipertahankan sehingga otomatis menimpa versi lama).
-2. **Opsi Manual (`.zip`)**:
-   - **Android**: Unduh **`AMORFATI-Bedrock-ResourcePack.zip`**, ekstrak isi foldernya menggunakan ZArchiver/Files ke folder:
-     `Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/AMORFATI_v4/`
-     *(Pastikan `manifest.json`, `font/`, `textures/`, dan `attachables/` berada langsung di dalam folder tersebut, bukan di dalam folder ganda).*
-   - **Windows 10/11**: Ekstrak isi ZIP ke:
-     `%LocalAppData%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\LocalState\games\com.mojang\resource_packs\AMORFATI_v4\`
-3. Buka Minecraft -> **Settings -> Global Resources -> My Packs** -> aktifkan **AMORFATI Unified Resource Pack (Bedrock) v4.0.0**.
-4. **Tips Troubleshooting**: Jika ikon atau armor lama masih menempel, buka **Settings -> Storage -> Cached Data**, hapus cache Resource Pack AMORFATI versi lama, lalu aktifkan kembali v4.0.0.
+## B. Cara Pasang Manual — Minecraft Bedrock Edition (`latest`)
+1. Unduh **`.mcpack`** (`Lite` atau `Full`) lalu buka dengan **Minecraft** untuk impor otomatis.
+2. Atau unduh **`.zip`** lalu ekstrak ke folder `resource_packs/AMORFATI_v4_1/`.
+3. Aktifkan di **Settings -> Global Resources -> My Packs**.
+4. Jika tekstur lama menempel, hapus cache pack lama di **Settings -> Storage -> Cached Data** lalu aktifkan ulang v4.1.0.
