@@ -308,7 +308,7 @@ onBeforeUnmount(() => {
   height: 100%;
   margin-inline: auto;
   display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
   align-items: center;
   gap: 16px;
 }
@@ -578,6 +578,18 @@ onBeforeUnmount(() => {
 .drawer-fade-enter-from .drawer-panel,
 .drawer-fade-leave-to .drawer-panel {
   transform: translateX(100%);
+}
+
+@media (max-width: 1240px) {
+  .site-header-inner {
+    gap: 10px;
+  }
+  .nav-link {
+    padding: 10px 9px;
+  }
+  .header-actions {
+    gap: 10px;
+  }
 }
 
 @media (max-width: 1060px) {
