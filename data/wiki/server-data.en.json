@@ -4338,8 +4338,8 @@
         {
           "type": "callout",
           "tone": "warning",
-          "title": "Chronicles // 33 — Complete Mob Rework, 5–7 Wyvern Packs & 1.5M HP Final Boss",
-          "body": "• Ender Dragon (Final Boss): 1,500,000 HP (Max In 1,100 | Solo 550), 500,000 MMR, Peerless-immune (except admin weapon), tuned for 10+ Lv.500+ players. The End remains STRICTLY LOCKED!\n• Zelvadia (4,500–6,500 HP, 5–7 pack, max 15 global, 1,000 MMR each) & Stormrake Wyvern (6,000–9,000 HP, 5–7 storm pack, 1,500 MMR each).\n• Ancient Blue Dragon: 350,000 HP (rare cold-biome spawn, home-biome tethered, 500,000 MMR).\n• Party Boss MMR Share (65% killer / 35% party within 48 blocks) & Custom GUI v4.0.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+          "title": "Chronicles // 35 — Complete Mob Rework, 2-Hour Global Boss CD & 1.5M HP Final Boss",
+          "body": "• Ender Dragon (Final Boss): 1,500,000 HP (Max In 1,100 | Solo 550), 500,000 MMR, Peerless-immune (except admin weapon), tuned for 10+ Lv.500+ players. The End remains STRICTLY LOCKED!\n• Anti-Grind Global World Boss CD: Max 1 natural World Boss spawn every 2 hours (SQLite-persisted across restarts, max-global: 1 per boss across Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, and Abyssal Warden).\n• Zelvadia (4,500–6,500 HP, 5–7 pack, max 15 global, 30m CD, 1,000 MMR each) & Stormrake Wyvern (6,000–9,000 HP, 5–7 storm pack, 30m CD, 1,500 MMR each).\n• Wither Apex Reward Cooldown: 2 hours (120 minutes) per player.\n• Party Boss MMR Share (65% killer / 35% party within 48 blocks) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
         },
         {
           "type": "prose",

@@ -4348,8 +4348,8 @@
         {
           "type": "callout",
           "tone": "warning",
-          "title": "Chronicles // 33 — Complete Mob Rework, Swarm Wyvern 5–7 & Final Boss 1.5M HP",
-          "body": "• Ender Dragon (Final Boss): 1.500.000 HP (Max In 1.100 | Solo 550), 500.000 MMR, kebal senjata Peerless (kecuali senjata admin), rekomendasi 10+ player Lv.500+. The End masih TERKUNCI penuh!\n• Zelvadia (4.500–6.500 HP, swarm 5–7, maks 15 global, 1.000 MMR/ekor) & Stormrake Wyvern (6.000–9.000 HP, swarm 5–7 saat badai, 1.500 MMR/ekor).\n• Ancient Blue Dragon: 350.000 HP (langka di bioma dingin tanpa pindah bioma, 500.000 MMR).\n• Party Boss MMR Share (65% killer / 35% party radius 48 blok) & Custom GUI v4.0.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+          "title": "Chronicles // 35 — Complete Mob Rework, Global Boss CD 2 Jam & Final Boss 1.5M HP",
+          "body": "• Ender Dragon (Final Boss): 1.500.000 HP (Max In 1.100 | Solo 550), 500.000 MMR, kebal senjata Peerless (kecuali senjata admin), rekomendasi 10+ player Lv.500+. The End masih TERKUNCI penuh!\n• Anti-Grind Global World Boss CD: Maksimal 1× spawn natural World Boss setiap 2 Jam (persisten SQLite lintas restart, maks 1 aktif per boss: Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden).\n• Zelvadia (4.500–6.500 HP, swarm 5–7, maks 15 global, CD 30 menit, 1.000 MMR/ekor) & Stormrake Wyvern (6.000–9.000 HP, swarm 5–7 saat badai, CD 30 menit, 1.500 MMR/ekor).\n• Wither Apex Reward Cooldown: 2 Jam (120 menit) per pemain.\n• Party Boss MMR Share (65% killer / 35% party radius 48 blok) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
         },
         {
           "type": "prose",
