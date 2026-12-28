@@ -696,6 +696,13 @@
     "errorBody": "Data live dari server API belum dapat dijangkau saat ini. Silakan coba lagi sebentar lagi.",
     "retry": "Coba Lagi",
     "emptyBoard": "Belum ada data peringkat untuk kategori ini.",
-    "emptyFiltered": "Tidak ada hasil yang cocok dengan pencarian atau filter."
+    "emptyFiltered": "Tidak ada hasil yang cocok dengan pencarian atau filter.",
+    "paginationAria": "Navigasi halaman leaderboard",
+    "showingRange": "Menampilkan {start}–{end} dari {total} {unit}",
+    "unitPlayers": "pemain",
+    "unitParties": "party",
+    "prevPage": "Halaman sebelumnya",
+    "nextPage": "Halaman berikutnya",
+    "pageAria": "Halaman {page}"
   }
 }

@@ -232,7 +232,7 @@
           </section>
 
           <!-- Full Ranking Table -->
-          <div class="chronicle-panel chronicle-panel-ornate overflow-hidden">
+          <div ref="tablePanelRef" class="chronicle-panel chronicle-panel-ornate overflow-hidden">
             <div v-if="!filteredEntries.length" class="p-8 text-center text-mist text-[0.9rem]">
               {{ t('leaderboard.emptyFiltered') }}
             </div>
@@ -249,11 +249,11 @@
                 </thead>
                 <tbody>
                   <tr
-                    v-for="entry in filteredEntries"
-                    :key="`row-${activeBoardId}-${entry.rank}-${entry.name}`"
+                    v-for="(entry, idx) in paginatedEntries"
+                    :key="`row-${activeBoardId}-${entry.rank ?? (startIndex + idx + 1)}-${entry.name}`"
                   >
-                    <td class="font-mono font-semibold tabular-nums" :class="entry.rank <= 3 ? 'text-amber-bright' : 'text-mist'">
-                      {{ entry.rank }}
+                    <td class="font-mono font-semibold tabular-nums" :class="(entry.rank ?? (startIndex + idx + 1)) <= 3 ? 'text-amber-bright' : 'text-mist'">
+                      {{ entry.rank ?? (startIndex + idx + 1) }}
                     </td>
                     <td class="min-w-0">
                       <div class="flex items-center gap-3 min-w-0">
@@ -309,6 +309,63 @@
                 </tbody>
               </table>
             </div>
+
+            <!-- Pagination Controls Bar -->
+            <nav
+              class="lb-pagination"
+              :aria-label="t('leaderboard.paginationAria')"
+            >
+              <p class="lb-page-summary font-mono tabular-nums" aria-live="polite">
+                {{ paginationSummary }}
+              </p>
+
+              <div class="lb-page-controls">
+                <button
+                  type="button"
+                  class="btn-slate lb-page-btn"
+                  :disabled="currentPage <= 1"
+                  :aria-label="t('leaderboard.prevPage')"
+                  @click="goToPage(currentPage - 1)"
+                >
+                  <NavIcon name="chevron-left" :size="16" />
+                </button>
+
+                <div class="hidden sm:inline-flex items-center gap-1.5">
+                  <template v-for="(item, i) in visiblePages" :key="`pg-${i}-${item}`">
+                    <span
+                      v-if="item === 'ellipsis'"
+                      class="lb-page-ellipsis font-mono"
+                      aria-hidden="true"
+                    >...</span>
+                    <button
+                      v-else
+                      type="button"
+                      class="lb-page-num font-mono tabular-nums"
+                      :class="currentPage === item ? 'btn-amber' : 'btn-slate'"
+                      :aria-current="currentPage === item ? 'page' : undefined"
+                      :aria-label="t('leaderboard.pageAria').replace('{page}', String(item))"
+                      @click="goToPage(item)"
+                    >
+                      {{ item }}
+                    </button>
+                  </template>
+                </div>
+
+                <span class="lb-page-mobile inline-flex sm:hidden font-mono tabular-nums" aria-live="polite">
+                  {{ currentPage }} / {{ totalPages }}
+                </span>
+
+                <button
+                  type="button"
+                  class="btn-slate lb-page-btn"
+                  :disabled="currentPage >= totalPages"
+                  :aria-label="t('leaderboard.nextPage')"
+                  @click="goToPage(currentPage + 1)"
+                >
+                  <NavIcon name="chevron-right" :size="16" />
+                </button>
+              </div>
+            </nav>
           </div>
         </template>
       </div>
@@ -341,12 +398,16 @@ useHead({
   ]
 })
 
+const PAGE_SIZE = 10
+
 const lbRootRef = ref<HTMLElement | null>(null)
+const tablePanelRef = ref<HTMLElement | null>(null)
 useChronicleMotion(lbRootRef)
 
 const activeBoardId = ref<string>(BOARD_ORDER[0])
 const searchQuery = ref('')
 const platformFilter = ref<'all' | 'java' | 'bedrock'>('all')
+const currentPage = ref(1)
 const brokenAvatars = reactive<Record<string, boolean>>({})
 
 const categoryTabs = computed(() => [
@@ -410,10 +471,72 @@ const podiumEntries = computed(() =>
   (activeBoard.value?.entries || []).slice(0, 3)
 )
 
+const totalItems = computed(() => filteredEntries.value.length)
+const totalPages = computed(() => Math.max(1, Math.ceil(totalItems.value / PAGE_SIZE)))
+const startIndex = computed(() => (currentPage.value - 1) * PAGE_SIZE)
+const paginatedEntries = computed(() =>
+  filteredEntries.value.slice(startIndex.value, startIndex.value + PAGE_SIZE)
+)
+const rangeStart = computed(() => (totalItems.value === 0 ? 0 : startIndex.value + 1))
+const rangeEnd = computed(() => Math.min(startIndex.value + PAGE_SIZE, totalItems.value))
+
+const paginationSummary = computed(() => {
+  const unit = isPartyBoard.value ? t('leaderboard.unitParties') : t('leaderboard.unitPlayers')
+  return t('leaderboard.showingRange')
+    .replace('{start}', String(rangeStart.value))
+    .replace('{end}', String(rangeEnd.value))
+    .replace('{total}', String(totalItems.value))
+    .replace('{unit}', unit)
+})
+
+const visiblePages = computed<(number | 'ellipsis')[]>(() => {
+  const total = totalPages.value
+  const current = currentPage.value
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, idx) => idx + 1)
+  }
+  const pages: (number | 'ellipsis')[] = [1]
+  const start = Math.max(2, current - 1)
+  const end = Math.min(total - 1, current + 1)
+  if (start > 2) pages.push('ellipsis')
+  for (let p = start; p <= end; p++) pages.push(p)
+  if (end < total - 1) pages.push('ellipsis')
+  pages.push(total)
+  return pages
+})
+
+watch([searchQuery, platformFilter], () => {
+  currentPage.value = 1
+})
+
+watch(totalPages, (maxPage) => {
+  if (currentPage.value > maxPage) {
+    currentPage.value = maxPage
+  }
+})
+
+function goToPage(page: number) {
+  const target = Math.min(Math.max(1, page), totalPages.value)
+  if (target === currentPage.value) return
+  currentPage.value = target
+  nextTick(() => {
+    const el = tablePanelRef.value
+    if (!el || !import.meta.client) return
+    const rect = el.getBoundingClientRect()
+    const navOffset = 88
+    if (rect.top < navOffset) {
+      const prefersReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+      const top = Math.max(0, window.scrollY + rect.top - navOffset)
+      window.scrollTo({ top, behavior: prefersReduced ? 'auto' : 'smooth' })
+    }
+  })
+}
+
 function selectBoard(id: string) {
   activeBoardId.value = id
   searchQuery.value = ''
   platformFilter.value = 'all'
+  currentPage.value = 1
 }
 
 function onTabKeydown(ev: KeyboardEvent) {
@@ -557,11 +680,104 @@ onMounted(() => {
   padding: 12px 14px;
 }
 
+.lb-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  padding: 14px 16px;
+  border-top: 1px solid rgba(212, 175, 55, 0.16);
+}
+
+.lb-page-summary {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-mist);
+  line-height: 1.4;
+}
+
+.lb-page-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.lb-page-btn,
+.lb-page-num {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 10px;
+  font-size: 0.84rem;
+  line-height: 1;
+}
+
+.lb-page-btn:focus-visible,
+.lb-page-num:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+.lb-page-btn:disabled {
+  cursor: not-allowed;
+  color: var(--text-mist);
+  border-color: rgba(148, 174, 200, 0.18);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35);
+  filter: none;
+  transform: none;
+}
+
+.lb-page-btn:disabled:hover,
+.lb-page-btn:disabled:active {
+  color: var(--text-mist);
+  border-color: rgba(148, 174, 200, 0.18);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35);
+  filter: none;
+  transform: none;
+}
+
+.lb-page-btn:disabled:hover :deep(.nav-icon) {
+  transform: none;
+}
+
+.lb-page-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  user-select: none;
+}
+
+.lb-page-mobile {
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  padding: 0 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
 @media (max-width: 639px) {
   .lb-table th,
   .lb-table td {
     padding: 10px 10px;
     font-size: 0.84rem;
+  }
+
+  .lb-pagination {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 14px 12px;
+    gap: 10px;
   }
 }
 </style>

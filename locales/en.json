@@ -696,6 +696,13 @@
     "errorBody": "Live leaderboard data could not be reached right now. Please try again shortly.",
     "retry": "Try Again",
     "emptyBoard": "No ranking entries available for this category yet.",
-    "emptyFiltered": "No entries match your search or filter."
+    "emptyFiltered": "No entries match your search or filter.",
+    "paginationAria": "Leaderboard pagination",
+    "showingRange": "Showing {start}–{end} of {total} {unit}",
+    "unitPlayers": "players",
+    "unitParties": "parties",
+    "prevPage": "Previous page",
+    "nextPage": "Next page",
+    "pageAria": "Page {page}"
   }
 }
