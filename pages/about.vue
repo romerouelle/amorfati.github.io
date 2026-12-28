@@ -9,6 +9,36 @@
     />
 
     <div class="w-[min(1180px,calc(100%-40px))] mx-auto py-12 grid gap-10">
+      <!-- First Reading Section: Community Journey Photo Banner + 2-Col Story -->
+      <section class="about-journey chronicle-panel chronicle-panel-ornate overflow-hidden">
+        <div class="relative w-full aspect-[16/10] sm:aspect-[21/9] max-h-[380px] lg:max-h-[400px] overflow-hidden border-b border-[rgba(212,175,55,0.2)]">
+          <img
+            :src="assetUrl('assets/img/about-community.webp')"
+            :alt="t('about.journeyAlt')"
+            width="1021"
+            height="626"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            class="w-full h-full object-cover object-[50%_70%]"
+          />
+          <div class="about-journey-fade" aria-hidden="true" />
+        </div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 items-start gap-6 lg:gap-8 p-6 lg:p-8">
+          <div class="lg:col-span-4">
+            <h2 class="font-display text-[clamp(1.25rem,1.05rem+1vw,1.55rem)] font-medium text-ivory leading-snug">
+              {{ t('about.journeyTitle') }}
+            </h2>
+          </div>
+
+          <div class="lg:col-span-8 grid gap-4 text-mist text-[0.94rem] leading-relaxed">
+            <p v-html="t('about.journeyP1Html')" />
+            <p v-html="t('about.journeyP2Html')" />
+          </div>
+        </div>
+      </section>
+
       <div class="about-story grid md:grid-cols-2 gap-5">
         <ChronicleFrame tag="article" ornate accent-left>
           <h2 class="text-[1.1rem] font-semibold text-ivory mb-3">{{ t('about.philTitle') }}</h2>
@@ -46,12 +76,23 @@ const { t } = useI18n()
 const { assetUrl } = useAssetUrl()
 const { serverData } = useWikiData()
 
-useHead({ title: 'About AMORFATI: A Song of Tide and Amber' })
+useHead({
+  title: 'About AMORFATI: A Song of Tide and Amber',
+  link: [
+    {
+      rel: 'preload',
+      as: 'image',
+      href: assetUrl('assets/img/about-community.webp'),
+      fetchpriority: 'high'
+    }
+  ]
+})
 
 const worlds = computed<any[]>(() => serverData.value?.meta?.server?.worlds || [])
 
 const aboutRootRef = ref<HTMLElement | null>(null)
-useChronicleMotion(aboutRootRef, ({ revealOnScroll }) => {
+useChronicleMotion(aboutRootRef, ({ revealOnLoad, revealOnScroll }) => {
+  revealOnLoad('.about-journey', { y: 16, duration: 0.58 })
   revealOnScroll('.about-story', '.about-story article', { y: 18, duration: 0.58, stagger: 0.08 })
   revealOnScroll('.about-worlds', '.about-worlds article', { y: 18, duration: 0.58, stagger: 0.08 })
 })
@@ -66,5 +107,19 @@ useChronicleMotion(aboutRootRef, ({ revealOnScroll }) => {
   padding-left: 14px;
   border-left: 3px solid var(--gold-primary);
   margin-bottom: 18px;
+}
+
+.about-journey-fade {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 44px;
+  background: linear-gradient(180deg, transparent 0%, rgba(11, 20, 34, 0.85) 100%);
+  pointer-events: none;
+}
+
+.about-journey :deep(strong) {
+  color: var(--text-primary);
+  font-weight: 600;
 }
 </style>
