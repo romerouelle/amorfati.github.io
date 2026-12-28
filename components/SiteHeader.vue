@@ -440,7 +440,7 @@ onBeforeUnmount(() => {
   background: rgba(212, 175, 55, 0.16);
 }
 
-/* Header CTA — Double-hairline gold with amber sheen */
+/* Header CTA — Tactile Bevel Dark Navy + Gold Accent */
 .header-cta {
   position: relative;
   display: inline-flex;
@@ -448,22 +448,31 @@ onBeforeUnmount(() => {
   justify-content: center;
   min-height: 38px;
   padding: 0 16px;
-  border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.56);
-  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.14);
-  background: rgba(14, 27, 43, 0.58);
+  border-radius: 5px;
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 36%, rgba(5, 8, 15, 0.92));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.45),
+    0 3px 10px rgba(2, 6, 14, 0.42);
+  background: var(--bg-raised);
   color: var(--gold-light);
   font-size: 0.84rem;
   font-weight: 700;
   letter-spacing: 0.02em;
   white-space: nowrap;
   overflow: hidden;
-  transition: background-color 180ms var(--ease-tide), border-color 180ms var(--ease-tide), color 180ms var(--ease-tide);
+  transition: filter 150ms var(--ease-tide), border-color 150ms var(--ease-tide), color 150ms var(--ease-tide), transform 90ms var(--ease-tide), box-shadow 120ms var(--ease-tide);
 }
 .header-cta:hover {
-  border-color: var(--gold-bright);
-  background: rgba(212, 175, 55, 0.18);
+  filter: brightness(1.08);
+  border-color: var(--gold-light);
   color: var(--gold-bright);
+}
+.header-cta:active {
+  transform: translateY(1.5px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45);
 }
 
 .burger-btn {
@@ -474,13 +483,19 @@ onBeforeUnmount(() => {
   min-width: 44px;
   min-height: 44px;
   padding: 0 12px;
-  border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.34);
-  background: rgba(14, 27, 43, 0.72);
+  border-radius: 5px;
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 28%, rgba(5, 8, 15, 0.92));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.45);
+  background: var(--bg-raised);
   color: var(--text-primary);
   font-size: 0.82rem;
   font-weight: 500;
   cursor: pointer;
+}
+.burger-btn:active {
+  transform: translateY(1.5px);
 }
 .burger-label {
   display: inline;

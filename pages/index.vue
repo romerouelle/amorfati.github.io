@@ -17,13 +17,14 @@
 
       <div class="hero-open-wrap">
         <img
-          :src="assetUrl('assets/img/amorfati-logo.webp')"
+          :src="assetUrl('assets/img/amorfati-mc.webp')"
           :alt="t('nav.logoAlt')"
-          width="88"
-          height="76"
+          width="124"
+          height="124"
           fetchpriority="high"
+          loading="eager"
           decoding="async"
-          class="mx-auto mb-5 hero-anim"
+          class="mx-auto mb-4 hero-emblem hero-anim"
         />
 
         <div class="season-rule mb-4 hero-anim">
@@ -258,11 +259,31 @@
           <div class="info-card info-frame-merged chronicle-panel chronicle-panel-ornate">
             <div class="info-merged-block">
               <h3 class="info-card-title">{{ t('home.addrTitle') }}</h3>
-              <p class="text-mist text-[0.9rem] mb-2">
-                Java: <code class="info-code">amorfati.raznar.net</code>
+              <p class="text-mist text-[0.9rem] mb-2 flex items-center justify-between gap-3">
+                <span class="min-w-0">Java: <code class="info-code">amorfati.raznar.net</code></span>
+                <button
+                  type="button"
+                  class="btn-bevel-icon info-copy-btn"
+                  :class="{ 'is-copied': copiedAddr === 'java' }"
+                  :aria-label="copiedAddr === 'java' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
+                  :title="copiedAddr === 'java' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
+                  @click="copyAddress('java', 'amorfati.raznar.net', 'toast.javaCopied')"
+                >
+                  <NavIcon :name="copiedAddr === 'java' ? 'check' : 'copy'" :size="14" />
+                </button>
               </p>
-              <p class="text-mist text-[0.9rem]">
-                Bedrock: <code class="info-code">amorfati.raznar.net</code> (Port <code class="info-code">19132</code>)
+              <p class="text-mist text-[0.9rem] flex items-center justify-between gap-3">
+                <span class="min-w-0">Bedrock: <code class="info-code">amorfati.raznar.net</code> (Port <code class="info-code">19132</code>)</span>
+                <button
+                  type="button"
+                  class="btn-bevel-icon info-copy-btn"
+                  :class="{ 'is-copied': copiedAddr === 'bedrock' }"
+                  :aria-label="copiedAddr === 'bedrock' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyBedrock')"
+                  :title="copiedAddr === 'bedrock' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyBedrock')"
+                  @click="copyAddress('bedrock', 'amorfati.raznar.net:19132', 'toast.bedrockCopied')"
+                >
+                  <NavIcon :name="copiedAddr === 'bedrock' ? 'check' : 'copy'" :size="14" />
+                </button>
               </p>
             </div>
 
@@ -328,9 +349,22 @@ import type { CarouselItem } from '~/components/DiveCarousel.vue'
 
 const { t, isEn } = useI18n()
 const { assetUrl } = useAssetUrl()
+const { copyByKey } = useToast()
 const homeRootRef = ref<HTMLElement | null>(null)
 const heroRef = ref<HTMLElement | null>(null)
 const ourWorldRef = ref<HTMLElement | null>(null)
+
+const copiedAddr = ref<'java' | 'bedrock' | null>(null)
+let addrCopyTimer: ReturnType<typeof setTimeout> | null = null
+
+async function copyAddress(side: 'java' | 'bedrock', addr: string, key: string) {
+  await copyByKey(addr, key)
+  copiedAddr.value = side
+  if (addrCopyTimer) clearTimeout(addrCopyTimer)
+  addrCopyTimer = setTimeout(() => {
+    copiedAddr.value = null
+  }, 1600)
+}
 
 useHead({
   title: 'AMORFATI: A Song of Tide and Amber',
@@ -353,7 +387,11 @@ const pillarItems = computed<CarouselItem[]>(() => [
     tag: t('home.pillar1Tag'),
     descHtml: t('home.pillar1Desc'),
     to: '/wiki#01-getting-started',
-    cta: t('home.learnMore')
+    cta: t('home.learnMore'),
+    image: assetUrl('assets/img/old/bg-masthead.webp'),
+    imagePosition: 'center 45%',
+    imageWidth: 1293,
+    imageHeight: 713
   },
   {
     num: '02',
@@ -363,7 +401,11 @@ const pillarItems = computed<CarouselItem[]>(() => [
     tag: t('home.pillar2Tag'),
     descHtml: t('home.pillar2DescHtml'),
     to: '/wiki#02-player-progression',
-    cta: t('home.learnMore')
+    cta: t('home.learnMore'),
+    image: assetUrl('assets/img/backdrop-harbor.webp'),
+    imagePosition: '35% center',
+    imageWidth: 1440,
+    imageHeight: 810
   },
   {
     num: '03',
@@ -373,7 +415,11 @@ const pillarItems = computed<CarouselItem[]>(() => [
     tag: t('home.pillar3Tag'),
     descHtml: t('home.pillar3DescHtml'),
     to: '/wiki#04-gacha-crates',
-    cta: t('home.learnMore')
+    cta: t('home.learnMore'),
+    image: assetUrl('assets/img/old/demo-image-02.webp'),
+    imagePosition: 'center center',
+    imageWidth: 1080,
+    imageHeight: 595
   },
   {
     num: '04',
@@ -383,7 +429,11 @@ const pillarItems = computed<CarouselItem[]>(() => [
     tag: t('home.pillar4Tag'),
     descHtml: t('home.pillar4DescHtml'),
     to: '/guide#join-steps',
-    cta: t('home.learnMore')
+    cta: t('home.learnMore'),
+    image: assetUrl('assets/img/old/bg-signup.webp'),
+    imagePosition: 'center 35%',
+    imageWidth: 800,
+    imageHeight: 450
   },
   {
     num: '05',
@@ -393,7 +443,11 @@ const pillarItems = computed<CarouselItem[]>(() => [
     tag: t('home.pillar5Tag'),
     descHtml: t('home.pillar5Desc'),
     to: '/wiki#07-dungeon-boss',
-    cta: t('home.learnMore')
+    cta: t('home.learnMore'),
+    image: assetUrl('assets/img/backdrop-harbor.webp'),
+    imagePosition: '78% 35%',
+    imageWidth: 1440,
+    imageHeight: 810
   }
 ])
 
@@ -516,6 +570,14 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
   z-index: 2;
   width: min(920px, 100%);
   text-align: center;
+}
+
+.hero-emblem {
+  width: clamp(98px, 10vw, 124px);
+  height: auto;
+  filter:
+    drop-shadow(0 0 1px rgba(255, 243, 196, 0.45))
+    drop-shadow(0 8px 22px rgba(2, 6, 14, 0.68));
 }
 
 .hero-title {
@@ -710,6 +772,15 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
   color: var(--text-primary);
   margin-bottom: 10px;
   transition: color 200ms var(--ease-tide);
+}
+.info-copy-btn {
+  width: 32px;
+  height: 32px;
+}
+.info-copy-btn.is-copied {
+  border-color: #4ADE80;
+  color: #4ADE80;
+  background: rgba(74, 222, 128, 0.14);
 }
 .info-code {
   transition: border-color 180ms var(--ease-tide), color 180ms var(--ease-tide), background-color 180ms var(--ease-tide);

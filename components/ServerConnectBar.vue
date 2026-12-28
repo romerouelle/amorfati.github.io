@@ -10,11 +10,13 @@
       </div>
       <button
         type="button"
-        class="copy-btn"
+        class="btn-bevel-icon copy-btn"
         :class="{ 'is-copied': copiedSide === 'java' }"
+        :aria-label="copiedSide === 'java' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
+        :title="copiedSide === 'java' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyJava')"
         @click="copyIp('java', 'amorfati.raznar.net', 'toast.javaCopied')"
       >
-        {{ copiedSide === 'java' ? (isEn ? 'Copied' : 'Tersalin') : t('common.copy') }}
+        <NavIcon :name="copiedSide === 'java' ? 'check' : 'copy'" :size="16" :stroke-width="2" />
       </button>
     </div>
 
@@ -25,11 +27,13 @@
       </div>
       <button
         type="button"
-        class="copy-btn"
+        class="btn-bevel-icon copy-btn"
         :class="{ 'is-copied': copiedSide === 'bedrock' }"
+        :aria-label="copiedSide === 'bedrock' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyBedrock')"
+        :title="copiedSide === 'bedrock' ? (isEn ? 'Copied' : 'Tersalin') : t('guide.copyBedrock')"
         @click="copyIp('bedrock', 'amorfati.raznar.net:19132', 'toast.bedrockCopied')"
       >
-        {{ copiedSide === 'bedrock' ? (isEn ? 'Copied' : 'Tersalin') : t('common.copy') }}
+        <NavIcon :name="copiedSide === 'bedrock' ? 'check' : 'copy'" :size="16" :stroke-width="2" />
       </button>
     </div>
   </section>
@@ -86,26 +90,14 @@ async function copyIp(side: 'java' | 'bedrock', addr: string, key: string) {
   overflow-wrap: anywhere;
 }
 .copy-btn {
-  min-height: 38px;
-  padding: 0 14px;
-  border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.36);
-  background: rgba(19, 34, 56, 0.85);
-  color: var(--gold-light);
-  font-size: 0.8rem;
-  font-weight: 600;
-  white-space: nowrap;
-  cursor: pointer;
-  transition: border-color 150ms var(--ease-tide), background-color 150ms var(--ease-tide), color 150ms var(--ease-tide);
-}
-.copy-btn:hover {
-  border-color: var(--gold-bright);
-  background: rgba(212, 175, 55, 0.16);
+  width: 38px;
+  height: 38px;
+  padding: 0;
 }
 .copy-btn.is-copied {
   border-color: #4ADE80;
   color: #4ADE80;
-  background: rgba(74, 222, 128, 0.1);
+  background: rgba(74, 222, 128, 0.14);
 }
 
 @media (max-width: 820px) {
@@ -118,8 +110,8 @@ async function copyIp(side: 'java' | 'bedrock', addr: string, key: string) {
     border-top: 1px solid rgba(212, 175, 55, 0.16);
   }
   .copy-btn {
-    min-height: 44px;
-    padding: 0 16px;
+    width: 44px;
+    height: 44px;
   }
 }
 </style>
