@@ -511,7 +511,7 @@
     "rpPolicyTitle": "Manual ZIP Update Policy",
     "rpHeading1": "Official Download Packages ({date})",
     "rpSizeLabel": "Size:",
-    "rpDownloadZip": "Download ZIP",
+    "rpDownloadZip": "Download",
     "rpDownloadMcpack": "Download .mcpack",
     "rpHeading2": "Manual Installation Steps",
     "rpGuideTitle": "{platform} Guide",
