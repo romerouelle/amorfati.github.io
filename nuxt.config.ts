@@ -42,6 +42,12 @@ export default defineNuxtConfig({
     }
   },
 
+  runtimeConfig: {
+    public: {
+      leaderboardApiUrl: 'https://amorfati-leaderboard-api.romerouelle.workers.dev'
+    }
+  },
+
   tailwindcss: {
     cssPath: '~/src/assets/css/main.css',
     configPath: 'tailwind.config.ts'
@@ -58,6 +64,7 @@ export default defineNuxtConfig({
         '/community',
         '/updates',
         '/about',
+        '/leaderboard',
         '/wiki',
         '/wiki/datapacks',
         '/wiki/enchantments',

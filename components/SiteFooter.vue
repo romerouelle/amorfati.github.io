@@ -97,6 +97,7 @@
           <ul class="footer-col-list">
             <li><NuxtLink to="/guide" class="footer-link">{{ t('nav.guide') }}</NuxtLink></li>
             <li><NuxtLink to="/features" class="footer-link">{{ t('nav.features') }}</NuxtLink></li>
+            <li><NuxtLink to="/leaderboard" class="footer-link">{{ t('nav.leaderboard') }}</NuxtLink></li>
             <li><NuxtLink to="/updates" class="footer-link">{{ t('nav.updates') }}</NuxtLink></li>
             <li><NuxtLink to="/about" class="footer-link">{{ t('nav.about') }}</NuxtLink></li>
           </ul>

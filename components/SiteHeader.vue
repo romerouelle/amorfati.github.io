@@ -210,6 +210,7 @@ const navItems = [
   { id: 'wiki', to: '/wiki', key: 'nav.wiki' },
   { id: 'guide', to: '/guide', key: 'nav.guide' },
   { id: 'features', to: '/features', key: 'nav.features' },
+  { id: 'leaderboard', to: '/leaderboard', key: 'nav.leaderboard' },
   { id: 'community', to: '/community', key: 'nav.community' },
   { id: 'updates', to: '/updates', key: 'nav.updates' },
   { id: 'about', to: '/about', key: 'nav.about' }
@@ -595,19 +596,19 @@ onBeforeUnmount(() => {
   transform: translateX(100%);
 }
 
-@media (max-width: 1240px) {
+@media (max-width: 1320px) {
   .site-header-inner {
     gap: 10px;
   }
   .nav-link {
-    padding: 10px 9px;
+    padding: 10px 8px;
   }
   .header-actions {
     gap: 10px;
   }
 }
 
-@media (max-width: 1060px) {
+@media (max-width: 1180px) {
   .site-header-inner {
     display: flex;
     justify-content: space-between;
