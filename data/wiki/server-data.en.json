@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.2.0",
+    "version": "4.2.1",
     "updatedAt": "2026-12-28",
     "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Use /pack or /packs in-game anytime to switch between No Pack, Lite, or Full (Bedrock receives direct .mcpack links). Manual ZIP/.mcpack downloads still require re-downloading on future updates.",
     "packages": [
@@ -73,19 +73,20 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.2.0",
+        "version": "4.2.1",
         "date": "2026-12-28",
-        "sizeBytes": 6922144,
-        "sha1": "a71ca722b6181f3b44b5e2076ef8e3354916392b",
-        "sha256": "c57c595945d21d19025911c42e2318ed775f466ab00c8061f74e36051adae129",
+        "sizeBytes": 7000536,
+        "sha1": "e0efcef7f66733b2150d884ac8e4f2844d66668ceb6948f1ce80b9f65d",
+        "sha256": "d631f378fec759bebffa97ba1eec672e3e6f86bf83dc98aa721d29045b50fd6f",
         "status": "AVAILABLE",
         "contents": [
+          "Ender Dragon v3.1 fix (24 bones, organic 512×512 obsidian scales without brick grid, items/bones/ selector path)",
           "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.2.0)",
-          "52.6% smaller & high compatibility — recommended for lower-end PCs or strict connections",
+          "52.1% smaller & high compatibility — recommended for lower-end PCs or strict connections",
           "100% Custom Armor, Weapons, Trinkets, 49 Rank/Class/Race/Staff Icons & 26 Key Textures",
           "Custom GUI Suite v4.1.0 (27 native 176×224 skins incl. /packs selector U+E645, zero tofu [])",
           "Tool Trims v3.0.8 overlay (credit JoeFly — modrinth.com/datapack/tool-trims)",
-          "Excludes heavy audio, extra translations, skyboxes & 3D FMM boss models"
+          "Excludes heavy audio, extra translations, skyboxes & other 3D FMM boss models"
         ],
         "steps": [
           "Use /packs in-game to auto-apply Lite, OR download AMORFATI-Java-Lite.zip above.",
@@ -99,16 +100,17 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.2.0",
+        "version": "4.2.1",
         "date": "2026-12-28",
-        "sizeBytes": 14609974,
-        "sha1": "c5908f3d033f322f7787cac4cdc920d82dd25e1e",
-        "sha256": "51a988c0b0ce0d35716beb9d4b19b65390685b061df2e06e7a1103196ca4761c",
+        "sizeBytes": 14614542,
+        "sha1": "0e8e35588f829ea7f3aa162e67d0fac650d855f5",
+        "sha256": "f7538d91f08c6bb85e7a33ff4954a68b34f2844d66668ceb6948f1ce80b9f65d",
         "status": "AVAILABLE",
         "contents": [
+          "Ender Dragon v3.1 fix (24 bones, organic 512×512 obsidian scales without brick grid, items/bones/ selector path)",
           "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.2.0)",
-          "Everything in AMORFATI Java Lite v4.1.0 (all items, armor, GUI v4.1, Tool Trims JoeFly)",
-          "All 19 FreeMinecraftModels 3D Boss Models & Animations including Colossal Skeletal Void Horror Ender Dragon v3 (24 bones, 512×512 atlas, 6-segment whipping tail)",
+          "Everything in AMORFATI Java Lite v4.2.1 (all items, armor, GUI v4.1, Tool Trims JoeFly)",
+          "All 19 FreeMinecraftModels 3D Boss Models & Animations including Colossal Skeletal Void Horror Ender Dragon v3.1 (24 bones, 512×512 atlas, 6-segment whipping tail)",
           "Full Stellarity, Incendium, EliteMobs & MoreSwords visuals and audio",
           "Cleaned of 4 invalid asset paths, broken core shaders, duplicate atlases & minified JSON (zero FAILED_RELOAD)"
         ],

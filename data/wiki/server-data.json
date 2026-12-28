@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.2.0",
+    "version": "4.2.1",
     "updatedAt": "2026-12-28",
     "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Ketik /pack atau /packs di dalam game kapan saja untuk memilih No Pack, Lite, atau Full (Bedrock mendapat form & link .mcpack langsung). Unduhan manual ZIP/.mcpack tetap perlu diunduh ulang saat ada versi baru.",
     "packages": [
@@ -73,19 +73,20 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.2.0",
+        "version": "4.2.1",
         "date": "2026-12-28",
-        "sizeBytes": 6922144,
-        "sha1": "a71ca722b6181f3b44b5e2076ef8e3354916392b",
-        "sha256": "c57c595945d21d19025911c42e2318ed775f466ab00c8061f74e36051adae129",
+        "sizeBytes": 7000536,
+        "sha1": "e0efcef7f66733b2150d884ac8e4f2844d66668ceb6948f1ce80b9f65d",
+        "sha256": "d631f378fec759bebffa97ba1eec672e3e6f86bf83dc98aa721d29045b50fd6f",
         "status": "AVAILABLE",
         "contents": [
+          "Fix Ender Dragon v3.1 (24 tulang, tekstur sisik obsidian organik 512×512 bebas grid bata, path items/bones/)",
           "16 tekstur 32×32 senjata Boss Exclusive unik (v4.2.0)",
-          "52,6% lebih ringan & kompatibilitas tinggi — direkomendasikan untuk PC spesifikasi ringan / koneksi lambat",
+          "52,1% lebih ringan & kompatibilitas tinggi — direkomendasikan untuk PC spesifikasi ringan / koneksi lambat",
           "100% Custom Armor, Weapons, Trinkets, 49 Ikon Rank/Class/Race/Staff & 26 Tekstur Kunci",
           "Custom GUI Suite v4.1.0 (27 skin 176×224 termasuk /packs U+E645, bebas tofu [])",
           "Overlay Tool Trims v3.0.8 (kredit JoeFly — modrinth.com/datapack/tool-trims)",
-          "Tanpa audio besar, bahasa tambahan, skybox & model 3D boss FreeMinecraftModels"
+          "Tanpa audio besar, bahasa tambahan, skybox & model 3D boss FreeMinecraftModels lainnya"
         ],
         "steps": [
           "Ketik /packs di dalam game untuk pasang otomatis, ATAU unduh AMORFATI-Java-Lite.zip di atas.",
@@ -99,16 +100,17 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.2.0",
+        "version": "4.2.1",
         "date": "2026-12-28",
-        "sizeBytes": 14609974,
-        "sha1": "c5908f3d033f322f7787cac4cdc920d82dd25e1e",
-        "sha256": "51a988c0b0ce0d35716beb9d4b19b65390685b061df2e06e7a1103196ca4761c",
+        "sizeBytes": 14614542,
+        "sha1": "0e8e35588f829ea7f3aa162e67d0fac650d855f5",
+        "sha256": "f7538d91f08c6bb85e7a33ff4954a68b34f2844d66668ceb6948f1ce80b9f65d",
         "status": "AVAILABLE",
         "contents": [
+          "Fix Ender Dragon v3.1 (24 tulang, tekstur sisik obsidian organik 512×512 bebas grid bata, path items/bones/)",
           "16 tekstur 32×32 senjata Boss Exclusive unik (v4.2.0)",
-          "Seluruh isi AMORFATI Java Lite v4.1.0 (semua item, armor, GUI v4.1, Tool Trims JoeFly)",
-          "Seluruh 19 Model & Animasi Boss 3D FreeMinecraftModels termasuk Colossal Skeletal Void Horror Ender Dragon v3 (24 tulang, 512×512, ekor cambuk 6 segmen)",
+          "Seluruh isi AMORFATI Java Lite v4.2.1 (semua item, armor, GUI v4.1, Tool Trims JoeFly)",
+          "Seluruh 19 Model & Animasi Boss 3D FreeMinecraftModels termasuk Colossal Skeletal Void Horror Ender Dragon v3.1 (24 tulang, 512×512, ekor cambuk 6 segmen)",
           "Visual dan audio penuh Stellarity, Incendium, EliteMobs & MoreSwords",
           "Bersih dari 4 path ilegal, core shader rusak, duplikasi atlas & JSON terminifikasi (cegah FAILED_RELOAD)"
         ],

@@ -4,25 +4,25 @@
   "lastUpdated": "2026-12-28",
   "guidebookVersion": "2.1.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "4.2.0",
+  "resourcePackVersion": "4.2.1",
   "packages": [
     {
       "id": "java-lite",
       "name": "AMORFATI-Java-Lite.zip",
       "file": "downloads/AMORFATI-Java-Lite.zip",
-      "version": "4.2.0",
-      "sizeBytes": 6922144,
-      "sha1": "a71ca722b6181f3b44b5e2076ef8e3354916392b",
-      "sha256": "c57c595945d21d19025911c42e2318ed775f466ab00c8061f74e36051adae129"
+      "version": "4.2.1",
+      "sizeBytes": 7000536,
+      "sha1": "e0efcef7f66733b2150d884ac8e4f2844d66668ceb6948f1ce80b9f65d",
+      "sha256": "d631f378fec759bebffa97ba1eec672e3e6f86bf83dc98aa721d29045b50fd6f"
     },
     {
       "id": "java-full",
       "name": "AMORFATI-Java-Full.zip",
       "file": "downloads/AMORFATI-Java-Full.zip",
-      "version": "4.2.0",
-      "sizeBytes": 14609974,
-      "sha1": "c5908f3d033f322f7787cac4cdc920d82dd25e1e",
-      "sha256": "51a988c0b0ce0d35716beb9d4b19b65390685b061df2e06e7a1103196ca4761c"
+      "version": "4.2.1",
+      "sizeBytes": 14614542,
+      "sha1": "0e8e35588f829ea7f3aa162e67d0fac650d855f5",
+      "sha256": "f7538d91f08c6bb85e7a33ff4954a68b34f2844d66668ceb6948f1ce80b9f65d"
     },
     {
       "id": "bedrock-lite",
