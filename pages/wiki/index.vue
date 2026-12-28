@@ -207,59 +207,57 @@
                   v-for="pkg in rp.packages || []"
                   :key="pkg.id || pkg.name"
                   ornate
-                  padding-class="p-5 flex flex-col gap-3.5"
+                  padding-class="p-5 flex flex-col gap-3.5 min-w-0 max-w-full"
                 >
                   <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="font-mono text-[0.72rem] text-amber-light uppercase tracking-[0.12em]">v{{ pkg.version }}</span>
                     <span class="status-dot" :class="statusToneClass(statusInfo(pkg.status).tone)">{{ statusInfo(pkg.status).label }}</span>
                   </div>
-                  <div>
-                    <h3 class="text-[1.02rem] font-semibold text-ivory break-all">{{ pkg.name }}</h3>
-                    <div class="font-mono text-[0.76rem] text-tide-mist mt-1">{{ pkg.platform }}</div>
+                  <div class="min-w-0">
+                    <h3 class="text-[1.02rem] font-semibold text-ivory rp-wrap">{{ pkg.name }}</h3>
+                    <div class="font-mono text-[0.76rem] text-tide-mist mt-1 rp-wrap">{{ pkg.platform }}</div>
                   </div>
-                  <ul v-if="pkg.contents?.length" class="clean-list text-[0.86rem]">
+                  <ul v-if="pkg.contents?.length" class="clean-list text-[0.86rem] min-w-0 rp-wrap">
                     <li v-for="(item, idx) in pkg.contents" :key="idx">{{ item }}</li>
                   </ul>
-                  <div class="p-3 rounded-[3px] border border-[rgba(212,175,55,0.18)] bg-[rgba(7,13,23,0.75)] text-[0.78rem] text-muted grid gap-1.5">
-                    <div>
+                  <div class="p-3 rounded-[3px] border border-[rgba(212,175,55,0.18)] bg-[rgba(7,13,23,0.75)] text-[0.78rem] text-muted grid gap-1.5 min-w-0 max-w-full">
+                    <div class="min-w-0">
                       <strong class="text-ivory">{{ t('wiki.rpSizeLabel') }}</strong>
                       <code class="ml-1.5 text-amber-light">{{ formatBytes(pkg.sizeBytes) }}</code>
                     </div>
-                    <div class="break-all">
+                    <div class="min-w-0 rp-wrap">
                       <strong class="text-ivory">SHA-256:</strong>
-                      <code class="ml-1.5 text-[0.72rem] text-mist">{{ pkg.sha256 }}</code>
+                      <code class="ml-1.5 text-[0.72rem] text-mist rp-wrap inline">{{ pkg.sha256 }}</code>
                     </div>
                   </div>
                   <div class="flex flex-wrap gap-2.5 mt-auto pt-1">
                     <a
                       :href="resolvePackUrl(pkg.file)"
-                      :download="pkg.name"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       class="btn-amber font-semibold"
                     >
-                      {{ t('wiki.rpDownloadZip') }}
-                    </a>
-                    <a
-                      v-if="pkg.mcpackFile"
-                      :href="resolvePackUrl(pkg.mcpackFile)"
-                      download
-                      class="btn-slate font-semibold"
-                    >
-                      {{ t('wiki.rpDownloadMcpack') }}
+                      <span>{{ t('wiki.rpDownloadZip') }}</span>
+                      <NavIcon name="external" :size="15" />
                     </a>
                   </div>
                 </ChronicleFrame>
               </div>
             </section>
 
-            <section id="panduan-pasang" class="wiki-anchor grid gap-4">
+            <section id="panduan-pasang" class="wiki-anchor grid gap-4 min-w-0">
               <h2 class="sec-h2">{{ t('wiki.rpHeading2') }}</h2>
-              <div class="grid md:grid-cols-2 gap-4">
-                <ChronicleFrame v-for="pkg in rp.packages || []" :key="`steps-${pkg.id}`" padding-class="p-5">
+              <div class="grid md:grid-cols-2 gap-4 min-w-0">
+                <ChronicleFrame
+                  v-for="pkg in rp.packages || []"
+                  :key="`steps-${pkg.id}`"
+                  padding-class="p-5 min-w-0 max-w-full overflow-hidden"
+                >
                   <h3 class="text-[0.98rem] font-semibold text-ivory mb-3">
                     {{ t('wiki.rpGuideTitle', { platform: pkg.platform || (String(pkg.id || '').startsWith('java') ? 'Java Edition' : 'Bedrock Edition') }) }}
                   </h3>
-                  <ol class="pl-5 grid gap-2 text-[0.88rem] text-mist list-decimal">
-                    <li v-for="(s, idx) in pkg.steps || []" :key="idx">{{ s }}</li>
+                  <ol class="pl-5 grid gap-2 text-[0.88rem] text-mist list-decimal min-w-0 max-w-full rp-steps">
+                    <li v-for="(s, idx) in pkg.steps || []" :key="idx" class="min-w-0 rp-wrap">{{ s }}</li>
                   </ol>
                 </ChronicleFrame>
               </div>
@@ -1824,6 +1822,15 @@ onBeforeUnmount(() => {
 <style scoped>
 .wiki-anchor {
   scroll-margin-top: 96px;
+}
+
+.rp-wrap,
+.rp-steps,
+.rp-steps li {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .sec-h2 {

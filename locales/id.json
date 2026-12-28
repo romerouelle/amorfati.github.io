@@ -511,7 +511,7 @@
     "rpPolicyTitle": "Kebijakan Pembaruan Manual ZIP",
     "rpHeading1": "Paket Unduhan Resmi ({date})",
     "rpSizeLabel": "Ukuran:",
-    "rpDownloadZip": "Unduh ZIP",
+    "rpDownloadZip": "Unduh",
     "rpDownloadMcpack": "Unduh .mcpack",
     "rpHeading2": "Langkah Instalasi Manual",
     "rpGuideTitle": "Panduan {platform}",
