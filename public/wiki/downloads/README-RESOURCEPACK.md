@@ -1,4 +1,4 @@
-# AMORFATI Dual Resource Pack — Lite & Full (v4.1.0)
+# AMORFATI Dual Resource Pack — Lite (v4.1.0) & Full (Java v4.1.1 / Bedrock v4.1.0)
 **AMORFATI — A Song of Tide and Amber**  
 Diperbarui: `2026-12-28` (`Chronicles // 35 Restoration`)
 
@@ -21,9 +21,12 @@ Server **tidak lagi memaksa** download Resource Pack saat join:
 | Paket | Platform | Ukuran | Isi Utama | SHA-1 |
 |---|---|---|---|---|
 | `AMORFATI-Java-Lite.zip` | Java `1.21.11 – 26.4` | `6.58 MB` | Ringan (52.6% lebih kecil): 100% Armor, Senjata, Trinkets, GUI v4.1 (27 skin), 49 ikon rank/class/race, Tool Trims v3.0.8 ([JoeFly](https://modrinth.com/datapack/tool-trims)). Tanpa audio besar & 3D Boss FreeMinecraftModels. | `c9ee5f7156c339978f9c75c6a5c917b7ef6f6005` |
-| `AMORFATI-Java-Full.zip` | Java `1.21.11 – 26.4` | `13.89 MB` | Lengkap: seluruh isi Lite + 18 Model & Animasi Boss 3D, audio & efek visual penuh. | `f9fc64d34f34ea31ecb40b594d8149409f2a97b1` |
+| `AMORFATI-Java-Full.zip` | Java `1.21.11 – 26.4` | `13.91 MB` | Lengkap (`v4.1.1`): seluruh isi Lite + 19 Model & Animasi Boss 3D termasuk *Colossal Skeletal Void Horror Ender Dragon v3* (`24` tulang, `512×512`, ekor cambuk 6 segmen), audio & efek visual penuh. | `0a4eebc26d2d8d2eb42774f205e0186237d28a26` |
 | `AMORFATI-Bedrock-Lite.mcpack` / `.zip` | Bedrock `latest` | `7.43 MB` | Ringan (UUID terpisah): 49 ikon `glyph_E8.png`, 3D Armor/Wings, Trinkets, Kunci & Senjata. Tanpa animasi/geometri boss 3D berat (hemat memori HP). | `ed52991411837f4d298d2fb690189b9a89a0721d` |
 | `AMORFATI-Bedrock-Full.mcpack` / `.zip` | Bedrock `latest` | `8.38 MB` | Lengkap (UUID asli dipertahankan): seluruh isi Lite + 18 Model & Animasi Boss 3D (JSON terminifikasi, 100% bebas error komentar). | `48a65650e257f20197ef117ea03e1ad7539ab2ff` |
+
+### Pembaruan Java Full v4.1.1
+- Mengganti model `amorfati_ender_dragon` dengan **Colossal Skeletal Void Horror Ender Dragon v3** (`~23.75×6.94×24.50` blok, `207` cube, `24` tulang teranimasi, atlas `512×512` obsidian/tulang/membran darah gelap + mata/jantung emissive, pose terbang natural & ekor cambuk S-wave `6` segmen `±14°..±38°`).
 
 ### Perbaikan Teknis v4.1.0 (`FAILED_RELOAD` Fix)
 - Menghapus 4 path aset ilegal (`LICENSE.txt`, 2 file `" - Copy"`, dan huruf besar `T_revenants_gravecleaver.png`).

@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.1.0",
+    "version": "4.1.1",
     "updatedAt": "2026-12-28",
     "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Ketik /pack atau /packs di dalam game kapan saja untuk memilih No Pack, Lite, atau Full (Bedrock mendapat form & link .mcpack langsung). Unduhan manual ZIP/.mcpack tetap perlu diunduh ulang saat ada versi baru.",
     "packages": [
@@ -98,15 +98,15 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.1.0",
+        "version": "4.1.1",
         "date": "2026-12-28",
-        "sizeBytes": 14559790,
-        "sha1": "f9fc64d34f34ea31ecb40b594d8149409f2a97b1",
-        "sha256": "64eab959eb55ea0c3afcc9ba9fb239e772c658f02a285f3a6552194d28282749",
+        "sizeBytes": 14590372,
+        "sha1": "0a4eebc26d2d8d2eb42774f205e0186237d28a26",
+        "sha256": "82fb59f912f51e7e5847a1dc6fa46902cad5afb382ac8e9acbb479328fc427b2",
         "status": "AVAILABLE",
         "contents": [
           "Seluruh isi AMORFATI Java Lite v4.1.0 (semua item, armor, GUI v4.1, Tool Trims JoeFly)",
-          "Seluruh 18 Model & Animasi Boss 3D FreeMinecraftModels (Blue Dragon, Leviathan, dll.)",
+          "Seluruh 19 Model & Animasi Boss 3D FreeMinecraftModels termasuk Colossal Skeletal Void Horror Ender Dragon v3 (24 tulang, 512×512, ekor cambuk 6 segmen)",
           "Visual dan audio penuh Stellarity, Incendium, EliteMobs & MoreSwords",
           "Bersih dari 4 path ilegal, core shader rusak, duplikasi atlas & JSON terminifikasi (cegah FAILED_RELOAD)"
         ],

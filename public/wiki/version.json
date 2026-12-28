@@ -4,7 +4,7 @@
   "lastUpdated": "2026-12-28",
   "guidebookVersion": "2.1.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "4.1.0",
+  "resourcePackVersion": "4.1.1",
   "packages": [
     {
       "id": "java-lite",
@@ -19,10 +19,10 @@
       "id": "java-full",
       "name": "AMORFATI-Java-Full.zip",
       "file": "downloads/AMORFATI-Java-Full.zip",
-      "version": "4.1.0",
-      "sizeBytes": 14559790,
-      "sha1": "f9fc64d34f34ea31ecb40b594d8149409f2a97b1",
-      "sha256": "64eab959eb55ea0c3afcc9ba9fb239e772c658f02a285f3a6552194d28282749"
+      "version": "4.1.1",
+      "sizeBytes": 14590372,
+      "sha1": "0a4eebc26d2d8d2eb42774f205e0186237d28a26",
+      "sha256": "82fb59f912f51e7e5847a1dc6fa46902cad5afb382ac8e9acbb479328fc427b2"
     },
     {
       "id": "bedrock-lite",
