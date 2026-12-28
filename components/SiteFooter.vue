@@ -19,7 +19,7 @@
             <div class="font-display-gold font-semibold tracking-[0.1em] text-[0.98rem] leading-tight">
               AMORFATI
             </div>
-            <div class="text-[0.76rem] text-muted leading-tight mt-0.5">
+            <div class="font-display tracking-[0.04em] text-[0.76rem] text-muted leading-tight mt-0.5">
               A Song of Tide and Amber
             </div>
           </div>
