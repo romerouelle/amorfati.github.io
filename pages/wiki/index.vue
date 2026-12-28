@@ -204,7 +204,7 @@
               <h2 class="sec-h2">{{ t('wiki.rpHeading1', { date: rp.updatedAt }) }}</h2>
               <div class="grid md:grid-cols-2 gap-5">
                 <ChronicleFrame
-                  v-for="pkg in rp.packages || []"
+                  v-for="pkg in visibleRpPackages"
                   :key="pkg.id || pkg.name"
                   ornate
                   padding-class="p-5 flex flex-col gap-3.5 min-w-0 max-w-full"
@@ -400,8 +400,8 @@
               </p>
             </ChronicleFrame>
 
-            <!-- Dynamic Block Renderers (16/16 Types) -->
-            <template v-for="(block, bIdx) in activeSection.blocks || []" :key="`${activeSection.id}-${bIdx}`">
+            <!-- Dynamic Block Renderers (adminDetails hidden in UI without modifying synced JSON) -->
+            <template v-for="(block, bIdx) in visibleBlocks" :key="`${activeSection.id}-${bIdx}`">
               <!-- 1. Prose -->
               <ChronicleFrame
                 v-if="block.type === 'prose'"
@@ -1321,6 +1321,12 @@ const statuses = computed<Record<string, any>>(() => serverData.value?.statuses 
 const wikiMeta = computed<any>(() => serverData.value?.meta || {})
 const serverMeta = computed<any>(() => wikiMeta.value?.server || {})
 const rp = computed<any>(() => serverData.value?.resourcePacks || {})
+const visibleRpPackages = computed<any[]>(() =>
+  (rp.value?.packages || []).filter((pkg: any) => {
+    const key = `${pkg?.id || ''} ${pkg?.name || ''} ${pkg?.platform || ''}`.toLowerCase()
+    return !key.includes('bedrock')
+  })
+)
 const gb = computed<any>(() => serverData.value?.guidebook || {})
 const guidebookPages = computed<string[]>(() => gb.value?.pages || [])
 
@@ -1360,6 +1366,10 @@ const activeBreadcrumbLabel = computed(() => {
   return activeSection.value ? `${activeSection.value.num} - ${activeSection.value.title}` : ''
 })
 
+const visibleBlocks = computed<any[]>(() =>
+  (activeSection.value?.blocks || []).filter((b: any) => b?.type !== 'adminDetails')
+)
+
 const tocLinks = computed(() => {
   if (activeId.value === 'downloads-resourcepack') {
     return [
@@ -1371,7 +1381,7 @@ const tocLinks = computed(() => {
   if (activeId.value === 'guidebook-v2') {
     return [{ href: '#preview-buku', label: t('wiki.bookToc1') }]
   }
-  const headings = (activeSection.value?.blocks || []).filter((b: any) => b.heading).map((b: any) => ({
+  const headings = visibleBlocks.value.filter((b: any) => b.heading).map((b: any) => ({
     href: `#${slugify(b.heading)}`,
     label: b.heading
   }))
@@ -1670,6 +1680,7 @@ const searchIndex = computed(() => {
   for (const sec of sections.value) {
     items.push({ route: sec.id, category: `${sec.num} / ${sec.title}`, title: sec.title, snippet: sec.subtitle || '' })
     for (const blk of sec.blocks || []) {
+      if (blk?.type === 'adminDetails') continue
       if (blk.heading) {
         items.push({
           route: sec.id,

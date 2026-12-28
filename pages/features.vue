@@ -31,7 +31,7 @@
         </div>
       </section>
 
-      <!-- Race / Class / Party Carousel -->
+      <!-- Race / Class / Party Static 3-Card Photo Grid -->
       <section class="chronicle-panel chronicle-panel-ornate p-6 sm:p-9 bg-gradient-to-b from-[#0C1829] to-[#070D17]">
         <div class="text-center mb-6">
           <div class="chronicle-eyebrow">{{ t('features.identityEyebrow') }}</div>
@@ -40,11 +40,43 @@
           </h2>
         </div>
 
-        <DiveCarousel
-          :items="identityItems"
-          :initial-index="1"
-          :aria-label="t('features.identityTitle')"
-        />
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <article
+            v-for="item in identityItems"
+            :key="item.num"
+            class="identity-photo-card chronicle-panel chronicle-panel-ornate"
+          >
+            <img
+              :src="item.image"
+              alt=""
+              aria-hidden="true"
+              :width="item.imageWidth"
+              :height="item.imageHeight"
+              loading="lazy"
+              decoding="async"
+              class="identity-photo-bg"
+              :style="{ objectPosition: item.imagePosition }"
+            />
+            <div class="identity-photo-scrim" aria-hidden="true" />
+            <span class="identity-photo-badge">{{ item.num }}</span>
+
+            <div class="identity-photo-body">
+              <div class="font-mono text-[0.72rem] text-amber-light tracking-[0.04em] uppercase">
+                {{ item.tag }}
+              </div>
+              <h3 class="mt-1 font-display text-[1.18rem] font-bold leading-tight tracking-[0.04em] uppercase text-ivory">
+                {{ item.title }}
+              </h3>
+              <p class="mt-2 text-[0.875rem] leading-relaxed text-[color:var(--text-secondary)]" v-html="item.descHtml" />
+              <div class="mt-3">
+                <NuxtLink :to="item.to" class="identity-photo-link">
+                  <span>{{ item.cta }}</span>
+                  <NavIcon name="arrow-right" :size="14" />
+                </NuxtLink>
+              </div>
+            </div>
+          </article>
+        </div>
       </section>
 
       <!-- ValhallaMMO Skills -->
@@ -125,9 +157,8 @@
 </template>
 
 <script setup lang="ts">
-import type { CarouselItem } from '~/components/DiveCarousel.vue'
-
 const { t } = useI18n()
+const { assetUrl } = useAssetUrl()
 const { serverData } = useWikiData()
 
 const featuresRootRef = ref<HTMLElement | null>(null)
@@ -148,7 +179,7 @@ const pillars = [
   { num: 6, items: [{ key: 'features.p6Li1', html: false }, { key: 'features.p6Li2Html', html: true }, { key: 'features.p6Li3', html: false }] }
 ]
 
-const identityItems = computed<CarouselItem[]>(() => [
+const identityItems = computed(() => [
   {
     num: 'RC',
     code: 'RACE',
@@ -156,7 +187,11 @@ const identityItems = computed<CarouselItem[]>(() => [
     tag: 'Human · Elf · Dwarf',
     descHtml: t('features.raceCardDesc'),
     to: '/wiki#02-player-progression',
-    cta: t('features.raceCardLink')
+    cta: t('features.raceCardLink'),
+    image: assetUrl('assets/img/scene-meadow.webp'),
+    imagePosition: 'center 50%',
+    imageWidth: 1200,
+    imageHeight: 612
   },
   {
     num: 'CL',
@@ -165,7 +200,11 @@ const identityItems = computed<CarouselItem[]>(() => [
     tag: 'Combat · Crafting · Gathering',
     descHtml: t('features.classCardDescHtml'),
     to: '/wiki#02-player-progression',
-    cta: t('features.classCardLink')
+    cta: t('features.classCardLink'),
+    image: assetUrl('assets/img/scene-rain-town.webp'),
+    imagePosition: 'center 42%',
+    imageWidth: 1200,
+    imageHeight: 675
   },
   {
     num: 'PT',
@@ -174,7 +213,11 @@ const identityItems = computed<CarouselItem[]>(() => [
     tag: '/party · Shared EXP · Top Party',
     descHtml: t('features.partyCardDescHtml'),
     to: '/wiki#09-social-community',
-    cta: t('features.partyCardLink')
+    cta: t('features.partyCardLink'),
+    image: assetUrl('assets/img/scene-shrine-portal.webp'),
+    imagePosition: 'center 42%',
+    imageWidth: 1200,
+    imageHeight: 606
   }
 ])
 
@@ -191,5 +234,77 @@ const statuses = computed<Record<string, any>>(() => serverData.value?.statuses 
   padding-left: 14px;
   border-left: 3px solid var(--gold-primary);
   margin-bottom: 18px;
+}
+
+.identity-photo-card {
+  position: relative;
+  min-height: 360px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.identity-photo-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 480ms var(--ease-tide);
+}
+.identity-photo-card:hover .identity-photo-bg {
+  transform: scale(1.05);
+}
+.identity-photo-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(7, 13, 23, 0.72) 0%, transparent 42%),
+    linear-gradient(
+      180deg,
+      rgba(7, 13, 23, 0.14) 0%,
+      rgba(7, 13, 23, 0.46) 36%,
+      rgba(7, 13, 23, 0.92) 72%,
+      rgba(7, 13, 23, 0.98) 100%
+    );
+  pointer-events: none;
+}
+.identity-photo-badge {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  z-index: 3;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--gold-bright);
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.36);
+  background: rgba(7, 13, 23, 0.78);
+}
+.identity-photo-body {
+  position: relative;
+  z-index: 3;
+}
+.identity-photo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold-light);
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.identity-photo-link:hover {
+  color: var(--gold-bright);
+}
+@media (prefers-reduced-motion: reduce) {
+  .identity-photo-bg {
+    transition: none;
+  }
 }
 </style>
