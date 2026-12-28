@@ -10,84 +10,104 @@
     @keydown.left.prevent="prev"
     @keydown.right.prevent="next"
   >
-    <!-- Viewport Track -->
-    <div
-      class="spotlight-stage"
-      @touchstart.passive="onTouchStart"
-      @touchend.passive="onTouchEnd"
-    >
-      <article
-        v-for="(item, idx) in items"
-        :key="item.num + '-' + item.title"
-        role="group"
-        aria-roledescription="slide"
-        :aria-label="`${idx + 1} / ${items.length}: ${item.title}`"
-        class="spotlight-card"
-        :class="cardClass(idx)"
-        :style="cardStyle(idx)"
-        @click="onCardClick(idx)"
+    <!-- Track with Outer Left/Right Navigation Buttons -->
+    <div class="pillars-shell">
+      <button
+        type="button"
+        class="spotlight-ctrl-btn pillars-nav-btn pillars-nav-prev"
+        :aria-label="t('common.prevAria')"
+        @click="prev"
       >
-        <!-- Inner hairline frame for double-hairline effect -->
-        <div class="spotlight-inner-frame" aria-hidden="true" />
+        <NavIcon name="chevron-left" :size="18" class="ctrl-icon-prev" />
+      </button>
 
-        <div class="spotlight-top">
-          <div class="spotlight-medallion" :class="{ 'is-active': idx === activeIndex }" aria-hidden="true">
-            <!-- Thematic Icons -->
-            <svg v-if="item.icon === 'compass'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="9.5" />
-              <polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8" />
-            </svg>
-            <svg v-else-if="item.icon === 'sword'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14.5 17.5 3 6V3h3l11.5 11.5" />
-              <path d="M13 19l6-6" />
-              <path d="M16 16l4 4" />
-              <path d="M19 21l2-2" />
-            </svg>
-            <svg v-else-if="item.icon === 'sparkles'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
-            </svg>
-            <svg v-else-if="item.icon === 'voice'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
-              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
-              <line x1="12" y1="19" x2="12" y2="22" />
-            </svg>
-            <svg v-else-if="item.icon === 'skull'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="9" cy="11.5" r="1.2" />
-              <circle cx="15" cy="11.5" r="1.2" />
-              <path d="M8.5 19v2h7v-2" />
-              <path d="M16.2 19a2 2 0 0 0 1.4-3.1A8 8 0 1 0 6.4 15.9 2 2 0 0 0 7.8 19" />
-            </svg>
-            <span v-else class="font-mono text-[0.74rem] font-semibold tracking-wider">
-              {{ item.num }}
-            </span>
-          </div>
+      <div
+        class="pillars-viewport"
+        @touchstart.passive="onTouchStart"
+        @touchend.passive="onTouchEnd"
+      >
+        <div
+          class="pillars-track"
+          :style="trackStyle"
+        >
+          <article
+            v-for="(item, idx) in items"
+            :key="item.num + '-' + item.title"
+            role="group"
+            aria-roledescription="slide"
+            :aria-label="`${idx + 1} / ${items.length}: ${item.title}`"
+            class="spotlight-card"
+            :class="{ 'is-active': idx === activeIndex }"
+            @click="onCardClick(idx)"
+          >
+            <!-- Inner hairline frame for double-hairline effect -->
+            <div class="spotlight-inner-frame" aria-hidden="true" />
 
-          <span class="spotlight-num">{{ item.num }}</span>
-        </div>
+            <div class="spotlight-top">
+              <div class="spotlight-medallion" aria-hidden="true">
+                <!-- Thematic Icons -->
+                <svg v-if="item.icon === 'compass'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9.5" />
+                  <polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8" />
+                </svg>
+                <svg v-else-if="item.icon === 'sword'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 17.5 3 6V3h3l11.5 11.5" />
+                  <path d="M13 19l6-6" />
+                  <path d="M16 16l4 4" />
+                  <path d="M19 21l2-2" />
+                </svg>
+                <svg v-else-if="item.icon === 'sparkles'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+                </svg>
+                <svg v-else-if="item.icon === 'voice'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                  <line x1="12" y1="19" x2="12" y2="22" />
+                </svg>
+                <svg v-else-if="item.icon === 'skull'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="11.5" r="1.2" />
+                  <circle cx="15" cy="11.5" r="1.2" />
+                  <path d="M8.5 19v2h7v-2" />
+                  <path d="M16.2 19a2 2 0 0 0 1.4-3.1A8 8 0 1 0 6.4 15.9 2 2 0 0 0 7.8 19" />
+                </svg>
+                <span v-else class="font-mono text-[0.74rem] font-semibold tracking-wider">
+                  {{ item.num }}
+                </span>
+              </div>
 
-        <h3 class="spotlight-title">{{ item.title }}</h3>
-        <div class="spotlight-tag">{{ item.tag }}</div>
+              <span class="spotlight-num">{{ item.num }}</span>
+            </div>
 
-        <div class="spotlight-desc-wrap" :class="{ 'is-open': idx === activeIndex }">
-          <div class="spotlight-desc-inner">
+            <h3 class="spotlight-title">{{ item.title }}</h3>
+            <div class="spotlight-tag">{{ item.tag }}</div>
+
             <p class="spotlight-desc" v-html="item.descHtml" />
-          </div>
-        </div>
 
-        <div class="spotlight-foot">
-          <NuxtLink :to="item.to" class="spotlight-link group" @click.stop>
-            <span>{{ item.cta }}</span>
-            <NavIcon name="chevron-right" :size="14" class="spotlight-link-icon" />
-          </NuxtLink>
+            <div class="spotlight-foot">
+              <NuxtLink :to="item.to" class="spotlight-link group" @click.stop>
+                <span>{{ item.cta }}</span>
+                <NavIcon name="chevron-right" :size="14" class="spotlight-link-icon" />
+              </NuxtLink>
+            </div>
+          </article>
         </div>
-      </article>
+      </div>
+
+      <button
+        type="button"
+        class="spotlight-ctrl-btn pillars-nav-btn pillars-nav-next"
+        :aria-label="t('common.nextAria')"
+        @click="next"
+      >
+        <NavIcon name="chevron-right" :size="18" class="ctrl-icon-next" />
+      </button>
     </div>
 
-    <!-- Controls Rail (Sebelumnya • Indicators • Berikutnya — No Pause button) -->
+    <!-- Mobile Prev/Next + 5 Indicators Rail -->
     <div class="spotlight-controls">
       <button
         type="button"
-        class="spotlight-ctrl-btn spotlight-ctrl-prev"
+        class="spotlight-ctrl-btn pillars-mobile-btn spotlight-ctrl-prev"
         :aria-label="t('common.prevAria')"
         @click="prev"
       >
@@ -110,7 +130,7 @@
 
       <button
         type="button"
-        class="spotlight-ctrl-btn spotlight-ctrl-next"
+        class="spotlight-ctrl-btn pillars-mobile-btn spotlight-ctrl-next"
         :aria-label="t('common.nextAria')"
         @click="next"
       >
@@ -156,6 +176,7 @@ const props = withDefaults(
 
 const { t } = useI18n()
 const activeIndex = ref(Math.min(props.initialIndex, Math.max(0, props.items.length - 1)))
+const visibleCount = ref(3)
 const isHovered = ref(false)
 const isFocused = ref(false)
 const isTouching = ref(false)
@@ -169,31 +190,28 @@ function cleanLabel(raw: string): string {
   return String(raw || '').replace(/[‹›«»←→]/g, '').trim()
 }
 
-function circularOffset(idx: number): number {
-  const len = props.items.length
-  if (len === 0) return 0
-  let diff = idx - activeIndex.value
-  while (diff > len / 2) diff -= len
-  while (diff < -len / 2) diff += len
-  return diff
+function updateVisibleCount() {
+  if (!import.meta.client) return
+  const w = window.innerWidth
+  if (w < 680) visibleCount.value = 1
+  else if (w < 1040) visibleCount.value = 2
+  else visibleCount.value = 3
 }
 
-function cardClass(idx: number): string {
-  const off = circularOffset(idx)
-  if (off === 0) return 'is-active'
-  if (off === -1) return 'is-prev'
-  if (off === 1) return 'is-next'
-  if (off === -2) return 'is-far-prev'
-  if (off === 2) return 'is-far-next'
-  return 'is-hidden'
-}
+const maxStartIndex = computed(() => Math.max(0, props.items.length - visibleCount.value))
 
-function cardStyle(idx: number): Record<string, string> {
-  const off = circularOffset(idx)
-  return {
-    '--offset': String(off)
+const windowStart = computed(() => {
+  const maxStart = maxStartIndex.value
+  if (visibleCount.value >= 3) {
+    return Math.min(Math.max(activeIndex.value - 1, 0), maxStart)
   }
-}
+  return Math.min(activeIndex.value, maxStart)
+})
+
+const trackStyle = computed<Record<string, string>>(() => ({
+  '--visible-count': String(visibleCount.value),
+  transform: `translate3d(calc(-1 * ${windowStart.value} * (100% + 20px) / var(--visible-count)), 0, 0)`
+}))
 
 function announce() {
   const cur = props.items[activeIndex.value]
@@ -274,35 +292,62 @@ watch(isPaused, (paused) => {
 onMounted(() => {
   if (!import.meta.client) return
   prefersReduced.value = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  updateVisibleCount()
+  window.addEventListener('resize', updateVisibleCount, { passive: true })
   restartTimer()
 })
 
 onBeforeUnmount(() => {
   stopTimer()
+  if (import.meta.client) {
+    window.removeEventListener('resize', updateVisibleCount)
+  }
 })
 </script>
 
 <style scoped>
 .spotlight-carousel {
   width: 100%;
-  overflow: hidden;
-  padding: 16px 0 8px;
+  padding: 8px 0 8px;
 }
 
-.spotlight-stage {
-  position: relative;
-  min-height: 360px;
-  display: flex;
+.pillars-shell {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: center;
+  gap: 14px;
+}
+
+.pillars-nav-btn {
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: 3px;
+}
+
+.pillars-viewport {
+  overflow: hidden;
+  min-width: 0;
   touch-action: pan-y;
+  padding: 4px 0;
+}
+
+.pillars-track {
+  --visible-count: 3;
+  --track-gap: 20px;
+  display: flex;
+  align-items: stretch;
+  gap: var(--track-gap);
+  transition: transform 540ms var(--ease-tide);
+  will-change: transform;
 }
 
 .spotlight-card {
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: min(360px, calc(100vw - 44px));
+  position: relative;
+  flex: 0 0 calc((100% - (var(--track-gap) * (var(--visible-count) - 1))) / var(--visible-count));
+  min-width: 0;
+  min-height: 360px;
   padding: 26px 24px 22px;
   border-radius: 8px;
   border: 1px solid rgba(212, 175, 55, 0.24);
@@ -314,69 +359,40 @@ onBeforeUnmount(() => {
   user-select: none;
   box-shadow: 0 12px 32px rgba(2, 6, 14, 0.55);
   transition:
-    transform 620ms var(--ease-tide),
-    opacity 460ms var(--ease-tide),
-    border-color 360ms var(--ease-tide),
-    box-shadow 460ms var(--ease-tide);
-  will-change: transform, opacity;
+    border-color 280ms var(--ease-tide),
+    box-shadow 320ms var(--ease-tide),
+    transform 240ms var(--ease-tide);
 }
 
 .spotlight-inner-frame {
   position: absolute;
   inset: 5px;
   border-radius: 5px;
-  border: 1px solid rgba(212, 175, 55, 0.1);
+  border: 1px solid rgba(212, 175, 55, 0.12);
   pointer-events: none;
-  transition: border-color 360ms var(--ease-tide);
+  transition: border-color 280ms var(--ease-tide);
 }
 
-/* Positioning states for seamless 3-visible + 2-peeking spotlight */
-.spotlight-card.is-active {
-  z-index: 5;
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1.04);
-  border-color: rgba(230, 194, 122, 0.72);
-  background: linear-gradient(180deg, rgba(16, 30, 49, 0.96) 0%, rgba(8, 15, 26, 0.98) 100%);
+.spotlight-card:hover {
+  border-color: rgba(230, 194, 122, 0.52);
   box-shadow:
-    0 0 0 1px rgba(212, 175, 55, 0.22),
-    0 0 36px rgba(212, 175, 55, 0.14),
-    0 22px 48px rgba(2, 6, 14, 0.7);
+    0 0 0 1px rgba(212, 175, 55, 0.16),
+    0 18px 40px rgba(2, 6, 14, 0.64);
+  transform: translateY(-2px);
+}
+.spotlight-card:hover .spotlight-inner-frame {
+  border-color: rgba(230, 194, 122, 0.26);
+}
+
+.spotlight-card.is-active {
+  border-color: rgba(230, 194, 122, 0.62);
+  box-shadow:
+    0 0 0 1px rgba(212, 175, 55, 0.2),
+    0 0 28px rgba(212, 175, 55, 0.12),
+    0 20px 44px rgba(2, 6, 14, 0.68);
 }
 .spotlight-card.is-active .spotlight-inner-frame {
-  border-color: rgba(230, 194, 122, 0.3);
-}
-
-.spotlight-card.is-prev {
-  z-index: 3;
-  opacity: 0.72;
-  transform: translate(calc(-50% - 350px), -50%) scale(0.9);
-}
-.spotlight-card.is-next {
-  z-index: 3;
-  opacity: 0.72;
-  transform: translate(calc(-50% + 350px), -50%) scale(0.9);
-}
-.spotlight-card.is-prev:hover,
-.spotlight-card.is-next:hover {
-  opacity: 0.94;
-  border-color: rgba(212, 175, 55, 0.45);
-}
-
-.spotlight-card.is-far-prev {
-  z-index: 1;
-  opacity: 0.28;
-  transform: translate(calc(-50% - 660px), -50%) scale(0.8);
-}
-.spotlight-card.is-far-next {
-  z-index: 1;
-  opacity: 0.28;
-  transform: translate(calc(-50% + 660px), -50%) scale(0.8);
-}
-.spotlight-card.is-hidden {
-  z-index: 0;
-  opacity: 0;
-  pointer-events: none;
-  transform: translate(-50%, -50%) scale(0.75);
+  border-color: rgba(230, 194, 122, 0.28);
 }
 
 .spotlight-top {
@@ -396,18 +412,17 @@ onBeforeUnmount(() => {
   display: grid;
   place-items: center;
   color: var(--gold-light);
-  transition: transform 420ms var(--ease-tide), border-color 320ms var(--ease-tide), box-shadow 320ms var(--ease-tide);
+  transition: transform 280ms var(--ease-tide), border-color 280ms var(--ease-tide), box-shadow 280ms var(--ease-tide);
 }
 .spotlight-medallion svg {
   width: 22px;
   height: 22px;
 }
-.spotlight-medallion.is-active {
+.spotlight-card.is-active .spotlight-medallion {
   border-color: var(--gold-bright);
   box-shadow:
     inset 0 0 0 2px rgba(7, 13, 23, 0.88),
-    0 0 18px rgba(212, 175, 55, 0.25);
-  transform: translateY(-2px);
+    0 0 18px rgba(212, 175, 55, 0.22);
 }
 
 .spotlight-num {
@@ -434,28 +449,17 @@ onBeforeUnmount(() => {
   color: var(--text-muted);
 }
 
-.spotlight-desc-wrap {
-  display: grid;
-  grid-template-rows: 0fr;
-  opacity: 0;
-  transition: grid-template-rows 520ms var(--ease-tide), opacity 360ms var(--ease-tide);
-}
-.spotlight-desc-wrap.is-open {
-  grid-template-rows: 1fr;
-  opacity: 1;
-}
-.spotlight-desc-inner {
-  overflow: hidden;
-}
 .spotlight-desc {
   margin: 6px 0 0;
   font-size: 0.89rem;
   line-height: 1.58;
   color: var(--text-secondary);
+  flex: 1;
 }
 
 .spotlight-foot {
-  margin-top: 8px;
+  margin-top: auto;
+  padding-top: 10px;
 }
 .spotlight-link {
   display: inline-flex;
@@ -482,12 +486,16 @@ onBeforeUnmount(() => {
 
 /* Controls Rail */
 .spotlight-controls {
-  margin-top: 18px;
+  margin-top: 20px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 12px 16px;
+}
+
+.pillars-mobile-btn {
+  display: none;
 }
 
 .spotlight-ctrl-btn {
@@ -512,10 +520,12 @@ onBeforeUnmount(() => {
   color: var(--gold-light);
   background: rgba(212, 175, 55, 0.12);
 }
-.spotlight-ctrl-prev:hover .ctrl-icon-prev {
+.spotlight-ctrl-prev:hover .ctrl-icon-prev,
+.pillars-nav-prev:hover .ctrl-icon-prev {
   transform: translateX(-3px);
 }
-.spotlight-ctrl-next:hover .ctrl-icon-next {
+.spotlight-ctrl-next:hover .ctrl-icon-next,
+.pillars-nav-next:hover .ctrl-icon-next {
   transform: translateX(3px);
 }
 
@@ -549,43 +559,26 @@ onBeforeUnmount(() => {
   background: linear-gradient(90deg, var(--tide-slate), var(--gold-primary), var(--gold-bright));
 }
 
-@media (max-width: 1120px) {
-  .spotlight-card.is-far-prev,
-  .spotlight-card.is-far-next {
-    opacity: 0;
-    pointer-events: none;
+@media (max-width: 679px) {
+  .pillars-shell {
+    grid-template-columns: 1fr;
+    gap: 0;
   }
-  .spotlight-card.is-prev {
-    transform: translate(calc(-50% - 310px), -50%) scale(0.86);
-    opacity: 0.45;
+  .pillars-nav-btn {
+    display: none;
   }
-  .spotlight-card.is-next {
-    transform: translate(calc(-50% + 310px), -50%) scale(0.86);
-    opacity: 0.45;
+  .pillars-mobile-btn {
+    display: inline-flex;
   }
-}
-
-@media (max-width: 760px) {
-  .spotlight-stage {
-    min-height: 390px;
-  }
-  .spotlight-card.is-prev,
-  .spotlight-card.is-next,
-  .spotlight-card.is-far-prev,
-  .spotlight-card.is-far-next {
-    opacity: 0;
-    pointer-events: none;
-    transform: translate(-50%, -50%) scale(0.92);
-  }
-  .spotlight-card.is-active {
-    transform: translate(-50%, -50%) scale(1);
+  .spotlight-card {
+    min-height: 320px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .pillars-track,
   .spotlight-card,
   .spotlight-medallion,
-  .spotlight-desc-wrap,
   .spotlight-dot::before {
     transition: none !important;
   }

@@ -39,7 +39,12 @@
           {{ t('home.subtitle').replace(' — ', ': ') }}
         </p>
 
-        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 hero-anim">
+        <!-- Integrated Server Connection Plaque (Centered inside Hero) -->
+        <div class="hero-anim">
+          <ServerConnectBar />
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3 hero-anim">
           <NuxtLink to="/wiki" class="btn-amber">
             {{ t('home.ctaWiki') }}
           </NuxtLink>
@@ -56,9 +61,6 @@
         </svg>
       </div>
     </section>
-
-    <!-- Integrated Server Connection Plaque -->
-    <ServerConnectBar />
 
     <!-- Our World Narrative Band (GSAP ScrollTrigger reveal) -->
     <section class="ocean-band">
@@ -100,11 +102,12 @@
       </div>
     </section>
 
-    <!-- 3 Unified Alternating Showcase Blocks (GSAP ScrollTrigger reveal) -->
+    <!-- Asymmetric 1 + 2 Chronicles Showcase Grid (GSAP ScrollTrigger reveal) -->
     <section class="w-[min(1180px,calc(100%-40px))] mx-auto py-16">
-      <div class="showcase-stack chronicle-panel overflow-hidden">
-        <article class="showcase-block">
-          <div class="showcase-media bg-abyss-navy overflow-hidden">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        <!-- Left (lg:col-span-6): 1 Vertical Featured Card -->
+        <article class="showcase-block showcase-card-vertical chronicle-panel overflow-hidden flex flex-col lg:col-span-6">
+          <div class="showcase-media bg-abyss-navy overflow-hidden aspect-[16/10] w-full shrink-0">
             <img
               :src="assetUrl('assets/img/old/demo-image-02.webp')"
               :alt="t('home.featAlt')"
@@ -115,7 +118,7 @@
               class="w-full h-full object-cover"
             />
           </div>
-          <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center">
+          <div class="showcase-copy p-7 sm:p-8 flex flex-col justify-center flex-1">
             <div class="chronicle-eyebrow mb-2">Chronicles // 15</div>
             <h2 class="font-display text-[1.45rem] sm:text-[1.6rem] font-medium text-ivory leading-snug">
               {{ t('home.featTitle') }}
@@ -132,57 +135,60 @@
           </div>
         </article>
 
-        <article class="showcase-block">
-          <div class="showcase-media bg-abyss-navy overflow-hidden">
-            <img
-              :src="assetUrl('assets/img/backdrop-harbor.webp')"
-              :alt="t('home.split1Alt')"
-              width="1440"
-              height="810"
-              loading="lazy"
-              decoding="async"
-              class="w-full h-full object-cover"
-            />
-          </div>
-          <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center">
-            <h2 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
-              {{ t('home.split1Title') }}
-            </h2>
-            <p class="mt-3 text-mist text-[0.93rem] leading-relaxed" v-html="t('home.split1BodyHtml')" />
-            <div class="mt-5">
-              <NuxtLink to="/features" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
-                <span class="leading-none">{{ t('home.split1Cta') }}</span>
-                <NavIcon name="arrow-right" :size="15" :stroke-width="2" class="redirect-icon-right" />
-              </NuxtLink>
+        <!-- Right (lg:col-span-6): 2 Stacked Horizontal Cards -->
+        <div class="lg:col-span-6 flex flex-col gap-5 h-full">
+          <article class="showcase-block showcase-card-horiz chronicle-panel overflow-hidden flex-1 grid grid-cols-1 sm:grid-cols-12">
+            <div class="showcase-media bg-abyss-navy overflow-hidden sm:col-span-5">
+              <img
+                :src="assetUrl('assets/img/backdrop-harbor.webp')"
+                :alt="t('home.split1Alt')"
+                width="1440"
+                height="810"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover"
+              />
             </div>
-          </div>
-        </article>
+            <div class="showcase-copy p-6 sm:p-7 flex flex-col justify-center sm:col-span-7">
+              <h2 class="font-display text-[1.24rem] font-medium text-ivory leading-snug">
+                {{ t('home.split1Title') }}
+              </h2>
+              <p class="mt-2.5 text-mist text-[0.91rem] leading-relaxed" v-html="t('home.split1BodyHtml')" />
+              <div class="mt-4">
+                <NuxtLink to="/features" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.9rem]">
+                  <span class="leading-none">{{ t('home.split1Cta') }}</span>
+                  <NavIcon name="arrow-right" :size="15" :stroke-width="2" class="redirect-icon-right" />
+                </NuxtLink>
+              </div>
+            </div>
+          </article>
 
-        <article class="showcase-block">
-          <div class="showcase-copy p-7 sm:p-9 flex flex-col justify-center order-2 md:order-1">
-            <h2 class="font-display text-[1.32rem] font-medium text-ivory leading-snug">
-              {{ t('home.split2Title') }}
-            </h2>
-            <p class="mt-3 text-mist text-[0.93rem] leading-relaxed" v-html="t('home.split2BodyHtml')" />
-            <div class="mt-5">
-              <NuxtLink to="/guide" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.91rem]">
-                <span class="leading-none">{{ t('home.split2Cta') }}</span>
-                <NavIcon name="arrow-right" :size="15" :stroke-width="2" class="redirect-icon-right" />
-              </NuxtLink>
+          <article class="showcase-block showcase-card-horiz chronicle-panel overflow-hidden flex-1 grid grid-cols-1 sm:grid-cols-12">
+            <div class="showcase-media bg-abyss-navy overflow-hidden sm:col-span-5">
+              <img
+                :src="assetUrl('assets/img/old/bg-signup.webp')"
+                :alt="t('home.split2Alt')"
+                width="800"
+                height="450"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover"
+              />
             </div>
-          </div>
-          <div class="showcase-media bg-abyss-navy overflow-hidden order-1 md:order-2">
-            <img
-              :src="assetUrl('assets/img/old/bg-signup.webp')"
-              :alt="t('home.split2Alt')"
-              width="800"
-              height="450"
-              loading="lazy"
-              decoding="async"
-              class="w-full h-full object-cover"
-            />
-          </div>
-        </article>
+            <div class="showcase-copy p-6 sm:p-7 flex flex-col justify-center sm:col-span-7">
+              <h2 class="font-display text-[1.24rem] font-medium text-ivory leading-snug">
+                {{ t('home.split2Title') }}
+              </h2>
+              <p class="mt-2.5 text-mist text-[0.91rem] leading-relaxed" v-html="t('home.split2BodyHtml')" />
+              <div class="mt-4">
+                <NuxtLink to="/guide" class="redirect-link text-tide-mist hover:text-amber-light font-bold text-[0.9rem]">
+                  <span class="leading-none">{{ t('home.split2Cta') }}</span>
+                  <NavIcon name="arrow-right" :size="15" :stroke-width="2" class="redirect-icon-right" />
+                </NuxtLink>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -204,6 +210,7 @@
           :key="dir.num"
           :to="dir.to"
           class="wiki-dir-row"
+          :class="{ 'md:col-span-2': dir.num === 'RP' }"
         >
           <span class="wiki-dir-num">{{ dir.num }}</span>
           <span class="min-w-0">
@@ -217,8 +224,8 @@
       </div>
     </section>
 
-    <!-- Horizon Closing CTA -->
-    <section class="horizon-band">
+    <!-- Horizon Closing CTA (Split 2-Column with Merged Info Frame) -->
+    <section class="horizon-band home-info-section">
       <img
         :src="assetUrl('assets/img/backdrop-harbor.webp')"
         alt=""
@@ -230,76 +237,87 @@
         class="horizon-bg w-full h-full object-cover"
       />
       <div class="horizon-scrim" aria-hidden="true" />
-      <div class="relative z-10 w-[min(740px,calc(100%-40px))] mx-auto text-center">
-        <div class="chronicle-eyebrow mb-3">{{ t('home.horizonEyebrow') }}</div>
-        <h2 class="font-display-gold text-[clamp(1.75rem,1.25rem+2vw,2.5rem)] font-semibold tracking-[0.06em] uppercase leading-tight">
-          {{ t('home.horizonTitle') }}
-        </h2>
-        <p class="mt-4 max-w-[560px] mx-auto text-mist text-[0.98rem] leading-relaxed">
-          {{ t('home.horizonBody') }}
-        </p>
-        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
-          <NuxtLink to="/guide#join-steps" class="btn-amber">{{ t('home.horizonCta1') }}</NuxtLink>
-          <NuxtLink to="/wiki#downloads-resourcepack" class="btn-slate">{{ t('home.horizonCta2') }}</NuxtLink>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3 Bottom Info Cards (Elevated Hover & Focus-Within) -->
-    <section class="home-info-section w-[min(1180px,calc(100%-40px))] mx-auto pt-14">
-      <div class="grid md:grid-cols-3 gap-5">
-        <article class="info-card chronicle-panel chronicle-panel-ornate">
-          <h3 class="info-card-title">{{ t('home.addrTitle') }}</h3>
-          <p class="text-mist text-[0.9rem] mb-2.5">
-            Java: <code class="info-code">amorfati.raznar.net</code>
+      <div class="relative z-10 w-[min(1180px,calc(100%-40px))] mx-auto grid grid-cols-1 lg:grid-cols-12 items-center gap-10">
+        <!-- Left: Closing CTA Copy -->
+        <div class="horizon-cta-copy lg:col-span-6 text-center lg:text-left">
+          <div class="chronicle-eyebrow mb-3">{{ t('home.horizonEyebrow') }}</div>
+          <h2 class="font-display-gold text-[clamp(1.75rem,1.25rem+2vw,2.5rem)] font-semibold tracking-[0.06em] uppercase leading-tight">
+            {{ t('home.horizonTitle') }}
+          </h2>
+          <p class="mt-4 max-w-[560px] mx-auto lg:mx-0 text-mist text-[0.98rem] leading-relaxed">
+            {{ t('home.horizonBody') }}
           </p>
-          <p class="text-mist text-[0.9rem]">
-            Bedrock: <code class="info-code">amorfati.raznar.net</code> (Port <code class="info-code">19132</code>)
-          </p>
-        </article>
-
-        <article class="info-card chronicle-panel chronicle-panel-ornate">
-          <h3 class="info-card-title">{{ t('home.commTitle') }}</h3>
-          <p class="text-mist text-[0.9rem] info-links">
-            WhatsApp, Discord &amp; Instagram (<code>@amorfati_mc</code>) {{ isEn ? 'via' : 'melalui' }}
-            <a
-              href="https://linktr.ee/amorfatimc"
-              target="_blank"
-              rel="noopener"
-              class="redirect-ext inline-flex items-center gap-1 font-bold text-amber-light hover:text-amber-bright"
-            >
-              <span>linktr.ee/amorfatimc</span>
-              <NavIcon name="external" :size="13" class="redirect-icon-ext" />
-            </a>.
-          </p>
-          <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="info-qr-link inline-block mt-3" aria-label="QR Code Linktree AMORFATI">
-            <img
-              :src="assetUrl('assets/img/qr-linktree.svg')"
-              :alt="t('home.qrAlt')"
-              width="88"
-              height="88"
-              loading="lazy"
-              decoding="async"
-              class="w-[88px] h-[88px] p-1.5 bg-white rounded-[3px]"
-            />
-          </a>
-        </article>
-
-        <article class="info-card chronicle-panel chronicle-panel-ornate flex flex-col">
-          <h3 class="info-card-title">{{ t('home.voteTitle') }}</h3>
-          <p class="text-mist text-[0.9rem] mb-5 flex-1">{{ t('home.voteBody') }}</p>
-          <div>
-            <a
-              href="https://minecraft-mp.com/server-s368381"
-              target="_blank"
-              rel="noopener"
-              class="btn-slate info-vote-btn redirect-ext inline-flex items-center gap-2 font-bold"
-            >
-              <span>{{ t('home.voteCta') }}</span>
-              <NavIcon name="external" :size="15" class="redirect-icon-ext" />
-            </a>
+          <div class="mt-7 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+            <NuxtLink to="/guide#join-steps" class="btn-amber">{{ t('home.horizonCta1') }}</NuxtLink>
+            <NuxtLink to="/wiki#downloads-resourcepack" class="btn-slate">{{ t('home.horizonCta2') }}</NuxtLink>
           </div>
-        </article>
+        </div>
+
+        <!-- Right: 3 Existing Info Cards Merged into 1 Tooltip-Frame Box -->
+        <div class="lg:col-span-6">
+          <div class="info-card info-frame-merged chronicle-panel chronicle-panel-ornate">
+            <div class="info-merged-block">
+              <h3 class="info-card-title">{{ t('home.addrTitle') }}</h3>
+              <p class="text-mist text-[0.9rem] mb-2">
+                Java: <code class="info-code">amorfati.raznar.net</code>
+              </p>
+              <p class="text-mist text-[0.9rem]">
+                Bedrock: <code class="info-code">amorfati.raznar.net</code> (Port <code class="info-code">19132</code>)
+              </p>
+            </div>
+
+            <div class="info-merged-block info-merged-divider">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="min-w-0">
+                  <h3 class="info-card-title">{{ t('home.commTitle') }}</h3>
+                  <p class="text-mist text-[0.9rem] info-links">
+                    WhatsApp, Discord &amp; Instagram (<code>@amorfati_mc</code>) {{ isEn ? 'via' : 'melalui' }}
+                    <a
+                      href="https://linktr.ee/amorfatimc"
+                      target="_blank"
+                      rel="noopener"
+                      class="redirect-ext inline-flex items-center gap-1 font-bold text-amber-light hover:text-amber-bright"
+                    >
+                      <span>linktr.ee/amorfatimc</span>
+                      <NavIcon name="external" :size="13" class="redirect-icon-ext" />
+                    </a>.
+                  </p>
+                </div>
+                <a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="info-qr-link inline-block shrink-0" aria-label="QR Code Linktree AMORFATI">
+                  <img
+                    :src="assetUrl('assets/img/qr-linktree.svg')"
+                    :alt="t('home.qrAlt')"
+                    width="88"
+                    height="88"
+                    loading="lazy"
+                    decoding="async"
+                    class="w-[88px] h-[88px] p-1.5 bg-white rounded-[3px]"
+                  />
+                </a>
+              </div>
+            </div>
+
+            <div class="info-merged-block info-merged-divider">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="min-w-0">
+                  <h3 class="info-card-title">{{ t('home.voteTitle') }}</h3>
+                  <p class="text-mist text-[0.9rem]">{{ t('home.voteBody') }}</p>
+                </div>
+                <div class="shrink-0">
+                  <a
+                    href="https://minecraft-mp.com/server-s368381"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn-slate info-vote-btn redirect-ext inline-flex items-center gap-2 font-bold"
+                  >
+                    <span>{{ t('home.voteCta') }}</span>
+                    <NavIcon name="external" :size="15" class="redirect-icon-ext" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   </div>
@@ -455,11 +473,11 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
     start: 'top 88%'
   })
 
-  // 5. 3 Bottom Info Cards
-  revealOnScroll('.home-info-section', '.home-info-section .info-card', {
+  // 5. Closing CTA & Merged Info Frame
+  revealOnScroll('.home-info-section', '.home-info-section .horizon-cta-copy, .home-info-section .info-card', {
     y: 18,
     duration: 0.58,
-    stagger: 0.08,
+    stagger: 0.1,
     start: 'top 88%'
   })
 })
@@ -469,11 +487,11 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
 /* OPEN HERO — no outer box or rectangular border */
 .hero-stage {
   position: relative;
-  min-height: min(84dvh, 760px);
+  min-height: min(92dvh, 820px);
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: calc(var(--nav-h-top) + 32px) 20px 88px;
+  padding: calc(var(--nav-h-top) + 20px) 20px 68px;
   overflow: hidden;
 }
 
@@ -496,7 +514,7 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
 .hero-open-wrap {
   position: relative;
   z-index: 2;
-  width: min(820px, 100%);
+  width: min(920px, 100%);
   text-align: center;
 }
 
@@ -594,31 +612,18 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
   transition: opacity 200ms var(--ease-tide), transform 220ms var(--ease-tide);
 }
 
-/* Unified 3-Row Showcase Container (0 gap, consistent 50/50 split) */
-.showcase-stack {
-  display: grid;
-  gap: 0;
-  margin: 0;
+/* Asymmetric 1 + 2 Showcase Cards */
+.showcase-card-vertical,
+.showcase-card-horiz {
   border-radius: 6px;
 }
-.showcase-block {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
-  margin: 0;
+.showcase-card-horiz .showcase-media {
+  min-height: 200px;
 }
-.showcase-block + .showcase-block {
-  border-top: 1px solid rgba(212, 175, 55, 0.18);
-}
-.showcase-media {
-  min-height: 290px;
-}
-@media (max-width: 767px) {
-  .showcase-block {
-    grid-template-columns: 1fr;
-  }
-  .showcase-media {
-    min-height: 220px;
+@media (max-width: 639px) {
+  .showcase-card-horiz .showcase-media {
+    aspect-ratio: 16 / 10;
+    min-height: 0;
   }
 }
 
@@ -690,11 +695,20 @@ useChronicleMotion(homeRootRef, ({ gsap, revealOnLoad, revealOnScroll }) => {
   position: relative;
   z-index: 1;
 }
+.info-frame-merged {
+  padding: 0;
+}
+.info-merged-block {
+  padding: 22px 24px;
+}
+.info-merged-divider {
+  border-top: 1px solid rgba(212, 175, 55, 0.16);
+}
 .info-card-title {
   font-size: 1.02rem;
   font-weight: 600;
   color: var(--text-primary);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
   transition: color 200ms var(--ease-tide);
 }
 .info-code {

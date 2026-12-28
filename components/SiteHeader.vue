@@ -307,9 +307,9 @@ onBeforeUnmount(() => {
   width: min(1240px, calc(100% - 32px));
   height: 100%;
   margin-inline: auto;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 16px;
 }
 
@@ -318,6 +318,7 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 11px;
   flex-shrink: 0;
+  justify-self: start;
   color: var(--text-primary);
 }
 .brand-logo {
@@ -398,6 +399,7 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 14px;
   flex-shrink: 0;
+  justify-self: end;
 }
 
 /* Segmented ID / EN Toggle — minimal, zero nested boxes */
@@ -579,6 +581,10 @@ onBeforeUnmount(() => {
 }
 
 @media (max-width: 1060px) {
+  .site-header-inner {
+    display: flex;
+    justify-content: space-between;
+  }
   .desktop-nav {
     display: none;
   }

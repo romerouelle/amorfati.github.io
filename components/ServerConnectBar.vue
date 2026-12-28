@@ -53,12 +53,13 @@ async function copyIp(side: 'java' | 'bedrock', addr: string, key: string) {
 
 <style scoped>
 .connect-plaque {
-  width: min(940px, calc(100% - 32px));
-  margin: -34px auto 0;
+  width: min(920px, 100%);
+  margin: 26px auto 0;
   position: relative;
   z-index: 10;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  text-align: left;
   background: rgba(8, 15, 26, 0.92);
   backdrop-filter: blur(10px);
 }
@@ -67,7 +68,7 @@ async function copyIp(side: 'java' | 'bedrock', addr: string, key: string) {
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 18px 22px;
+  padding: 14px 20px;
 }
 .connect-divider {
   border-left: 1px solid rgba(212, 175, 55, 0.16);
@@ -110,7 +111,7 @@ async function copyIp(side: 'java' | 'bedrock', addr: string, key: string) {
 @media (max-width: 820px) {
   .connect-plaque {
     grid-template-columns: 1fr;
-    margin-top: -22px;
+    margin-top: 20px;
   }
   .connect-divider {
     border-left: 0;
