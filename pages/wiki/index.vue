@@ -240,6 +240,14 @@
                       <span>{{ t('wiki.rpDownloadZip') }}</span>
                       <NavIcon name="external" :size="15" />
                     </a>
+                    <a
+                      v-if="pkg.mcpackFile"
+                      :href="resolvePackUrl(pkg.mcpackFile)"
+                      download
+                      class="btn-slate font-semibold"
+                    >
+                      {{ t('wiki.rpDownloadMcpack') }}
+                    </a>
                   </div>
                 </ChronicleFrame>
               </div>
