@@ -1,28 +1,28 @@
 {
   "wikiVersion": "2.10.0",
   "chronicle": "Chronicles // 36 Boss Exclusives & PvP Overhaul",
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "guidebookVersion": "2.1.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "4.2.1",
+  "resourcePackVersion": "4.2.2",
   "packages": [
     {
       "id": "java-lite",
       "name": "AMORFATI-Java-Lite.zip",
       "file": "downloads/AMORFATI-Java-Lite.zip",
-      "version": "4.2.1",
-      "sizeBytes": 7000536,
-      "sha1": "e0efcef7f66733b2150d884ac8e4f16e857f810a",
-      "sha256": "d631f378fec759bebffa97ba1eec672e3e6f86bf83dc98aa721d29045b50fd6f"
+      "version": "4.2.2",
+      "sizeBytes": 6366798,
+      "sha1": "ebc3b4acfbe248e87261ec978b9e431a3561a161",
+      "sha256": "3283561c8237274030263e0493787aa1ea460ef5342653dff443dd94d6a1042c"
     },
     {
       "id": "java-full",
       "name": "AMORFATI-Java-Full.zip",
       "file": "downloads/AMORFATI-Java-Full.zip",
-      "version": "4.2.1",
-      "sizeBytes": 14614542,
-      "sha1": "0e8e35588f829ea7f3aa162e67d0fac650d855f5",
-      "sha256": "f7538d91f08c6bb85e7a33ff4954a68b34f2844d66668ceb6948f1ce80b9f65d"
+      "version": "4.2.2",
+      "sizeBytes": 13836955,
+      "sha1": "35903120ca9a037195eb09d6e8058ce23870311a",
+      "sha256": "2dc5fbbb31b8dcfe7357ad8ce6753d16c5fb2b0419af91bc97d17d194214a622"
     },
     {
       "id": "bedrock-lite",
