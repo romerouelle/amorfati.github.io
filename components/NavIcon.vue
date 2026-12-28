@@ -43,11 +43,15 @@
       <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7z" />
       <path d="M22 19H2" />
     </template>
+    <template v-else-if="name === 'search'">
+      <circle cx="11" cy="11" r="8" />
+      <line x1="21" y1="21" x2="16.65" y2="16.65" />
+    </template>
   </svg>
 </template>
 
 <script setup lang="ts">
-export type NavIconName = 'chevron-left' | 'chevron-right' | 'arrow-right' | 'external' | 'copy' | 'check' | 'discord' | 'linktree' | 'vote'
+export type NavIconName = 'chevron-left' | 'chevron-right' | 'arrow-right' | 'external' | 'copy' | 'check' | 'discord' | 'linktree' | 'vote' | 'search'
 
 withDefaults(
   defineProps<{

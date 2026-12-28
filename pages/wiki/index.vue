@@ -318,12 +318,12 @@
                 <div
                   v-for="(page, idx) in guidebookPages"
                   :key="idx"
-                  class="chronicle-panel p-5 font-mono text-[0.79rem] leading-relaxed text-ivory whitespace-pre-wrap break-words"
+                  class="tooltip-card"
                 >
-                  <div class="font-sans text-[0.74rem] font-semibold text-amber-light pb-2 mb-2.5 border-b border-[rgba(212,175,55,0.2)]">
+                  <div class="tooltip-card-head">
                     {{ t('wiki.bookPageBadge', { n: idx + 1, total: guidebookPages.length }) }}
                   </div>
-                  <div>{{ stripMc(page) }}</div>
+                  <div class="tooltip-card-body">{{ stripMc(page) }}</div>
                 </div>
               </div>
             </section>
@@ -777,13 +777,16 @@
                   </button>
                 </div>
 
-                <input
-                  v-model="enchQuery"
-                  type="search"
-                  class="am-input"
-                  :placeholder="t('wiki.enchSearchPlaceholder')"
-                  :aria-label="t('wiki.enchSearchAria')"
-                />
+                <div class="am-search-wrap">
+                  <NavIcon name="search" :size="16" class="am-search-icon" />
+                  <input
+                    v-model="enchQuery"
+                    type="search"
+                    class="am-search-input"
+                    :placeholder="t('wiki.enchSearchPlaceholder')"
+                    :aria-label="t('wiki.enchSearchAria')"
+                  />
+                </div>
 
                 <div v-if="filteredCustomEnchants.length" class="grid md:grid-cols-2 gap-3">
                   <ChronicleFrame
@@ -835,13 +838,16 @@
                 class="wiki-anchor grid gap-3"
               >
                 <h2 v-if="block.heading" class="sec-h2">{{ block.heading }}</h2>
-                <input
-                  v-model="swordQuery"
-                  type="search"
-                  class="am-input"
-                  :placeholder="t('wiki.swordSearchPlaceholder')"
-                  :aria-label="t('wiki.swordSearchAria')"
-                />
+                <div class="am-search-wrap">
+                  <NavIcon name="search" :size="16" class="am-search-icon" />
+                  <input
+                    v-model="swordQuery"
+                    type="search"
+                    class="am-search-input"
+                    :placeholder="t('wiki.swordSearchPlaceholder')"
+                    :aria-label="t('wiki.swordSearchAria')"
+                  />
+                </div>
                 <div v-if="filteredSwords.length" class="flex flex-wrap gap-2">
                   <span
                     v-for="sw in filteredSwords"
@@ -930,13 +936,16 @@
                   >
                     {{ r.label }}
                   </button>
-                  <input
-                    v-model="cmdQuery"
-                    type="search"
-                    class="am-input flex-1 min-w-[200px]"
-                    :placeholder="t('wiki.cmdSearchPlaceholder')"
-                    :aria-label="t('wiki.cmdSearchAria')"
-                  />
+                  <div class="am-search-wrap flex-1 min-w-[200px]">
+                    <NavIcon name="search" :size="16" class="am-search-icon" />
+                    <input
+                      v-model="cmdQuery"
+                      type="search"
+                      class="am-search-input"
+                      :placeholder="t('wiki.cmdSearchPlaceholder')"
+                      :aria-label="t('wiki.cmdSearchAria')"
+                    />
+                  </div>
                 </div>
                 <div class="am-table-wrap">
                   <table class="am-table">
@@ -989,13 +998,16 @@
                     {{ src.label }}
                   </button>
                 </div>
-                <input
-                  v-model="trinketQuery"
-                  type="search"
-                  class="am-input"
-                  :placeholder="t('wiki.trinketSearchPlaceholder')"
-                  :aria-label="t('wiki.trinketSearchAria')"
-                />
+                <div class="am-search-wrap">
+                  <NavIcon name="search" :size="16" class="am-search-icon" />
+                  <input
+                    v-model="trinketQuery"
+                    type="search"
+                    class="am-search-input"
+                    :placeholder="t('wiki.trinketSearchPlaceholder')"
+                    :aria-label="t('wiki.trinketSearchAria')"
+                  />
+                </div>
                 <div v-if="filteredTrinkets.length" class="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
                   <button
                     v-for="tk in filteredTrinkets"
@@ -2156,29 +2168,14 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 6px;
-  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 5px;
+  border: 1px solid rgba(212, 175, 55, 0.36);
   background-color: rgba(8, 15, 26, 0.94);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  background-image:
-    linear-gradient(to right, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
-    linear-gradient(to bottom, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
-    linear-gradient(to left, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
-    linear-gradient(to bottom, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
-    linear-gradient(to right, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
-    linear-gradient(to top, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
-    linear-gradient(to left, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4)),
-    linear-gradient(to top, rgba(230, 194, 122, 0.85), rgba(212, 175, 55, 0.4));
-  background-position:
-    top left, top left,
-    top right, top right,
-    bottom left, bottom left,
-    bottom right, bottom right;
-  background-size: 16px 1.5px, 1.5px 16px;
-  background-repeat: no-repeat;
   box-shadow:
-    inset 0 1px 0 rgba(255, 243, 196, 0.08),
+    inset 0 0 0 4px rgba(8, 15, 26, 0.94),
+    inset 0 0 0 5px rgba(212, 175, 55, 0.24),
     0 24px 60px rgba(2, 6, 14, 0.72);
 }
 

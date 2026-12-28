@@ -67,13 +67,16 @@
       <!-- Filters -->
       <ChronicleFrame ornate padding-class="p-4">
         <div class="grid md:grid-cols-[1fr_220px_190px_auto] gap-3">
-          <input
-            v-model="query"
-            type="search"
-            class="am-input"
-            :placeholder="t('mobs.searchPlaceholder')"
-            autocomplete="off"
-          />
+          <div class="am-search-wrap">
+            <NavIcon name="search" :size="16" class="am-search-icon" />
+            <input
+              v-model="query"
+              type="search"
+              class="am-search-input"
+              :placeholder="t('mobs.searchPlaceholder')"
+              autocomplete="off"
+            />
+          </div>
           <select v-model="selectedCat" class="am-select" aria-label="Filter by system category">
             <option value="all">{{ t('mobs.catAll') }}</option>
             <option value="legendary">{{ t('mobs.catLegendary') }}</option>

@@ -110,10 +110,10 @@
         <article class="showcase-block showcase-card-vertical chronicle-panel overflow-hidden flex flex-col lg:col-span-6">
           <div class="showcase-media bg-abyss-navy overflow-hidden aspect-[16/10] w-full shrink-0">
             <img
-              :src="assetUrl('assets/img/old/demo-image-02.webp')"
+              :src="assetUrl('assets/img/scene-dungeon-glow.webp')"
               :alt="t('home.featAlt')"
-              width="1080"
-              height="595"
+              width="1200"
+              height="527"
               loading="lazy"
               decoding="async"
               class="w-full h-full object-cover"
@@ -141,10 +141,10 @@
           <article class="showcase-block showcase-card-horiz chronicle-panel overflow-hidden flex-1 grid grid-cols-1 sm:grid-cols-12">
             <div class="showcase-media bg-abyss-navy overflow-hidden sm:col-span-5">
               <img
-                :src="assetUrl('assets/img/backdrop-harbor.webp')"
+                :src="assetUrl('assets/img/scene-night-biome.webp')"
                 :alt="t('home.split1Alt')"
-                width="1440"
-                height="810"
+                width="1200"
+                height="612"
                 loading="lazy"
                 decoding="async"
                 class="w-full h-full object-cover"
@@ -388,10 +388,10 @@ const pillarItems = computed<CarouselItem[]>(() => [
     descHtml: t('home.pillar1Desc'),
     to: '/wiki#01-getting-started',
     cta: t('home.learnMore'),
-    image: assetUrl('assets/img/old/bg-masthead.webp'),
-    imagePosition: 'center 45%',
-    imageWidth: 1293,
-    imageHeight: 713
+    image: assetUrl('assets/img/scene-meadow.webp'),
+    imagePosition: 'center 50%',
+    imageWidth: 1200,
+    imageHeight: 612
   },
   {
     num: '02',
@@ -402,10 +402,10 @@ const pillarItems = computed<CarouselItem[]>(() => [
     descHtml: t('home.pillar2DescHtml'),
     to: '/wiki#02-player-progression',
     cta: t('home.learnMore'),
-    image: assetUrl('assets/img/backdrop-harbor.webp'),
-    imagePosition: '35% center',
-    imageWidth: 1440,
-    imageHeight: 810
+    image: assetUrl('assets/img/scene-rain-town.webp'),
+    imagePosition: 'center 42%',
+    imageWidth: 1200,
+    imageHeight: 675
   },
   {
     num: '03',
@@ -416,10 +416,10 @@ const pillarItems = computed<CarouselItem[]>(() => [
     descHtml: t('home.pillar3DescHtml'),
     to: '/wiki#04-gacha-crates',
     cta: t('home.learnMore'),
-    image: assetUrl('assets/img/old/demo-image-02.webp'),
-    imagePosition: 'center center',
-    imageWidth: 1080,
-    imageHeight: 595
+    image: assetUrl('assets/img/scene-lantern-village.webp'),
+    imagePosition: 'center 48%',
+    imageWidth: 1200,
+    imageHeight: 600
   },
   {
     num: '04',
@@ -430,10 +430,10 @@ const pillarItems = computed<CarouselItem[]>(() => [
     descHtml: t('home.pillar4DescHtml'),
     to: '/guide#join-steps',
     cta: t('home.learnMore'),
-    image: assetUrl('assets/img/old/bg-signup.webp'),
-    imagePosition: 'center 35%',
-    imageWidth: 800,
-    imageHeight: 450
+    image: assetUrl('assets/img/scene-dusk-reflection.webp'),
+    imagePosition: 'center 45%',
+    imageWidth: 1200,
+    imageHeight: 675
   },
   {
     num: '05',
@@ -444,10 +444,10 @@ const pillarItems = computed<CarouselItem[]>(() => [
     descHtml: t('home.pillar5Desc'),
     to: '/wiki#07-dungeon-boss',
     cta: t('home.learnMore'),
-    image: assetUrl('assets/img/backdrop-harbor.webp'),
-    imagePosition: '78% 35%',
-    imageWidth: 1440,
-    imageHeight: 810
+    image: assetUrl('assets/img/scene-shrine-portal.webp'),
+    imagePosition: 'center 42%',
+    imageWidth: 1200,
+    imageHeight: 606
   }
 ])
 

@@ -46,13 +46,16 @@
       <!-- Search & Filter Toolbar -->
       <ChronicleFrame ornate padding-class="p-4">
         <div class="grid md:grid-cols-[1fr_200px_190px_auto] gap-3">
-          <input
-            v-model="query"
-            type="search"
-            class="am-input"
-            :placeholder="t('dp.searchPlaceholder')"
-            autocomplete="off"
-          />
+          <div class="am-search-wrap">
+            <NavIcon name="search" :size="16" class="am-search-icon" />
+            <input
+              v-model="query"
+              type="search"
+              class="am-search-input"
+              :placeholder="t('dp.searchPlaceholder')"
+              autocomplete="off"
+            />
+          </div>
           <select v-model="selectedCat" class="am-select" aria-label="Filter by category">
             <option value="all">{{ t('dp.catAll') }}</option>
             <option value="worldgen">{{ t('dp.catWorldgen') }}</option>

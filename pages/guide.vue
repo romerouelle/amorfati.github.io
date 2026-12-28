@@ -90,12 +90,12 @@
           <article
             v-for="(page, i) in guidebookPages"
             :key="i"
-            class="chronicle-panel p-4 font-mono text-[0.78rem] leading-relaxed text-ivory whitespace-pre-wrap break-words"
+            class="tooltip-card"
           >
-            <div class="font-sans text-[0.74rem] font-semibold text-amber-light pb-2 mb-2.5 border-b border-[rgba(212,175,55,0.2)]">
+            <div class="tooltip-card-head">
               {{ t('guide.pageLabel', { n: i + 1, total: guidebookPages.length }) }}
             </div>
-            <div>{{ stripMc(page) }}</div>
+            <div class="tooltip-card-body">{{ stripMc(page) }}</div>
           </article>
         </div>
       </section>

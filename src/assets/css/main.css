@@ -212,59 +212,136 @@ details.chronicle-panel:hover,
 }
 
 .chronicle-panel-ornate {
-  border-color: rgba(212, 175, 55, 0.42);
+  border-color: rgba(212, 175, 55, 0.36);
   background-color: #0B1422;
-  background-image:
-    linear-gradient(to right, #E6C27A 0%, #D4AF37 100%),
-    linear-gradient(to bottom, #E6C27A 0%, #D4AF37 100%),
-    linear-gradient(to left, #E6C27A 0%, #D4AF37 100%),
-    linear-gradient(to bottom, #E6C27A 0%, #D4AF37 100%),
-    linear-gradient(to right, #E6C27A 0%, #D4AF37 100%),
-    linear-gradient(to top, #E6C27A 0%, #D4AF37 100%),
-    linear-gradient(to left, #E6C27A 0%, #D4AF37 100%),
-    linear-gradient(to top, #E6C27A 0%, #D4AF37 100%),
-    var(--bg-card-ornate);
-  background-position:
-    top left, top left,
-    top right, top right,
-    bottom left, bottom left,
-    bottom right, bottom right,
-    0 0;
-  background-size:
-    22px 2px, 2px 22px,
-    22px 2px, 2px 22px,
-    22px 2px, 2px 22px,
-    22px 2px, 2px 22px,
-    100% 100%;
-  background-repeat: no-repeat;
+  background-image: var(--bg-card-ornate);
   box-shadow:
-    inset 0 0 0 1px var(--border-gold-inner),
-    inset 0 1px 0 rgba(255, 243, 196, 0.14),
+    inset 0 1px 0 rgba(255, 243, 196, 0.1),
     0 14px 36px rgba(2, 6, 14, 0.56),
-    0 0 22px rgba(212, 175, 55, 0.08);
+    0 0 20px rgba(212, 175, 55, 0.06);
+}
+.chronicle-panel-ornate::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 2px;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  pointer-events: none;
+  z-index: 1;
+  transition: border-color 180ms var(--ease-tide);
 }
 
 a.chronicle-panel-ornate:hover,
 button.chronicle-panel-ornate:hover,
 details.chronicle-panel-ornate:hover,
 .chronicle-panel-ornate:focus-within {
-  border-color: rgba(230, 194, 122, 0.78);
-  background-image:
-    linear-gradient(to right, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(to bottom, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(to left, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(to bottom, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(to right, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(to top, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(to left, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(to top, #FFF3C4 0%, #E6C27A 100%),
-    linear-gradient(180deg, rgba(28, 43, 64, 0.95) 0%, rgba(13, 24, 40, 0.95) 60%, rgba(9, 16, 28, 0.97) 100%);
+  border-color: rgba(230, 194, 122, 0.62);
+  background-image: linear-gradient(180deg, rgba(28, 43, 64, 0.95) 0%, rgba(13, 24, 40, 0.95) 60%, rgba(9, 16, 28, 0.97) 100%);
   box-shadow:
-    inset 0 0 0 1px rgba(230, 194, 122, 0.34),
-    inset 0 1px 0 rgba(255, 243, 196, 0.24),
+    inset 0 1px 0 rgba(255, 243, 196, 0.18),
     0 18px 42px rgba(2, 6, 14, 0.64),
-    0 0 28px rgba(212, 175, 55, 0.16);
-  transform: translateY(-3px);
+    0 0 24px rgba(212, 175, 55, 0.12);
+  transform: translateY(-2px);
+}
+a.chronicle-panel-ornate:hover::before,
+button.chronicle-panel-ornate:hover::before,
+details.chronicle-panel-ornate:hover::before,
+.chronicle-panel-ornate:focus-within::before {
+  border-color: rgba(230, 194, 122, 0.44);
+}
+
+/* ==========================================================================
+   UNIFIED SEARCH INPUT (Dark Box, Gold Focus Edge, NO "/" Shortcut Badge)
+   ========================================================================== */
+.am-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  border-radius: 5px;
+  border: 1px solid color-mix(in srgb, var(--gold-primary) 26%, rgba(148, 174, 200, 0.16));
+  background: var(--bg-abyss);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), inset 0 2px 6px rgba(2, 6, 14, 0.5);
+  transition: border-color 160ms var(--ease-tide), box-shadow 160ms var(--ease-tide);
+}
+.am-search-wrap:focus-within {
+  border-color: color-mix(in srgb, var(--gold-light) 78%, transparent);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 243, 196, 0.08),
+    0 0 0 2px rgba(212, 175, 55, 0.18);
+}
+.am-search-icon {
+  position: absolute;
+  left: 13px;
+  color: var(--text-muted);
+  pointer-events: none;
+  transition: color 160ms var(--ease-tide);
+}
+.am-search-wrap:focus-within .am-search-icon {
+  color: var(--gold-light);
+}
+.am-search-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 14px 0 40px;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+}
+.am-search-input::placeholder {
+  color: var(--text-muted);
+}
+.am-search-input:focus,
+.am-search-input:focus-visible {
+  outline: none;
+}
+
+/* ==========================================================================
+   MINECRAFT TOOLTIP CARD (Guidebook & In-Game Monospace Previews)
+   ========================================================================== */
+.tooltip-card {
+  position: relative;
+  border-radius: 5px;
+  border: 1.5px solid rgba(5, 8, 15, 0.94);
+  background: linear-gradient(180deg, rgba(16, 28, 46, 0.96) 0%, rgba(8, 14, 24, 0.98) 100%);
+  box-shadow:
+    inset 0 0 0 2px rgba(212, 175, 55, 0.48),
+    inset 0 0 20px rgba(7, 13, 23, 0.72),
+    0 10px 26px rgba(2, 6, 14, 0.56);
+  padding: 18px 20px;
+  min-width: 0;
+  overflow: hidden;
+  transition: border-color 180ms var(--ease-tide), box-shadow 200ms var(--ease-tide);
+}
+.tooltip-card:hover {
+  box-shadow:
+    inset 0 0 0 2px rgba(230, 194, 122, 0.7),
+    inset 0 0 20px rgba(7, 13, 23, 0.68),
+    0 14px 32px rgba(2, 6, 14, 0.65);
+}
+.tooltip-card-head {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold-light);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.34);
+}
+.tooltip-card-body {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.68;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  min-width: 0;
 }
 
 /* ==========================================================================

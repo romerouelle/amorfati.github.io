@@ -32,13 +32,16 @@
       <!-- Search & Filter Toolbar -->
       <ChronicleFrame ornate padding-class="p-4 grid gap-3">
         <div class="grid md:grid-cols-[1fr_195px_180px_155px_auto] gap-3">
-          <input
-            v-model="query"
-            type="search"
-            class="am-input"
-            :placeholder="t('enc.searchPlaceholder')"
-            autocomplete="off"
-          />
+          <div class="am-search-wrap">
+            <NavIcon name="search" :size="16" class="am-search-icon" />
+            <input
+              v-model="query"
+              type="search"
+              class="am-search-input"
+              :placeholder="t('enc.searchPlaceholder')"
+              autocomplete="off"
+            />
+          </div>
           <select v-model="selectedSource" class="am-select" aria-label="Filter by source">
             <option value="all">{{ t('enc.optAllSources') }}</option>
             <option value="superenchants">SuperEnchants (131)</option>
