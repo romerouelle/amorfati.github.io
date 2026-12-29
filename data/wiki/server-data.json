@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.2.2",
+    "version": "4.3.0",
     "updatedAt": "2026-12-29",
     "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Baik pemain Java maupun Bedrock cukup ketik /pack atau /packs di dalam game untuk memilih & memasang No Pack, Lite, atau Full secara otomatis (Bedrock memakai auto-delivery Geyser 2.12.2 dengan reconnect singkat ±2 detik). Unduhan manual ZIP/.mcpack di halaman ini atau lewat /packs manual hanya sebagai opsi cadangan bila perangkat gagal memuat pack dari server.",
     "packages": [
@@ -73,15 +73,15 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.2.2",
+        "version": "4.3.0",
         "date": "2026-12-29",
         "sizeBytes": 6366798,
-        "sha1": "ebc3b4acfbe248e87261ec978b9e431a3561a161",
-        "sha256": "3283561c8237274030263e0493787aa1ea460ef5342653dff443dd94d6a1042c",
+        "sha1": "10b3c6bcf45de0289fdc85b1910e210efbad34dc",
+        "sha256": "84bafbc542d85470c5a349ec655fb0533ba955c055830b572012db38a0b942cf",
         "status": "AVAILABLE",
         "contents": [
           "Fix Ender Dragon v3.1 (24 tulang, centering bMid FMM akurat agar tulang tidak terlepas, tekstur sisik obsidian organik 512×512, path items/bones/)",
-          "16 tekstur 32×32 senjata Boss Exclusive unik (v4.2.0)",
+          "16 tekstur 32×32 senjata Boss Exclusive unik (v4.3.0)",
           "54,0% lebih ringan & kompatibilitas tinggi — direkomendasikan untuk PC spesifikasi ringan / koneksi lambat",
           "100% Custom Armor, Weapons, Trinkets, 49 Ikon Rank/Class/Race/Staff & 26 Tekstur Kunci",
           "Custom GUI Suite v4.1.0 (27 skin 176×224 termasuk /packs U+E645, bebas tofu [])",
@@ -100,16 +100,16 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.2.2",
+        "version": "4.3.0",
         "date": "2026-12-29",
         "sizeBytes": 13836955,
-        "sha1": "35903120ca9a037195eb09d6e8058ce23870311a",
-        "sha256": "2dc5fbbb31b8dcfe7357ad8ce6753d16c5fb2b0419af91bc97d17d194214a622",
+        "sha1": "fa270688814ad0ccfe87215ad8878cba6b2ae6a2",
+        "sha256": "140191d865d5075ceef42e559167810af4295dedca560cbca4852942c89c7333",
         "status": "AVAILABLE",
         "contents": [
           "Fix Ender Dragon v3.1 (24 tulang, centering bMid FMM akurat agar tulang tidak terlepas, tekstur sisik obsidian organik 512×512, path items/bones/)",
-          "16 tekstur 32×32 senjata Boss Exclusive unik (v4.2.0)",
-          "Seluruh isi AMORFATI Java Lite v4.2.2 (semua item, armor, GUI v4.1, Tool Trims JoeFly)",
+          "16 tekstur 32×32 senjata Boss Exclusive unik (v4.3.0)",
+          "Seluruh isi AMORFATI Java Lite v4.3.0 (semua item, armor, GUI v4.1, Tool Trims JoeFly)",
           "Seluruh 19 Model & Animasi Boss 3D FreeMinecraftModels termasuk Colossal Skeletal Void Horror Ender Dragon v3.1 (24 tulang, 512×512, ekor cambuk 6 segmen)",
           "Visual dan audio penuh Stellarity, Incendium, EliteMobs & MoreSwords",
           "Bersih dari 4 path ilegal, core shader rusak, duplikasi atlas & JSON terminifikasi (cegah FAILED_RELOAD)"
@@ -128,16 +128,16 @@
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
         "mcpackSizeBytes": 7799502,
-        "mcpackSha1": "d5d6b1afe9c96af5c4829feb26ed20760af1c1b4",
-        "mcpackSha256": "07874ca85440b48d051732b741e94c717ee02a84d67fd3a96d861d2443a90f2a",
-        "version": "4.2.0",
+        "mcpackSha1": "9fe109bac2b949684b2ac6fb8ad151fc46370a68",
+        "mcpackSha256": "06e378c31768020a626770410ef204f2c85e8dbb104210d2a42e1dee2c66d92c",
+        "version": "4.3.0",
         "date": "2026-12-28",
         "sizeBytes": 7799502,
-        "sha1": "d5d6b1afe9c96af5c4829feb26ed20760af1c1b4",
-        "sha256": "07874ca85440b48d051732b741e94c717ee02a84d67fd3a96d861d2443a90f2a",
+        "sha1": "9fe109bac2b949684b2ac6fb8ad151fc46370a68",
+        "sha256": "06e378c31768020a626770410ef204f2c85e8dbb104210d2a42e1dee2c66d92c",
         "status": "AVAILABLE",
         "contents": [
-          "16 ikon 32×32 senjata Boss Exclusive unik (v4.2.0 + Geyser v2)",
+          "16 ikon 32×32 senjata Boss Exclusive unik (v4.3.0 + Geyser v2)",
           "UUID terpisah (tidak bentrok dengan Full) — lebih hemat memori HP",
           "100% 49 ikon Rank/Class/Race/Staff (glyph_E8.png), 3D Armor/Wings, Trinkets, Kunci & Senjata",
           "Menghapus 100 file geometri/animasi boss 3D berat agar lebih stabil di perangkat mobile"
@@ -155,16 +155,16 @@
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
         "mcpackSizeBytes": 8791904,
-        "mcpackSha1": "44b1422d75bf51436089d63018100f07a208b56b",
-        "mcpackSha256": "d7bcca0bbdb9a8ddb2cdb0d4ae7e08b86574aca6c78e86f2b66354ea32b88821",
-        "version": "4.2.0",
+        "mcpackSha1": "b586c0e79ffd843feaf61b1915cfbd80ed4ac317",
+        "mcpackSha256": "f93925cd99e9ae11e882a64066689ebe8a04e824d2d700ded240ca86aa54a05b",
+        "version": "4.3.0",
         "date": "2026-12-28",
         "sizeBytes": 8791904,
-        "sha1": "44b1422d75bf51436089d63018100f07a208b56b",
-        "sha256": "d7bcca0bbdb9a8ddb2cdb0d4ae7e08b86574aca6c78e86f2b66354ea32b88821",
+        "sha1": "b586c0e79ffd843feaf61b1915cfbd80ed4ac317",
+        "sha256": "f93925cd99e9ae11e882a64066689ebe8a04e824d2d700ded240ca86aa54a05b",
         "status": "AVAILABLE",
         "contents": [
-          "16 ikon 32×32 senjata Boss Exclusive unik (v4.2.0 + Geyser v2)",
+          "16 ikon 32×32 senjata Boss Exclusive unik (v4.3.0 + Geyser v2)",
           "UUID Bedrock asli dipertahankan (otomatis upgrade dari v4.0.0) & ~1 MB lebih kecil lewat minifikasi JSON",
           "100% 49 Ikon + 5 Set Armor 3D BBModel + 16 Trinkets + 26 Kunci + Senjata",
           "Seluruh 18 Model & Animasi Boss 3D (komentar JSON dibersihkan total)"
@@ -178,7 +178,7 @@
     ],
     "changelog": [
       {
-        "version": "4.2.0",
+        "version": "4.3.0",
         "date": "2026-12-28",
         "notes": [
           "Menambahkan 16 tekstur 32×32 pixel-art senjata Boss Exclusive unik (0 duplikat, 0 bentrok dari 2.179 PNG lama) + Geyser v2 custom mappings.",
@@ -4474,7 +4474,7 @@
               "10s"
             ]
           ],
-          "note": "Seluruh 16 item memakai 16 tekstur 32×32 pixel-art unik (0 duplikat), RP v4.2.0 + Geyser v2 mapping untuk Bedrock, dan dikecualikan dari general uniform boss pool."
+          "note": "Seluruh 16 item memakai 16 tekstur 32×32 pixel-art unik (0 duplikat), RP v4.3.0 + Geyser v2 mapping untuk Bedrock, dan dikecualikan dari general uniform boss pool."
         },
         {
           "type": "prose",
