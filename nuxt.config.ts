@@ -44,7 +44,8 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
-      leaderboardApiUrl: 'https://amorfati-leaderboard-api.romerouelle.workers.dev'
+      leaderboardApiUrl: 'https://amorfati-leaderboard-api.romerouelle.workers.dev',
+      galleryApiUrl: 'https://amorfati-gallery-api.romerouelle.workers.dev'
     }
   },
 
@@ -65,6 +66,7 @@ export default defineNuxtConfig({
         '/updates',
         '/about',
         '/leaderboard',
+        '/gallery',
         '/wiki',
         '/wiki/datapacks',
         '/wiki/enchantments',

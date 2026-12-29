@@ -211,6 +211,7 @@ const navItems = [
   { id: 'guide', to: '/guide', key: 'nav.guide' },
   { id: 'features', to: '/features', key: 'nav.features' },
   { id: 'leaderboard', to: '/leaderboard', key: 'nav.leaderboard' },
+  { id: 'gallery', to: '/gallery', key: 'nav.gallery' },
   { id: 'community', to: '/community', key: 'nav.community' },
   { id: 'updates', to: '/updates', key: 'nav.updates' },
   { id: 'about', to: '/about', key: 'nav.about' }
@@ -614,7 +615,7 @@ onBeforeUnmount(() => {
   }
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1280px) {
   .site-header-inner {
     display: flex;
     justify-content: space-between;

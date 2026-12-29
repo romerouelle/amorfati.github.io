@@ -108,6 +108,7 @@
           <div class="footer-col-heading">{{ t('nav.community') }}</div>
           <ul class="footer-col-list">
             <li><NuxtLink to="/community" class="footer-link">{{ t('nav.community') }}</NuxtLink></li>
+            <li><NuxtLink to="/gallery" class="footer-link">{{ t('nav.gallery') }}</NuxtLink></li>
             <li><a href="https://discord.gg/77kP8GaXYb" target="_blank" rel="noopener" class="footer-link">Discord</a></li>
             <li><a href="https://linktr.ee/amorfatimc" target="_blank" rel="noopener" class="footer-link">linktr.ee/amorfatimc</a></li>
             <li><a href="https://minecraft-mp.com/server-s368381" target="_blank" rel="noopener" class="footer-link">{{ t('footer.vote') }}</a></li>
