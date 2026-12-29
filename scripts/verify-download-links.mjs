@@ -7,9 +7,20 @@ const EXPECTED_BEDROCK_URL =
   'https://drive.google.com/drive/folders/18M5Q-DfAq7lLI1Q1uqlZuH9pp9rDpn91?usp=drive_link'
 const FORBIDDEN_OLD_DRIVE_ID = '1X0r6bIicWjIsAtqGLagTtNg074Pw5YCc'
 
+const EXPECTED_PACKAGES = [
+  'AMORFATI-Java-Lite.zip',
+  'AMORFATI-Java-Full.zip',
+  'AMORFATI-Bedrock-Lite.mcpack',
+  'AMORFATI-Bedrock-Full.mcpack'
+]
+
 const cwd = process.cwd()
 const linksPath = resolve(cwd, 'utils/resourcePackLinks.ts')
 const wikiPagePath = resolve(cwd, 'pages/wiki/index.vue')
+const serverDataPaths = [
+  { label: 'data/wiki/server-data.json', path: resolve(cwd, 'data/wiki/server-data.json') },
+  { label: 'data/wiki/server-data.en.json', path: resolve(cwd, 'data/wiki/server-data.en.json') }
+]
 
 const errors = []
 
@@ -62,6 +73,25 @@ if (wikiContent) {
   }
   if (wikiContent.includes(FORBIDDEN_OLD_DRIVE_ID)) {
     errors.push(`ID Google Drive lama (${FORBIDDEN_OLD_DRIVE_ID}) ditemukan di pages/wiki/index.vue.`)
+  }
+  if (/!key\.includes\(\s*['"]bedrock['"]\s*\)/.test(wikiContent)) {
+    errors.push('pages/wiki/index.vue tidak boleh menyembunyikan/memfilter kartu Bedrock dari Paket Unduhan Resmi.')
+  }
+}
+
+for (const sd of serverDataPaths) {
+  const raw = readOrFail(sd.path, sd.label)
+  if (!raw) continue
+  try {
+    const parsed = JSON.parse(raw)
+    const names = (parsed?.resourcePacks?.packages || []).map((p) => p?.name)
+    for (const reqName of EXPECTED_PACKAGES) {
+      if (!names.includes(reqName)) {
+        errors.push(`Paket wajib "${reqName}" tidak ditemukan di ${sd.label}.`)
+      }
+    }
+  } catch (err) {
+    errors.push(`Gagal mem-parse ${sd.label}: ${err.message}`)
   }
 }
 

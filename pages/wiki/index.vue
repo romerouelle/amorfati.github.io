@@ -204,10 +204,10 @@
               <h2 class="sec-h2">{{ t('wiki.rpHeading1', { date: rp.updatedAt }) }}</h2>
               <div class="grid md:grid-cols-2 gap-5">
                 <ChronicleFrame
-                  v-for="pkg in visibleRpPackages"
+                  v-for="pkg in rpPackages"
                   :key="pkg.id || pkg.name"
                   ornate
-                  padding-class="p-5 flex flex-col gap-3.5 min-w-0 max-w-full"
+                  padding-class="p-5 flex flex-col gap-3.5 min-w-0 max-w-full h-full"
                 >
                   <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="font-mono text-[0.72rem] text-amber-light uppercase tracking-[0.12em]">v{{ pkg.version }}</span>
@@ -226,7 +226,7 @@
                       <code class="ml-1.5 text-amber-light">{{ formatBytes(pkg.sizeBytes) }}</code>
                     </div>
                     <div class="min-w-0 rp-wrap">
-                      <strong class="text-ivory">SHA-256:</strong>
+                      <strong class="text-ivory whitespace-nowrap">SHA-256:</strong>
                       <code class="ml-1.5 text-[0.72rem] text-mist rp-wrap inline">{{ pkg.sha256 }}</code>
                     </div>
                   </div>
@@ -239,15 +239,6 @@
                     >
                       <span>{{ t('wiki.rpDownloadZip') }}</span>
                       <NavIcon name="external" :size="15" />
-                    </a>
-                    <a
-                      v-if="pkg.mcpackFile"
-                      :href="RESOURCE_PACK_DRIVE_LINKS.bedrock"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="btn-slate font-semibold"
-                    >
-                      {{ t('wiki.rpDownloadMcpack') }}
                     </a>
                   </div>
                 </ChronicleFrame>
@@ -1324,12 +1315,7 @@ const statuses = computed<Record<string, any>>(() => serverData.value?.statuses 
 const wikiMeta = computed<any>(() => serverData.value?.meta || {})
 const serverMeta = computed<any>(() => wikiMeta.value?.server || {})
 const rp = computed<any>(() => serverData.value?.resourcePacks || {})
-const visibleRpPackages = computed<any[]>(() =>
-  (rp.value?.packages || []).filter((pkg: any) => {
-    const key = `${pkg?.id || ''} ${pkg?.name || ''} ${pkg?.platform || ''}`.toLowerCase()
-    return !key.includes('bedrock')
-  })
-)
+const rpPackages = computed<any[]>(() => rp.value?.packages || [])
 const gb = computed<any>(() => serverData.value?.guidebook || {})
 const guidebookPages = computed<string[]>(() => gb.value?.pages || [])
 
