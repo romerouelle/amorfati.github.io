@@ -590,7 +590,7 @@
                   </div>
                 </template>
 
-                <!-- 5e. VIP Benefits -->
+                <!-- 5e. VIP & Partner Benefits -->
                 <div v-else-if="block.tableRef === 'vipBenefits'" class="am-table-wrap">
                   <table class="am-table">
                     <thead>
@@ -598,6 +598,7 @@
                         <th scope="col">{{ t('wiki.thBenefit') }}</th>
                         <th scope="col">{{ t('wiki.thNormal') }}</th>
                         <th scope="col">{{ t('wiki.thVip') }}</th>
+                        <th scope="col">{{ t('wiki.thPartner') }}</th>
                         <th scope="col">{{ t('wiki.thStatus') }}</th>
                       </tr>
                     </thead>
@@ -609,6 +610,7 @@
                         </td>
                         <td class="text-mist text-[0.86rem]">{{ v.normal }}</td>
                         <td class="text-amber-light font-semibold text-[0.86rem]">{{ v.vip }}</td>
+                        <td class="text-[#F87171] font-semibold text-[0.86rem]">{{ v.partner || '—' }}</td>
                         <td class="whitespace-nowrap">
                           <span class="status-dot" :class="statusToneClass(statusInfo(v.status).tone)">{{ statusInfo(v.status).label }}</span>
                         </td>
@@ -1306,7 +1308,8 @@ const GLYPH_IMAGES: Record<string, string> = {
   '\\uE832': 'class_ranger.png', '\\uE833': 'class_alchemist.png', '\\uE834': 'class_enchanter.png',
   '\\uE835': 'class_blacksmith.png', '\\uE836': 'class_miner.png', '\\uE837': 'class_farmer_fisherman.png',
   '\\uE838': 'class_terraformer.png', '\\uE839': 'class_adventurer.png', '\\uE840': 'lp_vip.png',
-  '\\uE841': 'lp_admin.png'
+  '\\uE841': 'lp_admin.png', '\\uE842': 'lp_owner.png', '\\uE843': 'lp_dev.png',
+  '\\uE844': 'lp_helper.png', '\\uE845': 'lp_partner.png'
 }
 
 const sections = computed<any[]>(() => serverData.value?.sections || [])

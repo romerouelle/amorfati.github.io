@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.3.1",
+    "version": "4.3.2",
     "updatedAt": "2026-12-29",
     "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs in-game to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.12.2 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page (synced 1:1 with Google Drive) or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
     "packages": [
@@ -73,13 +73,14 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.3.1",
+        "version": "4.3.2",
         "date": "2026-12-29",
-        "sizeBytes": 7013640,
-        "sha1": "005c6043812a0f4e73cc96db4cbdbfbe7eec514a",
-        "sha256": "2fff39875f53b7de1a996948b527dbdf6fb1f39af9073f732d2ab584c2605ddf",
+        "sizeBytes": 6440942,
+        "sha1": "ec63a627269d84b5854874683490417c6f02b7cb",
+        "sha256": "c756ec8681698f1068d013d3d4017bd9179c23060c3916141c1c39a7d0181e8d",
         "status": "AVAILABLE",
         "contents": [
+          "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
           "Symmetrical 16×16 pixel-art red heart icon for First-Join Achievement Toast (apple CMD 7789001, safe on No Pack)",
           "Incendium fix (56 thresholds restored), clean 26.3 Armor Trims atlas, 192 indexed PNGs → 32-bit RGBA, & sorted ToolTrims",
           "Ender Dragon v3.1 fix (24 bones, exact FMM bMid centering so bones stay joined, organic 512×512 obsidian scales, items/bones/ selector path)",
@@ -101,13 +102,14 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.3.1",
+        "version": "4.3.2",
         "date": "2026-12-29",
-        "sizeBytes": 14689578,
-        "sha1": "f6eb3cda3fa361019d8cedfe217566568784a5d4",
-        "sha256": "95e0d439f22aaa8e3be53ced227afb7a71ddb6020aba9ed15a26784f4e77adb6",
+        "sizeBytes": 13997859,
+        "sha1": "22a5e3e1ee51ee7f968d698bc90c331fa1e48627",
+        "sha256": "7daea82be325ba577d77ab50d61a91ebcd3f038add909f149db5a60a1a3e85d2",
         "status": "AVAILABLE",
         "contents": [
+          "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
           "Symmetrical 16×16 pixel-art red heart icon for First-Join Achievement Toast (apple CMD 7789001, safe on No Pack)",
           "Incendium fix (56 thresholds restored), clean 26.3 Armor Trims atlas, 192 indexed PNGs → 32-bit RGBA, & sorted ToolTrims",
           "Ender Dragon v3.1 fix (24 bones, exact FMM bMid centering so bones stay joined, organic 512×512 obsidian scales, items/bones/ selector path)",
@@ -130,16 +132,17 @@
         "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-        "mcpackSizeBytes": 152775,
-        "mcpackSha1": "feb08a9e9580513a1be34db17fd6223863623197",
-        "mcpackSha256": "c0a2d8e868230090641570d18526f4f0801c0ffbb1a1e860f63cdc8c503f6f9e",
-        "version": "4.3.1",
+        "mcpackSizeBytes": 140400,
+        "mcpackSha1": "d23a2090e738a4b640ba3a4c6f46eb933b1c771b",
+        "mcpackSha256": "2074f532ac97cde294a3bb687e30e19bd6796a2b24128c73f1e773a758b5a93c",
+        "version": "4.3.2",
         "date": "2026-12-29",
-        "sizeBytes": 152775,
-        "sha1": "feb08a9e9580513a1be34db17fd6223863623197",
-        "sha256": "c0a2d8e868230090641570d18526f4f0801c0ffbb1a1e860f63cdc8c503f6f9e",
+        "sizeBytes": 140400,
+        "sha1": "d23a2090e738a4b640ba3a4c6f46eb933b1c771b",
+        "sha256": "2074f532ac97cde294a3bb687e30e19bd6796a2b24128c73f1e773a758b5a93c",
         "status": "AVAILABLE",
         "contents": [
+          "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
           "Zero-Collision Core v4.3.1: stripped 7,169 stale ResourcePackManager hash files & isolated Geyser base UUID",
           "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.3.1 + Geyser v2)",
           "Distinct UUIDs (can coexist cleanly alongside Full) — ultra-light for mobile RAM",
@@ -157,16 +160,17 @@
         "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-        "mcpackSizeBytes": 2153150,
-        "mcpackSha1": "e494e05ec3631c782607d27e2e0e9be6806d2be8",
-        "mcpackSha256": "e7e2c9c4f3ff033f917d4a31dffa556b0b4269235755e7e23eb7f0b77ce3c62c",
-        "version": "4.3.1",
+        "mcpackSizeBytes": 2132265,
+        "mcpackSha1": "c9510e93723078b61b2972a682ae7e65722ecdf2",
+        "mcpackSha256": "70bd10785ef75a02abd747175fd80b0195b48ec36f441bed71e63fb35d85cc40",
+        "version": "4.3.2",
         "date": "2026-12-29",
-        "sizeBytes": 2153150,
-        "sha1": "e494e05ec3631c782607d27e2e0e9be6806d2be8",
-        "sha256": "e7e2c9c4f3ff033f917d4a31dffa556b0b4269235755e7e23eb7f0b77ce3c62c",
+        "sizeBytes": 2132265,
+        "sha1": "c9510e93723078b61b2972a682ae7e65722ecdf2",
+        "sha256": "70bd10785ef75a02abd747175fd80b0195b48ec36f441bed71e63fb35d85cc40",
         "status": "AVAILABLE",
         "contents": [
+          "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
           "Zero-Collision Core v4.3.1: stripped 7,169 stale ResourcePackManager hash files & isolated Geyser base UUID",
           "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.3.1 + Geyser v2)",
           "Preserves original Bedrock UUIDs (seamless upgrade from v4.0.0) & ultra-light after removing stale files",
@@ -180,6 +184,15 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.3.2",
+        "date": "2026-12-29",
+        "notes": [
+          "Added crimson-red Partner rank badge (lp_partner.png 48x9 RGBA, U+E845 in Java default.json & Bedrock glyph_E8.png cell 5,4) matching the 9px Classic Pixel Square style.",
+          "Included full default.json + lp_partner.png in MasterFix Overlay and kept 3-way sync across Web Wiki, locked Google Drive folders (JAWA & BUGROCK), and /pack.",
+          "Fixed First-Join Achievement Toast registration on Paper 26.3 (object-style title component + persistent datapack fallback)."
+        ]
+      },
       {
         "version": "4.3.1",
         "date": "2026-12-29",
@@ -712,48 +725,63 @@
         "normal": "100%",
         "vip": "+20% (120%)",
         "mechanism": "LuckPerms VIP: valhalla.exp.all.20",
-        "status": "AVAILABLE"
+        "status": "AVAILABLE",
+        "partner": "+35% (135%)"
       },
       {
         "feature": "Battle Pass XP (UltimateQuest)",
         "normal": "1.0x",
         "vip": "1.5x Boost",
         "mechanism": "UltimateQuest permission-boosters.vip",
-        "status": "AVAILABLE"
+        "status": "AVAILABLE",
+        "partner": "2.0x Boost"
       },
       {
         "feature": "Shop Sell Prices (/shop)",
         "normal": "100%",
         "vip": "+15% Sell Bonus",
         "mechanism": "EconomyShopGUI sell-multipliers",
-        "status": "AVAILABLE"
+        "status": "AVAILABLE",
+        "partner": "+25% Sell Bonus"
       },
       {
         "feature": "Gacha Key Prices",
         "normal": "$20k – $100k",
         "vip": "10% Off ($18k – $90k)",
         "mechanism": "DeluxeMenus VIP check (%luckperms_in_group_vip%)",
-        "status": "AVAILABLE"
+        "status": "AVAILABLE",
+        "partner": "15% Off ($17k – $85k)"
       },
       {
         "feature": "/home & /back Cost",
         "normal": "$750 & $500",
         "vip": "5% Off ($712.50 & $475)",
         "mechanism": "AmorfatiCore cashback after successful teleport",
-        "status": "AVAILABLE"
+        "status": "AVAILABLE",
+        "partner": "15% Off ($637.50 & $425)"
       },
       {
         "feature": "Race / Class Reset",
         "normal": "$50,000 each",
         "vip": "$45,000 each",
         "mechanism": "Character Changer NPC (DeluxeMenus)",
-        "status": "AVAILABLE"
+        "status": "AVAILABLE",
+        "partner": "$40,000 each"
       },
       {
         "feature": "Sethome Limit (/sethome)",
         "normal": "5 Homes",
         "vip": "15 Homes",
         "mechanism": "Essentials sethome-multiple",
+        "status": "AVAILABLE",
+        "partner": "25 Homes"
+      },
+      {
+        "feature": "Auction House Stalls (/ah)",
+        "normal": "20 Stalls",
+        "vip": "40 Stalls",
+        "partner": "60 Stalls",
+        "mechanism": "AmorfatiCore (group.vip / group.partner)",
         "status": "AVAILABLE"
       }
     ],

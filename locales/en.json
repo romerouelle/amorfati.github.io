@@ -465,6 +465,7 @@
     "thBenefit": "Perk",
     "thNormal": "Standard Player",
     "thVip": "VIP Player",
+    "thPartner": "Partner",
     "thStatus": "Status",
     "filterAll": "All ({count})",
     "filterAllSimple": "All",
