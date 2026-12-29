@@ -64,29 +64,30 @@
     }
   },
   "resourcePacks": {
-    "version": "4.3.0",
+    "version": "4.3.1",
     "updatedAt": "2026-12-29",
-    "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs in-game to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.12.2 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
+    "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs in-game to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.12.2 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page (synced 1:1 with Google Drive) or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
     "packages": [
       {
         "id": "java-lite",
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.3.0",
+        "version": "4.3.1",
         "date": "2026-12-29",
-        "sizeBytes": 6366798,
-        "sha1": "10b3c6bcf45de0289fdc85b1910e210efbad34dc",
-        "sha256": "84bafbc542d85470c5a349ec655fb0533ba955c055830b572012db38a0b942cf",
+        "sizeBytes": 7013640,
+        "sha1": "005c6043812a0f4e73cc96db4cbdbfbe7eec514a",
+        "sha256": "2fff39875f53b7de1a996948b527dbdf6fb1f39af9073f732d2ab584c2605ddf",
         "status": "AVAILABLE",
         "contents": [
+          "Symmetrical 16×16 pixel-art red heart icon for First-Join Achievement Toast (apple CMD 7789001, safe on No Pack)",
+          "Incendium fix (56 thresholds restored), clean 26.3 Armor Trims atlas, 192 indexed PNGs → 32-bit RGBA, & sorted ToolTrims",
           "Ender Dragon v3.1 fix (24 bones, exact FMM bMid centering so bones stay joined, organic 512×512 obsidian scales, items/bones/ selector path)",
-          "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.3.0)",
-          "54.0% smaller & high compatibility — recommended for lower-end PCs or strict connections",
+          "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.3.1)",
+          "52.3% smaller & high compatibility — recommended for lower-end PCs or strict connections",
           "100% Custom Armor, Weapons, Trinkets, 49 Rank/Class/Race/Staff Icons & 26 Key Textures",
           "Custom GUI Suite v4.1.0 (27 native 176×224 skins incl. /packs selector U+E645, zero tofu [])",
-          "Tool Trims v3.0.8 overlay (credit JoeFly — modrinth.com/datapack/tool-trims)",
-          "Excludes heavy audio, extra translations, skyboxes & other 3D FMM boss models"
+          "Tool Trims v3.0.8 overlay (credit JoeFly — modrinth.com/datapack/tool-trims)"
         ],
         "steps": [
           "Use /packs in-game to auto-apply Lite, OR download AMORFATI-Java-Lite.zip above.",
@@ -100,16 +101,18 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.3.0",
+        "version": "4.3.1",
         "date": "2026-12-29",
-        "sizeBytes": 13836955,
-        "sha1": "fa270688814ad0ccfe87215ad8878cba6b2ae6a2",
-        "sha256": "140191d865d5075ceef42e559167810af4295dedca560cbca4852942c89c7333",
+        "sizeBytes": 14689578,
+        "sha1": "f6eb3cda3fa361019d8cedfe217566568784a5d4",
+        "sha256": "95e0d439f22aaa8e3be53ced227afb7a71ddb6020aba9ed15a26784f4e77adb6",
         "status": "AVAILABLE",
         "contents": [
+          "Symmetrical 16×16 pixel-art red heart icon for First-Join Achievement Toast (apple CMD 7789001, safe on No Pack)",
+          "Incendium fix (56 thresholds restored), clean 26.3 Armor Trims atlas, 192 indexed PNGs → 32-bit RGBA, & sorted ToolTrims",
           "Ender Dragon v3.1 fix (24 bones, exact FMM bMid centering so bones stay joined, organic 512×512 obsidian scales, items/bones/ selector path)",
-          "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.3.0)",
-          "Everything in AMORFATI Java Lite v4.3.0 (all items, armor, GUI v4.1, Tool Trims JoeFly)",
+          "16 strictly unique 32×32 Boss Exclusive weapon textures (v4.3.1)",
+          "Everything in AMORFATI Java Lite v4.3.1 (all items, armor, GUI v4.1, Tool Trims JoeFly)",
           "All 19 FreeMinecraftModels 3D Boss Models & Animations including Colossal Skeletal Void Horror Ender Dragon v3.1 (24 bones, 512×512 atlas, 6-segment whipping tail)",
           "Full Stellarity, Incendium, EliteMobs & MoreSwords visuals and audio",
           "Cleaned of 4 invalid asset paths, broken core shaders, duplicate atlases & minified JSON (zero FAILED_RELOAD)"
@@ -127,24 +130,24 @@
         "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-        "mcpackSizeBytes": 7799502,
-        "mcpackSha1": "9fe109bac2b949684b2ac6fb8ad151fc46370a68",
-        "mcpackSha256": "06e378c31768020a626770410ef204f2c85e8dbb104210d2a42e1dee2c66d92c",
-        "version": "4.3.0",
-        "date": "2026-12-28",
-        "sizeBytes": 7799502,
-        "sha1": "9fe109bac2b949684b2ac6fb8ad151fc46370a68",
-        "sha256": "06e378c31768020a626770410ef204f2c85e8dbb104210d2a42e1dee2c66d92c",
+        "mcpackSizeBytes": 152775,
+        "mcpackSha1": "feb08a9e9580513a1be34db17fd6223863623197",
+        "mcpackSha256": "c0a2d8e868230090641570d18526f4f0801c0ffbb1a1e860f63cdc8c503f6f9e",
+        "version": "4.3.1",
+        "date": "2026-12-29",
+        "sizeBytes": 152775,
+        "sha1": "feb08a9e9580513a1be34db17fd6223863623197",
+        "sha256": "c0a2d8e868230090641570d18526f4f0801c0ffbb1a1e860f63cdc8c503f6f9e",
         "status": "AVAILABLE",
         "contents": [
-          "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.3.0 + Geyser v2)",
-          "Distinct UUIDs (can coexist cleanly alongside Full) — optimized for mobile RAM",
-          "100% 49 Rank/Class/Race/Staff icons (glyph_E8.png), 3D Armor/Wings, Trinkets, Keys & Weapons",
-          "Strips 100 heavy 3D boss geometry/animation files to minimize crashes on phones"
+          "Zero-Collision Core v4.3.1: stripped 7,169 stale ResourcePackManager hash files & isolated Geyser base UUID",
+          "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.3.1 + Geyser v2)",
+          "Distinct UUIDs (can coexist cleanly alongside Full) — ultra-light for mobile RAM",
+          "100% 49 Rank/Class/Race/Staff icons (glyph_E8.png), 3D Armor/Wings, Trinkets, Keys & Weapons"
         ],
         "steps": [
           "Tap/open AMORFATI-Bedrock-Lite.mcpack with Minecraft to auto-import (easiest).",
-          "Or extract AMORFATI-Bedrock-Lite.zip into resource_packs/AMORFATI_Lite_v4_1/.",
+          "Or extract AMORFATI-Bedrock-Lite.zip into resource_packs/AMORFATI_Lite_v4_3/.",
           "Activate under Settings -> Global Resources -> My Packs."
         ]
       },
@@ -154,29 +157,38 @@
         "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-        "mcpackSizeBytes": 8791904,
-        "mcpackSha1": "b586c0e79ffd843feaf61b1915cfbd80ed4ac317",
-        "mcpackSha256": "f93925cd99e9ae11e882a64066689ebe8a04e824d2d700ded240ca86aa54a05b",
-        "version": "4.3.0",
-        "date": "2026-12-28",
-        "sizeBytes": 8791904,
-        "sha1": "b586c0e79ffd843feaf61b1915cfbd80ed4ac317",
-        "sha256": "f93925cd99e9ae11e882a64066689ebe8a04e824d2d700ded240ca86aa54a05b",
+        "mcpackSizeBytes": 2153150,
+        "mcpackSha1": "e494e05ec3631c782607d27e2e0e9be6806d2be8",
+        "mcpackSha256": "e7e2c9c4f3ff033f917d4a31dffa556b0b4269235755e7e23eb7f0b77ce3c62c",
+        "version": "4.3.1",
+        "date": "2026-12-29",
+        "sizeBytes": 2153150,
+        "sha1": "e494e05ec3631c782607d27e2e0e9be6806d2be8",
+        "sha256": "e7e2c9c4f3ff033f917d4a31dffa556b0b4269235755e7e23eb7f0b77ce3c62c",
         "status": "AVAILABLE",
         "contents": [
-          "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.3.0 + Geyser v2)",
-          "Preserves original Bedrock UUIDs (seamless upgrade from v4.0.0) & ~1 MB smaller via JSON minification",
-          "100% 49 Icons + 5 BBModel 3D Armor Sets + 16 Trinkets + 26 Keys + Weapons",
-          "All 18 3D Boss Models & Animations (JSON comments stripped cleanly)"
+          "Zero-Collision Core v4.3.1: stripped 7,169 stale ResourcePackManager hash files & isolated Geyser base UUID",
+          "16 strictly unique 32×32 Boss Exclusive weapon icons (v4.3.1 + Geyser v2)",
+          "Preserves original Bedrock UUIDs (seamless upgrade from v4.0.0) & ultra-light after removing stale files",
+          "100% 49 Icons + 5 BBModel 3D Armor Sets + 16 Trinkets + 26 Keys + Weapons + 19 3D Boss Models"
         ],
         "steps": [
           "Tap/open AMORFATI-Bedrock-Full.mcpack with Minecraft to auto-import (overwrites v4.0.0 cleanly).",
-          "Or extract AMORFATI-Bedrock-Full.zip into resource_packs/AMORFATI_Full_v4_1/.",
+          "Or extract AMORFATI-Bedrock-Full.zip into resource_packs/AMORFATI_Full_v4_3/.",
           "Activate under Settings -> Global Resources -> My Packs (clear Cached Data if old icons stick)."
         ]
       }
     ],
     "changelog": [
+      {
+        "version": "4.3.1",
+        "date": "2026-12-29",
+        "notes": [
+          "Added symmetrical 16×16 pixel-art red heart icon (`amorfati:achievement_heart` via `minecraft:apple` CMD `7789001`) for the First-Join Achievement Toast (`Achievement Get! / Welcome New Player!`, clean vanilla apple fallback on No Pack).",
+          "Full 3-way sync: Web Wiki (`version.json` & `server-data*.json`), locked Google Drive folders (`JAWA` & `BUGROCK`), and in-game `/pack`.",
+          "Bundled v4.3.0 fixes: restored 56 Incendium thresholds, clean 26.3 Armor Trims atlas, sorted ToolTrims, converted 192 indexed PNGs to 32-bit RGBA, and Bedrock Zero-Collision Core (0 stale RSPM hashes & isolated base UUID)."
+        ]
+      },
       {
         "version": "4.3.0",
         "date": "2026-12-28",
