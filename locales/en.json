@@ -555,6 +555,7 @@
     "extraEncLabel": "Enchantment Encyclopedia",
     "extraDpLabel": "Datapack Encyclopedia",
     "extraMobsLabel": "Mobs & Spawn Rules",
+    "extraArmorsLabel": "Custom Armor & 3D",
     "encBannerTitle": "Official Enchantment Encyclopedia (314 Verified Definitions)",
     "encBannerBody": "Explore the full cross-source catalog (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) with live search, status filters, compatibility matrix, and duplicate-effect audit.",
     "encBannerCta": "Open Enchantment Encyclopedia"
@@ -668,6 +669,25 @@
     "resetBtn": "Reset Filters",
     "verifiedNote": "Source: live server configs (AmorfatiCore, MythicMobs, LevelledMobs, InfernalMobsPlus, EliteMobs).",
     "emptyTitle": "No mobs or spawn rules match your search."
+  },
+  "armors": {
+    "crumbCurrent": "Custom Armor",
+    "eyebrow": "AmorfatiArmor v1.0.0 · RP v4.4.0 · 38 Pieces / 54 Recipes",
+    "titleAccent": "Custom Armor",
+    "titleRest": "3D Armory",
+    "heroSub": "Official catalog of 9 custom armor sets (Metal, Berserk, Guardian, Divine, Skeleton, Wither Skeleton, Ignis/Void/Frost Dragon) and 2 standalone relics featuring an interactive 3D preview, per-piece stats, set bonuses, Forge/Crystal/Shard upgrades, and 3×3 crafting recipes.",
+    "backWiki": "Back to Wiki",
+    "jumpForge": "Forge & Upgrades",
+    "jumpGallery": "Preview Sheets",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "searchPlaceholder": "Search sets, relics, abilities, repair items, or effects...",
+    "kindAll": "All Types",
+    "kindSet": "Full Armor Sets (9)",
+    "kindStandalone": "Standalone Relics (2)",
+    "rarityAll": "All Rarities",
+    "resetBtn": "Reset Filters",
+    "emptyTitle": "No custom armor entries match your search."
   },
   "leaderboard": {
     "crumb": "Leaderboard",

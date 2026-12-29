@@ -70,7 +70,8 @@ export default defineNuxtConfig({
         '/wiki',
         '/wiki/datapacks',
         '/wiki/enchantments',
-        '/wiki/mobs'
+        '/wiki/mobs',
+        '/wiki/armors'
       ]
     }
   },

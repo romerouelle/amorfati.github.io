@@ -130,6 +130,13 @@
               </NuxtLink>
             </li>
             <li>
+              <NuxtLink to="/wiki/armors" class="wiki-nav-btn font-semibold text-amber-light">
+                <span class="font-mono text-[0.7rem] text-amber-light w-5 shrink-0">AR</span>
+                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('shield')" />
+                <span class="truncate">{{ t('wiki.extraArmorsLabel') }}</span>
+              </NuxtLink>
+            </li>
+            <li>
               <button
                 type="button"
                 class="wiki-nav-btn font-semibold"
