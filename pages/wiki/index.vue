@@ -232,7 +232,7 @@
                   </div>
                   <div class="flex flex-wrap gap-2.5 mt-auto pt-1">
                     <a
-                      :href="resolvePackUrl(pkg.file)"
+                      :href="getLockedPackUrl(pkg)"
                       target="_blank"
                       rel="noopener noreferrer"
                       class="btn-amber font-semibold"
@@ -242,8 +242,9 @@
                     </a>
                     <a
                       v-if="pkg.mcpackFile"
-                      :href="resolvePackUrl(pkg.mcpackFile)"
-                      download
+                      :href="RESOURCE_PACK_DRIVE_LINKS.bedrock"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       class="btn-slate font-semibold"
                     >
                       {{ t('wiki.rpDownloadMcpack') }}
@@ -1277,6 +1278,8 @@ const { serverData } = useWikiData()
 const { assetUrl } = useAssetUrl()
 const { showToast } = useToast()
 
+import { RESOURCE_PACK_DRIVE_LINKS } from '~/utils/resourcePackLinks'
+
 useHead({ title: 'Wiki: AMORFATI: A Song of Tide and Amber' })
 
 const ICONS: Record<string, string> = {
@@ -1421,10 +1424,11 @@ function formatBytes(bytes: number) {
   return `${(bytes / (1024 * 1024)).toFixed(2)} MiB`
 }
 
-function resolvePackUrl(raw: string) {
-  if (!raw) return assetUrl('wiki/downloads/AMORFATI-Java-ResourcePack.zip')
-  if (raw.startsWith('http')) return raw
-  return assetUrl(raw.replace(/^(\.\.\/)+/, '').replace(/^\/+/, ''))
+function getLockedPackUrl(pkg: any): string {
+  const key = `${pkg?.id || ''} ${pkg?.name || ''} ${pkg?.platform || ''}`.toLowerCase()
+  return key.includes('bedrock')
+    ? RESOURCE_PACK_DRIVE_LINKS.bedrock
+    : RESOURCE_PACK_DRIVE_LINKS.java
 }
 
 function statusInfo(key?: string) {

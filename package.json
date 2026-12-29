@@ -6,9 +6,12 @@
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
+    "prebuild": "node scripts/verify-download-links.mjs",
+    "pregenerate": "node scripts/verify-download-links.mjs",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "typecheck": "nuxt typecheck"
+    "typecheck": "nuxt typecheck",
+    "verify:download-links": "node scripts/verify-download-links.mjs"
   },
   "dependencies": {
     "gsap": "^3.12.7",

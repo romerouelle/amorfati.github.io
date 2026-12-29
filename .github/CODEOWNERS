@@ -1,0 +1,3 @@
+# Lock official Resource Pack Drive download links & build guard
+/utils/resourcePackLinks.ts @larpip
+/scripts/verify-download-links.mjs @larpip
