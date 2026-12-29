@@ -33,6 +33,7 @@ export interface ConvertedGalleryImages {
   fullBlob: Blob
   width: number
   height: number
+  originalBytes: number
   bytesThumb: number
   bytesFull: number
   previewUrl: string
@@ -41,19 +42,17 @@ export interface ConvertedGalleryImages {
 export interface UploadGalleryPayload {
   thumbBlob: Blob
   fullBlob: Blob
-  title: string
-  author: string
-  platform: 'java' | 'bedrock'
   width: number
   height: number
   website: string
 }
 
 export const GALLERY_PAGE_LIMIT = 9
+export const GALLERY_MAX_INPUT_BYTES = 15 * 1024 * 1024
 export const GALLERY_MAX_THUMB_BYTES = 160 * 1024
 export const GALLERY_MAX_FULL_BYTES = 700 * 1024
+export const GALLERY_FULL_MAX_SIDE = 1920
 
-const FULL_MAX_SIDE = 1920
 const THUMB_MAX_SIDE = 640
 const QUALITY_STEPS = [0.86, 0.78, 0.7, 0.62, 0.54, 0.45, 0.36]
 
@@ -160,6 +159,12 @@ export async function convertImageToWebP(file: File): Promise<ConvertedGalleryIm
   if (!file || !file.type.startsWith('image/')) {
     throw new Error('invalid_image')
   }
+  if (file.type === 'image/gif') {
+    throw new Error('gif_not_allowed')
+  }
+  if (file.size > GALLERY_MAX_INPUT_BYTES) {
+    throw new Error('file_too_large')
+  }
   const loaded = await loadImageSource(file)
   try {
     if (!loaded.width || !loaded.height) {
@@ -169,7 +174,7 @@ export async function convertImageToWebP(file: File): Promise<ConvertedGalleryIm
       loaded.source,
       loaded.width,
       loaded.height,
-      FULL_MAX_SIDE,
+      GALLERY_FULL_MAX_SIDE,
       GALLERY_MAX_FULL_BYTES
     )
     const thumb = await encodeWithinLimit(
@@ -185,6 +190,7 @@ export async function convertImageToWebP(file: File): Promise<ConvertedGalleryIm
       fullBlob: full.blob,
       width: full.width,
       height: full.height,
+      originalBytes: file.size,
       bytesThumb: thumb.blob.size,
       bytesFull: full.blob.size,
       previewUrl
@@ -194,17 +200,9 @@ export async function convertImageToWebP(file: File): Promise<ConvertedGalleryIm
   }
 }
 
-export function formatGalleryDate(iso: string | undefined, isEn: boolean): string {
-  if (!iso) return ''
-  const date = new Date(iso)
-  if (Number.isNaN(date.getTime())) return ''
-  return new Intl.DateTimeFormat(isEn ? 'en-US' : 'id-ID', {
-    dateStyle: 'medium'
-  }).format(date)
-}
-
-export function formatKiB(bytes: number): string {
+export function formatGallerySize(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes <= 0) return '0 KB'
+  if (bytes >= 1024 * 1024) return `${(bytes / (1024 * 1024)).toFixed(1)} MB`
   return `${(bytes / 1024).toFixed(bytes < 10240 ? 1 : 0)} KB`
 }
 
@@ -271,9 +269,8 @@ export function useGallery() {
     const form = new FormData()
     form.append('thumb', payload.thumbBlob, 'thumb.webp')
     form.append('full', payload.fullBlob, 'full.webp')
-    form.append('title', payload.title.trim())
-    form.append('author', payload.author.trim())
-    form.append('platform', payload.platform)
+    // Silent fallback for live Worker validation (title.length >= 3)
+    form.append('title', 'Screenshot')
     form.append('width', String(payload.width))
     form.append('height', String(payload.height))
     form.append('website', payload.website)

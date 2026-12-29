@@ -76,7 +76,7 @@
         </div>
       </div>
 
-      <!-- Collapsible Upload Panel -->
+      <!-- Collapsible Image-Only Upload Panel (Single Column) -->
       <section
         v-if="uploadOpen"
         id="gallery-upload-panel"
@@ -92,7 +92,7 @@
           </p>
         </div>
 
-        <form class="grid gap-5" novalidate @submit.prevent="handleSubmit">
+        <form class="grid gap-4" novalidate @submit.prevent="handleSubmit">
           <!-- Honeypot field (offscreen, not display:none) -->
           <div class="gal-honeypot" aria-hidden="true">
             <label for="gal-website">Website</label>
@@ -106,148 +106,82 @@
             />
           </div>
 
-          <div class="grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] gap-5 items-start">
-            <!-- File Drop / Preview Zone -->
-            <div class="grid gap-2.5 min-w-0">
-              <div
-                class="gal-dropzone"
-                :class="{ 'is-dragover': isDragOver, 'has-file': !!converted }"
-                role="button"
-                tabindex="0"
-                @click="triggerFilePicker"
-                @keydown.enter.prevent="triggerFilePicker"
-                @keydown.space.prevent="triggerFilePicker"
-                @dragover.prevent="isDragOver = true"
-                @dragleave.prevent="isDragOver = false"
-                @drop.prevent="onFileDrop"
-              >
-                <input
-                  ref="fileInputRef"
-                  type="file"
-                  accept="image/*"
-                  class="sr-only"
-                  :aria-label="t('gallery.dropLabel')"
-                  @change="onFileChange"
-                />
+          <input
+            ref="fileInputRef"
+            type="file"
+            accept="image/png,image/jpeg,image/webp"
+            class="sr-only"
+            :aria-label="t('gallery.dropLabel')"
+            @change="onFileChange"
+          />
 
-                <div v-if="converting" class="grid justify-items-center gap-2 text-center py-6 px-4">
-                  <svg class="animate-spin text-amber-light" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M21 12a9 9 0 1 1-6.219-8.56" />
-                  </svg>
-                  <p class="text-[0.88rem] text-ivory font-medium">{{ t('gallery.converting') }}</p>
-                </div>
-
-                <div v-else-if="converted" class="w-full grid gap-2.5">
-                  <div class="aspect-[16/10] w-full overflow-hidden rounded-[4px] border border-[rgba(212,175,55,0.28)] bg-abyss">
-                    <img
-                      :src="converted.previewUrl"
-                      alt=""
-                      class="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div class="flex flex-wrap items-center justify-between gap-2 text-[0.78rem] font-mono text-mist">
-                    <span class="tabular-nums">{{ convertedMetaText }}</span>
-                    <span class="text-amber-light font-semibold">{{ t('gallery.changeFile') }}</span>
-                  </div>
-                </div>
-
-                <div v-else class="grid justify-items-center gap-2 text-center py-8 px-4">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="text-amber-light" aria-hidden="true">
-                    <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
-                    <circle cx="9" cy="9" r="2" />
-                    <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
-                  </svg>
-                  <p class="text-[0.92rem] text-ivory font-semibold">{{ t('gallery.dropLabel') }}</p>
-                  <p class="text-[0.78rem] text-muted">{{ t('gallery.dropSub') }}</p>
-                </div>
-              </div>
+          <div
+            class="gal-dropzone"
+            :class="{ 'is-dragover': isDragOver, 'has-file': !!converted }"
+            role="button"
+            tabindex="0"
+            @click="triggerFilePicker"
+            @keydown.enter.prevent="triggerFilePicker"
+            @keydown.space.prevent="triggerFilePicker"
+            @dragover.prevent="isDragOver = true"
+            @dragleave.prevent="isDragOver = false"
+            @drop.prevent="onFileDrop"
+          >
+            <div v-if="converting" class="grid justify-items-center gap-2 text-center py-8 px-4">
+              <svg class="animate-spin text-amber-light" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 12a9 9 0 1 1-6.219-8.56" />
+              </svg>
+              <p class="text-[0.88rem] text-ivory font-medium">{{ t('gallery.converting') }}</p>
             </div>
 
-            <!-- Metadata Fields -->
-            <div class="grid gap-4 min-w-0">
-              <div class="grid gap-1.5">
-                <div class="flex items-center justify-between gap-2">
-                  <label for="gal-title" class="text-[0.84rem] font-semibold text-ivory">
-                    {{ t('gallery.fieldTitle') }}
-                  </label>
-                  <span class="font-mono text-[0.74rem] text-muted tabular-nums">
-                    {{ titleInput.length }}/80
-                  </span>
-                </div>
-                <input
-                  id="gal-title"
-                  v-model="titleInput"
-                  type="text"
-                  minlength="3"
-                  maxlength="80"
-                  required
-                  class="gal-input"
-                  :placeholder="t('gallery.titlePlaceholder')"
+            <div v-else-if="converted" class="w-full grid gap-3">
+              <div class="aspect-video w-full max-h-[420px] overflow-hidden rounded-[4px] border border-[rgba(212,175,55,0.28)] bg-abyss">
+                <img
+                  :src="converted.previewUrl"
+                  :alt="t('gallery.photoAlt')"
+                  class="w-full h-full object-contain"
                 />
               </div>
-
-              <div class="grid gap-1.5">
-                <div class="flex items-center justify-between gap-2">
-                  <label for="gal-author" class="text-[0.84rem] font-semibold text-ivory">
-                    {{ t('gallery.fieldAuthor') }}
-                  </label>
-                  <span class="font-mono text-[0.74rem] text-muted tabular-nums">
-                    {{ authorInput.length }}/32
-                  </span>
-                </div>
-                <input
-                  id="gal-author"
-                  v-model="authorInput"
-                  type="text"
-                  maxlength="32"
-                  class="gal-input"
-                  :placeholder="t('gallery.authorPlaceholder')"
-                />
-              </div>
-
-              <div class="grid gap-1.5">
-                <span class="text-[0.84rem] font-semibold text-ivory">
-                  {{ t('gallery.fieldPlatform') }}
-                </span>
-                <div class="inline-flex rounded-[6px] border border-[rgba(212,175,55,0.28)] bg-abyss p-1 gap-1 w-fit" role="group" :aria-label="t('gallery.fieldPlatform')">
-                  <button
-                    type="button"
-                    class="gal-pf-btn"
-                    :class="{ active: platformInput === 'java' }"
-                    :aria-pressed="platformInput === 'java'"
-                    @click="platformInput = 'java'"
-                  >
-                    Java
-                  </button>
-                  <button
-                    type="button"
-                    class="gal-pf-btn"
-                    :class="{ active: platformInput === 'bedrock' }"
-                    :aria-pressed="platformInput === 'bedrock'"
-                    @click="platformInput = 'bedrock'"
-                  >
-                    Bedrock
-                  </button>
-                </div>
-              </div>
-
-              <p v-if="formError" class="gal-feedback is-error" role="alert">
-                {{ formError }}
+              <p class="text-[0.8rem] font-mono text-mist tabular-nums text-center m-0">
+                {{ convertedMetaText }}
               </p>
-              <p v-else-if="formSuccess" class="gal-feedback is-success" role="status">
-                {{ formSuccess }}
-              </p>
-
-              <div class="flex flex-wrap items-center gap-3 pt-1">
-                <button
-                  type="submit"
-                  class="btn-amber"
-                  :disabled="submitting || converting"
-                >
-                  {{ submitting ? t('gallery.submitting') : t('gallery.submit') }}
-                </button>
-              </div>
             </div>
+
+            <div v-else class="grid justify-items-center gap-2 text-center py-10 px-4">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="text-amber-light" aria-hidden="true">
+                <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                <circle cx="9" cy="9" r="2" />
+                <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+              </svg>
+              <p class="text-[0.94rem] text-ivory font-semibold">{{ t('gallery.dropLabel') }}</p>
+              <p class="text-[0.8rem] text-muted">{{ t('gallery.dropSub') }}</p>
+            </div>
+          </div>
+
+          <p v-if="formError" class="gal-feedback is-error" role="alert">
+            {{ formError }}
+          </p>
+          <p v-else-if="formSuccess" class="gal-feedback is-success" role="status">
+            {{ formSuccess }}
+          </p>
+
+          <div class="flex flex-wrap items-center justify-end gap-2.5 pt-1">
+            <button
+              v-if="converted"
+              type="button"
+              class="btn-slate gal-action-btn"
+              :disabled="submitting || converting"
+              @click="triggerFilePicker"
+            >
+              {{ t('gallery.changeFile') }}
+            </button>
+            <button
+              type="submit"
+              class="btn-amber gal-action-btn"
+              :disabled="!converted || submitting || converting"
+            >
+              {{ submitting ? t('gallery.submitting') : t('gallery.submit') }}
+            </button>
           </div>
         </form>
       </section>
@@ -255,11 +189,7 @@
       <!-- Loading Skeleton -->
       <div v-if="loading && !items.length" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-busy="true">
         <div v-for="n in 6" :key="n" class="chronicle-panel overflow-hidden">
-          <div class="aspect-[16/10] animate-pulse bg-surface/80" />
-          <div class="p-4 grid gap-2">
-            <div class="h-4 w-3/4 rounded-[3px] animate-pulse bg-surface" />
-            <div class="h-3 w-1/2 rounded-[3px] animate-pulse bg-surface/70" />
-          </div>
+          <div class="aspect-video animate-pulse bg-surface/80" />
         </div>
       </div>
 
@@ -287,20 +217,21 @@
         </button>
       </div>
 
-      <!-- Photo Grid -->
+      <!-- Clean Full-Bleed Photo Grid (3 cols desktop, 2 tablet, 1 mobile) -->
       <section v-else ref="gridTopRef" class="grid gap-6">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <button
             v-for="(item, idx) in items"
             :key="item.id"
             type="button"
-            class="gal-card chronicle-panel chronicle-panel-ornate text-left group"
+            class="gal-card chronicle-panel group"
+            :aria-label="t('gallery.lightboxAria')"
             @click="openLightbox(idx)"
           >
-            <div class="aspect-[16/10] w-full overflow-hidden bg-abyss">
+            <div class="relative aspect-video w-full overflow-hidden bg-abyss">
               <img
                 :src="resolveMediaUrl(item.thumb_url)"
-                :alt="item.title"
+                :alt="t('gallery.photoAlt')"
                 :width="item.width"
                 :height="item.height"
                 loading="lazy"
@@ -308,25 +239,14 @@
                 referrerpolicy="no-referrer"
                 class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
               />
-            </div>
-
-            <div class="p-4 grid gap-2 min-w-0">
-              <h2 class="text-[0.98rem] font-semibold text-ivory leading-snug truncate">
-                {{ item.title }}
-              </h2>
-              <div class="flex flex-wrap items-center justify-between gap-2 text-[0.78rem] text-mist">
-                <span class="truncate min-w-0">
-                  {{ t('gallery.byAuthor') }} <strong class="text-ivory font-semibold">{{ item.author || t('gallery.authorPlaceholder') }}</strong>
-                </span>
-                <div class="flex items-center gap-2 shrink-0">
-                  <span class="gal-pf-badge" :class="item.platform === 'bedrock' ? 'is-bedrock' : 'is-java'">
-                    {{ item.platform === 'bedrock' ? 'BE' : 'Java' }}
-                  </span>
-                  <span v-if="item.created_at" class="font-mono text-[0.72rem] text-muted tabular-nums">
-                    {{ formatGalleryDate(item.created_at, isEn) }}
-                  </span>
-                </div>
-              </div>
+              <span class="gal-zoom-hint" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+              </span>
             </div>
           </button>
         </div>
@@ -363,7 +283,7 @@
       </section>
     </div>
 
-    <!-- Accessible Lightbox Modal -->
+    <!-- Clean Image-Only Lightbox Modal -->
     <Transition name="lb-fade">
       <div
         v-if="activePhoto"
@@ -375,18 +295,9 @@
       >
         <div class="gal-lightbox-panel chronicle-panel chronicle-panel-ornate">
           <div class="flex items-center justify-between gap-3 px-4 py-3 border-b border-[rgba(212,175,55,0.18)]">
-            <div class="min-w-0">
-              <div class="font-semibold text-ivory text-[0.98rem] truncate">{{ activePhoto.title }}</div>
-              <div class="text-[0.78rem] text-mist font-mono flex flex-wrap items-center gap-2 mt-0.5 tabular-nums">
-                <span>{{ t('gallery.byAuthor') }} {{ activePhoto.author || t('gallery.authorPlaceholder') }}</span>
-                <span class="gal-pf-badge" :class="activePhoto.platform === 'bedrock' ? 'is-bedrock' : 'is-java'">
-                  {{ activePhoto.platform === 'bedrock' ? 'BE' : 'Java' }}
-                </span>
-                <span>{{ activePhoto.width }}×{{ activePhoto.height }}</span>
-                <span>{{ formatKiB(activePhoto.bytes_full) }}</span>
-              </div>
-            </div>
-
+            <span class="font-mono text-[0.82rem] text-mist tabular-nums">
+              {{ (activeIndex ?? 0) + 1 }} / {{ items.length }}
+            </span>
             <button
               ref="lightboxCloseRef"
               type="button"
@@ -404,7 +315,7 @@
           <div class="gal-lightbox-stage bg-abyss">
             <img
               :src="resolveMediaUrl(activePhoto.full_url)"
-              :alt="activePhoto.title"
+              :alt="t('gallery.photoAlt')"
               :width="activePhoto.width"
               :height="activePhoto.height"
               decoding="async"
@@ -422,9 +333,6 @@
             >
               <NavIcon name="chevron-left" :size="16" />
             </button>
-            <span class="font-mono text-[0.8rem] text-mist tabular-nums">
-              {{ (activeIndex ?? 0) + 1 }} / {{ items.length }}
-            </span>
             <button
               type="button"
               class="btn-slate gal-page-btn"
@@ -444,12 +352,11 @@
 import {
   GALLERY_PAGE_LIMIT,
   convertImageToWebP,
-  formatGalleryDate,
-  formatKiB,
+  formatGallerySize,
   type ConvertedGalleryImages
 } from '~/composables/useGallery'
 
-const { t, isEn } = useI18n()
+const { t } = useI18n()
 const { assetUrl } = useAssetUrl()
 const { showToast } = useToast()
 const {
@@ -469,7 +376,7 @@ useHead({
   meta: [
     {
       name: 'description',
-      content: 'Community screenshot gallery for AMORFATI Java and Bedrock players.'
+      content: 'Community screenshot gallery for AMORFATI players.'
     }
   ]
 })
@@ -485,9 +392,6 @@ const isDragOver = ref(false)
 const converting = ref(false)
 const submitting = ref(false)
 const converted = ref<ConvertedGalleryImages | null>(null)
-const titleInput = ref('')
-const authorInput = ref('')
-const platformInput = ref<'java' | 'bedrock'>('java')
 const honeypot = ref('')
 const formError = ref('')
 const formSuccess = ref('')
@@ -502,10 +406,11 @@ const activePhoto = computed(() =>
 const convertedMetaText = computed(() => {
   if (!converted.value) return ''
   return t('gallery.convertedMeta')
+    .replace('{orig}', formatGallerySize(converted.value.originalBytes))
+    .replace('{full}', formatGallerySize(converted.value.bytesFull))
     .replace('{w}', String(converted.value.width))
     .replace('{h}', String(converted.value.height))
-    .replace('{thumb}', formatKiB(converted.value.bytesThumb))
-    .replace('{full}', formatKiB(converted.value.bytesFull))
+    .replace('{thumb}', formatGallerySize(converted.value.bytesThumb))
 })
 
 const paginationSummary = computed(() => {
@@ -543,7 +448,9 @@ async function processSelectedFile(file?: File) {
   try {
     converted.value = await convertImageToWebP(file)
   } catch (err: any) {
-    if (err?.message === 'webp_unsupported') formError.value = t('gallery.errWebpUnsupported')
+    if (err?.message === 'gif_not_allowed') formError.value = t('gallery.errGifNotAllowed')
+    else if (err?.message === 'file_too_large') formError.value = t('gallery.errFileTooLarge')
+    else if (err?.message === 'webp_unsupported') formError.value = t('gallery.errWebpUnsupported')
     else if (err?.message === 'size_limit_exceeded') formError.value = t('gallery.errSizeLimit')
     else formError.value = t('gallery.errInvalidImage')
   } finally {
@@ -582,32 +489,17 @@ async function handleSubmit() {
     formError.value = t('gallery.errNoFile')
     return
   }
-  const titleTrimmed = titleInput.value.trim()
-  if (titleTrimmed.length < 3 || titleTrimmed.length > 80) {
-    formError.value = t('gallery.errTitleLength')
-    return
-  }
-  const authorTrimmed = authorInput.value.trim()
-  if (authorTrimmed.length > 32) {
-    formError.value = t('gallery.errAuthorLength')
-    return
-  }
 
   submitting.value = true
   try {
     const res = await uploadPhoto({
       thumbBlob: converted.value.thumbBlob,
       fullBlob: converted.value.fullBlob,
-      title: titleTrimmed,
-      author: authorTrimmed,
-      platform: platformInput.value,
       width: converted.value.width,
       height: converted.value.height,
       website: honeypot.value
     })
     revokeConvertedPreview()
-    titleInput.value = ''
-    authorInput.value = ''
     honeypot.value = ''
     const msg = res.status === 'pending'
       ? t('gallery.uploadSuccessPending')
@@ -695,6 +587,13 @@ onBeforeUnmount(() => {
   font-size: 0.86rem;
 }
 
+.gal-action-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+  filter: none;
+  transform: none;
+}
+
 .gal-honeypot {
   position: absolute;
   left: -9999px;
@@ -723,47 +622,6 @@ onBeforeUnmount(() => {
   outline-offset: 2px;
 }
 
-.gal-input {
-  width: 100%;
-  min-height: 44px;
-  padding: 10px 14px;
-  border-radius: 5px;
-  border: 1px solid rgba(212, 175, 55, 0.28);
-  background: rgba(7, 13, 23, 0.8);
-  color: var(--text-primary);
-  font-size: 0.92rem;
-  transition: border-color 150ms var(--ease-tide), box-shadow 150ms var(--ease-tide);
-}
-.gal-input::placeholder {
-  color: var(--text-muted);
-}
-.gal-input:focus {
-  outline: none;
-  border-color: var(--gold-light);
-  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.18);
-}
-
-.gal-pf-btn {
-  appearance: none;
-  border: 0;
-  border-radius: 4px;
-  padding: 6px 14px;
-  min-height: 36px;
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--text-muted);
-  background: transparent;
-  cursor: pointer;
-  transition: color 140ms var(--ease-tide), background-color 140ms var(--ease-tide);
-}
-.gal-pf-btn:hover {
-  color: var(--text-primary);
-}
-.gal-pf-btn.active {
-  color: var(--gold-bright);
-  background: rgba(212, 175, 55, 0.18);
-}
-
 .gal-feedback {
   margin: 0;
   font-size: 0.86rem;
@@ -787,8 +645,7 @@ onBeforeUnmount(() => {
   padding: 0;
   overflow: hidden;
   cursor: pointer;
-  display: flex;
-  flex-direction: column;
+  display: block;
   width: 100%;
   transition: transform 200ms var(--ease-tide), border-color 200ms var(--ease-tide), box-shadow 200ms var(--ease-tide);
 }
@@ -801,25 +658,25 @@ onBeforeUnmount(() => {
   outline-offset: 2px;
 }
 
-.gal-pf-badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 2px 6px;
-  border-radius: 3px;
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+.gal-zoom-hint {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 32px;
+  height: 32px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  color: var(--gold-bright);
+  background: rgba(7, 13, 23, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  opacity: 0;
+  transition: opacity 180ms var(--ease-tide);
+  pointer-events: none;
 }
-.gal-pf-badge.is-bedrock {
-  color: var(--tide-mist);
-  border: 1px solid rgba(126, 182, 204, 0.4);
-  background: rgba(29, 58, 79, 0.45);
-}
-.gal-pf-badge.is-java {
-  color: var(--gold-light);
-  border: 1px solid rgba(212, 175, 55, 0.3);
-  background: rgba(212, 175, 55, 0.1);
+.gal-card:hover .gal-zoom-hint,
+.gal-card:focus-visible .gal-zoom-hint {
+  opacity: 1;
 }
 
 .gal-pagination {
