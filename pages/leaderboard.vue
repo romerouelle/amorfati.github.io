@@ -183,15 +183,17 @@
                 <!-- Avatar / Monogram / Party Crest -->
                 <div class="lb-avatar shrink-0" :class="{ 'is-rank-1': entry.rank === 1 }" aria-hidden="true">
                   <img
-                    v-if="!isPartyBoard && !isBedrockPlayer(entry) && !brokenAvatars[avatarKey(entry)]"
-                    :src="javaAvatarUrl(entry.name)"
+                    v-if="resolveAvatarSrc(entry)"
+                    :key="`podium-img-${avatarKey(entry)}-${failedAvatars[avatarKey(entry)] || 'ok'}`"
+                    :src="resolveAvatarSrc(entry)!"
                     alt=""
                     width="44"
                     height="44"
                     loading="lazy"
                     decoding="async"
+                    referrerpolicy="no-referrer"
                     class="w-full h-full object-cover mc-pixel"
-                    @error="markAvatarBroken(entry)"
+                    @error="onAvatarError(entry)"
                   />
                   <svg
                     v-else-if="isPartyBoard"
@@ -259,15 +261,17 @@
                       <div class="flex items-center gap-3 min-w-0">
                         <div class="lb-avatar-sm shrink-0" aria-hidden="true">
                           <img
-                            v-if="!isPartyBoard && !isBedrockPlayer(entry) && !brokenAvatars[avatarKey(entry)]"
-                            :src="javaAvatarUrl(entry.name)"
+                            v-if="resolveAvatarSrc(entry)"
+                            :key="`row-img-${avatarKey(entry)}-${failedAvatars[avatarKey(entry)] || 'ok'}`"
+                            :src="resolveAvatarSrc(entry)!"
                             alt=""
                             width="28"
                             height="28"
                             loading="lazy"
                             decoding="async"
+                            referrerpolicy="no-referrer"
                             class="w-full h-full object-cover mc-pixel"
-                            @error="markAvatarBroken(entry)"
+                            @error="onAvatarError(entry)"
                           />
                           <svg
                             v-else-if="isPartyBoard"
@@ -380,7 +384,10 @@ import {
   formatLeaderboardValue,
   formatUpdatedAt,
   getInitials,
+  getJavaAvatarUrl,
+  getTextureAvatarUrl,
   isBedrockPlayer,
+  isValidTextureId,
   type LeaderboardEntry
 } from '~/composables/useLeaderboard'
 
@@ -408,7 +415,7 @@ const activeBoardId = ref<string>(BOARD_ORDER[0])
 const searchQuery = ref('')
 const platformFilter = ref<'all' | 'java' | 'bedrock'>('all')
 const currentPage = ref(1)
-const brokenAvatars = reactive<Record<string, boolean>>({})
+const failedAvatars = reactive<Record<string, 'texture' | 'all'>>({})
 
 const categoryTabs = computed(() => [
   { id: 'alonsoleagues_points', label: t('leaderboard.tabRank') },
@@ -515,10 +522,21 @@ watch(totalPages, (maxPage) => {
   }
 })
 
+watch(() => data.value, () => {
+  resetAvatarErrors()
+})
+
+function resetAvatarErrors() {
+  for (const key of Object.keys(failedAvatars)) {
+    delete failedAvatars[key]
+  }
+}
+
 function goToPage(page: number) {
   const target = Math.min(Math.max(1, page), totalPages.value)
   if (target === currentPage.value) return
   currentPage.value = target
+  resetAvatarErrors()
   nextTick(() => {
     const el = tablePanelRef.value
     if (!el || !import.meta.client) return
@@ -537,6 +555,7 @@ function selectBoard(id: string) {
   searchQuery.value = ''
   platformFilter.value = 'all'
   currentPage.value = 1
+  resetAvatarErrors()
 }
 
 function onTabKeydown(ev: KeyboardEvent) {
@@ -557,15 +576,36 @@ function onTabKeydown(ev: KeyboardEvent) {
 }
 
 function avatarKey(entry: LeaderboardEntry): string {
-  return `${entry.name}`
+  return `${activeBoardId.value}:${entry.rank}:${entry.name}:${(entry.texture_id || '').toLowerCase()}`
 }
 
-function javaAvatarUrl(name: string): string {
-  return `https://mc-heads.net/avatar/${encodeURIComponent(name)}/64`
+function resolveAvatarSrc(entry: LeaderboardEntry): string | null {
+  if (isPartyBoard.value) return null
+  const key = avatarKey(entry)
+  const failState = failedAvatars[key]
+  if (failState === 'all') return null
+  if (failState !== 'texture') {
+    const texUrl = getTextureAvatarUrl(entry.texture_id)
+    if (texUrl) return texUrl
+  }
+  if (!isBedrockPlayer(entry)) {
+    return getJavaAvatarUrl(entry.name)
+  }
+  return null
 }
 
-function markAvatarBroken(entry: LeaderboardEntry) {
-  brokenAvatars[avatarKey(entry)] = true
+function onAvatarError(entry: LeaderboardEntry) {
+  const key = avatarKey(entry)
+  if (
+    failedAvatars[key] !== 'texture' &&
+    isValidTextureId(entry.texture_id) &&
+    !isBedrockPlayer(entry) &&
+    entry.name
+  ) {
+    failedAvatars[key] = 'texture'
+  } else {
+    failedAvatars[key] = 'all'
+  }
 }
 
 onMounted(() => {
