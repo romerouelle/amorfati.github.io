@@ -88,14 +88,22 @@
         <h2 class="sec-heading">{{ t('guide.sec3Title') }}</h2>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
           <article
-            v-for="(page, i) in guidebookPages"
+            v-for="(parsed, i) in parsedGuidebookPages"
             :key="i"
-            class="tooltip-card"
+            class="tooltip-card guide-book-card flex flex-col"
           >
-            <div class="tooltip-card-head">
-              {{ t('guide.pageLabel', { n: i + 1, total: guidebookPages.length }) }}
+            <div class="tooltip-card-head guide-book-eyebrow">
+              {{ t('guide.pageLabel', { n: i + 1, total: parsedGuidebookPages.length }) }}
             </div>
-            <div class="tooltip-card-body">{{ stripMc(page) }}</div>
+            <div class="guide-book-header">
+              <h3 class="guide-book-title">
+                {{ parsed.title }}
+              </h3>
+              <p v-if="parsed.subtitle" class="guide-book-subtitle">
+                {{ parsed.subtitle }}
+              </p>
+            </div>
+            <div class="tooltip-card-body guide-book-body flex-1">{{ parsed.body }}</div>
           </article>
         </div>
       </section>
@@ -135,6 +143,30 @@ useHead({ title: 'Guide & Player Handbook: AMORFATI' })
 
 const guidebookPages = computed<string[]>(() => serverData.value?.guidebook?.pages || [])
 
+interface ParsedGuidePage {
+  title: string
+  subtitle: string
+  body: string
+}
+
+const parsedGuidebookPages = computed<ParsedGuidePage[]>(() =>
+  guidebookPages.value.map((raw) => {
+    const lines = stripMc(raw).split('\n')
+    const sepIdx = lines.findIndex((line) => /^─{3,}$/.test(line.trim()))
+    if (sepIdx > 0) {
+      const title = (lines[0] || '').trim()
+      const subtitle = sepIdx > 1 ? lines.slice(1, sepIdx).map((l) => l.trim()).filter(Boolean).join(' ') : ''
+      const body = lines.slice(sepIdx + 1).join('\n').replace(/^\n+/, '')
+      return { title, subtitle, body }
+    }
+    return {
+      title: (lines[0] || '').trim(),
+      subtitle: '',
+      body: lines.slice(1).join('\n').replace(/^\n+/, '')
+    }
+  })
+)
+
 const guideRootRef = ref<HTMLElement | null>(null)
 useChronicleMotion(guideRootRef, ({ revealOnScroll }) => {
   revealOnScroll('#join-steps', '#join-steps article', { y: 18, duration: 0.58, stagger: 0.08 })
@@ -156,5 +188,51 @@ function stripMc(s: string): string {
   padding-left: 14px;
   border-left: 3px solid var(--gold-primary);
   margin-bottom: 18px;
+}
+
+.guide-book-card {
+  min-width: 0;
+  height: 100%;
+}
+
+.guide-book-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--gold-light);
+}
+
+.guide-book-header {
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.24);
+  background: rgba(14, 27, 43, 0.45);
+}
+
+.guide-book-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1.02rem + 0.28vw, 1.25rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  color: var(--text-primary);
+  overflow-wrap: break-word;
+}
+
+.guide-book-subtitle {
+  margin: 4px 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--gold-light);
+  line-height: 1.35;
+}
+
+.guide-book-body {
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: var(--text-mist);
+  padding-top: 12px;
+  overflow-wrap: break-word;
 }
 </style>

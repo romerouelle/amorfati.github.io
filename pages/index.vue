@@ -36,8 +36,8 @@
           AMORFATI
         </h1>
 
-        <p class="mt-4 max-w-[580px] mx-auto text-[1.03rem] sm:text-[1.12rem] leading-relaxed text-ivory/95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] hero-anim">
-          {{ t('home.subtitle').replace(' — ', ': ') }}
+        <p class="mt-4 max-w-[680px] mx-auto text-[1.03rem] sm:text-[1.12rem] leading-relaxed text-ivory/95 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)] whitespace-pre-line hero-anim">
+          {{ t('home.subtitle') }}
         </p>
 
         <!-- 3 Uniform-Height Hero Actions in 1 Horizontal Row -->
