@@ -20,7 +20,7 @@
         <p class="adm-eyebrow">AMORFATI • ADMIN CONSOLE</p>
         <h1 id="adm-login-heading" class="adm-login-title">Moderasi Request</h1>
         <p class="adm-login-desc">
-          Masuk menggunakan password admin untuk memperbarui status request komunitas.
+          Masuk menggunakan password admin untuk mengelola request komunitas dan galeri screenshot.
         </p>
 
         <form novalidate @submit.prevent="handleLogin">
@@ -100,15 +100,15 @@
       <header class="adm-topbar">
         <div class="min-w-0">
           <p class="adm-eyebrow">AMORFATI • ADMIN CONSOLE</p>
-          <h1 class="adm-topbar-title">Status Request Komunitas</h1>
+          <h1 class="adm-topbar-title">PANEL MODERASI AMORFATI</h1>
         </div>
 
         <div class="adm-topbar-actions">
           <button
             type="button"
             class="adm-btn adm-btn-slate"
-            :disabled="loading"
-            @click="fetchRequests"
+            :disabled="activeTab === 'requests' && loading"
+            @click="refreshActiveTab"
           >
             <svg
               width="15"
@@ -119,7 +119,7 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              :class="{ 'adm-spin': loading }"
+              :class="{ 'adm-spin': activeTab === 'requests' && loading }"
               aria-hidden="true"
             >
               <path d="M21 12a9 9 0 1 1-2.64-6.36" />
@@ -139,65 +139,74 @@
         </div>
       </header>
 
-      <!-- 5 Status Stat / Filter Tabs -->
-      <section
-        class="adm-stats-grid"
-        role="tablist"
-        aria-label="Filter status request"
-        @keydown="onStatusTabKeydown"
-      >
+      <!-- 2 Primary Section Tabs -->
+      <nav class="adm-main-tabs" role="tablist" aria-label="Bagian panel moderasi">
         <button
-          v-for="tab in statusTabs"
-          :id="`adm-tab-${tab.id}`"
-          :key="tab.id"
+          id="adm-main-tab-requests"
           type="button"
           role="tab"
-          class="adm-stat-tab"
-          :class="{ 'is-active': statusFilter === tab.id }"
-          :aria-selected="statusFilter === tab.id"
-          :tabindex="statusFilter === tab.id ? 0 : -1"
-          @click="selectStatus(tab.id)"
+          class="adm-main-tab"
+          :class="{ 'is-active': activeTab === 'requests' }"
+          :aria-selected="activeTab === 'requests'"
+          aria-controls="adm-section-requests"
+          @click="switchMainTab('requests')"
         >
-          <span class="adm-stat-label">{{ tab.label }}</span>
-          <span class="adm-stat-value">{{ counts[tab.id] ?? 0 }}</span>
+          <span>Request Komunitas</span>
+          <span class="adm-tab-count">{{ counts.all }}</span>
         </button>
-      </section>
 
-      <!-- Search Toolbar -->
-      <section class="adm-toolbar" aria-label="Pencarian request">
-        <div class="adm-search-box">
-          <svg
-            class="adm-search-icon"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="11" cy="11" r="8" />
-            <line x1="21" y1="21" x2="16.65" y2="16.65" />
-          </svg>
-          <input
-            v-model="searchInput"
-            type="search"
-            class="adm-search-input"
-            placeholder="Cari gamertag, deskripsi, atau domain..."
-            aria-label="Cari request"
-            autocomplete="off"
-            enterkeyhint="search"
-          />
+        <button
+          id="adm-main-tab-gallery"
+          type="button"
+          role="tab"
+          class="adm-main-tab"
+          :class="{ 'is-active': activeTab === 'gallery' }"
+          :aria-selected="activeTab === 'gallery'"
+          aria-controls="adm-section-gallery"
+          @click="switchMainTab('gallery')"
+        >
+          <span>Galeri Screenshot</span>
+          <span v-if="galleryTotal !== null" class="adm-tab-count">{{ galleryTotal }}</span>
+        </button>
+      </nav>
+
+      <!-- TAB 1: Request Komunitas -->
+      <div
+        v-show="activeTab === 'requests'"
+        id="adm-section-requests"
+        role="tabpanel"
+        aria-labelledby="adm-main-tab-requests"
+        class="adm-section-stack"
+      >
+        <!-- 5 Status Stat / Filter Tabs -->
+        <section
+          class="adm-stats-grid"
+          role="tablist"
+          aria-label="Filter status request"
+          @keydown="onStatusTabKeydown"
+        >
           <button
-            v-if="searchInput"
+            v-for="tab in statusTabs"
+            :id="`adm-tab-${tab.id}`"
+            :key="tab.id"
             type="button"
-            class="adm-search-clear"
-            aria-label="Hapus pencarian"
-            @click="clearSearch"
+            role="tab"
+            class="adm-stat-tab"
+            :class="{ 'is-active': statusFilter === tab.id }"
+            :aria-selected="statusFilter === tab.id"
+            :tabindex="statusFilter === tab.id ? 0 : -1"
+            @click="selectStatus(tab.id)"
           >
+            <span class="adm-stat-label">{{ tab.label }}</span>
+            <span class="adm-stat-value">{{ counts[tab.id] ?? 0 }}</span>
+          </button>
+        </section>
+
+        <!-- Search Toolbar -->
+        <section class="adm-toolbar" aria-label="Pencarian request">
+          <div class="adm-search-box">
             <svg
+              class="adm-search-icon"
               width="16"
               height="16"
               viewBox="0 0 24 24"
@@ -208,74 +217,28 @@
               stroke-linejoin="round"
               aria-hidden="true"
             >
-              <line x1="18" y1="6" x2="6" y2="18" />
-              <line x1="6" y1="6" x2="18" y2="18" />
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
             </svg>
-          </button>
-        </div>
-
-        <p class="adm-result-meta" aria-live="polite">
-          {{ total }} request ditemukan
-        </p>
-      </section>
-
-      <!-- Skeleton Loading -->
-      <section v-if="loading && !items.length" class="adm-cards-grid" aria-busy="true">
-        <div v-for="n in 4" :key="n" class="adm-skeleton-card" />
-      </section>
-
-      <!-- Error State -->
-      <section v-else-if="fetchError" class="adm-panel adm-state-panel">
-        <p class="adm-state-title">Gagal memuat daftar request</p>
-        <p class="adm-state-desc">{{ fetchError }}</p>
-        <button type="button" class="adm-btn adm-btn-gold" @click="fetchRequests">
-          Muat Ulang
-        </button>
-      </section>
-
-      <!-- Empty State -->
-      <section v-else-if="!loading && !items.length" class="adm-panel adm-state-panel">
-        <p class="adm-state-title">Tidak ada request yang cocok</p>
-        <p class="adm-state-desc">
-          Coba pilih filter status lain atau bersihkan kata kunci pencarian.
-        </p>
-      </section>
-
-      <!-- 2-Column Request Cards Grid -->
-      <section v-else class="adm-cards-grid" aria-label="Daftar request komunitas">
-        <article
-          v-for="item in items"
-          :key="item.id"
-          class="adm-req-card"
-          :class="{ 'is-dirty': isDirty(item) }"
-        >
-          <div class="adm-req-head">
-            <div class="adm-req-identity">
-              <h2 class="adm-req-gamertag">{{ item.gamertag }}</h2>
-              <p class="adm-req-meta">
-                <span>{{ formatDate(item.created_at) }}</span>
-                <span>#{{ shortId(item.id) }}</span>
-              </p>
-            </div>
-            <span class="adm-badge" :class="`st-${normalizeStatus(item.status)}`">
-              {{ STATUS_LABELS[normalizeStatus(item.status)] }}
-            </span>
-          </div>
-
-          <div class="adm-req-body">
-            <p class="adm-req-desc">{{ item.description }}</p>
-
-            <a
-              v-if="isAllowedRequestUrl(item.link_url)"
-              :href="item.link_url"
-              target="_blank"
-              rel="noopener noreferrer nofollow ugc"
-              class="adm-domain-chip"
+            <input
+              v-model="searchInput"
+              type="search"
+              class="adm-search-input"
+              placeholder="Cari gamertag, deskripsi, atau domain..."
+              aria-label="Cari request"
+              autocomplete="off"
+              enterkeyhint="search"
+            />
+            <button
+              v-if="searchInput"
+              type="button"
+              class="adm-search-clear"
+              aria-label="Hapus pencarian"
+              @click="clearSearch"
             >
-              <span>{{ item.link_domain }}</span>
               <svg
-                width="13"
-                height="13"
+                width="16"
+                height="16"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -284,98 +247,332 @@
                 stroke-linejoin="round"
                 aria-hidden="true"
               >
-                <path d="M7 17 17 7" />
-                <path d="M7 7h10v10" />
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
               </svg>
-            </a>
-            <span v-else class="adm-domain-chip is-disabled">
-              {{ item.link_domain || 'Link tidak valid' }}
-            </span>
+            </button>
           </div>
 
-          <div class="adm-req-foot">
-            <p v-if="isDirty(item)" class="adm-dirty-note">Belum disimpan</p>
-            <div class="adm-req-controls">
-              <select
-                v-model="draftStatuses[item.id]"
-                class="adm-select"
-                :disabled="Boolean(savingIds[item.id])"
-                :aria-label="`Ubah status untuk ${item.gamertag}`"
-              >
-                <option v-for="st in STATUS_LIST" :key="st" :value="st">
-                  {{ STATUS_LABELS[st] }}
-                </option>
-              </select>
+          <p class="adm-result-meta" aria-live="polite">
+            {{ total }} request ditemukan
+          </p>
+        </section>
 
-              <button
-                type="button"
-                class="adm-btn adm-btn-gold adm-save-btn"
-                :disabled="!isDirty(item) || Boolean(savingIds[item.id])"
-                @click="saveStatus(item)"
-              >
-                {{ savingIds[item.id] ? 'Menyimpan' : 'Simpan' }}
-              </button>
+        <!-- Skeleton Loading -->
+        <section v-if="loading && !items.length" class="adm-cards-grid" aria-busy="true">
+          <div v-for="n in 4" :key="n" class="adm-skeleton-card" />
+        </section>
+
+        <!-- Error State -->
+        <section v-else-if="fetchError" class="adm-panel adm-state-panel">
+          <p class="adm-state-title">Gagal memuat daftar request</p>
+          <p class="adm-state-desc">{{ fetchError }}</p>
+          <button type="button" class="adm-btn adm-btn-gold" @click="fetchRequests">
+            Muat Ulang
+          </button>
+        </section>
+
+        <!-- Empty State -->
+        <section v-else-if="!loading && !items.length" class="adm-panel adm-state-panel">
+          <p class="adm-state-title">Tidak ada request yang cocok</p>
+          <p class="adm-state-desc">
+            Coba pilih filter status lain atau bersihkan kata kunci pencarian.
+          </p>
+        </section>
+
+        <!-- 2-Column Request Cards Grid -->
+        <section v-else class="adm-cards-grid" aria-label="Daftar request komunitas">
+          <article
+            v-for="item in items"
+            :key="item.id"
+            class="adm-req-card"
+            :class="{ 'is-dirty': isDirty(item) }"
+          >
+            <div class="adm-req-head">
+              <div class="adm-req-identity">
+                <h2 class="adm-req-gamertag">{{ item.gamertag }}</h2>
+                <p class="adm-req-meta">
+                  <span>{{ formatDate(item.created_at) }}</span>
+                  <span>#{{ shortId(item.id) }}</span>
+                </p>
+              </div>
+              <span class="adm-badge" :class="`st-${normalizeStatus(item.status)}`">
+                {{ STATUS_LABELS[normalizeStatus(item.status)] }}
+              </span>
             </div>
-          </div>
-        </article>
-      </section>
 
-      <!-- Pagination -->
-      <nav
-        v-if="total > 0 && !fetchError"
-        class="adm-pagination"
-        aria-label="Navigasi halaman"
+            <div class="adm-req-body">
+              <p class="adm-req-desc">{{ item.description }}</p>
+
+              <a
+                v-if="isAllowedRequestUrl(item.link_url)"
+                :href="item.link_url"
+                target="_blank"
+                rel="noopener noreferrer nofollow ugc"
+                class="adm-domain-chip"
+              >
+                <span>{{ item.link_domain }}</span>
+                <svg
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+              <span v-else class="adm-domain-chip is-disabled">
+                {{ item.link_domain || 'Link tidak valid' }}
+              </span>
+            </div>
+
+            <div class="adm-req-foot">
+              <p v-if="isDirty(item)" class="adm-dirty-note">Belum disimpan</p>
+              <div class="adm-req-controls">
+                <select
+                  v-model="draftStatuses[item.id]"
+                  class="adm-select"
+                  :disabled="Boolean(savingIds[item.id])"
+                  :aria-label="`Ubah status untuk ${item.gamertag}`"
+                >
+                  <option v-for="st in STATUS_LIST" :key="st" :value="st">
+                    {{ STATUS_LABELS[st] }}
+                  </option>
+                </select>
+
+                <button
+                  type="button"
+                  class="adm-btn adm-btn-gold adm-save-btn"
+                  :disabled="!isDirty(item) || Boolean(savingIds[item.id])"
+                  @click="saveStatus(item)"
+                >
+                  {{ savingIds[item.id] ? 'Menyimpan' : 'Simpan' }}
+                </button>
+              </div>
+
+              <div class="adm-req-secondary">
+                <button
+                  type="button"
+                  class="adm-btn adm-btn-slate adm-btn-sm"
+                  :disabled="Boolean(savingIds[item.id])"
+                  @click="openEditRequest(item)"
+                >
+                  Edit
+                </button>
+                <button
+                  type="button"
+                  class="adm-btn adm-btn-danger adm-btn-sm"
+                  :disabled="Boolean(savingIds[item.id])"
+                  @click="openDeleteRequest(item)"
+                >
+                  Hapus
+                </button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Pagination -->
+        <nav
+          v-if="total > 0 && !fetchError"
+          class="adm-pagination"
+          aria-label="Navigasi halaman request"
+        >
+          <p class="adm-page-summary">
+            Menampilkan {{ rangeStart }}-{{ rangeEnd }} dari {{ total }} request
+          </p>
+          <div class="adm-page-controls">
+            <button
+              type="button"
+              class="adm-btn adm-btn-slate adm-btn-icon"
+              :disabled="page <= 1 || loading"
+              aria-label="Halaman sebelumnya"
+              @click="goToPage(page - 1)"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <span class="adm-page-indicator">{{ page }} / {{ totalPages }}</span>
+            <button
+              type="button"
+              class="adm-btn adm-btn-slate adm-btn-icon"
+              :disabled="page >= totalPages || loading"
+              aria-label="Halaman berikutnya"
+              @click="goToPage(page + 1)"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </nav>
+      </div>
+
+      <!-- TAB 2: Galeri Screenshot (lazy-mounted on first visit) -->
+      <div
+        v-if="galleryMounted"
+        v-show="activeTab === 'gallery'"
+        id="adm-section-gallery"
+        role="tabpanel"
+        aria-labelledby="adm-main-tab-gallery"
       >
-        <p class="adm-page-summary">
-          Menampilkan {{ rangeStart }}-{{ rangeEnd }} dari {{ total }} request
-        </p>
-        <div class="adm-page-controls">
-          <button
-            type="button"
-            class="adm-btn adm-btn-slate adm-btn-icon"
-            :disabled="page <= 1 || loading"
-            aria-label="Halaman sebelumnya"
-            @click="goToPage(page - 1)"
-          >
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <polyline points="15 18 9 12 15 6" />
-            </svg>
-          </button>
-          <span class="adm-page-indicator">{{ page }} / {{ totalPages }}</span>
-          <button
-            type="button"
-            class="adm-btn adm-btn-slate adm-btn-icon"
-            :disabled="page >= totalPages || loading"
-            aria-label="Halaman berikutnya"
-            @click="goToPage(page + 1)"
-          >
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </button>
-        </div>
-      </nav>
+        <AdminGalleryTab
+          ref="galleryTabRef"
+          :api-base="galleryApiUrl"
+          :read-token="readSessionToken"
+          @unauthorized="redirectToLogin"
+          @toast="onChildToast"
+          @total-change="onGalleryTotalChange"
+        />
+      </div>
     </main>
+
+    <!-- Edit Request Modal -->
+    <AdminDialog
+      :open="Boolean(editingRequest)"
+      title="Edit Request Komunitas"
+      :busy="savingEditRequest"
+      @close="closeEditRequest"
+    >
+      <form id="adm-edit-req-form" class="adm-modal-form" novalidate @submit.prevent="submitEditRequest">
+        <div class="adm-field">
+          <div class="adm-field-head">
+            <label for="adm-req-gamertag" class="adm-label-inline">Gamertag</label>
+            <span class="adm-counter">{{ editReqGamertag.length }}/32</span>
+          </div>
+          <input
+            id="adm-req-gamertag"
+            v-model="editReqGamertag"
+            type="text"
+            maxlength="32"
+            class="adm-input"
+            placeholder="Contoh: Smartsky atau .NamaPemain"
+            required
+          />
+        </div>
+
+        <div class="adm-field">
+          <div class="adm-field-head">
+            <label for="adm-req-desc" class="adm-label-inline">Deskripsi Request</label>
+            <span class="adm-counter">{{ editReqDesc.length }}/500</span>
+          </div>
+          <textarea
+            id="adm-req-desc"
+            v-model="editReqDesc"
+            rows="4"
+            maxlength="500"
+            class="adm-textarea"
+            placeholder="Jelaskan mod, add-on, atau plugin yang diminta (10-500 karakter)"
+            required
+          />
+        </div>
+
+        <div class="adm-field">
+          <div class="adm-field-head">
+            <label for="adm-req-link" class="adm-label-inline">Link Mod / Add-on / Plugin</label>
+            <span class="adm-counter">{{ editReqLink.length }}/300</span>
+          </div>
+          <input
+            id="adm-req-link"
+            v-model="editReqLink"
+            type="url"
+            maxlength="300"
+            class="adm-input"
+            placeholder="https://modrinth.com/..."
+            required
+          />
+          <p class="adm-field-hint">
+            Wajib HTTPS dari domain resmi: {{ domainListHint }}.
+          </p>
+        </div>
+
+        <p v-if="editReqError" class="adm-form-error" role="alert">{{ editReqError }}</p>
+      </form>
+
+      <template #footer>
+        <button
+          type="button"
+          class="adm-btn adm-btn-slate"
+          :disabled="savingEditRequest"
+          @click="closeEditRequest"
+        >
+          Batal
+        </button>
+        <button
+          type="submit"
+          form="adm-edit-req-form"
+          class="adm-btn adm-btn-gold"
+          :disabled="savingEditRequest"
+        >
+          {{ savingEditRequest ? 'Menyimpan...' : 'Simpan Perubahan' }}
+        </button>
+      </template>
+    </AdminDialog>
+
+    <!-- Delete Request Confirmation Modal -->
+    <AdminDialog
+      :open="Boolean(deletingRequest)"
+      title="Hapus Request Permanen"
+      :busy="deletingReqBusy"
+      @close="closeDeleteRequest"
+    >
+      <div v-if="deletingRequest" class="adm-delete-content">
+        <p class="adm-delete-meta">
+          <strong>{{ deletingRequest.gamertag }}</strong> • #{{ shortId(deletingRequest.id) }}
+        </p>
+        <p class="adm-delete-desc">{{ deletingRequest.description }}</p>
+        <p class="adm-delete-warn">
+          Request ini akan dihapus permanen dari database dan tidak dapat dikembalikan.
+        </p>
+        <p v-if="deleteReqError" class="adm-form-error" role="alert">{{ deleteReqError }}</p>
+      </div>
+
+      <template #footer>
+        <button
+          type="button"
+          class="adm-btn adm-btn-slate"
+          :disabled="deletingReqBusy"
+          @click="closeDeleteRequest"
+        >
+          Batal
+        </button>
+        <button
+          type="button"
+          class="adm-btn adm-btn-danger-solid"
+          :disabled="deletingReqBusy"
+          @click="confirmDeleteRequest"
+        >
+          {{ deletingReqBusy ? 'Menghapus...' : 'Hapus Permanen' }}
+        </button>
+      </template>
+    </AdminDialog>
 
     <!-- Floating Toast Region -->
     <div class="adm-toast-region" role="region" aria-label="Notifikasi">
@@ -418,6 +615,7 @@
 
 <script setup lang="ts">
 import {
+  ALLOWED_REQUEST_DOMAINS,
   REQUESTS_API_BASE_URL,
   formatRequestDate,
   isAllowedRequestUrl,
@@ -430,14 +628,19 @@ definePageMeta({
 })
 
 useHead({
-  title: 'Moderasi Request: AMORFATI',
+  title: 'PANEL MODERASI AMORFATI',
   meta: [
     { name: 'robots', content: 'noindex, nofollow' }
   ]
 })
 
+const config = useRuntimeConfig()
+const galleryApiUrl =
+  (config.public?.galleryApiUrl as string) || 'https://amorfati-gallery-api.romerouelle.workers.dev'
+
 const SESSION_STORAGE_KEY = 'amorfati_req_admin_session'
 const PAGE_LIMIT = 20
+const domainListHint = ALLOWED_REQUEST_DOMAINS.join(', ')
 
 const STATUS_LIST: ModRequestStatus[] = ['review', 'accepted', 'rejected', 'added']
 const STATUS_LABELS: Record<ModRequestStatus, string> = {
@@ -449,6 +652,7 @@ const STATUS_LABELS: Record<ModRequestStatus, string> = {
 
 type FilterStatus = 'all' | ModRequestStatus
 type StatusCounts = Record<FilterStatus, number>
+type AdminTab = 'requests' | 'gallery'
 
 interface ToastItem {
   id: number
@@ -467,6 +671,11 @@ const statusTabs: { id: FilterStatus; label: string }[] = [
 ]
 
 const view = ref<'boot' | 'login' | 'dashboard'>('boot')
+const activeTab = ref<AdminTab>('requests')
+const galleryMounted = ref(false)
+const galleryTotal = ref<number | null>(null)
+const galleryTabRef = ref<{ refresh: () => Promise<void> } | null>(null)
+
 const passwordInputRef = ref<HTMLInputElement | null>(null)
 const passwordInput = ref('')
 const showPassword = ref(false)
@@ -494,6 +703,17 @@ const fetchError = ref('')
 const draftStatuses = reactive<Record<string, ModRequestStatus>>({})
 const savingIds = reactive<Record<string, boolean>>({})
 
+const editingRequest = ref<ModRequestItem | null>(null)
+const editReqGamertag = ref('')
+const editReqDesc = ref('')
+const editReqLink = ref('')
+const editReqError = ref('')
+const savingEditRequest = ref(false)
+
+const deletingRequest = ref<ModRequestItem | null>(null)
+const deleteReqError = ref('')
+const deletingReqBusy = ref(false)
+
 const toasts = ref<ToastItem[]>([])
 const liveAnnouncement = ref('')
 let toastSeq = 0
@@ -518,7 +738,7 @@ function saveSessionToken(token: string) {
   try {
     window.sessionStorage.setItem(SESSION_STORAGE_KEY, token)
   } catch {
-    // Ignore storage quota / privacy mode errors
+    // Ignore storage errors
   }
 }
 
@@ -615,9 +835,37 @@ function showToast(message: string, kind: 'success' | 'error' = 'success') {
   startToastTimer(entry)
 }
 
+function onChildToast(payload: { message: string; kind: 'success' | 'error' }) {
+  showToast(payload.message, payload.kind)
+}
+
+function onGalleryTotalChange(nextTotal: number) {
+  galleryTotal.value = nextTotal
+}
+
+function switchMainTab(tab: AdminTab) {
+  activeTab.value = tab
+  if (tab === 'gallery' && !galleryMounted.value) {
+    galleryMounted.value = true
+  }
+}
+
+function refreshActiveTab() {
+  if (activeTab.value === 'gallery') {
+    galleryTabRef.value?.refresh()
+  } else {
+    fetchRequests()
+  }
+}
+
 function redirectToLogin(message = '') {
   clearSessionToken()
   items.value = []
+  editingRequest.value = null
+  deletingRequest.value = null
+  galleryMounted.value = false
+  galleryTotal.value = null
+  activeTab.value = 'requests'
   loginError.value = message
   view.value = 'login'
   nextTick(() => {
@@ -670,6 +918,7 @@ async function handleLogin() {
     passwordInput.value = ''
     showPassword.value = false
     page.value = 1
+    activeTab.value = 'requests'
     view.value = 'dashboard'
     await fetchRequests()
   } catch {
@@ -803,6 +1052,153 @@ async function saveStatus(item: ModRequestItem) {
     showToast(err?.message || 'Gagal menyimpan status.', 'error')
   } finally {
     delete savingIds[item.id]
+  }
+}
+
+function openEditRequest(item: ModRequestItem) {
+  editingRequest.value = item
+  editReqGamertag.value = item.gamertag || ''
+  editReqDesc.value = item.description || ''
+  editReqLink.value = item.link_url || ''
+  editReqError.value = ''
+}
+
+function closeEditRequest() {
+  if (savingEditRequest.value) return
+  editingRequest.value = null
+  editReqError.value = ''
+}
+
+async function submitEditRequest() {
+  const item = editingRequest.value
+  if (!item || savingEditRequest.value) return
+
+  const gamertag = editReqGamertag.value.trim()
+  const description = editReqDesc.value.trim()
+  const linkUrl = editReqLink.value.trim()
+
+  if (gamertag.length < 2 || gamertag.length > 32) {
+    editReqError.value = 'Gamertag wajib diisi antara 2 hingga 32 karakter.'
+    return
+  }
+  if (description.length < 10 || description.length > 500) {
+    editReqError.value = 'Deskripsi wajib diisi antara 10 hingga 500 karakter.'
+    return
+  }
+  if (!isAllowedRequestUrl(linkUrl)) {
+    editReqError.value = 'Link wajib HTTPS, maksimal 300 karakter, tanpa kredensial/port khusus, dan berasal dari domain resmi.'
+    return
+  }
+
+  const token = readSessionToken()
+  if (!token) {
+    redirectToLogin('Sesi admin telah berakhir. Silakan masuk kembali.')
+    return
+  }
+
+  savingEditRequest.value = true
+  editReqError.value = ''
+
+  try {
+    const res = await fetch(`${REQUESTS_API_BASE_URL}/admin/requests/edit`, {
+      method: 'POST',
+      headers: {
+        ...authHeaders(token),
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        id: item.id,
+        gamertag,
+        description,
+        link_url: linkUrl
+      })
+    })
+
+    if (res.status === 401) {
+      editingRequest.value = null
+      redirectToLogin('Sesi admin telah berakhir. Silakan masuk kembali.')
+      return
+    }
+
+    const data = await res.json()
+    if (!res.ok || !data?.ok) {
+      editReqError.value = data?.error || `Gagal menyimpan perubahan (HTTP ${res.status}).`
+      return
+    }
+
+    const updated: ModRequestItem | undefined = data.item
+    const idx = items.value.findIndex((r) => r.id === item.id)
+    if (idx !== -1 && updated) {
+      items.value[idx] = { ...items.value[idx], ...updated }
+      draftStatuses[item.id] = normalizeStatus(updated.status)
+    }
+
+    editingRequest.value = null
+    showToast(`Request ${gamertag} berhasil diperbarui.`, 'success')
+  } catch {
+    editReqError.value = 'Tidak dapat terhubung ke server.'
+  } finally {
+    savingEditRequest.value = false
+  }
+}
+
+function openDeleteRequest(item: ModRequestItem) {
+  deletingRequest.value = item
+  deleteReqError.value = ''
+}
+
+function closeDeleteRequest() {
+  if (deletingReqBusy.value) return
+  deletingRequest.value = null
+  deleteReqError.value = ''
+}
+
+async function confirmDeleteRequest() {
+  const item = deletingRequest.value
+  if (!item || deletingReqBusy.value) return
+
+  const token = readSessionToken()
+  if (!token) {
+    redirectToLogin('Sesi admin telah berakhir. Silakan masuk kembali.')
+    return
+  }
+
+  deletingReqBusy.value = true
+  deleteReqError.value = ''
+
+  try {
+    const res = await fetch(`${REQUESTS_API_BASE_URL}/admin/moderate`, {
+      method: 'POST',
+      headers: {
+        ...authHeaders(token),
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ id: item.id, action: 'delete' })
+    })
+
+    if (res.status === 401) {
+      deletingRequest.value = null
+      redirectToLogin('Sesi admin telah berakhir. Silakan masuk kembali.')
+      return
+    }
+
+    const data = await res.json()
+    if (!res.ok || !data?.ok) {
+      deleteReqError.value = data?.error || `Gagal menghapus request (HTTP ${res.status}).`
+      return
+    }
+
+    deletingRequest.value = null
+    showToast(`Request ${item.gamertag} telah dihapus permanen.`, 'success')
+
+    if (items.value.length <= 1 && page.value > 1) {
+      page.value -= 1
+    }
+    await fetchRequests()
+  } catch {
+    deleteReqError.value = 'Tidak dapat terhubung ke server.'
+  } finally {
+    deletingReqBusy.value = false
   }
 }
 
@@ -954,6 +1350,11 @@ onBeforeUnmount(() => {
   transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), border-color 140ms ease, filter 140ms ease;
 }
 
+.adm-btn-sm {
+  font-size: 0.84rem;
+  padding: 0 14px;
+}
+
 .adm-btn:active:not(:disabled) {
   transform: translateY(1px);
 }
@@ -964,12 +1365,15 @@ onBeforeUnmount(() => {
 }
 
 .adm-btn:focus-visible,
+.adm-main-tab:focus-visible,
 .adm-stat-tab:focus-visible,
 .adm-select:focus-visible,
 .adm-pw-toggle:focus-visible,
 .adm-search-clear:focus-visible,
 .adm-toast-close:focus-visible,
-.adm-domain-chip:focus-visible {
+.adm-domain-chip:focus-visible,
+.adm-input:focus-visible,
+.adm-textarea:focus-visible {
   outline: 2px solid #e2be6d;
   outline-offset: 2px;
 }
@@ -998,6 +1402,23 @@ onBeforeUnmount(() => {
 .adm-btn-slate:hover:not(:disabled) {
   border-color: rgba(226, 190, 109, 0.48);
   background: linear-gradient(180deg, rgba(28, 52, 82, 0.96), rgba(16, 33, 55, 0.98));
+}
+
+.adm-btn-danger {
+  color: #fca5a5;
+  border: 1px solid rgba(248, 113, 113, 0.36);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.adm-btn-danger:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: rgba(248, 113, 113, 0.58);
+}
+
+.adm-btn-danger-solid {
+  color: #fff5f5;
+  border: 1px solid rgba(252, 165, 165, 0.55);
+  background: linear-gradient(180deg, #dc2626 0%, #b91c1c 100%);
 }
 
 .adm-btn-icon {
@@ -1151,6 +1572,11 @@ onBeforeUnmount(() => {
   gap: 20px;
 }
 
+.adm-section-stack {
+  display: grid;
+  gap: 18px;
+}
+
 .adm-topbar {
   display: flex;
   flex-wrap: wrap;
@@ -1164,9 +1590,9 @@ onBeforeUnmount(() => {
 .adm-topbar-title {
   margin: 6px 0 0;
   font-family: 'Cinzel', Georgia, serif;
-  font-size: clamp(1.35rem, 1.05rem + 1vw, 1.85rem);
+  font-size: clamp(1.3rem, 1rem + 1vw, 1.8rem);
   font-weight: 700;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.04em;
   color: #eef2f7;
   line-height: 1.2;
 }
@@ -1176,6 +1602,64 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
+}
+
+/* 2 Main Tabs */
+.adm-main-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 5px;
+  border-radius: 10px;
+  background: rgba(8, 19, 34, 0.85);
+  border: 1px solid rgba(226, 190, 109, 0.2);
+}
+
+.adm-main-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: #98a8bd;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 140ms ease, background-color 140ms ease, border-color 140ms ease;
+}
+
+.adm-main-tab:hover {
+  color: #eef2f7;
+}
+
+.adm-main-tab.is-active {
+  color: #eef2f7;
+  border-color: rgba(226, 190, 109, 0.48);
+  background: linear-gradient(180deg, rgba(226, 190, 109, 0.16), rgba(16, 34, 58, 0.96));
+}
+
+.adm-tab-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.74rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  background: rgba(152, 168, 189, 0.16);
+  color: #dbe4ef;
+}
+
+.adm-main-tab.is-active .adm-tab-count {
+  background: rgba(226, 190, 109, 0.22);
+  color: #e2be6d;
 }
 
 .adm-stats-grid {
@@ -1487,6 +1971,16 @@ onBeforeUnmount(() => {
   gap: 10px;
 }
 
+.adm-req-secondary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.adm-req-secondary .adm-btn {
+  flex: 1 1 0;
+}
+
 .adm-select {
   flex: 1 1 auto;
   min-width: 0;
@@ -1515,9 +2009,104 @@ onBeforeUnmount(() => {
   flex-shrink: 0;
 }
 
+/* Modal Form Styles */
+.adm-modal-form,
+.adm-delete-content {
+  display: grid;
+  gap: 14px;
+}
+
+.adm-field {
+  display: grid;
+  gap: 6px;
+}
+
+.adm-field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.adm-label-inline {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #eef2f7;
+}
+
+.adm-counter {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.74rem;
+  color: #98a8bd;
+}
+
+.adm-input,
+.adm-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(226, 190, 109, 0.24);
+  background: #081322;
+  color: #eef2f7;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+.adm-input {
+  min-height: 44px;
+}
+
+.adm-textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.adm-field-hint {
+  margin: 0;
+  font-size: 0.76rem;
+  color: #98a8bd;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.adm-form-error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.84rem;
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(248, 113, 113, 0.42);
+}
+
+.adm-delete-meta {
+  margin: 0;
+  font-size: 0.94rem;
+  color: #eef2f7;
+}
+
+.adm-delete-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #dbe4ef;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.adm-delete-warn {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  color: #f3cf7a;
+  background: rgba(226, 190, 109, 0.1);
+  border: 1px solid rgba(226, 190, 109, 0.34);
+  line-height: 1.5;
+}
+
 /* Skeleton & States */
 .adm-skeleton-card {
-  height: 210px;
+  height: 220px;
   border-radius: 10px;
   border: 1px solid rgba(152, 168, 189, 0.14);
   background: linear-gradient(
@@ -1678,6 +2267,14 @@ onBeforeUnmount(() => {
 
   .adm-topbar-actions .adm-btn {
     flex: 1 1 0;
+  }
+
+  .adm-main-tab {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.82rem;
+    padding: 8px 6px;
+    text-align: center;
   }
 
   .adm-req-card {
