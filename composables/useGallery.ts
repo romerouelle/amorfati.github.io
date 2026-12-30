@@ -42,6 +42,8 @@ export interface ConvertedGalleryImages {
 export interface UploadGalleryPayload {
   thumbBlob: Blob
   fullBlob: Blob
+  author: string
+  title: string
   width: number
   height: number
   website: string
@@ -269,8 +271,8 @@ export function useGallery() {
     const form = new FormData()
     form.append('thumb', payload.thumbBlob, 'thumb.webp')
     form.append('full', payload.fullBlob, 'full.webp')
-    // Silent fallback for live Worker validation (title.length >= 3)
-    form.append('title', 'Screenshot')
+    form.append('author', payload.author.trim())
+    form.append('title', payload.title.trim())
     form.append('width', String(payload.width))
     form.append('height', String(payload.height))
     form.append('website', payload.website)
