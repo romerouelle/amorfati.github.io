@@ -1,34 +1,34 @@
 {
   "wikiVersion": "2.10.0",
   "chronicle": "Chronicles // 36 Boss Exclusives & PvP Overhaul",
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "guidebookVersion": "2.1.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "4.4.0",
+  "resourcePackVersion": "4.5.0",
   "packages": [
     {
       "id": "java-lite",
       "name": "AMORFATI-Java-Lite.zip",
       "file": "downloads/AMORFATI-Java-Lite.zip",
-      "version": "4.4.0",
-      "sizeBytes": 6618116,
-      "sha1": "cd388d9d1f43023d9a25769799cef835a8989264",
-      "sha256": "9664d755efe013e4ac63e52478151dd54f6f6c6b1526c9d4e383b13d61147afc"
+      "version": "4.5.0",
+      "sizeBytes": 6631257,
+      "sha1": "99e37846104f113ce7454159717c002555f14fdb",
+      "sha256": "c18ae08f06d0cf1a43a5d353107f4794fc5fa28bed8cf6f9221b8bdcefe290ef"
     },
     {
       "id": "java-full",
       "name": "AMORFATI-Java-Full.zip",
       "file": "downloads/AMORFATI-Java-Full.zip",
-      "version": "4.4.0",
-      "sizeBytes": 14212653,
-      "sha1": "7ed48467bd32adb0fa08236ec36e721fae2d34a5",
-      "sha256": "7d2dc75a83749f7dc79f0fe93b63e1d4ab0995991b2ba24f453dc457922b43dd"
+      "version": "4.5.0",
+      "sizeBytes": 14225790,
+      "sha1": "26c9148e46ab25adf4c5d8521768f4b73285243e",
+      "sha256": "2e4000fc8a71bf9ade484aaf7ae57fe9d2a68157627b4cdcadbe5d60035e8917"
     },
     {
       "id": "bedrock-lite",
       "name": "AMORFATI-Bedrock-Lite.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Lite.zip",
-      "version": "4.4.0",
+      "version": "4.5.0",
       "sizeBytes": 252320,
       "sha1": "e5f3f55f1844af3703cba3abb5dd8f9abdc06a18",
       "sha256": "84c7b2a97d71fb4b364e75697ae403e3d47f634631f1d2dcc371b1fe1811d236",
@@ -41,7 +41,7 @@
       "id": "bedrock-full",
       "name": "AMORFATI-Bedrock-Full.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Full.zip",
-      "version": "4.4.0",
+      "version": "4.5.0",
       "sizeBytes": 2242812,
       "sha1": "b018adff912b74f80203357570f80bdfd83ed713",
       "sha256": "9cb019244663ce004926082755bf0b2b05774914e5c9c209c83fd4cd0b784534",
