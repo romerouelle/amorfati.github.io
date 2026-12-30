@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.5.1",
+    "version": "4.5.2",
     "updatedAt": "2026-12-31",
     "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Baik pemain Java maupun Bedrock cukup ketik /pack atau /packs di dalam game untuk memilih & memasang No Pack, Lite, atau Full secara otomatis (Bedrock memakai auto-delivery Geyser 2.12.2 dengan reconnect singkat ±2 detik). Unduhan manual ZIP/.mcpack di halaman ini (tersinkronisasi 1:1 dengan Google Drive) atau lewat /packs manual hanya sebagai opsi cadangan bila perangkat gagal memuat pack dari server.",
     "packages": [
@@ -73,11 +73,11 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.5.1",
+        "version": "4.5.2",
         "date": "2026-12-31",
-        "sizeBytes": 6632924,
-        "sha1": "7f835fa0b5415f482870d365663b1cfd2df1d263",
-        "sha256": "d7d1417af63a32e117244bd991ab8fda5b290205d68f74efda0f9b1ba617233e",
+        "sizeBytes": 6672536,
+        "sha1": "272ffebd50dd948e727ef15beb97c6e059851cfb",
+        "sha256": "ece2053bc513c6e58d3cfd0f70c7099e08b1cc47c69bf748f5d242b34330e5ec",
         "status": "AVAILABLE",
         "contents": [
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
@@ -102,11 +102,11 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.5.1",
+        "version": "4.5.2",
         "date": "2026-12-31",
-        "sizeBytes": 14227456,
-        "sha1": "a2f61c236aa38455e9b1e03f777c0bf4747186e0",
-        "sha256": "7b00010cd4d4a37fb0a9ccf10c3099175999ac8fe336bd46f829c47cfbfbea64",
+        "sizeBytes": 14267068,
+        "sha1": "be6be67e84ad8bda695604caa7dcb67235d9f3cd",
+        "sha256": "bf688a615c1bbc9d13620a5cf8d669a2e0fa4941cda85de376bda11f25dc498d",
         "status": "AVAILABLE",
         "contents": [
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
@@ -132,14 +132,14 @@
         "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-        "mcpackSizeBytes": 252320,
-        "mcpackSha1": "e5f3f55f1844af3703cba3abb5dd8f9abdc06a18",
-        "mcpackSha256": "84c7b2a97d71fb4b364e75697ae403e3d47f634631f1d2dcc371b1fe1811d236",
-        "version": "4.5.0",
+        "mcpackSizeBytes": 265013,
+        "mcpackSha1": "e7998fe9ae9efb6cdeeb8ac463f0a26cf4cac62b",
+        "mcpackSha256": "b5f90518652fb6fd2aac9d2e98059c4f18204a3805279cd152c76c33ccf89fec",
+        "version": "4.5.2",
         "date": "2026-12-31",
-        "sizeBytes": 252320,
-        "sha1": "e5f3f55f1844af3703cba3abb5dd8f9abdc06a18",
-        "sha256": "84c7b2a97d71fb4b364e75697ae403e3d47f634631f1d2dcc371b1fe1811d236",
+        "sizeBytes": 265013,
+        "sha1": "e7998fe9ae9efb6cdeeb8ac463f0a26cf4cac62b",
+        "sha256": "b5f90518652fb6fd2aac9d2e98059c4f18204a3805279cd152c76c33ccf89fec",
         "status": "AVAILABLE",
         "contents": [
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
@@ -160,14 +160,14 @@
         "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-        "mcpackSizeBytes": 2242812,
-        "mcpackSha1": "b018adff912b74f80203357570f80bdfd83ed713",
-        "mcpackSha256": "9cb019244663ce004926082755bf0b2b05774914e5c9c209c83fd4cd0b784534",
-        "version": "4.5.0",
+        "mcpackSizeBytes": 2255505,
+        "mcpackSha1": "fe644440526c5467b58f310be62c4c6dd7a1db3d",
+        "mcpackSha256": "0dce608d21cd9488a5e454a6d337e4476f3d6c846f4a1032ed73b3395ee2b92d",
+        "version": "4.5.2",
         "date": "2026-12-31",
-        "sizeBytes": 2242812,
-        "sha1": "b018adff912b74f80203357570f80bdfd83ed713",
-        "sha256": "9cb019244663ce004926082755bf0b2b05774914e5c9c209c83fd4cd0b784534",
+        "sizeBytes": 2255505,
+        "sha1": "fe644440526c5467b58f310be62c4c6dd7a1db3d",
+        "sha256": "0dce608d21cd9488a5e454a6d337e4476f3d6c846f4a1032ed73b3395ee2b92d",
         "status": "AVAILABLE",
         "contents": [
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
@@ -184,6 +184,14 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.5.2",
+        "date": "2026-12-31",
+        "notes": [
+          "Mengganti tampilan Ender Dragon dengan Magex's Better Ender Dragon di semua platform (Java OptiFine/EMF CEM dragon.jem + head_dragon.jem + emissive _e, tekstur Java Vanilla 256×256 & Bedrock 256×256 dengan orientasi sayap terverifikasi, serta dragon_egg statis 16×16).",
+          "EnderDragonModule memakai mode native (custom-model.enabled: false) sambil mempertahankan 1.5M HP, 5-Stage BossBar, Raid Abilities, & UUID Bedrock tetap."
+        ]
+      },
       {
         "version": "4.5.1",
         "date": "2026-12-31",
