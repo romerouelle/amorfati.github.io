@@ -234,7 +234,11 @@
           </section>
 
           <!-- Full Ranking Table -->
-          <div ref="tablePanelRef" class="chronicle-panel chronicle-panel-ornate overflow-hidden">
+          <div
+            v-if="!showPodium || tableEntries.length > 0"
+            ref="tablePanelRef"
+            class="chronicle-panel chronicle-panel-ornate overflow-hidden"
+          >
             <div v-if="!filteredEntries.length" class="p-8 text-center text-mist text-[0.9rem]">
               {{ t('leaderboard.emptyFiltered') }}
             </div>
@@ -252,10 +256,10 @@
                 <tbody>
                   <tr
                     v-for="(entry, idx) in paginatedEntries"
-                    :key="`row-${activeBoardId}-${entry.rank ?? (startIndex + idx + 1)}-${entry.name}`"
+                    :key="`row-${activeBoardId}-${entry.rank ?? (startIndex + idx + rankOffset + 1)}-${entry.name}`"
                   >
-                    <td class="font-mono font-semibold tabular-nums" :class="(entry.rank ?? (startIndex + idx + 1)) <= 3 ? 'text-amber-bright' : 'text-mist'">
-                      {{ entry.rank ?? (startIndex + idx + 1) }}
+                    <td class="font-mono font-semibold tabular-nums" :class="(entry.rank ?? (startIndex + idx + rankOffset + 1)) <= 3 ? 'text-amber-bright' : 'text-mist'">
+                      {{ entry.rank ?? (startIndex + idx + rankOffset + 1) }}
                     </td>
                     <td class="min-w-0">
                       <div class="flex items-center gap-3 min-w-0">
@@ -478,21 +482,29 @@ const podiumEntries = computed(() =>
   (activeBoard.value?.entries || []).slice(0, 3)
 )
 
-const totalItems = computed(() => filteredEntries.value.length)
+const tableEntries = computed(() =>
+  showPodium.value ? filteredEntries.value.slice(3) : filteredEntries.value
+)
+
+const totalItems = computed(() => tableEntries.value.length)
 const totalPages = computed(() => Math.max(1, Math.ceil(totalItems.value / PAGE_SIZE)))
 const startIndex = computed(() => (currentPage.value - 1) * PAGE_SIZE)
 const paginatedEntries = computed(() =>
-  filteredEntries.value.slice(startIndex.value, startIndex.value + PAGE_SIZE)
+  tableEntries.value.slice(startIndex.value, startIndex.value + PAGE_SIZE)
 )
-const rangeStart = computed(() => (totalItems.value === 0 ? 0 : startIndex.value + 1))
-const rangeEnd = computed(() => Math.min(startIndex.value + PAGE_SIZE, totalItems.value))
+const rankOffset = computed(() => (showPodium.value ? 3 : 0))
+const rangeStart = computed(() => (totalItems.value === 0 ? 0 : startIndex.value + rankOffset.value + 1))
+const rangeEnd = computed(() =>
+  totalItems.value === 0 ? 0 : startIndex.value + rankOffset.value + paginatedEntries.value.length
+)
 
 const paginationSummary = computed(() => {
   const unit = isPartyBoard.value ? t('leaderboard.unitParties') : t('leaderboard.unitPlayers')
+  const total = showPodium.value ? filteredEntries.value.length : totalItems.value
   return t('leaderboard.showingRange')
     .replace('{start}', String(rangeStart.value))
     .replace('{end}', String(rangeEnd.value))
-    .replace('{total}', String(totalItems.value))
+    .replace('{total}', String(total))
     .replace('{unit}', unit)
 })
 
