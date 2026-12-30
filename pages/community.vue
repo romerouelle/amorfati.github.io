@@ -87,6 +87,8 @@
           </NuxtLink>
         </ChronicleFrame>
       </div>
+
+      <CommunityModRequestsSection />
     </div>
   </div>
 </template>
