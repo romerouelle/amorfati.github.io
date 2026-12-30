@@ -1,4 +1,4 @@
-# AMORFATI Dual Resource Pack — Lite & Full (v4.5.2)
+# AMORFATI Dual Resource Pack — Lite & Full (v4.5.3)
 
 Server AMORFATI tidak lagi memaksa download Resource Pack saat join!
 Mode default adalah **No Pack (Vanilla)** tanpa kotak putih tofu `[]`. Baik pemain Java maupun Bedrock cukup mengetik **`/pack`** atau **`/packs`** di dalam game untuk memilih **No Pack**, **Lite**, atau **Full**.
@@ -7,16 +7,21 @@ Unduhan manual di bawah tersinkronisasi 1:1 dengan folder Google Drive resmi:
 - Java Folder: https://drive.google.com/drive/folders/1Dk0WFB412Mwc1MXvVIBpB3TZnLdok2bG?usp=drive_link
 - Bedrock Folder: https://drive.google.com/drive/folders/18M5Q-DfAq7lLI1Q1uqlZuH9pp9rDpn91?usp=drive_link
 
-## Perbandingan Paket v4.5.2
+## Perbandingan Paket v4.5.3 (Bedrock v4.5.2)
 
 | File | Platform | Ukuran | Isi Utama | SHA-1 |
 | --- | --- | --- | --- | --- |
-| AMORFATI-Java-Lite.zip | Java 1.21.11 – 26.4 | 6.36 MB (6672536 B) | Ringan: seluruh isi v4.5.1 + Magex's Better Ender Dragon (CEM OptiFine/EMF + emissive `_e`, tekstur Vanilla `256×256` & `dragon_egg` 3D). | `272ffebd50dd948e727ef15beb97c6e059851cfb` |
-| AMORFATI-Java-Full.zip | Java 1.21.11 – 26.4 | 13.61 MB (14267068 B) | Lengkap: seluruh isi Lite + armor 3D penuh, 6 jubah berpivot bahu dengan fisika interpolasi `ItemDisplay`, 19 Model & Animasi Boss 3D FMM, audio & efek penuh. | `be6be67e84ad8bda695604caa7dcb67235d9f3cd` |
+| AMORFATI-Java-Lite.zip | Java 1.21.11 – 26.4 | 6.36 MB (6665991 B) | Ringan: seluruh isi v4.5.2 + bingkai Ender Dragon **Enhanced Boss Bars** (`214×39` 1 glyph utuh, tanpa Wither/Raid) dengan 5-Stage Layered HP `182×5`. | `172b6dc8ff542dce1859abbd76745dde48d1f6ae` |
+| AMORFATI-Java-Full.zip | Java 1.21.11 – 26.4 | 13.60 MB (14260523 B) | Lengkap: seluruh isi Lite + armor 3D penuh, 6 jubah berpivot bahu dengan fisika interpolasi `ItemDisplay`, 19 Model & Animasi Boss 3D FMM, audio & efek penuh. | `d7dd7b4a90d4c3afe08702e23342e9b1b4390a34` |
 | AMORFATI-Bedrock-Lite.mcpack / .zip | Bedrock latest | 0.25 MB (265013 B) | Zero-Collision Core v4.5.2 (UUID terpisah dipertahankan): 38 attachable armor 3D, 6 jubah 3-segmen Molang, 54/54 ikon, Magex Ender Dragon `256×256` & `dragon_egg`. | `e7998fe9ae9efb6cdeeb8ac463f0a26cf4cac62b` |
 | AMORFATI-Bedrock-Full.mcpack / .zip | Bedrock latest | 2.15 MB (2255505 B) | Zero-Collision Core v4.5.2 (UUID asli dipertahankan): seluruh isi Lite + 19 Model & Animasi Boss 3D tanpa bentrok Geyser base. | `fe644440526c5467b58f310be62c4c6dd7a1db3d` |
 
-## Pembaruan Utama v4.5.2
+## Pembaruan Utama v4.5.3
+
+- **Enhanced Boss Bars × 5-Stage Ender Dragon BossBar (Java Lite & Full):** Menggabungkan bingkai asli `enderdragon.png` (`214×39`, 1 glyph utuh di bawah batas `256×256` tanpa split-half) dari Enhanced Boss Bars dengan fill kristal 5-Stage bergradasi cerah → gelap (`#76FBFF → #1EC8EA → #187FD1 → #4B2EAD → #59125A → Void`, `182×5` px). Tidak menyertakan bingkai Wither maupun Raid.
+- **Bedrock Tetap Stabil:** Kedua `.mcpack` Bedrock tetap di `v4.5.2` (Magex Ender Dragon `256×256`, UUID tetap).
+
+## Pembaruan Sebelumnya v4.5.2
 
 - **Magex's Better Ender Dragon (Java & Bedrock):** Mengganti model/tekstur Ender Dragon bawaan FMM ke **Magex's Better Ender Dragon** secara native (CEM `dragon.jem` / `head_dragon.jem` + emissive `dragon_e.png` untuk OptiFine/EMF, tekstur `256×256` remapped + orientasi sayap akurat untuk Java Vanilla & Bedrock, plus `dragon_egg` statis `16×16` tanpa `.mcmeta` rusak).
 - **UUID Bedrock Tetap:** Kedua `.mcpack` Bedrock mempertahankan UUID asli agar upgrade bersih tanpa bentrok cache.

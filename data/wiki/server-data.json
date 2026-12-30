@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.5.2",
+    "version": "4.5.3",
     "updatedAt": "2026-12-31",
     "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Baik pemain Java maupun Bedrock cukup ketik /pack atau /packs di dalam game untuk memilih & memasang No Pack, Lite, atau Full secara otomatis (Bedrock memakai auto-delivery Geyser 2.12.2 dengan reconnect singkat ±2 detik). Unduhan manual ZIP/.mcpack di halaman ini (tersinkronisasi 1:1 dengan Google Drive) atau lewat /packs manual hanya sebagai opsi cadangan bila perangkat gagal memuat pack dari server.",
     "packages": [
@@ -73,11 +73,11 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.5.2",
+        "version": "4.5.3",
         "date": "2026-12-31",
-        "sizeBytes": 6672536,
-        "sha1": "272ffebd50dd948e727ef15beb97c6e059851cfb",
-        "sha256": "ece2053bc513c6e58d3cfd0f70c7099e08b1cc47c69bf748f5d242b34330e5ec",
+        "sizeBytes": 6665991,
+        "sha1": "172b6dc8ff542dce1859abbd76745dde48d1f6ae",
+        "sha256": "212cb90db342e9d3fe60a4680e4b41b95be6900519d0a2642b22cb68ea8ad705",
         "status": "AVAILABLE",
         "contents": [
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
@@ -102,11 +102,11 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.5.2",
+        "version": "4.5.3",
         "date": "2026-12-31",
-        "sizeBytes": 14267068,
-        "sha1": "be6be67e84ad8bda695604caa7dcb67235d9f3cd",
-        "sha256": "bf688a615c1bbc9d13620a5cf8d669a2e0fa4941cda85de376bda11f25dc498d",
+        "sizeBytes": 14260523,
+        "sha1": "d7dd7b4a90d4c3afe08702e23342e9b1b4390a34",
+        "sha256": "6fc1c2cf7664c2ae0f061f50308ee4eb193f3ca6517fd3e667303e6314038d29",
         "status": "AVAILABLE",
         "contents": [
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
@@ -184,6 +184,14 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.5.3",
+        "date": "2026-12-31",
+        "notes": [
+          "Menggabungkan bingkai Ender Dragon Enhanced Boss Bars (214×39, 1 glyph utuh tanpa split-half) dengan fill kristal 5-Stage bergradasi cerah → gelap (#76FBFF → #1EC8EA → #187FD1 → #4B2EAD → #59125A → Void, 182×5 px) di Java Lite & Full.",
+          "Tidak menyertakan bingkai Wither maupun Raid; Bedrock Lite & Full tetap di v4.5.2 (UUID tetap)."
+        ]
+      },
       {
         "version": "4.5.2",
         "date": "2026-12-31",
