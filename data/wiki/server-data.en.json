@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.5.0",
+    "version": "4.5.1",
     "updatedAt": "2026-12-31",
     "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs in-game to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.12.2 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page (synced 1:1 with Google Drive) or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
     "packages": [
@@ -73,11 +73,11 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.5.0",
+        "version": "4.5.1",
         "date": "2026-12-31",
-        "sizeBytes": 6631257,
-        "sha1": "99e37846104f113ce7454159717c002555f14fdb",
-        "sha256": "c18ae08f06d0cf1a43a5d353107f4794fc5fa28bed8cf6f9221b8bdcefe290ef",
+        "sizeBytes": 6632924,
+        "sha1": "7f835fa0b5415f482870d365663b1cfd2df1d263",
+        "sha256": "d7d1417af63a32e117244bd991ab8fda5b290205d68f74efda0f9b1ba617233e",
         "status": "AVAILABLE",
         "contents": [
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
@@ -102,11 +102,11 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.5.0",
+        "version": "4.5.1",
         "date": "2026-12-31",
-        "sizeBytes": 14225790,
-        "sha1": "26c9148e46ab25adf4c5d8521768f4b73285243e",
-        "sha256": "2e4000fc8a71bf9ade484aaf7ae57fe9d2a68157627b4cdcadbe5d60035e8917",
+        "sizeBytes": 14227456,
+        "sha1": "a2f61c236aa38455e9b1e03f777c0bf4747186e0",
+        "sha256": "7b00010cd4d4a37fb0a9ccf10c3099175999ac8fe336bd46f829c47cfbfbea64",
         "status": "AVAILABLE",
         "contents": [
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
@@ -184,6 +184,14 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.5.1",
+        "date": "2026-12-31",
+        "notes": [
+          "Fix white [ ] tofu boxes on the Ender Dragon 5-Stage Boss Bar in Java Lite & Full: split base & front textures (480×88) into two 240×88 glyphs (U+E780/U+E78A and U+E789/U+E78B) and scaled fill_128 to 128×44 so all glyphs are <= 240 px (within Minecraft's 256×256 FontTexture limit).",
+          "Bedrock Lite & Full remain unchanged (v4.5.0, byte-identical to v4.4.0, UUIDs preserved)."
+        ]
+      },
       {
         "version": "4.5.0",
         "date": "2026-12-31",
