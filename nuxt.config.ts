@@ -67,6 +67,7 @@ export default defineNuxtConfig({
         '/about',
         '/leaderboard',
         '/gallery',
+        '/admin',
         '/wiki',
         '/wiki/datapacks',
         '/wiki/enchantments',
