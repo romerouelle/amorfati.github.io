@@ -1,5 +1,5 @@
 <template>
-  <div class="craft-card">
+  <div class="craft-card" :class="{ 'is-compact': compact }">
     <div class="craft-head">
       <span class="craft-label">{{ title || (isEn ? '3×3 Crafting Recipe' : 'Resep Crafting 3×3') }}</span>
       <span
@@ -104,6 +104,7 @@ const props = defineProps<{
   resultIcon?: string | null
   resultLabel?: string
   title?: string
+  compact?: boolean
 }>()
 
 const normalizedGrid = computed(() => {
@@ -194,10 +195,40 @@ function shortToken(raw: string): string {
 }
 .craft-stage {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: center;
   gap: 14px;
+}
+.craft-card.is-compact .craft-stage {
+  gap: 8px;
+}
+.craft-card.is-compact .craft-grid {
+  grid-template-columns: repeat(3, 44px);
+  grid-template-rows: repeat(3, 44px);
+  gap: 3px;
+  padding: 5px;
+}
+.craft-card.is-compact .craft-img {
+  width: 30px;
+  height: 30px;
+}
+.craft-card.is-compact .craft-result {
+  width: 54px;
+  height: 54px;
+}
+.craft-card.is-compact .craft-result img {
+  width: 36px;
+  height: 36px;
+}
+.craft-card.is-compact .craft-arrow svg {
+  width: 18px;
+  height: 18px;
+}
+@media (max-width: 480px) {
+  .craft-stage {
+    flex-wrap: wrap;
+  }
 }
 .craft-grid {
   display: grid;

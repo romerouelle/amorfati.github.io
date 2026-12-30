@@ -54,18 +54,14 @@
             </div>
           </template>
 
-          <!-- Custom 3D Blockbench Elements (horns, crowns, pauldrons, wings, capes) -->
+          <!-- Hierarchical Bedrock 3D Geo Trees (infinite depth via recursive BoneNode) -->
           <template v-if="showOrnaments">
-            <template v-for="el in activeOrnamentBoxes" :key="el.id">
-              <div class="box" :style="ornamentTransform(el)">
-                <div
-                  v-for="f in el.faces"
-                  :key="f.name"
-                  class="face pixelated"
-                  :style="texturedFaceStyle(el.w, el.h, el.d, f)"
-                />
-              </div>
-            </template>
+            <BoneNode
+              v-for="node in activeGeoTrees"
+              :key="node.id"
+              :node="node"
+              :scale="SCALE"
+            />
           </template>
         </div>
 
@@ -134,6 +130,7 @@
 </template>
 
 <script setup lang="ts">
+import { defineComponent, h } from 'vue'
 const { isEn } = useI18n()
 const { assetUrl } = useAssetUrl()
 
@@ -341,6 +338,8 @@ function buildVanillaBox(
 
 const activeArmorBoxes = computed(() => {
   if (!facesReady.value) return []
+  // On full Bedrock-geo replacement sets (MIT Dragon Priest), hide 64x32 overlays while 3D mesh is ON
+  if (props.entry.isFullGeoReplace && showOrnaments.value) return []
   const hImg = humanoidImg.value
   const lImg = leggingsImg.value
   const out: any[] = []
@@ -383,12 +382,49 @@ const activeArmorBoxes = computed(() => {
   return out.filter(Boolean)
 })
 
-function buildModelElements(model: any, anchorY: number, tag: string) {
-  if (!model?.elements || !bbImg.value) return []
-  const img = bbImg.value
-  const sx = img.naturalWidth / 16
-  const sy = img.naturalHeight / 16
-  const mapDir: Record<string, string> = {
+function cssRotFromBedrock(rot: number[] | null | undefined): string {
+  if (!rot || (Math.abs(rot[0]) < 1e-4 && Math.abs(rot[1]) < 1e-4 && Math.abs(rot[2]) < 1e-4)) {
+    return ''
+  }
+  // Unified Bedrock 1.12.0 Euler convention across ALL 11 armor designs:
+  // X & Z negate relative to RH Euler -> CSS (+X right, +Y down, +Z viewer):
+  // rx = -rot[0], ry = -rot[1], rz = +rot[2].
+  const ax = -rot[0]
+  const ay = -rot[1]
+  const az = rot[2]
+  const parts: string[] = []
+  if (Math.abs(az) > 1e-4) parts.push(`rotateZ(${az}deg)`)
+  if (Math.abs(ay) > 1e-4) parts.push(`rotateY(${ay}deg)`)
+  if (Math.abs(ax) > 1e-4) parts.push(`rotateX(${ax}deg)`)
+  return parts.join(' ')
+}
+
+function sliceBedrockCubeFaces(cube: any, img: HTMLImageElement, tw: number, th: number, tag: string) {
+  const sx = img.naturalWidth / tw
+  const sy = img.naturalHeight / th
+  const uv = cube.uv
+  if (Array.isArray(uv)) {
+    const [u, v] = uv
+    const bw = Math.floor(cube.size[0])
+    const bh = Math.floor(cube.size[1])
+    const bd = Math.floor(cube.size[2])
+    const m = Boolean(cube.mirror)
+    const raw: Array<[string, number, number, number, number, boolean]> = [
+      ['front', u + bd, v + bd, bw, bh, m],
+      ['back', u + 2 * bd + bw, v + bd, bw, bh, m],
+      ['right', m ? u + bd + bw : u, v + bd, bd, bh, m],
+      ['left', m ? u : u + bd + bw, v + bd, bd, bh, m],
+      ['top', u + bd, v, bw, bd, m],
+      ['bottom', u + bd + bw, v, bw, bd, m]
+    ]
+    return raw
+      .filter(([, , , rw, rh]) => rw > 0 && rh > 0)
+      .map(([name, rx, ry, rw, rh, flip]) => ({
+        name,
+        url: sliceCanvas(img, rx * sx, ry * sy, rw * sx, rh * sy, flip, `${tag}-box`)
+      }))
+  }
+  const dirMap: Record<string, string> = {
     north: 'front',
     south: 'back',
     west: 'right',
@@ -396,58 +432,109 @@ function buildModelElements(model: any, anchorY: number, tag: string) {
     up: 'top',
     down: 'bottom'
   }
-  return model.elements.map((el: any, idx: number) => {
-    const [x1, y1, z1] = el.from
-    const [x2, y2, z2] = el.to
-    const w = Math.max(0.2, x2 - x1)
-    const h = Math.max(0.2, y2 - y1)
-    const d = Math.max(0.2, z2 - z1)
-    const cx = (x1 + x2) / 2 - 8
-    const cy = -((y1 + y2) / 2 - 8) + anchorY
-    const cz = -((z1 + z2) / 2 - 8)
-    const rot = el.rotation || null
-    let rOriginX = 0
-    let rOriginY = 0
-    let rOriginZ = 0
-    if (rot?.origin) {
-      rOriginX = (rot.origin[0] - 8 - cx) * SCALE
-      rOriginY = (-(rot.origin[1] - 8) + anchorY - cy) * SCALE
-      rOriginZ = (-(rot.origin[2] - 8) - cz) * SCALE
-    }
-    const faces = Object.entries(el.faces || {}).map(([mcDir, fData]: [string, any]) => {
-      const [u1, v1, u2, v2] = fData.uv || [0, 0, 1, 1]
-      return {
-        name: mapDir[mcDir] || 'front',
-        url: sliceCanvas(img, u1 * sx, v1 * sy, Math.max(0.5, u2 - u1) * sx, Math.max(0.5, v2 - v1) * sy, false, `${tag}-${idx}`)
-      }
-    })
+  return Object.entries(uv || {}).map(([bDir, f]: [string, any]) => {
+    const [ru, rv] = f.uv || [0, 0]
+    const [rw, rh] = f.uv_size || [0, 0]
     return {
-      id: `${tag}-${idx}`,
-      cx,
-      cy,
-      cz,
+      name: dirMap[bDir] || 'front',
+      url: rw > 0 && rh > 0 ? sliceCanvas(img, ru * sx, rv * sy, rw * sx, rh * sy, false, `${tag}-${bDir}`) : ''
+    }
+  }).filter((f) => Boolean(f.url))
+}
+
+const capeTime = ref(0)
+
+const hasArticulatedCape = computed(() => {
+  const chestBones = props.entry?.geo3d?.chest?.bones || []
+  return chestBones.some((b: any) => b.name === 'cape_upper' || b.name === 'cape_mid' || b.name === 'cape_lower')
+})
+
+function buildGeoSlotTree(geoData: any, slotTag: string) {
+  if (!geoData?.bones?.length || !bbImg.value) return []
+  const img = bbImg.value
+  const [tw, th] = geoData.textureSize || [128, 128]
+  const ct = hasArticulatedCape.value ? capeTime.value : 0
+
+  const makeCube = (cube: any, idx: number, boneKey: string) => {
+    const inf = Number(cube.inflate || 0)
+    const w = Math.max(0.08, Number(cube.size[0]) + inf * 2)
+    const h = Math.max(0.08, Number(cube.size[1]) + inf * 2)
+    const d = Math.max(0.08, Number(cube.size[2]) + inf * 2)
+    const cx = Number(cube.origin[0]) + Number(cube.size[0]) / 2
+    const cy = 16 - (Number(cube.origin[1]) + Number(cube.size[1]) / 2)
+    const cz = -(Number(cube.origin[2]) + Number(cube.size[2]) / 2)
+    const base = `translate3d(${(cx - w / 2) * SCALE}px, ${(cy - h / 2) * SCALE}px, ${cz * SCALE}px)`
+    const rotStr = cssRotFromBedrock(cube.rotation)
+    const style: Record<string, string> = {
+      width: `${w * SCALE}px`,
+      height: `${h * SCALE}px`,
+      transform: rotStr ? `${base} ${rotStr}` : base
+    }
+    if (rotStr && cube.pivot) {
+      const px = (Number(cube.pivot[0]) - cx) * SCALE
+      const py = (16 - Number(cube.pivot[1]) - cy) * SCALE
+      const pz = (-Number(cube.pivot[2]) - cz) * SCALE
+      style.transformOrigin = `${(w * SCALE) / 2 + px}px ${(h * SCALE) / 2 + py}px ${pz}px`
+    }
+    return {
+      id: `${boneKey}-c${idx}`,
       w,
       h,
       d,
-      rot,
-      rOriginX,
-      rOriginY,
-      rOriginZ,
-      faces
+      style,
+      faces: sliceBedrockCubeFaces(cube, img, tw, th, `${boneKey}-c${idx}`)
     }
-  })
+  }
+
+  const byParent = new Map<string, any[]>()
+  for (const b of geoData.bones) {
+    const pk = b.parent || '__ROOT__'
+    if (!byParent.has(pk)) byParent.set(pk, [])
+    byParent.get(pk)!.push(b)
+  }
+
+  const buildNode = (b: any, depth: number): any => {
+    const nodeKey = `${slotTag}-${b.name}`
+    let rot = b.rotation ? [Number(b.rotation[0] || 0), Number(b.rotation[1] || 0), Number(b.rotation[2] || 0)] : [0, 0, 0]
+    if (ct > 0) {
+      if (b.name === 'cape_upper') rot = [rot[0] + 2.5 + Math.sin(ct * 2.2) * 2.5, rot[1], rot[2] + Math.sin(ct * 1.4) * 1.0]
+      else if (b.name === 'cape_mid') rot = [rot[0] + Math.sin(ct * 2.2 - 0.9) * 3.8, rot[1], rot[2]]
+      else if (b.name === 'cape_lower') rot = [rot[0] + Math.sin(ct * 2.2 - 1.8) * 5.2, rot[1], rot[2]]
+    }
+    const rotStr = cssRotFromBedrock(rot)
+    const piv = b.pivot || [0, 0, 0]
+    const style: Record<string, string> = {}
+    if (rotStr) {
+      style.transform = rotStr
+      style.transformOrigin = `${Number(piv[0]) * SCALE}px ${(16 - Number(piv[1])) * SCALE}px ${-Number(piv[2]) * SCALE}px`
+    }
+    const kids = depth < 24 ? (byParent.get(b.name) || []).map((k: any) => buildNode(k, depth + 1)) : []
+    return {
+      id: nodeKey,
+      style,
+      cubes: (b.cubes || []).map((c: any, i: number) => makeCube(c, i, nodeKey)),
+      children: kids
+    }
+  }
+
+  return (byParent.get('__ROOT__') || []).map((rootBone: any) => buildNode(rootBone, 0))
 }
 
-const activeOrnamentBoxes = computed(() => {
-  if (!facesReady.value || !bbImg.value) return []
+const activeGeoTrees = computed(() => {
+  if (!facesReady.value || !bbImg.value || !props.entry.geo3d) return []
   const list: any[] = []
-  if (showHelm.value && hasVisibleSlot('HELMET') && props.entry.models3d?.helm) {
-    // Skip duplicate outer skull cube (index 0) when humanoid helm already renders cleanly
-    const helmEls = buildModelElements(props.entry.models3d.helm, -12, `${props.entry.id}-mh`)
-    list.push(...helmEls.slice(helmEls.length > 1 ? 1 : 0))
+  const g = props.entry.geo3d
+  if (showHelm.value && hasVisibleSlot('HELMET') && g.helm) {
+    list.push(...buildGeoSlotTree(g.helm, `${props.entry.id}-gh`))
   }
-  if (showChest.value && hasVisibleSlot('CHESTPLATE') && props.entry.models3d?.torso) {
-    list.push(...buildModelElements(props.entry.models3d.torso, -2, `${props.entry.id}-mt`))
+  if (showChest.value && hasVisibleSlot('CHESTPLATE') && g.chest) {
+    list.push(...buildGeoSlotTree(g.chest, `${props.entry.id}-gc`))
+  }
+  if (showLegs.value && hasVisibleSlot('LEGGINGS') && g.legs) {
+    list.push(...buildGeoSlotTree(g.legs, `${props.entry.id}-gl`))
+  }
+  if (showBoots.value && hasVisibleSlot('BOOTS') && g.boots) {
+    list.push(...buildGeoSlotTree(g.boots, `${props.entry.id}-gb`))
   }
   return list
 })
@@ -459,6 +546,32 @@ function boxStyle(b: { x: number; y: number; z: number; w: number; h: number; d:
     transform: `translate3d(${(b.x - b.w / 2) * SCALE}px, ${(b.y - b.h / 2) * SCALE}px, ${b.z * SCALE}px)`
   }
 }
+
+const BoneNode = defineComponent({
+  name: 'ArmorBoneNode',
+  props: {
+    node: { type: Object, required: true },
+    scale: { type: Number, required: true }
+  },
+  setup(p) {
+    return () => h('div', { class: 'bone-node', style: p.node.style }, [
+      ...(p.node.cubes || []).map((c: any) =>
+        h('div', { key: c.id, class: 'box', style: c.style },
+          (c.faces || []).map((f: any) =>
+            h('div', {
+              key: f.name,
+              class: 'face pixelated',
+              style: texturedFaceStyle(c.w, c.h, c.d, f)
+            })
+          )
+        )
+      ),
+      ...(p.node.children || []).map((ch: any) =>
+        h(BoneNode, { key: ch.id, node: ch, scale: p.scale })
+      )
+    ])
+  }
+})
 
 function ornamentTransform(el: any) {
   let rotStr = ''
@@ -511,6 +624,9 @@ function tick(ts: number) {
   lastTs = ts
   if (autoSpin.value && !dragging.value) {
     yaw.value = (yaw.value + dt * 0.025) % 360
+  }
+  if (hasArticulatedCape.value) {
+    capeTime.value += dt * 0.001
   }
   rafId = requestAnimationFrame(tick)
 }
@@ -603,9 +719,14 @@ onBeforeUnmount(() => {
   background: radial-gradient(circle, rgba(212, 175, 55, 0.14), rgba(85, 199, 217, 0.05) 55%, transparent 72%);
   pointer-events: none;
 }
-.box {
+.box,
+.bone-node {
   position: absolute;
   transform-style: preserve-3d;
+}
+.bone-node {
+  width: 0;
+  height: 0;
 }
 .face {
   position: absolute;

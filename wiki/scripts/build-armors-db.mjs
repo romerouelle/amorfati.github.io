@@ -7,17 +7,28 @@ const WEB_ROOT = process.cwd()
 const ARMOR_ROOT = 'C:/Users/ASUS/.gemini/antigravity/scratch/AmorfatiArmor'
 const RES_ROOT = path.join(ARMOR_ROOT, 'src/main/resources')
 const RP_ZIP = path.join(ARMOR_ROOT, 'build/rp/AmorfatiArmor-RP-Java.zip')
+const RP_BEDROCK = path.join(ARMOR_ROOT, 'build/rp/AmorfatiArmor-RP-Bedrock.mcpack')
 const PREVIEWS_SRC = path.join(ARMOR_ROOT, 'build/rp/previews')
+const MIT_FULL_GEO_SETS = new Set(['ignis_dragon', 'void_dragon', 'frost_dragon'])
 
 const PUBLIC_ARMORS = path.join(WEB_ROOT, 'public/wiki/assets/armors')
 const OUT_DB = path.join(WEB_ROOT, 'data/wiki/armors-db.json')
 
 // 1. Clean & create target directories
 fs.rmSync(PUBLIC_ARMORS, { recursive: true, force: true })
-for (const sub of ['humanoid', 'humanoid_leggings', 'items', 'previews']) {
+for (const sub of ['humanoid', 'humanoid_leggings', 'items', 'previews', 'vanilla']) {
   fs.mkdirSync(path.join(PUBLIC_ARMORS, sub), { recursive: true })
 }
 fs.mkdirSync(path.dirname(OUT_DB), { recursive: true })
+
+// 1b. Extract & render all 59 real MC 26.3 vanilla recipe/forge/repair icons
+const EXTRACT_VANILLA_PS1 = path.join(WEB_ROOT, 'wiki/scripts/extract-vanilla-icons.ps1')
+execFileSync('powershell.exe', [
+  '-NoProfile',
+  '-ExecutionPolicy', 'Bypass',
+  '-File', EXTRACT_VANILLA_PS1,
+  '-OutDir', path.join(PUBLIC_ARMORS, 'vanilla')
+], { stdio: 'inherit' })
 
 // 2. Copy preview sheets
 for (const f of ['3d_silhouettes_preview.png', 'armor_layers_sheet.png', 'icons_sheet.png']) {
@@ -28,13 +39,73 @@ for (const f of ['3d_silhouettes_preview.png', 'armor_layers_sheet.png', 'icons_
 
 // 3. Extract PNG textures & 3D model JSONs from AmorfatiArmor-RP-Java.zip via PowerShell ZipFile
 const tmpExtract = path.join(WEB_ROOT, '.cache_armor_rp_extract')
+const tmpBedrock = path.join(WEB_ROOT, '.cache_armor_bedrock_extract')
 fs.rmSync(tmpExtract, { recursive: true, force: true })
+fs.rmSync(tmpBedrock, { recursive: true, force: true })
 fs.mkdirSync(tmpExtract, { recursive: true })
+fs.mkdirSync(tmpBedrock, { recursive: true })
 execFileSync('powershell.exe', [
   '-NoProfile',
   '-Command',
-  `Add-Type -AssemblyName System.IO.Compression.FileSystem; [System.IO.Compression.ZipFile]::ExtractToDirectory('${RP_ZIP.replace(/\//g, '\\')}', '${tmpExtract.replace(/\//g, '\\')}')`
+  `Add-Type -AssemblyName System.IO.Compression.FileSystem; [System.IO.Compression.ZipFile]::ExtractToDirectory('${RP_ZIP.replace(/\//g, '\\')}', '${tmpExtract.replace(/\//g, '\\')}'); [System.IO.Compression.ZipFile]::ExtractToDirectory('${RP_BEDROCK.replace(/\//g, '\\')}', '${tmpBedrock.replace(/\//g, '\\')}')`
 ])
+
+const readBedrockGeo = (pieceId, isFullGeoReplace) => {
+  if (!pieceId) return null
+  const p = path.join(tmpBedrock, 'models/entity', `amorfatiarmor_${pieceId}.geo.json`)
+  if (!fs.existsSync(p)) return null
+  const raw = JSON.parse(fs.readFileSync(p, 'utf8'))
+  const g = raw?.['minecraft:geometry']?.[0]
+  if (!g || !Array.isArray(g.bones)) return null
+
+  const filteredBones = g.bones.map((b) => {
+    const rawCubes = Array.isArray(b.cubes) ? b.cubes : []
+    const cubes = isFullGeoReplace
+      ? rawCubes
+      : rawCubes.filter((c) => {
+          // Drop duplicate base 64x32 armor shells (already rendered by activeArmorBoxes)
+          // while KEEPING all dilated upper shells (uv[1] >= 64) and ALL 3D ornaments!
+          if (Array.isArray(c.uv) && c.uv[1] < 64 && Number(c.inflate || 0) <= 0.6) {
+            return false
+          }
+          return true
+        })
+    return {
+      name: b.name,
+      parent: b.parent || null,
+      pivot: b.pivot || [0, 0, 0],
+      rotation: b.rotation || null,
+      cubes: cubes.map((c) => ({
+        origin: c.origin,
+        size: c.size,
+        inflate: Number(c.inflate || 0),
+        pivot: c.pivot || null,
+        rotation: c.rotation || null,
+        mirror: Boolean(c.mirror),
+        uv: c.uv
+      }))
+    }
+  })
+
+  // Prune empty leaf bones (keep bones with cubes + their ancestor chain)
+  const byName = new Map(filteredBones.map((b) => [b.name, b]))
+  const keep = new Set()
+  for (const b of filteredBones) {
+    if (b.cubes.length === 0) continue
+    let cur = b
+    let guard = 0
+    while (cur && guard++ < 32) {
+      keep.add(cur.name)
+      cur = cur.parent ? byName.get(cur.parent) : null
+    }
+  }
+  const bones = filteredBones.filter((b) => keep.has(b.name))
+  if (bones.length === 0) return null
+  return {
+    textureSize: [g.description?.texture_width || 128, g.description?.texture_height || 128],
+    bones
+  }
+}
 
 const rpAssets = path.join(tmpExtract, 'assets/amorfatiarmor')
 const copyPngDir = (srcRel, dstSub) => {
@@ -93,6 +164,21 @@ const customIconIds = new Set(
     .filter((f) => f.endsWith('.png'))
     .map((f) => f.replace(/\.png$/, ''))
 )
+const vanillaIconIds = new Set(
+  fs.readdirSync(path.join(PUBLIC_ARMORS, 'vanilla'))
+    .filter((f) => f.endsWith('.png'))
+    .map((f) => f.replace(/\.png$/, ''))
+)
+
+const resolveMaterialIcon = (id, isCustom, contextLabel) => {
+  const lowId = String(id || '').replace(/^custom:/, '').toLowerCase()
+  if (isCustom) {
+    if (customIconIds.has(lowId)) return `wiki/assets/armors/items/${lowId}.png`
+  } else {
+    if (vanillaIconIds.has(lowId)) return `wiki/assets/armors/vanilla/${lowId}.png`
+  }
+  throw new Error(`Missing icon for ${contextLabel}: ${isCustom ? 'custom:' : ''}${lowId}`)
+}
 
 const customItemDisplayMap = new Map()
 for (const [id, m] of Object.entries(materialsYml)) {
@@ -118,7 +204,7 @@ const parseGridSlot = (rawSlot) => {
     amount = Math.max(1, Number.parseInt(amtPart, 10) || 1)
   }
   const lowId = rest.toLowerCase()
-  const icon = isCustom && customIconIds.has(lowId) ? `wiki/assets/armors/items/${lowId}.png` : null
+  const icon = resolveMaterialIcon(lowId, isCustom, 'recipe slot')
   const label = isCustom ? (customItemDisplayMap.get(lowId) || titleCase(lowId)) : titleCase(rest)
   return {
     id: isCustom ? `custom:${lowId}` : rest,
@@ -417,7 +503,8 @@ const mapPiece = (id, p) => {
       material: rr.material,
       label: titleCase(rr.material),
       custom: Boolean(rr.custom),
-      restorePct: Math.round(Number(rr['restore-fraction'] || 0) * 100)
+      restorePct: Math.round(Number(rr['restore-fraction'] || 0) * 100),
+      icon: resolveMaterialIcon(rr.material, Boolean(rr.custom), `repair rule (${id})`)
     })),
     lore: p.lore || [],
     recipe
@@ -491,6 +578,13 @@ for (const setId of SET_ORDER) {
       helm: readModel3d(`${setId}_helm`),
       torso: readModel3d(`${setId}_torso`)
     },
+    isFullGeoReplace: MIT_FULL_GEO_SETS.has(setId),
+    geo3d: {
+      helm: readBedrockGeo(`${setId}_helm`, MIT_FULL_GEO_SETS.has(setId)),
+      chest: readBedrockGeo(`${setId}_chestplate`, MIT_FULL_GEO_SETS.has(setId)),
+      legs: readBedrockGeo(`${setId}_leggings`, MIT_FULL_GEO_SETS.has(setId)),
+      boots: readBedrockGeo(`${setId}_boots`, MIT_FULL_GEO_SETS.has(setId))
+    },
     pieces,
     ...meta
   })
@@ -535,6 +629,13 @@ for (const aid of STANDALONE_ORDER) {
       helm: isHelm ? readModel3d(aid) : null,
       torso: null
     },
+    isFullGeoReplace: false,
+    geo3d: {
+      helm: piece.slot === 'HELMET' ? readBedrockGeo(aid, false) : null,
+      chest: piece.slot === 'CHESTPLATE' ? readBedrockGeo(aid, false) : null,
+      legs: piece.slot === 'LEGGINGS' ? readBedrockGeo(aid, false) : null,
+      boots: piece.slot === 'BOOTS' ? readBedrockGeo(aid, false) : null
+    },
     pieces: [piece],
     ...meta
   })
@@ -572,7 +673,7 @@ const forgeLevels = Object.entries(configYml.forge.levels).map(([lv, d]) => ({
     label: m.custom ? (customItemDisplayMap.get(m.id) || titleCase(m.id)) : titleCase(m.id),
     custom: Boolean(m.custom),
     amount: Number(m.amount || 1),
-    icon: m.custom && customIconIds.has(m.id) ? `wiki/assets/armors/items/${m.id}.png` : null
+    icon: resolveMaterialIcon(m.id, Boolean(m.custom), `forge lv${lv}`)
   }))
 }))
 
@@ -659,5 +760,6 @@ const db = {
 
 fs.writeFileSync(OUT_DB, JSON.stringify(db, null, 2), 'utf8')
 fs.rmSync(tmpExtract, { recursive: true, force: true })
+fs.rmSync(tmpBedrock, { recursive: true, force: true })
 
 console.log(`Generated ${OUT_DB}: sets=${db.meta.fullSets}, standalone=${db.meta.standaloneRelics}, pieces=${db.meta.totalPieces}, recipes=${db.meta.totalRecipes}, customIcons=${customIconIds.size}`)

@@ -296,9 +296,23 @@
                   </li>
                 </ul>
                 <p v-else class="text-[0.8rem] text-mist">{{ locText(e.counterNote) }}</p>
-                <div class="mt-2 pt-2 border-t border-[rgba(212,175,55,0.12)] text-[0.78rem] text-mist">
+                <div class="mt-2 pt-2 border-t border-[rgba(212,175,55,0.12)] text-[0.78rem] text-mist flex flex-wrap items-center gap-x-2 gap-y-1">
                   <strong class="text-ivory">Repair:</strong>
-                  {{ e.repairRules.map((r) => `${r.label} (${r.restorePct}%)`).join(' / ') }}
+                  <span
+                    v-for="(r, rIdx) in e.repairRules"
+                    :key="r.material"
+                    class="inline-flex items-center gap-1"
+                  >
+                    <img
+                      v-if="r.icon"
+                      :src="assetUrl(r.icon)"
+                      :alt="r.label"
+                      width="16"
+                      height="16"
+                      class="pixelated shrink-0"
+                    />
+                    <span>{{ r.label }} ({{ r.restorePct }}%)<span v-if="rIdx < e.repairRules.length - 1"> /</span></span>
+                  </span>
                 </div>
               </div>
             </div>
@@ -423,8 +437,19 @@
                 <td class="font-mono text-[#34D399]">{{ lv.successRatePct }}%</td>
                 <td class="font-mono">{{ lv.pityAfter }}×</td>
                 <td class="text-[0.78rem]">
-                  <span v-for="(m, idx) in lv.materials" :key="m.id">
-                    <span class="font-mono text-amber-light">{{ m.amount }}×</span> {{ m.label }}<span v-if="idx < lv.materials.length - 1">, </span>
+                  <span class="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                    <span v-for="m in lv.materials" :key="m.id" class="inline-flex items-center gap-1">
+                      <img
+                        v-if="m.icon"
+                        :src="assetUrl(m.icon)"
+                        :alt="m.label"
+                        width="16"
+                        height="16"
+                        class="pixelated shrink-0"
+                      />
+                      <span class="font-mono text-amber-light">{{ m.amount }}×</span>
+                      <span>{{ m.label }}</span>
+                    </span>
                   </span>
                 </td>
                 <td class="font-mono">${{ formatNum(vaultCosts.MASTERWORK[lv.level - 1]) }}</td>
@@ -448,6 +473,7 @@
               :result-icon="c.icon"
               :result-label="c.displayName"
               :title="`${c.displayName}${c.prerequisite ? ' → ' + c.prerequisite : ''}`"
+              :compact="true"
             />
           </div>
         </div>
