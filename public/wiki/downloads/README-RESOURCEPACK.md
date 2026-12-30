@@ -11,10 +11,10 @@ Unduhan manual di bawah tersinkronisasi 1:1 dengan folder Google Drive resmi:
 
 | File | Platform | Ukuran | Isi Utama | SHA-1 |
 | --- | --- | --- | --- | --- |
-| AMORFATI-Java-Lite.zip | Java 1.21.11 – 26.4 | 6.31 MB (6617732 B) | Ringan: seluruh isi v4.3.4 + AmorfatiArmor (9 set + 2 relic + 16 material/crystal/shard), 11 helm kubus 64×32 ringan di kepala (ikon 2D di GUI), tanpa model torso/cape 3D berat. | `ca6402db3320d5d9cdf7acaa2fd4dfe60df8b99b` |
-| AMORFATI-Java-Full.zip | Java 1.21.11 – 26.4 | 13.55 MB (14213142 B) | Lengkap: seluruh isi Lite + armor 3D penuh, 6 jubah berpivot bahu dengan fisika interpolasi `ItemDisplay`, 19 Model & Animasi Boss 3D FMM, audio & efek penuh. | `9db36749fa12c126830cdd55775c1ac24434957f` |
-| AMORFATI-Bedrock-Lite.mcpack / .zip | Bedrock latest | 0.24 MB (252089 B) | Zero-Collision Core (UUID terpisah): seluruh isi v4.3.4 + 38 attachable armor 3D (rotasi 1.12.0 akurat), 6 jubah 3-segmen animasi Molang, 54/54 ikon item kustom. | `311ab2d1fde2837ab74273cc2bd2425adfd34dc3` |
-| AMORFATI-Bedrock-Full.mcpack / .zip | Bedrock latest | 2.14 MB (2242581 B) | Zero-Collision Core (UUID asli dipertahankan): seluruh isi Lite + 19 Model & Animasi Boss 3D tanpa bentrok Geyser base. | `bc7f48528a904f84f9e149dd4da002489069e51b` |
+| AMORFATI-Java-Lite.zip | Java 1.21.11 – 26.4 | 6.31 MB (6618116 B) | Ringan: seluruh isi v4.3.4 + AmorfatiArmor (9 set + 2 relic + 16 material/crystal/shard), 11 helm kubus 64×32 ringan di kepala (ikon 2D di GUI), tanpa model torso/cape 3D berat. | `cd388d9d1f43023d9a25769799cef835a8989264` |
+| AMORFATI-Java-Full.zip | Java 1.21.11 – 26.4 | 13.55 MB (14212653 B) | Lengkap: seluruh isi Lite + armor 3D penuh, 6 jubah berpivot bahu dengan fisika interpolasi `ItemDisplay`, 19 Model & Animasi Boss 3D FMM, audio & efek penuh. | `7ed48467bd32adb0fa08236ec36e721fae2d34a5` |
+| AMORFATI-Bedrock-Lite.mcpack / .zip | Bedrock latest | 0.24 MB (252320 B) | Zero-Collision Core (UUID terpisah): seluruh isi v4.3.4 + 38 attachable armor 3D (rotasi 1.12.0 akurat), 6 jubah 3-segmen animasi Molang, 54/54 ikon item kustom. | `e5f3f55f1844af3703cba3abb5dd8f9abdc06a18` |
+| AMORFATI-Bedrock-Full.mcpack / .zip | Bedrock latest | 2.14 MB (2242812 B) | Zero-Collision Core (UUID asli dipertahankan): seluruh isi Lite + 19 Model & Animasi Boss 3D tanpa bentrok Geyser base. | `b018adff912b74f80203357570f80bdfd83ed713` |
 
 ## Pembaruan Utama v4.4.0
 
