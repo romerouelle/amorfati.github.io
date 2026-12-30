@@ -61,6 +61,7 @@
               :key="node.id"
               :node="node"
               :scale="SCALE"
+              :cape-time="hasArticulatedCape ? capeTime : 0"
             />
           </template>
         </div>
@@ -453,7 +454,6 @@ function buildGeoSlotTree(geoData: any, slotTag: string) {
   if (!geoData?.bones?.length || !bbImg.value) return []
   const img = bbImg.value
   const [tw, th] = geoData.textureSize || [128, 128]
-  const ct = hasArticulatedCape.value ? capeTime.value : 0
 
   const makeCube = (cube: any, idx: number, boneKey: string) => {
     const inf = Number(cube.inflate || 0)
@@ -495,22 +495,25 @@ function buildGeoSlotTree(geoData: any, slotTag: string) {
 
   const buildNode = (b: any, depth: number): any => {
     const nodeKey = `${slotTag}-${b.name}`
-    let rot = b.rotation ? [Number(b.rotation[0] || 0), Number(b.rotation[1] || 0), Number(b.rotation[2] || 0)] : [0, 0, 0]
-    if (ct > 0) {
-      if (b.name === 'cape_upper') rot = [rot[0] + 2.5 + Math.sin(ct * 2.2) * 2.5, rot[1], rot[2] + Math.sin(ct * 1.4) * 1.0]
-      else if (b.name === 'cape_mid') rot = [rot[0] + Math.sin(ct * 2.2 - 0.9) * 3.8, rot[1], rot[2]]
-      else if (b.name === 'cape_lower') rot = [rot[0] + Math.sin(ct * 2.2 - 1.8) * 5.2, rot[1], rot[2]]
-    }
-    const rotStr = cssRotFromBedrock(rot)
+    const baseRot = b.rotation ? [Number(b.rotation[0] || 0), Number(b.rotation[1] || 0), Number(b.rotation[2] || 0)] : [0, 0, 0]
+    const rotStr = cssRotFromBedrock(baseRot)
     const piv = b.pivot || [0, 0, 0]
+    const pivotOrigin = `${Number(piv[0]) * SCALE}px ${(16 - Number(piv[1])) * SCALE}px ${-Number(piv[2]) * SCALE}px`
     const style: Record<string, string> = {}
     if (rotStr) {
       style.transform = rotStr
-      style.transformOrigin = `${Number(piv[0]) * SCALE}px ${(16 - Number(piv[1])) * SCALE}px ${-Number(piv[2]) * SCALE}px`
+      style.transformOrigin = pivotOrigin
     }
     const kids = depth < 24 ? (byParent.get(b.name) || []).map((k: any) => buildNode(k, depth + 1)) : []
+    const isCapeBone = b.name === 'cape_upper' || b.name === 'cape_mid' || b.name === 'cape_lower'
+    const hasCapeDescendant = kids.some((k: any) => k.isCapeBone || k.hasCapeDescendant)
     return {
       id: nodeKey,
+      name: b.name,
+      baseRot,
+      pivotOrigin,
+      isCapeBone,
+      hasCapeDescendant,
       style,
       cubes: (b.cubes || []).map((c: any, i: number) => makeCube(c, i, nodeKey)),
       children: kids
@@ -551,25 +554,43 @@ const BoneNode = defineComponent({
   name: 'ArmorBoneNode',
   props: {
     node: { type: Object, required: true },
-    scale: { type: Number, required: true }
+    scale: { type: Number, required: true },
+    capeTime: { type: Number, default: 0 }
   },
   setup(p) {
-    return () => h('div', { class: 'bone-node', style: p.node.style }, [
-      ...(p.node.cubes || []).map((c: any) =>
-        h('div', { key: c.id, class: 'box', style: c.style },
-          (c.faces || []).map((f: any) =>
-            h('div', {
-              key: f.name,
-              class: 'face pixelated',
-              style: texturedFaceStyle(c.w, c.h, c.d, f)
-            })
+    return () => {
+      let boneStyle = p.node.style
+      if (p.node.isCapeBone && p.capeTime > 0) {
+        const ct = p.capeTime
+        const br = p.node.baseRot
+        let rot = br
+        if (p.node.name === 'cape_upper') rot = [br[0] + 2.5 + Math.sin(ct * 2.2) * 2.5, br[1], br[2] + Math.sin(ct * 1.4) * 1.0]
+        else if (p.node.name === 'cape_mid') rot = [br[0] + Math.sin(ct * 2.2 - 0.9) * 3.8, br[1], br[2]]
+        else if (p.node.name === 'cape_lower') rot = [br[0] + Math.sin(ct * 2.2 - 1.8) * 5.2, br[1], br[2]]
+        boneStyle = { transform: cssRotFromBedrock(rot), transformOrigin: p.node.pivotOrigin }
+      }
+      return h('div', { class: 'bone-node', style: boneStyle }, [
+        ...(p.node.cubes || []).map((c: any) =>
+          h('div', { key: c.id, class: 'box', style: c.style },
+            (c.faces || []).map((f: any) =>
+              h('div', {
+                key: f.name,
+                class: 'face pixelated',
+                style: texturedFaceStyle(c.w, c.h, c.d, f)
+              })
+            )
           )
+        ),
+        ...(p.node.children || []).map((ch: any) =>
+          h(BoneNode, {
+            key: ch.id,
+            node: ch,
+            scale: p.scale,
+            capeTime: (ch.isCapeBone || ch.hasCapeDescendant) ? p.capeTime : 0
+          })
         )
-      ),
-      ...(p.node.children || []).map((ch: any) =>
-        h(BoneNode, { key: ch.id, node: ch, scale: p.scale })
-      )
-    ])
+      ])
+    }
   }
 })
 
@@ -719,16 +740,18 @@ onBeforeUnmount(() => {
   background: radial-gradient(circle, rgba(212, 175, 55, 0.14), rgba(85, 199, 217, 0.05) 55%, transparent 72%);
   pointer-events: none;
 }
-.box,
-.bone-node {
+.scene :deep(.box),
+.scene :deep(.bone-node) {
   position: absolute;
+  top: 0;
+  left: 0;
   transform-style: preserve-3d;
 }
-.bone-node {
+.scene :deep(.bone-node) {
   width: 0;
   height: 0;
 }
-.face {
+.scene :deep(.face) {
   position: absolute;
   top: 0;
   left: 0;
@@ -782,7 +805,8 @@ onBeforeUnmount(() => {
   border-color: #7dd3fc;
   color: #070d17;
 }
-.pixelated {
+.pixelated,
+.scene :deep(.pixelated) {
   image-rendering: pixelated;
   image-rendering: crisp-edges;
 }
