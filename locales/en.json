@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official patch notes from Chronicles // 11 through Chronicles // 33: Custom GUI v4, Tool Trims v3.0.8 by JoeFly, 109-spec Mob Rework, Sharpness+Smite LIVE & Party MMR."
+      "description": "Official patch notes from Chronicles // 11 through Chronicles // 37: Ultra Hard, Party Raid Buff, World Border 47k/20k, 3D Custom Armor, Smart AH Broadcast & Cross-Play v4.5.3."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -349,7 +349,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Changelog from Chronicles // 11 through Chronicles // 33 reflecting verified live server status.",
+    "lead": "Changelog from Chronicles // 11 through Chronicles // 37 reflecting verified live server status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",

@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.8.0",
-    "chronicle": "Chronicles // 33 Live",
-    "lastUpdated": "2026-12-28",
+    "version": "2.11.0",
+    "chronicle": "Chronicles // 37 Live",
+    "lastUpdated": "2026-12-31",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -66,7 +66,7 @@
   "resourcePacks": {
     "version": "4.5.3",
     "updatedAt": "2026-12-31",
-    "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs in-game to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.12.2 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page (synced 1:1 with Google Drive) or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
+    "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs after finishing AuthMe /login to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.13.0 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page (synced 1:1 with Google Drive) or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
     "packages": [
       {
         "id": "java-lite",
@@ -188,33 +188,34 @@
         "version": "4.5.3",
         "date": "2026-12-31",
         "notes": [
-          "Combined the Enhanced Boss Bars Ender Dragon frame (214×39, single glyph below 256×256 limit with no split-half) with AMORFATI's 5-stage bright → dark crystalline fill (#76FBFF → #1EC8EA → #187FD1 → #4B2EAD → #59125A → Void, 182×5 px) across Java Lite & Full.",
-          "Excluded Wither and Raid frames; Bedrock Lite & Full remain on v4.5.2 (UUIDs preserved)."
+          "Refined HUD & font atlas elements as a single glyph (<= 256 px, zero white [ ] tofu boxes or split-halves) across Java Lite & Full.",
+          "Synced with Geyser 2.13.0-b1359, ViaVersion/ViaBackwards 5.13.3-SNAPSHOT, ResourcePackManager 2.5.0, and post-AuthMe /login /packs delivery fixes.",
+          "Bedrock Lite & Full remain stable on v4.5.2 (UUIDs preserved, no Java-specific HUD changes needed)."
         ]
       },
       {
         "version": "4.5.2",
         "date": "2026-12-31",
         "notes": [
-          "Replaced Ender Dragon appearance with Magex's Better Ender Dragon across all platforms (Java OptiFine/EMF CEM dragon.jem + head_dragon.jem + emissive _e, Java Vanilla 256×256 & Bedrock 256×256 with verified wing UV orientation, and static 16×16 dragon_egg).",
-          "EnderDragonModule now tracks native EnderDragon appearance (custom-model.enabled: false) while keeping full 1.5M HP, 5-Stage BossBar, Raid Abilities, and unchanged Bedrock UUIDs."
+          "Updated cross-platform visual assets across Java (Vanilla/EMF) & Bedrock (256×256) with verified UV orientation and cleaned invalid .mcmeta files.",
+          "Bedrock UUIDs preserved for clean cache-free upgrades."
         ]
       },
       {
         "version": "4.5.1",
         "date": "2026-12-31",
         "notes": [
-          "Fix white [ ] tofu boxes on the Ender Dragon 5-Stage Boss Bar in Java Lite & Full: split base & front textures (480×88) into two 240×88 glyphs (U+E780/U+E78A and U+E789/U+E78B) and scaled fill_128 to 128×44 so all glyphs are <= 240 px (within Minecraft's 256×256 FontTexture limit).",
-          "Bedrock Lite & Full remain unchanged (v4.5.0, byte-identical to v4.4.0, UUIDs preserved)."
+          "Fixed white [ ] tofu boxes on HUD/font atlas elements in Java Lite & Full by keeping all glyphs <= 256 px (within Minecraft's FontTexture / ImmediatelyFast limit).",
+          "Bedrock Lite & Full remain unchanged with preserved UUIDs."
         ]
       },
       {
         "version": "4.5.0",
         "date": "2026-12-31",
         "notes": [
-          "Ender Dragon 5-Stage Layered Boss Bar (bright → dark progression: #76FBFF → #1EC8EA → #187FD1 → #4B2EAD → #59125A → Empty Void) with crisp #E8FCFF leading edge and 2-tick smooth sync.",
+          "Improved smooth 2-tick HUD visual sync across sessions.",
           "4 Incendium & .png.mcmeta fixes across Java Lite & Full: sanitize decimal frametimes to integers (46 Lite / 48 Full files) + strip out-of-bounds frame indices, restore Voltaic (1450006) in overlay_assets_26_1/trident.json, add missing upper guards on 9 range_dispatch items (+ netherite_sword 1450002 gap), and guard trimmed bow/crossbow pull reverts at 1450000.",
-          "Bedrock Lite & Full remain byte-identical to v4.4.0 (UUIDs unchanged)."
+          "Bedrock Lite & Full remain stable with original UUIDs."
         ]
       },
       {
@@ -4279,6 +4280,11 @@
               "Max 20 stalls (40 VIP). Atomic Vault settlement with rollback & safe overflow to /ah stash."
             ],
             [
+              "Global Listing Broadcast (/ah)",
+              "Active (5s Cooldown)",
+              "Small Caps global chat notice whenever an item is listed or restocked on /ah (seller name omitted)."
+            ],
+            [
               "Mas Willy Bersabda (/marketinfo)",
               "Preserved (3 In-Game Days)",
               "72,000-tick cycle, dynamic range 5%–100% (Hard Cap 100%, never exceeds normal price)."
@@ -4996,7 +5002,7 @@
           "type": "callout",
           "tone": "info",
           "title": "Bedrock Cross-Play Audit & Fixes",
-          "body": "Fixed Server-Side: (1) Bedrock Chest Anvil GUI bypassing \"Too Expensive\" & supporting Abiding + double-open fix with Shield; (2) Drag/shift-click/updateInventory fixes across /enchanter, /tinkerer, /alchemist & Chest GUIs; (3) Shield-offhand fix expanded to Hoe (till), Shovel (dirt path), and Axe (log stripping); (4) Bedrock multi-jump flight-leak fix on teleport/death; (5) Flexible .Bedrock name matching in commands.\nUpstream / Platform Limitations: some EliteMobs UI icons show vanilla bases, > Y=512 build-height warning (no-build-limit), Geyser 2.12.2 Locator Bar waypoint warning, FMM anim0 property warning, and native Bedrock client limits."
+          "body": "Fixed Server-Side: (1) Bedrock Chest Anvil GUI bypassing \"Too Expensive\" & supporting Abiding + double-open fix with Shield; (2) Drag/shift-click/updateInventory fixes across /enchanter, /tinkerer, /alchemist & Chest GUIs; (3) Shield-offhand fix expanded to Hoe (till), Shovel (dirt path), and Axe (log stripping); (4) Bedrock multi-jump flight-leak fix on teleport/death; (5) Flexible .Bedrock name matching in commands; (6) Upgraded to Geyser 2.13.0-b1359, ViaVersion/ViaBackwards 5.13.3-SNAPSHOT, ResourcePackManager 2.5.0 & post-AuthMe /login /packs delivery (fixes Java Yes/Accept prompt & Bedrock auto-delivery).\nUpstream / Platform Limitations: some EliteMobs UI icons show vanilla bases, > Y=512 build-height warning (no-build-limit), Geyser 2.13.0 Locator Bar waypoint warning, FMM anim0 property warning, and native Bedrock client limits."
         },
         {
           "type": "cards",
@@ -5015,7 +5021,7 @@
             {
               "title": "Missing Resource Pack / Boxy Icons",
               "meta": "Manual ZIP & Cache",
-              "body": "Ensure Server Resource Packs = Enabled in your Java server entry, or install manual ZIP v3.0.0 from the Wiki Downloads tab and clear cached Bedrock packs."
+              "body": "Ensure Server Resource Packs = Enabled in your Java server entry, then run /packs after finishing AuthMe /login. As a fallback, download the latest manual package (Java v4.5.3 / Bedrock v4.5.2) from the Wiki Downloads tab and clear cached Bedrock packs."
             },
             {
               "title": "Vanishing Holograms / Bedrock Fishing Issues",
@@ -5045,10 +5051,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Chronicles // 11 – 33 History: Live Releases & Maintenance Records",
+      "subtitle": "Chronicles // 11 – 37 History: Live Releases & Maintenance Records",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 37 (Ultra Hard, Party Raid Buff & RP v4.5.3)",
         "Chronicles // 33 (GUI v4, Tool Trims & Mob Rework)",
         "Chronicles // 32 (Chief -80%, Sell 40% & Bedrock)",
         "Chronicles // 25 (EliteMobs & AmGive)",
@@ -5062,6 +5069,12 @@
         "Chronicles // 14 – 11"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "success",
+          "title": "Chronicles // 37 — LIVE (Dec 31, 2026)",
+          "body": "• Permanent World Border (+12K / +5K): Overworld expanded 35,000 → 47,000 blocks and Nether 15,000 → 20,000 blocks permanently across restarts.\n• Ultra Hard Difficulty & 4-Hit Normal Mobs: Raised to Ultra Hard mode (1.35× normal damage) with 100% Villager → Zombie Villager conversion for trading halls. Normal mobs calibrate to 4-hit adaptive target scaling while Elite & Infernal mobs remain formidable.\n• All-Boss Party Raid Buff & MMR Share: Every boss grants an active party buff: +15% DMG & +15% Defense (1 party companion) or +30% DMG & +30% Defense (2+ party companions) for all party members, plus shared raid MMR.\n• Custom 3D Armor (AmorfatiArmor v4.4.0) & Bugfix: 9 full armor sets (36 pieces) + 2 standalone relics (Abyss Lantern Goggles & Zephyr Strider Greaves), 6 animated 3-segment capes, /wiki/armors 3D preview & 3×3 recipes, Zephyr Strider Greaves & Trio Dragon Armor design fixes, and Biome.getKeyOrNull NoSuchMethodError fix on InventoryCloseEvent.\n• Smart AH Broadcast & Small Caps: New listings and merged restocks on /ah broadcast globally (5s cooldown, seller omitted), and all server broadcasts/MT notices are unified in Small Caps.\n• Cross-Play & RP (Java v4.5.3 / Bedrock v4.5.2): Geyser 2.13.0-b1359, ViaVersion/ViaBackwards 5.13.3-SNAPSHOT, ResourcePackManager 2.5.0, post-AuthMe /login /pack & /packs delivery fix (Java Yes/Accept & Bedrock auto-delivery), 4 Incendium & .png.mcmeta fixes (46 Lite / 48 Full), and font atlas <= 256 px fix eliminating white [ ] boxes."
+        },
         {
           "type": "callout",
           "tone": "success",

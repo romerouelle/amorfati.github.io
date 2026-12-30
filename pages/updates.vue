@@ -47,7 +47,7 @@
 
           <ul class="clean-list text-[0.91rem]">
             <template v-if="patch.rawItems">
-              <li v-for="(html, i) in patch.rawItems" :key="i" v-html="html" />
+              <li v-for="(html, i) in patch.rawItems" :key="i" v-html="fixLinks(html)" />
             </template>
             <template v-else>
               <li v-for="(item, i) in patch.items" :key="i" v-html="fixLinks(t(item.key))" />
@@ -97,8 +97,24 @@ interface PatchEntry {
 
 const patches: PatchEntry[] = [
   {
-    id: 'c33',
+    id: 'c37',
     featured: true,
+    cats: ['combat', 'economy', 'visual', 'bugfix'],
+    rawTitle: 'Chronicles // 37: Ultra Hard, Party Raid Buff, World Border +12K/+5K, Armor 3D & Cross-Play v4.5.3',
+    rawMeta: '2026-12-31 • Paper 26.3 • Java v4.5.3 & Bedrock v4.5.2 • Geyser 2.13.0 • World Border 47k/20k',
+    rawBadge: 'Live Sekarang',
+    rawItems: [
+      '<strong>World Border Permanen (+12K / +5K):</strong> Overworld diperluas dari 35.000 menjadi <strong>47.000 blok</strong> dan Nether dari 15.000 menjadi <strong>20.000 blok</strong> secara permanen lintas restart.',
+      '<strong>Ultra Hard Difficulty &amp; 4-Hit Normal Mob:</strong> Kesulitan server dinaikkan ke <strong>Ultra Hard</strong> (<code>1.35×</code> damage normal) dengan konversi <strong>100% Villager &rarr; Zombie Villager</strong> untuk trading hall. Mob normal terkalibrasi mati pada <strong>hit ke-4</strong> sesuai target, sementara Elite &amp; Infernal tetap tangguh.',
+      '<strong>All-Boss Party Raid Buff &amp; MMR Share:</strong> Seluruh pertarungan boss kini memberikan buff party otomatis: <strong>+15% DMG &amp; +15% Pertahanan</strong> (1 rekan party) atau <strong>+30% DMG &amp; +30% Pertahanan</strong> (2+ rekan party) untuk semua anggota party, disertai pembagian MMR raid.',
+      '<strong>Custom Armor 3D (AmorfatiArmor v4.4.0) &amp; Bugfix:</strong> 9 set armor kustom penuh (36 bagian) + 2 relic standalone (<em>Abyss Lantern Goggles</em> &amp; <em>Zephyr Strider Greaves</em>), 6 jubah beranimasi 3-segmen, halaman ensiklopedia <a href="../wiki/armors/">/wiki/armors</a> (preview 3D &amp; resep 3&times;3), perbaikan desain <em>Zephyr Strider Greaves</em> &amp; <em>Trio Dragon Armor</em>, serta fix <code>NoSuchMethodError</code> <code>Biome.getKeyOrNull</code> pada <code>InventoryCloseEvent</code>.',
+      '<strong>Smart AH Global Broadcast &amp; Small Caps:</strong> Setiap listing baru dan restock gabungan di <code>/ah</code> kini diumumkan di chat global (cooldown 5 detik, tanpa nama penjual). Seluruh pengumuman &amp; pesan maintenance server juga diseragamkan ke tipografi <strong>Small Caps</strong>.',
+      '<strong>Cross-Play &amp; Resource Pack (Java v4.5.3 / Bedrock v4.5.2):</strong> Upgrade <strong>Geyser 2.13.0-b1359</strong>, <strong>ViaVersion/ViaBackwards 5.13.3-SNAPSHOT</strong>, &amp; <strong>ResourcePackManager 2.5.0</strong>; perbaikan pengiriman <code>/pack</code> &amp; <code>/packs</code> pasca-<code>/login</code> AuthMe (fix tombol <em>Yes/Accept</em> Java &amp; auto-delivery Bedrock); 4 perbaikan Incendium &amp; <code>.png.mcmeta</code> (<code>46</code> Lite / <code>48</code> Full); serta perbaikan font atlas <code>&lt;= 256 px</code> bebas kotak putih <code>[]</code>.'
+    ]
+  },
+  {
+    id: 'c33',
+    featured: false,
     cats: ['combat', 'visual', 'economy', 'bugfix'],
     rawTitle: 'Chronicles // 33: Custom GUI v4, Tool Trims v3.0.8, Mob Rework, Sharpness+Smite & Party MMR',
     rawMeta: '2026-12-28 • Paper 26.3 • Java & Bedrock • RP v4.0.0 • Tool Trims by JoeFly',

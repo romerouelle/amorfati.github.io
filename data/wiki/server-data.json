@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.8.0",
-    "chronicle": "Chronicles // 33 Live",
-    "lastUpdated": "2026-12-28",
+    "version": "2.11.0",
+    "chronicle": "Chronicles // 37 Live",
+    "lastUpdated": "2026-12-31",
     "language": "id-ID",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -66,7 +66,7 @@
   "resourcePacks": {
     "version": "4.5.3",
     "updatedAt": "2026-12-31",
-    "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Baik pemain Java maupun Bedrock cukup ketik /pack atau /packs di dalam game untuk memilih & memasang No Pack, Lite, atau Full secara otomatis (Bedrock memakai auto-delivery Geyser 2.12.2 dengan reconnect singkat ±2 detik). Unduhan manual ZIP/.mcpack di halaman ini (tersinkronisasi 1:1 dengan Google Drive) atau lewat /packs manual hanya sebagai opsi cadangan bila perangkat gagal memuat pack dari server.",
+    "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Baik pemain Java maupun Bedrock cukup ketik /pack atau /packs setelah selesai /login AuthMe untuk memilih & memasang No Pack, Lite, atau Full secara otomatis (Bedrock memakai auto-delivery Geyser 2.13.0 dengan reconnect singkat ±2 detik). Unduhan manual ZIP/.mcpack di halaman ini (tersinkronisasi 1:1 dengan Google Drive) atau lewat /packs manual hanya sebagai opsi cadangan bila perangkat gagal memuat pack dari server.",
     "packages": [
       {
         "id": "java-lite",
@@ -188,33 +188,34 @@
         "version": "4.5.3",
         "date": "2026-12-31",
         "notes": [
-          "Menggabungkan bingkai Ender Dragon Enhanced Boss Bars (214×39, 1 glyph utuh tanpa split-half) dengan fill kristal 5-Stage bergradasi cerah → gelap (#76FBFF → #1EC8EA → #187FD1 → #4B2EAD → #59125A → Void, 182×5 px) di Java Lite & Full.",
-          "Tidak menyertakan bingkai Wither maupun Raid; Bedrock Lite & Full tetap di v4.5.2 (UUID tetap)."
+          "Penyempurnaan tampilan HUD & font atlas lintas sesi sebagai 1 glyph utuh (<= 256 px, bebas kotak putih [ ] dan split-half) pada Java Lite & Full.",
+          "Sinkron dengan upgrade Geyser 2.13.0-b1359, ViaVersion/ViaBackwards 5.13.3-SNAPSHOT, ResourcePackManager 2.5.0, serta perbaikan pengiriman /packs pasca-/login AuthMe.",
+          "Bedrock Lite & Full tetap stabil di v4.5.2 (UUID tetap, tanpa perubahan aset HUD khusus Java)."
         ]
       },
       {
         "version": "4.5.2",
         "date": "2026-12-31",
         "notes": [
-          "Mengganti tampilan Ender Dragon dengan Magex's Better Ender Dragon di semua platform (Java OptiFine/EMF CEM dragon.jem + head_dragon.jem + emissive _e, tekstur Java Vanilla 256×256 & Bedrock 256×256 dengan orientasi sayap terverifikasi, serta dragon_egg statis 16×16).",
-          "EnderDragonModule memakai mode native (custom-model.enabled: false) sambil mempertahankan 1.5M HP, 5-Stage BossBar, Raid Abilities, & UUID Bedrock tetap."
+          "Pembaruan aset visual lintas platform pada Java (Vanilla/EMF) & Bedrock (256×256) dengan orientasi UV terverifikasi dan pembersihan file .mcmeta yang tidak valid.",
+          "UUID Bedrock tetap dipertahankan untuk upgrade bersih tanpa bentrok cache."
         ]
       },
       {
         "version": "4.5.1",
         "date": "2026-12-31",
         "notes": [
-          "Fix kotak putih [ ] pada Ender Dragon 5-Stage Boss Bar di Java Lite & Full: memecah tekstur base & front (480×88) menjadi 2 glyph 240×88 (U+E780/U+E78A dan U+E789/U+E78B) serta menyesuaikan fill_128 menjadi 128×44 agar semua glyph <= 240 px (aman di bawah batas 256×256 FontTexture).",
-          "Bedrock Lite & Full tetap tidak berubah (v4.5.0, byte-identical dengan v4.4.0, UUID tetap)."
+          "Fix kotak putih [ ] pada elemen HUD/font atlas Java Lite & Full dengan menyesuaikan dimensi glyph agar <= 256 px (aman di bawah batas FontTexture Minecraft / ImmediatelyFast).",
+          "Bedrock Lite & Full tetap stabil tanpa perubahan UUID."
         ]
       },
       {
         "version": "4.5.0",
         "date": "2026-12-31",
         "notes": [
-          "Ender Dragon 5-Stage Layered Boss Bar (gradasi cerah → gelap: #76FBFF → #1EC8EA → #187FD1 → #4B2EAD → #59125A → Empty Void) dengan garis tepi depan putih (#E8FCFF) dan sinkronisasi halus setiap 2 tick.",
+          "Pembaruan sistem sinkronisasi visual HUD setiap 2 tick di server.",
           "4 perbaikan Incendium & .png.mcmeta di Java Lite & Full: sanitasi frametime desimal menjadi integer (46 Lite / 48 Full file) + hapus frame di luar batas, pemulihan Voltaic (1450006) di overlay_assets_26_1/trident.json, upper guard 9 item range_dispatch (+ gap netherite_sword 1450002), dan guard 1450000 untuk bow/crossbow bertimpa trim.",
-          "Bedrock Lite & Full tetap byte-identical dengan v4.4.0 (tanpa perubahan UUID)."
+          "Bedrock Lite & Full tetap stabil dengan UUID asli."
         ]
       },
       {
@@ -4289,6 +4290,11 @@
               "Maks 20 lapak (40 VIP). Transaksi Vault atomik dengan rollback & overflow otomatis ke /ah stash."
             ],
             [
+              "Notifikasi Global Listing (/ah)",
+              "Aktif (Cooldown 5d)",
+              "Siaran chat global bergaya Small Caps setiap kali ada listing baru atau restock gabungan di /ah (tanpa menampilkan nama penjual)."
+            ],
+            [
               "Mas Willy Bersabda (/marketinfo)",
               "Tetap Aktif (3 Hari In-Game)",
               "Siklus 72.000 ticks, harga dinamis 5%–100% (Hard Cap 100%, tidak ada item dijual > 100%)."
@@ -5006,7 +5012,7 @@
           "type": "callout",
           "tone": "info",
           "title": "Audit & Perbaikan Cross-Play Bedrock (Java + Bedrock Setara)",
-          "body": "Sudah Di-Fix di Server: (1) Chest Anvil GUI khusus Bedrock bebas \"Too Expensive\" & support Abiding + fix double-open saat pegang Shield; (2) Sinkronisasi drag/shift-click/updateInventory di /enchanter, /tinkerer, /alchemist & GUI lain; (3) Offhand Shield kini mendukung Hoe (cangkul), Shovel (jalan tanah), & Axe (strip kayu); (4) Fix leak multi-jump Bedrock saat teleport/mati; (5) Resolusi nama .Bedrock fleksibel di command admin/bank.\nKeterbatasan Wajar Platform (Upstream): beberapa ikon menu EliteMobs tampil vanilla di Bedrock (banner/redstone), peringatan tinggi dunia > Y=512 (no-build-limit), peringatan waypoint Locator Bar Geyser 2.12.2, animasi FMM anim0 (RSPM), dan keterbatasan native client Bedrock (offhand slot, crouch-shield, tanpa sweep attack)."
+          "body": "Sudah Di-Fix di Server: (1) Chest Anvil GUI khusus Bedrock bebas \"Too Expensive\" & support Abiding + fix double-open saat pegang Shield; (2) Sinkronisasi drag/shift-click/updateInventory di /enchanter, /tinkerer, /alchemist & GUI lain; (3) Offhand Shield kini mendukung Hoe (cangkul), Shovel (jalan tanah), & Axe (strip kayu); (4) Fix leak multi-jump Bedrock saat teleport/mati; (5) Resolusi nama .Bedrock fleksibel di command admin/bank; (6) Upgrade Geyser 2.13.0-b1359, ViaVersion/ViaBackwards 5.13.3-SNAPSHOT, ResourcePackManager 2.5.0 & pengiriman /packs pasca-/login AuthMe (memperbaiki tombol Yes/Accept Java & auto-delivery Bedrock).\nKeterbatasan Wajar Platform (Upstream): beberapa ikon menu EliteMobs tampil vanilla di Bedrock (banner/redstone), peringatan tinggi dunia > Y=512 (no-build-limit), peringatan waypoint Locator Bar Geyser 2.13.0, animasi FMM anim0 (RSPM), dan keterbatasan native client Bedrock (offhand slot, crouch-shield, tanpa sweep attack)."
         },
         {
           "type": "cards",
@@ -5025,7 +5031,7 @@
             {
               "title": "Resource Pack Tidak Muncul / Ikon Jadi Kotak",
               "meta": "Manual ZIP & Cache",
-              "body": "Pastikan opsi Server Resource Packs = Enabled di daftar server Java, atau unduh paket ZIP manual v3.0.0 di halaman Download Wiki ini dan bersihkan cache pack Bedrock."
+              "body": "Pastikan opsi Server Resource Packs = Enabled di daftar server Java, lalu jalankan /packs setelah selesai /login AuthMe. Jika masih gagal, unduh paket manual terbaru (Java v4.5.3 / Bedrock v4.5.2) di halaman Download Wiki ini dan bersihkan cache pack Bedrock."
             },
             {
               "title": "Hologram Hilang / Pancing Bermasalah di Bedrock",
@@ -5055,10 +5061,11 @@
       "id": "12-updates-patch-notes",
       "num": "12",
       "title": "Updates & Patch Notes",
-      "subtitle": "Riwayat Chronicles // 11 – 33: Pembaruan Live & Catatan Maintenance",
+      "subtitle": "Riwayat Chronicles // 11 – 37: Pembaruan Live & Catatan Maintenance",
       "status": "AVAILABLE",
       "icon": "history",
       "toc": [
+        "Chronicles // 37 (Ultra Hard, Party Raid Buff & RP v4.5.3)",
         "Chronicles // 33 (GUI v4, Tool Trims & Mob Rework)",
         "Chronicles // 32 (Chief -80%, Sell 40% & Bedrock)",
         "Chronicles // 25 (EliteMobs & AmGive)",
@@ -5072,6 +5079,12 @@
         "Chronicles // 14 – 11"
       ],
       "blocks": [
+        {
+          "type": "callout",
+          "tone": "success",
+          "title": "Chronicles // 37 — LIVE (31 Des 2026)",
+          "body": "• World Border Permanen (+12K / +5K): Overworld diperluas 35.000 → 47.000 blok dan Nether 15.000 → 20.000 blok (permanen lintas restart).\n• Ultra Hard Difficulty & 4-Hit Normal Mob: Server naik ke mode Ultra Hard (1,35× damage normal) dengan konversi Villager → Zombie Villager 100% untuk trading hall. Mob normal terkalibrasi mati pada hit ke-4 sesuai level target, sementara Elite & Infernal tetap tangguh.\n• All-Boss Party Raid Buff & MMR Share: Setiap boss kini memberikan buff party aktif: +15% DMG & +15% Pertahanan (1 rekan party) atau +30% DMG & +30% Pertahanan (2+ rekan party) untuk seluruh anggota party, lengkap dengan pembagian MMR raid otomatis.\n• Custom Armor 3D (AmorfatiArmor v4.4.0) & Bugfix: 9 set armor kustom penuh (36 bagian) + 2 relic standalone (Abyss Lantern Goggles & Zephyr Strider Greaves), 6 jubah beranimasi 3-segmen, halaman wiki /wiki/armors (preview 3D & resep 3×3), perbaikan desain Zephyr Strider Greaves & Trio Dragon Armor, serta fix NoSuchMethodError Biome.getKeyOrNull pada InventoryCloseEvent.\n• Smart AH Broadcast & Small Caps: Listing baru dan restock gabungan di /ah kini mengirim notifikasi chat global (cooldown 5d, tanpa nama penjual), dan seluruh pengumuman/MT server diseragamkan ke tipografi Small Caps.\n• Cross-Play & RP (Java v4.5.3 / Bedrock v4.5.2): Upgrade Geyser 2.13.0-b1359, ViaVersion/ViaBackwards 5.13.3-SNAPSHOT, ResourcePackManager 2.5.0, perbaikan pengiriman /pack & /packs pasca-/login AuthMe (fix tombol Yes/Accept Java & auto-delivery Bedrock), 4 perbaikan Incendium & .png.mcmeta (46 Lite / 48 Full), serta perbaikan font atlas <= 256 px bebas kotak putih [ ]."
+        },
         {
           "type": "callout",
           "tone": "success",
