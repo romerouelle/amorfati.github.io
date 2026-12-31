@@ -11,7 +11,9 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "typecheck": "nuxt typecheck",
-    "verify:download-links": "node scripts/verify-download-links.mjs"
+    "verify:download-links": "node scripts/verify-download-links.mjs",
+    "verify:encyclopedia": "node scripts/verify-encyclopedia.mjs",
+    "test:wiki": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "gsap": "^3.12.7",

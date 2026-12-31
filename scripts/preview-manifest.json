@@ -1,0 +1,647 @@
+{
+  "tool-trims": [
+    {
+      "localPath": "/wiki/assets/tool-trims/gallery/tool-trims-v3-0.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/17f0c7c9b099a6d89a58ab2df1a0f6c011f13c92.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Tool Trims v3.0"
+    },
+    {
+      "localPath": "/wiki/assets/tool-trims/gallery/combinations.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/abf2e6e9e5384ad54e86279d4da4cde5c9313c99.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Combinations"
+    },
+    {
+      "localPath": "/wiki/assets/tool-trims/gallery/structures.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/8150414aa8b293eb6b2abe28423810c6c2afbb65.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Structures"
+    },
+    {
+      "localPath": "/wiki/assets/tool-trims/gallery/recipes.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/38156c8012fa7cda33d882a07c072cc02d858c7b.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Recipes"
+    },
+    {
+      "localPath": "/wiki/assets/tool-trims/gallery/advancements.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/9577d5a2c164f9d50b7736f50c24f259f7e9ca26.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Advancements"
+    }
+  ],
+  "dungeons-and-taverns": [
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/taverns.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/93dc2790ee15a172f5e7a9100790dedde9ea6b35.webp",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Taverns"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/mangrove-swamp-hut.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/da8d00e00d485cddb7c6b169353d9909da528019.webp",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Mangrove Swamp Hut"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/illager-hideout.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/7d92bafda8ae0586a777a3fc4acc12e16c67f1ef.webp",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Illager Hideout"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/undead-crypts.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/2c4a28854f9f8f8323017b089e3255c90569e032.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Undead Crypts"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/badlands-miner-outpost.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/af2bf4d1adf04c85a9347a380bc34d927a4f83bc.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Badlands Miner Outpost"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/jungle-ruins.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/36899cd0357525041513f129916bb4ea9b3fec1b.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Jungle Ruins"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/witch-villa.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/bdad5c3d0022ae0f87c4a1974622478c2203fbcc.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Witch Villa"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/piglin-donjon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/72fec0eda0f25605076c66ad9387f1c68f012831.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Piglin Donjon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/end-ships.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/df194e2f9456e25f3244a81c7aa42a492bb6b913.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "End Ships"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/end-castle.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/67e0a84f8b45448cc51c519ae2039b8d2984cb92.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "End Castle"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/shrines.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/d3edc01465923590e4abc93a94b0c5879de2c2c5.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Shrines"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/toxic-lair.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/0aee26dee6ca898f5f1f000d0c368561120f4a61.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Toxic Lair"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/trident-trail-monument.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/2fb524d268fdd2ba4ee7ff1387f845b8113815fb.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Triden Trail Monument"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/lone-citadel.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/41218bb765900f0b879a749799c13992d2d733fb.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Lone Citadel"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/creeping-crypt.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/791e8321b453e39efb27e7f395413af187b9b1be.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Creeping Crypt"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/nether-keep.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/7ef44cedae0b12c37f4a57affb1151ce47a594ed.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Nether Keep"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/hamlets.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/4385ab6f0aaa5494a2ce78daa3c9550717ac336f.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Hamlets"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/piglin-outstation.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/a2135e0e814549f1a7d9ea84c59e477a0f815b2a.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Piglin Outstation"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/nether-ports.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/22984905a1e5e41ef1bb07d77a1df18471448be3.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Nether Ports"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/sealing-halls.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/9e58da0a70bd3f4eb6fa4953ea74fd24a849d501.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Sealing Halls"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/stray-fort.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/3bbba50a435ad7ed89ee55bcb822a247ad7aa8b1.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Stray Fort"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/catacombs.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/2631fec62920fc343d12792ffa4e6c706e40b5f7.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Catacombs"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/cave-chambers.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/b379c30b40de87102652f6548fe83d43c1939bce.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Cave Chambers"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/trial-dungeon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/6707a793e0532760e0305bda777d97a87841a4f4.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Trial Dungeon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/dnt/illager-manor.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/88b960cf4fc20d3789536b4d2760c551468b82ef.png",
+      "creditName": "NovaWostra (Dungeons and Taverns)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns",
+      "title": "Illager Manor"
+    }
+  ],
+  "ancient-city": [
+    {
+      "localPath": "/wiki/assets/dungeons/ancient-city/ancient-city-enterance.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/DNuNq5bb/images/eb9e6ea1cacaaa196c891a95614086b652a4ac0e.png",
+      "creditName": "NovaWostra (DnT Ancient City Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-ancient-city-overhaul",
+      "title": "Ancient City Enterance"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ancient-city/illager-camps-in-the-ancient-city.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/DNuNq5bb/images/a5b461bf585b76f2f0c4cc7e3decfcd72a69eeb3.png",
+      "creditName": "NovaWostra (DnT Ancient City Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-ancient-city-overhaul",
+      "title": "Illager Camps in the Ancient City"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ancient-city/big-chambers.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/DNuNq5bb/images/ef0069b2669d2585b6cd586a4a4352f4c1ac86a8.png",
+      "creditName": "NovaWostra (DnT Ancient City Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-ancient-city-overhaul",
+      "title": "Big Chambers"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ancient-city/city-like-city.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/DNuNq5bb/images/75218df37c12b329c69d4755c18a3f6d53fe4669.png",
+      "creditName": "NovaWostra (DnT Ancient City Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-ancient-city-overhaul",
+      "title": "City like City"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ancient-city/ancient-city-archeology.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/DNuNq5bb/images/126feb50e51aa888b8dc7e3023bd15018415219e.png",
+      "creditName": "NovaWostra (DnT Ancient City Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-ancient-city-overhaul",
+      "title": "Ancient City Archeology"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ancient-city/ancient-alarm-towers.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/DNuNq5bb/images/66aa0571895704744d40a236fc391951d29236ae.png",
+      "creditName": "NovaWostra (DnT Ancient City Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-ancient-city-overhaul",
+      "title": "Ancient Alarm Towers"
+    }
+  ],
+  "woodland-mansion": [
+    {
+      "localPath": "/wiki/assets/dungeons/woodland-mansion/various-house-shapes.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/3GfxWFCy/images/333abdc44b106721ab64a11176cf706c6923ce1a.png",
+      "creditName": "NovaWostra (DnT Woodland Mansion Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-woodland-mansion-overhaul",
+      "title": "Various house shapes"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/woodland-mansion/lobby.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/3GfxWFCy/images/e1bacd6f6975c287b8ff9b24dd0220929083bacd.png",
+      "creditName": "NovaWostra (DnT Woodland Mansion Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-woodland-mansion-overhaul",
+      "title": "Lobby"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/woodland-mansion/arena-in-a-3x3-plot-room.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/3GfxWFCy/images/ffa5e9fff2c79c80e06fe8d55fa7d8147deb19bd.png",
+      "creditName": "NovaWostra (DnT Woodland Mansion Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-woodland-mansion-overhaul",
+      "title": "Arena in a 3x3 plot room"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/woodland-mansion/2x1-plot-room-with-yummy-beetroot.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/3GfxWFCy/images/ae2cf0f08e6f3ddfbfb06b0529f07670e6f78b00.png",
+      "creditName": "NovaWostra (DnT Woodland Mansion Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-woodland-mansion-overhaul",
+      "title": "2x1 plot room with yummy beetroot"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/woodland-mansion/secret-attics-in-some-rooms.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/3GfxWFCy/images/6969da2f5acbd762e5b905a3bdae3c39c8bb00cf.png",
+      "creditName": "NovaWostra (DnT Woodland Mansion Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-woodland-mansion-overhaul",
+      "title": "Secret Attics in some rooms"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/woodland-mansion/jailcells-inside-the-basement.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/3GfxWFCy/images/b77a342568560fec19ed68cf8d60ac56e3bc36c5.png",
+      "creditName": "NovaWostra (DnT Woodland Mansion Overhaul)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns-woodland-mansion-overhaul",
+      "title": "Jailcells inside the basement"
+    }
+  ],
+  "decubed": [
+    {
+      "localPath": "/wiki/assets/dungeons/decubed/insidious-dungeon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/nHORcEHd/images/e25fe5fc21748b13cd193f15c4e06b2f7be4d0a9.png",
+      "creditName": "technodono (DeCubed Dungeons)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-plus",
+      "title": "Insidious Dungeon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/decubed/muddy-dungeon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/nHORcEHd/images/6685530127c96bce687b250bde839f137a10b94c.png",
+      "creditName": "technodono (DeCubed Dungeons)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-plus",
+      "title": "Muddy Dungeon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/decubed/lush-dungeon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/nHORcEHd/images/40276bfa91e33ce86bca8304d57a9964b0bee58b.jpeg",
+      "creditName": "technodono (DeCubed Dungeons)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-plus",
+      "title": "Lush Dungeon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/decubed/mouldy-dungeon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/nHORcEHd/images/91d9a27a349de8cf60faa43812a499eab8064e3b.png",
+      "creditName": "technodono (DeCubed Dungeons)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-plus",
+      "title": "Mouldy Dungeon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/decubed/deepwater-dungeon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/nHORcEHd/images/0d06352abb437d0ed32c4172f542ad61c42e080f.png",
+      "creditName": "technodono (DeCubed Dungeons)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-plus",
+      "title": "Deepwater Dungeon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/decubed/dungeon-ruins.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/nHORcEHd/images/214f4bc01f9185c5592f2dd2b67d825df9ae8491.png",
+      "creditName": "technodono (DeCubed Dungeons)",
+      "creditUrl": "https://modrinth.com/datapack/dungeons-plus",
+      "title": "Dungeon Ruins"
+    }
+  ],
+  "explorify": [
+    {
+      "localPath": "/wiki/assets/dungeons/explorify/mausoleum.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/HSfsxuTo/images/e91a68a07787142c0f6e1e776c594af1acf0fb47.jpeg",
+      "creditName": "Explorify",
+      "creditUrl": "https://modrinth.com/datapack/explorify",
+      "title": "Mausoleum"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/explorify/badlands-pyramid.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/HSfsxuTo/images/3e667720d586dc49c15099f23817a1d0405dc36e.jpeg",
+      "creditName": "Explorify",
+      "creditUrl": "https://modrinth.com/datapack/explorify",
+      "title": "Badlands Pyramid"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/explorify/end-shipwreck.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/HSfsxuTo/images/45ef89657520cc71a44303931e3447b97f177397.png",
+      "creditName": "Explorify",
+      "creditUrl": "https://modrinth.com/datapack/explorify",
+      "title": "End Shipwreck"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/explorify/supply-cache.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/HSfsxuTo/images/668e7b5910191642470c7a11a9e9295fb3d364ba.jpeg",
+      "creditName": "Explorify",
+      "creditUrl": "https://modrinth.com/datapack/explorify",
+      "title": "Supply Cache"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/explorify/mangrove-hut.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/HSfsxuTo/images/c01418f0cd8f17f5fee1b59f4c5603a3a5837bce.jpeg",
+      "creditName": "Explorify",
+      "creditUrl": "https://modrinth.com/datapack/explorify",
+      "title": "Mangrove Hut"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/explorify/watchtower.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/HSfsxuTo/images/967717efb7db9b67ac5978249d3fd5d1dbf1cabd.jpeg",
+      "creditName": "Explorify",
+      "creditUrl": "https://modrinth.com/datapack/explorify",
+      "title": "Watchtower"
+    }
+  ],
+  "grim-kingdoms": [
+    {
+      "localPath": "/wiki/assets/dungeons/grim-kingdoms/gallery-01.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/yclIRcrN/images/78ae75859b21287f7493278f2207052f4bc205b0.jpeg",
+      "creditName": "Grim Kingdoms: Lost Structures & Ruins",
+      "creditUrl": "https://modrinth.com/datapack/grim-kingdoms-lost-structures-ruins-vanilla-edition",
+      "title": "Grim kingdoms: Lost structures & ruins Vanilla Edition Preview 1"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/grim-kingdoms/gallery-06.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/yclIRcrN/images/fe9dc1775e4b003d0034f40ed576a479265d2644.jpeg",
+      "creditName": "Grim Kingdoms: Lost Structures & Ruins",
+      "creditUrl": "https://modrinth.com/datapack/grim-kingdoms-lost-structures-ruins-vanilla-edition",
+      "title": "Grim kingdoms: Lost structures & ruins Vanilla Edition Preview 2"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/grim-kingdoms/gallery-10.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/yclIRcrN/images/26177dc8a89ff2d1ca1cc9d9e99004499fc00c14.jpeg",
+      "creditName": "Grim Kingdoms: Lost Structures & Ruins",
+      "creditUrl": "https://modrinth.com/datapack/grim-kingdoms-lost-structures-ruins-vanilla-edition",
+      "title": "Grim kingdoms: Lost structures & ruins Vanilla Edition Preview 3"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/grim-kingdoms/gallery-15.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/yclIRcrN/images/47e2671209fe466c0dfb7d28db57b2835f0b1030.jpeg",
+      "creditName": "Grim Kingdoms: Lost Structures & Ruins",
+      "creditUrl": "https://modrinth.com/datapack/grim-kingdoms-lost-structures-ruins-vanilla-edition",
+      "title": "Grim kingdoms: Lost structures & ruins Vanilla Edition Preview 4"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/grim-kingdoms/gallery-19.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/yclIRcrN/images/64af2838ad83d60fb260b47082df7943b946f49a.jpeg",
+      "creditName": "Grim Kingdoms: Lost Structures & Ruins",
+      "creditUrl": "https://modrinth.com/datapack/grim-kingdoms-lost-structures-ruins-vanilla-edition",
+      "title": "Grim kingdoms: Lost structures & ruins Vanilla Edition Preview 5"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/grim-kingdoms/gallery-24.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/yclIRcrN/images/26e688a600c5c451685c0f3bb597e2dcd125fd98.jpeg",
+      "creditName": "Grim Kingdoms: Lost Structures & Ruins",
+      "creditUrl": "https://modrinth.com/datapack/grim-kingdoms-lost-structures-ruins-vanilla-edition",
+      "title": "Grim kingdoms: Lost structures & ruins Vanilla Edition Preview 6"
+    }
+  ],
+  "ddd": [
+    {
+      "localPath": "/wiki/assets/dungeons/ddd/gallery-01.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/H1POBnTh/images/e9770561d7e420c04a18ae732b26d4143beec089.png",
+      "creditName": "Deadly Deadly Dungeon",
+      "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon",
+      "title": "Deadly Deadly Dungeon Preview 1"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ddd/gallery-02.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/H1POBnTh/images/d373135c090bcb4e24a9c3469e01d7f5fed4d89b.png",
+      "creditName": "Deadly Deadly Dungeon",
+      "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon",
+      "title": "Deadly Deadly Dungeon Preview 2"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ddd/gallery-03.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/H1POBnTh/images/839b6a396f93fd49b141ce8931b74242e1e32e71.png",
+      "creditName": "Deadly Deadly Dungeon",
+      "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon",
+      "title": "Deadly Deadly Dungeon Preview 3"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ddd/gallery-05.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/H1POBnTh/images/e2936e9130dfd60ae6f7cce38da8c240273a2c84.png",
+      "creditName": "Deadly Deadly Dungeon",
+      "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon",
+      "title": "Deadly Deadly Dungeon Preview 4"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ddd/gallery-06.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/H1POBnTh/images/a894211c45ff2eda839b0038fb2db6255e653e29.png",
+      "creditName": "Deadly Deadly Dungeon",
+      "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon",
+      "title": "Deadly Deadly Dungeon Preview 5"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/ddd/gallery-07.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/H1POBnTh/images/22e3ef16f50187edca9740e952517a838c2d12d6.png",
+      "creditName": "Deadly Deadly Dungeon",
+      "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon",
+      "title": "Deadly Deadly Dungeon Preview 6"
+    }
+  ],
+  "incendium": [
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/crimson-withered-and-warped-forest.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/aca08283926c32631a241e5ff39e8578134a65bc.png",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Crimson, Withered, and Warped Forest"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/ruined-lab.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/53100c34d992603be3f28e82b253e3ec04f06a0f.png",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Ruined Lab"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/magma-marsh.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/1e4d280ae141b5fa78c8949f46c5cb882e469ed1.jpeg",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Magma Marsh"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/warped-and-inverted-forest.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/8fe702b851547f8a0a3faeea46f0a4e7f8d65503.png",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Warped and Inverted Forest"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/infernal-dunes-and-pipeline.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/06ee2f5110356bbb898c35cdf5211b2c94e9b5a3.png",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Infernal Dunes and Pipeline"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/quartz-flatz-and-sanctum.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/6f291a1c7fd62ef7680f9f7f0777768bfc219311.png",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Quartz Flatz and Sanctum"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/hovering-inferno.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/d34e222ebcc2bb10c6a5ea217039c240363c8d88.png",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Hovering Inferno"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/incendium/relaxing-ride-with-a-pyre-ghastling.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/cab3972aa1b307340db2231dcb98a39d439287e2.png",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://modrinth.com/datapack/incendium",
+      "title": "Relaxing ride with a Pyre Ghastling"
+    }
+  ],
+  "stellarity": [
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/strongholds.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/b5dec8f98df7200694e90ff3e6922239308d9940.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "Strongholds"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/stronghold-s-secrets.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/b4b215d7318e9a070a8fbddf2ab8655ebb201e05.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "Stronghold's Secrets"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/ender-dragon.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/747e179b6f0c34961c9a7908e96bbbc1c93d272c.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "Ender Dragon"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/new-end-structures.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/2c6658f86b2cd204e1dd9eb5b8b601295d70f822.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "New End Structures"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/climate.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/97fc666fdf09e8dd360de20066937b7b62e030f8.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "Climate"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/end-cities.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/c8b0e739d4325a761b53a82c0129b411cc7c2541.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "End Cities"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/plenty-more-to-discover.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/e24c7e81fbfb30ea442596fd98b6207e5031d4a9.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "Plenty more to discover!"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/stellarity/gallery-18.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/8a0d5f40c8c832388e05ff6ed1e56f34b14dc7c3.png",
+      "creditName": "Kohara / Stellarity",
+      "creditUrl": "https://modrinth.com/datapack/stellarity",
+      "title": "Stellarity Preview 8"
+    }
+  ],
+  "nightbreak": [
+    {
+      "localPath": "/wiki/assets/dungeons/nightbreak/free-elite-shrines.webp",
+      "sourceUrl": "https://nightbreak.io/shared/thumbs/og/free-elite-shrines.jpg",
+      "creditName": "MagmaGuy / Nightbreak (Free Elite Shrines)",
+      "creditUrl": "https://nightbreak.io/content/free-elite-shrines/",
+      "title": "Free Elite Shrines"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/nightbreak/caves-and-lost-civilizations.webp",
+      "sourceUrl": "https://nightbreak.io/shared/thumbs/og/caves-and-lost-civilizations.jpg",
+      "creditName": "MagmaGuy / Nightbreak (Caves & Lost Civilizations)",
+      "creditUrl": "https://nightbreak.io/dlc/caves-and-lost-civilizations-free/",
+      "title": "Caves & Lost Civilizations"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/nightbreak/tommyknockers-modules.webp",
+      "sourceUrl": "https://nightbreak.io/shared/thumbs/og/tommyknockers-modules.jpg",
+      "creditName": "MagmaGuy / Nightbreak (Tommyknockers Modules)",
+      "creditUrl": "https://nightbreak.io/dlc/tommyknockers-modules-free/",
+      "title": "Tommyknockers Modules"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/nightbreak/dungeoneering-modules.webp",
+      "sourceUrl": "https://nightbreak.io/shared/thumbs/og/dungeoneering-modules.jpg",
+      "creditName": "MagmaGuy / Nightbreak (Dungeoneering Modules)",
+      "creditUrl": "https://nightbreak.io/dlc/dungeoneering-modules-free/",
+      "title": "Dungeoneering Modules"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/nightbreak/exploration-pack.webp",
+      "sourceUrl": "https://nightbreak.io/shared/thumbs/og/exploration-pack.jpg",
+      "creditName": "MagmaGuy / Nightbreak (BetterStructures Exploration Pack)",
+      "creditUrl": "https://nightbreak.io/dlc/exploration-pack/",
+      "title": "Exploration Pack"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/nightbreak/adventure-pack.webp",
+      "sourceUrl": "https://nightbreak.io/shared/thumbs/og/adventure-pack.jpg",
+      "creditName": "MagmaGuy / Nightbreak (BetterStructures Adventure Pack)",
+      "creditUrl": "https://nightbreak.io/dlc/adventure-pack/",
+      "title": "Adventure Pack"
+    },
+    {
+      "localPath": "/wiki/assets/dungeons/nightbreak/betterstructures-hero.webp",
+      "sourceUrl": "https://nightbreak.io/site/img/plugins/betterstructures/hero-1280.webp",
+      "creditName": "MagmaGuy / Nightbreak (BetterStructures)",
+      "creditUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "title": "BetterStructures 103 Default Pack"
+    }
+  ]
+}
