@@ -34,7 +34,7 @@
     },
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
-      "description": "Complete documentation of all 16 active datapacks (including Tool Trims v3.0.8 by JoeFly) and 6 enabled BetterStructures free content packs (277 active schematics) on AMORFATI — A Song of Tide and Amber."
+      "description": "Complete documentation of all 16 active datapacks (including Tool Trims v3.0.8 by JoeFly) and 13 enabled BetterStructures content packs on AMORFATI — A Song of Tide and Amber."
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
@@ -695,7 +695,7 @@
     "crumbCurrent": "Datapack Encyclopedia",
     "eyebrow": "Paper 26.3 · Verified Live Server Audit · 2026-12-28",
     "titleRest": "Encyclopedia",
-    "heroSub": "Official documentation covering all 16 active datapacks inside AMORFATI's world folder (including Tool Trims v3.0.8 by JoeFly) plus 6 enabled BetterStructures free content packs (277 active schematics including Free Elite Shrines v12), organized into 12 sections (official features vs server edits).",
+    "heroSub": "Official documentation covering all 18 datapack files inside AMORFATI's world folder (including Tool Trims v3.0.8 by JoeFly) plus 13 enabled BetterStructures content packs (including Free Elite Shrines v12; winterpack_free disabled), organized into 12 sections (official features vs server edits).",
     "backWiki": "Back to Wiki",
     "openEnch": "Enchantment Encyclopedia",
     "expandAll": "Expand All",
@@ -1172,8 +1172,9 @@
     "crumbCurrent": "Dungeons & Raids",
     "eyebrow": "Structures & Raid Encyclopedia",
     "title": "Dungeons, Vaults & Raids",
-    "heroSub": "Explore 47 dungeon structures spanning the Overworld, The Nether (3x), and locked End previews — complete with the 21-key Dungeons & Taverns matrix, 84 local official WebPs, and the full 5-Stage Apex Ender Dragon Raid guide.",
+    "heroSub": "Explore 47 dungeon structures spanning the Overworld (47,000 Border), The Nether (20,000 Border, 3x), and locked End previews — complete with the spoiler-safe Dungeon Finder, 21-key DnT matrix, 90 unique local official WebPs, and the full 5-Stage Apex Ender Dragon Raid guide.",
     "backWiki": "Back to Wiki",
+    "jumpFinder": "Dungeon Finder",
     "jumpDragon": "Ender Dragon Raid",
     "jumpVaults": "21-Key Matrix",
     "jumpCatalog": "Dungeon Catalog",
@@ -1298,6 +1299,29 @@
     "creditsHeading": "Official Creator Credits & Wikis",
     "creditsLead": "Full attribution goes to the original creators for every dungeon structure, texture, and locally mirrored official preview shown here.",
     "creditsPackLabel": "Packs / Scope:",
-    "creditsOpenBtn": "Primary Source"
+    "creditsOpenBtn": "Primary Source",
+    "finderEyebrow": "Spoiler-Safe Exploration Radar",
+    "finderMaskBadge": "Format (7*** * 9***)",
+    "finderHeading": "Dungeon Finder",
+    "finderLead": "Enter your approximate X and Z position to find the nearest verified dungeon zones inside the active World Border. Coordinates are partially masked (*) to preserve exploration without leaking the server seed.",
+    "finderDimAria": "Select Dungeon Finder dimension",
+    "finderLockedShort": "Locked",
+    "finderEndTitle": "The End Is Currently Locked",
+    "finderEndBody": "No End coordinates are shown while end-dimension-guard remains active (locked: true). Review the 5-Stage Ender Dragon Raid guide below.",
+    "finderInputX": "Position X",
+    "finderInputZ": "Position Z",
+    "finderDungeonLabel": "Filter Dungeon",
+    "finderAllDungeons": "All Verified Dungeons",
+    "finderSearchLabel": "Search Zone",
+    "finderSearchPlaceholder": "Search citadel, sanctum, shrine...",
+    "finderPresetsLabel": "Quadrant Presets:",
+    "finderPrivacyNote": "All spots verified inside live borders (OW 47,000 / Nether 20,000) with zero seed leak.",
+    "finderPlacedTag": "LIVE PLACED STRUCTURE",
+    "finderLocateTag": "VERIFIED /LOCATE",
+    "finderCopyBtn": "Copy Clue",
+    "finderCopied": "Copied",
+    "finderOpenGuide": "View Guide",
+    "finderEmpty": "No matching dungeon spots found in this dimension. Try another dungeon or clear search.",
+    "finderProceduralTitle": "Procedural / Biome-Based Dungeons (Inside Active Border)"
   }
 }

@@ -460,6 +460,7 @@ function validateDungeons(rootDir, errors, dgSlugs, itemIds, requirePage) {
     scanAssetFields(rootDir, db, 'dungeons-db.json', errors)
     checkLocalizedPairs(db, 'dungeons-db.json', errors)
 
+    const seenDungeonImg = new Map()
     for (let i = 0; i < dungeons.length; i++) {
       const dg = dungeons[i]
       const dgLabel = `dungeons-db.json.dungeons[${i}](${dg?.slug ?? 'unknown'})`
@@ -468,6 +469,16 @@ function validateDungeons(rootDir, errors, dgSlugs, itemIds, requirePage) {
       }
       if (!Array.isArray(dg?.previewImages) || dg.previewImages.length === 0) {
         errors.push(`Missing previewImages at ${dgLabel}`)
+      } else {
+        for (const img of dg.previewImages) {
+          const src = typeof img?.src === 'string' ? img.src.trim() : ''
+          if (!src) continue
+          if (seenDungeonImg.has(src)) {
+            errors.push(`Duplicate dungeon previewImage "${src}" shared between "${seenDungeonImg.get(src)}" and "${dg?.slug}"`)
+          } else {
+            seenDungeonImg.set(src, dg?.slug ?? 'unknown')
+          }
+        }
       }
       if (!dg?.creditName || !dg?.creditUrl) {
         errors.push(`Missing creator creditName/creditUrl at ${dgLabel}`)

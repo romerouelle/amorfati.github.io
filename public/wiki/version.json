@@ -1,10 +1,10 @@
 {
   "wikiVersion": "2.11.0",
   "chronicle": "Chronicles // 37 Ultra Hard, Party Raid Buff & Cross-Play v4.5.3",
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "guidebookVersion": "2.1.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "4.5.5",
+  "resourcePackVersion": "4.5.6",
   "packages": [
     {
       "id": "java-lite",
@@ -28,27 +28,27 @@
       "id": "bedrock-lite",
       "name": "AMORFATI-Bedrock-Lite.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Lite.zip",
-      "version": "4.5.5",
-      "sizeBytes": 237505,
-      "sha1": "7017243ebb32af69b7b10f25a269f745fd6136d4",
-      "sha256": "8aba5d252006723520dcc815ebd942a184fbd90cec9d900c3e1594b8fd916d18",
+      "version": "4.5.6",
+      "sizeBytes": 237897,
+      "sha1": "be8e55cb2ba6fd827a7a5922b5cc73c1546ea6b9",
+      "sha256": "20d7e8988608135a97487a4732708623bde6c4b18c713768a5ed2e0e327f9006",
       "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-      "mcpackSizeBytes": 237505,
-      "mcpackSha1": "7017243ebb32af69b7b10f25a269f745fd6136d4",
-      "mcpackSha256": "8aba5d252006723520dcc815ebd942a184fbd90cec9d900c3e1594b8fd916d18"
+      "mcpackSizeBytes": 237897,
+      "mcpackSha1": "be8e55cb2ba6fd827a7a5922b5cc73c1546ea6b9",
+      "mcpackSha256": "20d7e8988608135a97487a4732708623bde6c4b18c713768a5ed2e0e327f9006"
     },
     {
       "id": "bedrock-full",
       "name": "AMORFATI-Bedrock-Full.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Full.zip",
-      "version": "4.5.5",
-      "sizeBytes": 249569,
-      "sha1": "d5f2fe5c47b4395495d7dc2c05758eced5049ab9",
-      "sha256": "4fff1347b35ed626b6615f6a99d8b4f6e51240b8258bf79ce4c9fc7167adb20c",
+      "version": "4.5.6",
+      "sizeBytes": 249963,
+      "sha1": "5ff29091c6c065b94188e84d55eeb372b1f6f502",
+      "sha256": "bf117060f6a7111cf010007777c59279eedc2dea120bfb979a88277f79ce70f2",
       "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-      "mcpackSizeBytes": 249569,
-      "mcpackSha1": "d5f2fe5c47b4395495d7dc2c05758eced5049ab9",
-      "mcpackSha256": "4fff1347b35ed626b6615f6a99d8b4f6e51240b8258bf79ce4c9fc7167adb20c"
+      "mcpackSizeBytes": 249963,
+      "mcpackSha1": "5ff29091c6c065b94188e84d55eeb372b1f6f502",
+      "mcpackSha256": "bf117060f6a7111cf010007777c59279eedc2dea120bfb979a88277f79ce70f2"
     }
   ]
 }

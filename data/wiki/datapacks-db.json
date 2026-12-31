@@ -296,7 +296,7 @@
       "id": {
         "summary": "Koleksi struktur ringan dan lore-friendly seperti menara pengawas, kemah pengelana, dan reruntuhan kuil yang menyatu alami dengan Minecraft.",
         "officialFeatures": "Menambahkan variasi struktur kecil hingga menengah bergaya vanilla seperti Watchtower, Tavern kecil, Campsite, dan Ruins.",
-        "amorfatiChanges": "Bekerja berdampingan dengan Terralith, Trek, dan Towns & Towers tanpa mengubah world border 12.000×12.000.",
+        "amorfatiChanges": "Bekerja berdampingan dengan Terralith, Trek, dan Towns & Towers tanpa mengubah world border 47.000×47.000 (±23.500).",
         "disabledOrUntested": "Tidak ada fitur yang dimatikan. Spawn rate bawaan dipertahankan agar eksplorasi terasa alami.",
         "sections": {
           "overview": "Explorify memberi alasan untuk menjelajah bioma terbuka tanpa membuat lanskap terasa terlalu padat.",
@@ -316,7 +316,7 @@
       "en": {
         "summary": "Lightweight, lore-friendly structure pack adding watchtowers, campsites, and subtle ruins that blend naturally into vanilla terrain.",
         "officialFeatures": "Introduces small-to-medium vanilla-styled landmarks including Watchtowers, Campsites, Shrines, and Ruins.",
-        "amorfatiChanges": "Runs alongside Terralith, Trek, and Towns & Towers inside the 12,000x12,000 world border with zero destructive changes.",
+        "amorfatiChanges": "Runs alongside Terralith, Trek, and Towns & Towers inside the 47,000×47,000 (±23,500) world border with zero destructive changes.",
         "disabledOrUntested": "No features intentionally disabled. Default spawn spacing is preserved.",
         "sections": {
           "overview": "Explorify rewards overland exploration with cozy, authentic points of interest without cluttering the horizon.",
@@ -568,7 +568,7 @@
           "lootRewards": "Mengandalkan ore alami + bonus hidden ore OreControl ×3 serta loot struktur pendamping.",
           "recipes": "Resep crafting/Stonecutter Diorite, Andesite, dan Granite ditambahkan di sisi plugin AMORFATI.",
           "abilities": "Tidak menambahkan ability khusus.",
-          "howToObtain": "Masuk ke world Survival Overworld dan jelajahi dunia seluas border 12.000×12.000.",
+          "howToObtain": "Masuk ke world Survival Overworld dan jelajahi dunia seluas border 47.000×47.000 (±23.500).",
           "knownIssues": "Di sebagian bioma khusus Terralith, batuan Diorite/Andesite/Granite alami bisa jarang ditemui — teratasi oleh resep StoneVariantRecipeModule.",
           "compatibility": "Terralith_v2.6.5+26.3.zip kompatibel penuh Java & Bedrock tanpa resource pack wajib."
         }
@@ -588,7 +588,7 @@
           "lootRewards": "Features natural ore veins boosted by OreControl 3x hidden ore drops.",
           "recipes": "Diorite, Andesite, and Granite conversion recipes are provided server-side by AMORFATI.",
           "abilities": "Adds no custom abilities.",
-          "howToObtain": "Enter the Survival Overworld and explore across the 12,000x12,000 world border.",
+          "howToObtain": "Enter the Survival Overworld and explore across the 47,000×47,000 (±23,500) world border.",
           "knownIssues": "Natural Diorite, Andesite, and Granite pockets can feel sparse in certain Terralith biomes; solved via StoneVariantRecipeModule.",
           "compatibility": "Terralith_v2.6.5+26.3.zip runs seamlessly for Java and Bedrock clients."
         }
@@ -1011,7 +1011,7 @@
       "id": {
         "summary": "Paket konten resmi EliteMobs + BetterStructures versi 12 yang telah terunduh dan aktif: menambahkan 49 shrine boss dan 56 boss EliteMobs.",
         "officialFeatures": "Menambahkan 49 shrine arena tematik untuk bertarung melawan 56 mini-boss dan boss EliteMobs dengan hadiah khusus.",
-        "amorfatiChanges": "Diaktifkan bersama 5 content pack gratis BetterStructures lain (total 6 pack aktif, 277 skematik; pack musiman winterpack tetap nonaktif). Sejak Complete Mob Rework Chronicles // 33, boss dikendalikan oleh EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350.000 HP (paritas Blue Dragon, max incoming 1.925), 50 Shrine Miniboss 90.000–135.000 HP (max incoming 500–745, cage-only break), adaptive dmg + cheese immunity. Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
+        "amorfatiChanges": "Diaktifkan bersama 12 content pack BetterStructures lain (13 content pack BetterStructures aktif di server live; pack musiman winterpack tetap nonaktif). Sejak Complete Mob Rework Chronicles // 33, boss dikendalikan oleh EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350.000 HP (paritas Blue Dragon, max incoming 1.925), 50 Shrine Miniboss 90.000–135.000 HP (max incoming 500–745, cage-only break), adaptive dmg + cheese immunity. Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
         "disabledOrUntested": "4/4 shrine awal + 13/13 struktur permukaan multi-pack sudah ditempatkan aman di chunk Overworld lama (total 17/64 struktur, 0 overlap terhadap 113 klaim pemain; jarak terdekat 98b dari klaim 136.yml). 47 varian permukaan lain siap dilanjutkan setelah upgrade scanner tick-sliced. Generasi alami di chunk baru juga aktif.",
         "sections": {
           "overview": "Free Elite Shrines (v12) adalah content pack resmi MagmaGuy (di luar /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
@@ -1031,7 +1031,7 @@
       "en": {
         "summary": "Official EliteMobs + BetterStructures content pack (v12), now downloaded and active: adds 49 outdoor boss shrine arenas and 56 EliteMobs bosses.",
         "officialFeatures": "Adds 49 handcrafted shrine arenas built for 56 EliteMobs mini-boss and boss fights with exclusive loot.",
-        "amorfatiChanges": "Enabled alongside 5 additional BetterStructures free content packs (6 active packs total, 277 schematics; seasonal winterpack kept disabled). Since Chronicles // 33 Complete Mob Rework, bosses are governed by EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350,000 HP (Ancient Blue Dragon parity, max incoming 1,925), 50 Shrine Minibosses 90,000–135,000 HP (max incoming 500–745, cage-only break), adaptive damage + cheese immunity. Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
+        "amorfatiChanges": "Enabled alongside 12 additional BetterStructures content packs (13 active BetterStructures content packs on the live server; seasonal winterpack kept disabled). Since Chronicles // 33 Complete Mob Rework, bosses are governed by EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350,000 HP (Ancient Blue Dragon parity, max incoming 1,925), 50 Shrine Minibosses 90,000–135,000 HP (max incoming 500–745, cage-only break), adaptive damage + cheese immunity. Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
         "disabledOrUntested": "4/4 initial shrines + 13/13 multi-pack surface structures are safely placed in existing Overworld chunks (17/64 total, 0 overlap across all 113 player claims; closest claim 98b at 136.yml). 47 more eligible surface variants are queued for the upgraded tick-sliced scanner. Natural generation on new chunks is also live.",
         "sections": {
           "overview": "Free Elite Shrines (v12) is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",

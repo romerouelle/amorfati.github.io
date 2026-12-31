@@ -1,12 +1,12 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "serverVersion": "Paper 26.3",
     "totalDungeons": 47,
     "totalDntKeys": 21,
-    "mirroredPreviewCount": 84,
-    "totalManifestPreviews": 84,
+    "mirroredPreviewCount": 90,
+    "totalManifestPreviews": 90,
     "activeCount": 39,
     "lockedPreviewCount": 8
   },
@@ -1953,8 +1953,8 @@
           "en": "New Nether chunks. AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
         },
         "howToFind": {
-          "id": "Jelajahi bioma Soul Sand Valley atau area dalam The Nether di chunk baru.",
-          "en": "Explore newly generated Soul Sand Valleys and deep Nether regions."
+          "id": "Terverifikasi aktif di The Nether (dalam border 20.000 / ±10.000) — gunakan Dungeon Finder di atas untuk petunjuk kuadran.",
+          "en": "Verified active in The Nether (inside the 20,000 / ±10,000 border) — use the Dungeon Finder above for masked quadrant clues."
         }
       },
       "mobsAndBosses": [
@@ -2451,12 +2451,12 @@
       "availabilityStatus": "ACTIVE",
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/dnt/trial-dungeon.webp",
+          "src": "/wiki/assets/dungeons/vanilla/trial-chambers.webp",
           "caption": {
-            "id": "Galeri resmi Dungeons & Taverns (ilustrasi Trial Dungeon pendamping) — Trial Dungeon",
-            "en": "Official Dungeons & Taverns gallery (companion Trial Dungeon preview) — Trial Dungeon"
+            "id": "Tampilan isometrik resmi Minecraft Wiki — Vanilla Trial Chambers",
+            "en": "Official Minecraft Wiki isometric render — Vanilla Trial Chambers"
           },
-          "sourceUrl": "https://cdn.modrinth.com/data/tpehi7ww/images/6707a793e0532760e0305bda777d97a87841a4f4.png"
+          "sourceUrl": "https://minecraft.wiki/images/Trial_Chambers_isometric_view.png"
         }
       ],
       "location": {
@@ -3038,12 +3038,12 @@
       "availabilityStatus": "ACTIVE",
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/nightbreak/free-elite-shrines.webp",
+          "src": "/wiki/assets/dungeons/nightbreak/echoes-of-the-past.webp",
           "caption": {
-            "id": "Artwork resmi Nightbreak — 50 Shrine Arena Miniboss (pack terkonsolidasi) — Free Elite Shrines",
-            "en": "Official Nightbreak artwork — 50 Shrine Arena Minibosses (consolidated pack) — Free Elite Shrines"
+            "id": "Artwork resmi Nightbreak — Echoes of the Past & 50 Miniboss Shrines Pack",
+            "en": "Official Nightbreak artwork — Echoes of the Past & 50 Miniboss Shrines Pack"
           },
-          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/free-elite-shrines.jpg"
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/echoes-of-the-past.jpg"
         }
       ],
       "location": {
@@ -3131,18 +3131,10 @@
       "availabilityStatus": "ACTIVE",
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/nightbreak/dungeoneering-modules.webp",
-          "caption": {
-            "id": "Artwork resmi Nightbreak — Dungeoneering Modules (arena dungeon modular) — Dungeoneering Modules",
-            "en": "Official Nightbreak artwork — Dungeoneering Modules (modular dungeon arenas) — Dungeoneering Modules"
-          },
-          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/dungeoneering-modules.jpg"
-        },
-        {
           "src": "/wiki/assets/dungeons/nightbreak/adventure-pack.webp",
           "caption": {
-            "id": "Artwork resmi Nightbreak — BetterStructures Adventure Pack — Adventure Pack",
-            "en": "Official Nightbreak artwork — BetterStructures Adventure Pack — Adventure Pack"
+            "id": "Artwork resmi Nightbreak — BetterStructures Modular Adventure Pack",
+            "en": "Official Nightbreak artwork — BetterStructures Modular Adventure Pack"
           },
           "sourceUrl": "https://nightbreak.io/shared/thumbs/og/adventure-pack.jpg"
         }
@@ -4054,12 +4046,12 @@
       "availabilityStatus": "ACTIVE",
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/incendium/crimson-withered-and-warped-forest.webp",
+          "src": "/wiki/assets/dungeons/incendium/forbidden-castle.webp",
           "caption": {
-            "id": "Galeri resmi Incendium (pratinjau pack Nether — Forbidden Castle memakai gaya benteng Incendium) — Crimson, Withered, and Warped Forest",
-            "en": "Official Incendium gallery (Nether pack preview — Forbidden Castle) — Crimson, Withered, and Warped Forest"
+            "id": "Galeri resmi Incendium — Forbidden Castle",
+            "en": "Official Incendium gallery — Forbidden Castle"
           },
-          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/aca08283926c32631a241e5ff39e8578134a65bc.png"
+          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/386a414d4d7ad68323dcc3c48bd184d2f7a3f574.png"
         }
       ],
       "location": {
@@ -4188,14 +4180,6 @@
             "en": "Official Incendium gallery — Quartz Flats and Sanctum"
           },
           "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/6f291a1c7fd62ef7680f9f7f0777768bfc219311.png"
-        },
-        {
-          "src": "/wiki/assets/dungeons/incendium/relaxing-ride-with-a-pyre-ghastling.webp",
-          "caption": {
-            "id": "Galeri resmi Incendium (suasana bioma sekitar) — Relaxing ride with a Pyre Ghastling",
-            "en": "Official Incendium gallery (surrounding biome atmosphere) — Relaxing ride with a Pyre Ghastling"
-          },
-          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/cab3972aa1b307340db2231dcb98a39d439287e2.png"
         }
       ],
       "location": {
@@ -4317,6 +4301,14 @@
             "en": "Official Incendium gallery — Hovering Inferno boss (Infernal Altar)"
           },
           "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/d34e222ebcc2bb10c6a5ea217039c240363c8d88.png"
+        },
+        {
+          "src": "/wiki/assets/dungeons/incendium/vs-hovering-inferno.webp",
+          "caption": {
+            "id": "Galeri resmi Incendium — Pertarungan Arena Infernal Altar",
+            "en": "Official Incendium gallery — Infernal Altar arena encounter"
+          },
+          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/e5438024fee8d352a5c671ad01143c5c6e4ba091.png"
         }
       ],
       "location": {
@@ -4621,12 +4613,12 @@
       "availabilityStatus": "ACTIVE",
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/incendium/magma-marsh.webp",
+          "src": "/wiki/assets/dungeons/incendium/toxic-heap-and-reactor.webp",
           "caption": {
-            "id": "Galeri resmi Incendium (pratinjau pack Nether — Magma Marsh sekitar area reactor) — Magma Marsh",
-            "en": "Official Incendium gallery (Nether pack preview — surrounding Magma Marsh) — Magma Marsh"
+            "id": "Galeri resmi Incendium — Toxic Heap & Nether Reactor",
+            "en": "Official Incendium gallery — Toxic Heap & Nether Reactor"
           },
-          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/1e4d280ae141b5fa78c8949f46c5cb882e469ed1.jpeg"
+          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/1d5e0a0c77a283075b515380a82c656ed1b8af71.png"
         }
       ],
       "location": {
@@ -4740,12 +4732,12 @@
       "availabilityStatus": "ACTIVE",
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/incendium/quartz-flatz-and-sanctum.webp",
+          "src": "/wiki/assets/dungeons/incendium/relaxing-ride-with-a-pyre-ghastling.webp",
           "caption": {
-            "id": "Galeri resmi Incendium (pratinjau bioma Quartz Flats tempat Quartz Kitchen berada) — Quartz Flatz and Sanctum",
-            "en": "Official Incendium gallery (Quartz Flats biome hosting Quartz Kitchen) — Quartz Flatz and Sanctum"
+            "id": "Galeri resmi Incendium — Pyre Ghastling & area Quartz Kitchen",
+            "en": "Official Incendium gallery — Pyre Ghastling & Quartz Kitchen area"
           },
-          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/6f291a1c7fd62ef7680f9f7f0777768bfc219311.png"
+          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/cab3972aa1b307340db2231dcb98a39d439287e2.png"
         }
       ],
       "location": {
@@ -4829,12 +4821,12 @@
       "availabilityStatus": "ACTIVE",
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/incendium/warped-and-inverted-forest.webp",
+          "src": "/wiki/assets/dungeons/incendium/voltaic-heaps-and-pylon.webp",
           "caption": {
-            "id": "Galeri resmi Incendium (pratinjau bioma Warped/Inverted Forest) — Warped and Inverted Forest",
-            "en": "Official Incendium gallery (Warped/Inverted Forest biome preview) — Warped and Inverted Forest"
+            "id": "Galeri resmi Incendium — Voltaic Heaps & Pylon",
+            "en": "Official Incendium gallery — Voltaic Heaps & Pylon"
           },
-          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/8fe702b851547f8a0a3faeea46f0a4e7f8d65503.png"
+          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/1929dea9d374986d7f460e8daa38495d8bcd7541.png"
         }
       ],
       "location": {
@@ -4848,8 +4840,8 @@
           "en": "New Nether chunks. AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
         },
         "howToFind": {
-          "id": "Jelajahi bioma biru-ungu Inverted/Warped Forest mencari menara petir pylon.",
-          "en": "Scout blue-violet Inverted/Warped Forests for towering lightning pylons."
+          "id": "Bagian dari bioma Voltaic Heaps (Incendium) di The Nether dalam border 20.000 (±10.000).",
+          "en": "Part of the Incendium Voltaic Heaps biome in The Nether within the 20,000 (±10,000) border."
         }
       },
       "mobsAndBosses": [
@@ -4937,8 +4929,8 @@
           "en": "New Nether chunks. AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
         },
         "howToFind": {
-          "id": "Cari hutan tandus kelabu dengan pepohonan Withered.",
-          "en": "Locate bleak ash-grey forests filled with withered trees."
+          "id": "Bioma Withered Forest (Incendium) di The Nether dalam border 20.000 (±10,000).",
+          "en": "Incendium Withered Forest biome in The Nether within the 20,000 (±10,000) border."
         }
       },
       "mobsAndBosses": [
@@ -5209,12 +5201,12 @@
       },
       "previewImages": [
         {
-          "src": "/wiki/assets/dungeons/stellarity/new-end-structures.webp",
+          "src": "/wiki/assets/dungeons/stellarity/altar-of-the-accursed.webp",
           "caption": {
-            "id": "Galeri resmi Stellarity — struktur baru The End (Altar of the Accursed) — New End Structures",
-            "en": "Official Stellarity gallery — new End structures (Altar of the Accursed) — New End Structures"
+            "id": "Galeri resmi Stellarity — Altar of the Accursed",
+            "en": "Official Stellarity gallery — Altar of the Accursed"
           },
-          "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/2c6658f86b2cd204e1dd9eb5b8b601295d70f822.png"
+          "sourceUrl": "https://cdn.modrinth.com/data/bZgeDzN8/images/97d2740ac3845483e928b1a4debe969783e00a1f.png"
         }
       ],
       "location": {

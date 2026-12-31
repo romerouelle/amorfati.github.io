@@ -34,7 +34,7 @@
     },
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
-      "description": "Dokumentasi lengkap seluruh 16 datapack aktif (termasuk Tool Trims v3.0.8 oleh JoeFly) dan 6 content pack gratis BetterStructures (277 skematik aktif) di AMORFATI — A Song of Tide and Amber."
+      "description": "Dokumentasi lengkap seluruh 16 datapack aktif (termasuk Tool Trims v3.0.8 oleh JoeFly) dan 13 content pack BetterStructures aktif di AMORFATI — A Song of Tide and Amber."
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
@@ -695,7 +695,7 @@
     "crumbCurrent": "Datapack Encyclopedia",
     "eyebrow": "Paper 26.3 · Audit Live Server Terverifikasi · 2026-12-28",
     "titleRest": "Encyclopedia",
-    "heroSub": "Dokumentasi resmi seluruh 16 datapack yang aktif di folder world AMORFATI (termasuk Tool Trims v3.0.8 oleh JoeFly) beserta 6 content pack gratis BetterStructures (277 skematik aktif termasuk Free Elite Shrines v12), lengkap dalam 12 bagian (fitur resmi vs modifikasi server).",
+    "heroSub": "Dokumentasi resmi seluruh 18 datapack di folder world AMORFATI (termasuk Tool Trims v3.0.8 oleh JoeFly) beserta 13 content pack BetterStructures aktif (termasuk Free Elite Shrines v12; winterpack_free nonaktif), lengkap dalam 12 bagian (fitur resmi vs modifikasi server).",
     "backWiki": "Kembali ke Wiki",
     "openEnch": "Enchantment Encyclopedia",
     "expandAll": "Buka Semua",
@@ -1172,8 +1172,9 @@
     "crumbCurrent": "Dungeons & Raids",
     "eyebrow": "Ensiklopedia Struktur & Raid",
     "title": "Dungeons, Vaults & Raids",
-    "heroSub": "Jelajahi 47 struktur dungeon lintas Overworld, The Nether (3×), dan pratinjau terkunci The End — lengkap dengan matriks 21 kunci Dungeons & Taverns, 84 galeri resmi lokal, dan panduan penuh 5-Stage Apex Ender Dragon Raid.",
+    "heroSub": "Jelajahi 47 struktur dungeon lintas Overworld (Border 47.000), The Nether (Border 20.000, 3×), dan pratinjau terkunci The End — lengkap dengan Dungeon Finder mode spoiler, matriks 21 kunci DnT, 90 galeri resmi unik lokal, dan panduan penuh 5-Stage Apex Ender Dragon Raid.",
     "backWiki": "Kembali ke Wiki",
+    "jumpFinder": "Dungeon Finder",
     "jumpDragon": "Ender Dragon Raid",
     "jumpVaults": "Matriks 21 Kunci",
     "jumpCatalog": "Katalog Dungeon",
@@ -1298,6 +1299,29 @@
     "creditsHeading": "Kredit Kreator Resmi & Dokumentasi",
     "creditsLead": "Seluruh arsitektur dungeon, tekstur, dan pratinjau resmi pada halaman ini diberikan kredit penuh kepada kreator aslinya.",
     "creditsPackLabel": "Pack / Cakupan:",
-    "creditsOpenBtn": "Sumber Utama"
+    "creditsOpenBtn": "Sumber Utama",
+    "finderEyebrow": "Radar Eksplorasi Mode Spoiler",
+    "finderMaskBadge": "Format (7*** * 9***)",
+    "finderHeading": "Dungeon Finder",
+    "finderLead": "Masukkan perkiraan posisi X dan Z kamu untuk melihat dungeon terverifikasi terdekat di dalam World Border aktif. Koordinat disamarkan sebagian (*) agar petualangan tetap seru tanpa membocorkan seed server.",
+    "finderDimAria": "Pilih dimensi Dungeon Finder",
+    "finderLockedShort": "Terkunci",
+    "finderEndTitle": "Dimensi The End Masih Terkunci",
+    "finderEndBody": "Tidak ada koordinat The End yang ditampilkan selama end-dimension-guard masih aktif (locked: true). Pelajari persiapan 5-Stage Ender Dragon Raid di bawah.",
+    "finderInputX": "Posisi X",
+    "finderInputZ": "Posisi Z",
+    "finderDungeonLabel": "Pilih Dungeon",
+    "finderAllDungeons": "Semua Dungeon Terverifikasi",
+    "finderSearchLabel": "Cari Zona",
+    "finderSearchPlaceholder": "Cari citadel, sanctum, shrine...",
+    "finderPresetsLabel": "Preset Kuadran:",
+    "finderPrivacyNote": "Semua titik terverifikasi dalam border live (OW 47.000 / Nether 20.000) tanpa bocor seed.",
+    "finderPlacedTag": "STRUKTUR TERPASANG LIVE",
+    "finderLocateTag": "TERVERIFIKASI /LOCATE",
+    "finderCopyBtn": "Salin Clue",
+    "finderCopied": "Tersalin",
+    "finderOpenGuide": "Lihat Panduan",
+    "finderEmpty": "Tidak ada titik dungeon yang cocok di dimensi ini. Coba ganti dungeon atau reset pencarian.",
+    "finderProceduralTitle": "Dungeon Prosedural / Berbasis Bioma (Dalam Border Aktif)"
   }
 }

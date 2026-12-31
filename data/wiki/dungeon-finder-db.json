@@ -1,0 +1,1850 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "updatedAt": "2027-01-01",
+    "overworldBorder": 47000,
+    "overworldHalf": 23500,
+    "netherBorder": 20000,
+    "netherHalf": 10000,
+    "endLocked": true,
+    "spoilerMasked": true,
+    "totalSpots": 119
+  },
+  "spots": [
+    {
+      "id": "ancient-city-overhaul-1",
+      "dungeonSlug": "ancient-city-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-3**",
+      "maskedZ": "-3**",
+      "clue": "(-3** * -3**)",
+      "axes": "X=-3** Y=* Z=-3**",
+      "label": {
+        "id": "Ancient City (Pusat)",
+        "en": "Ancient City (Center)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ancient-city-overhaul-2",
+      "dungeonSlug": "ancient-city-overhaul",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "1****",
+      "clue": "(1**** * 1****)",
+      "axes": "X=1**** Y=* Z=1****",
+      "label": {
+        "id": "Ancient City (Tenggara)",
+        "en": "Ancient City (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ancient-city-overhaul-3",
+      "dungeonSlug": "ancient-city-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "1****",
+      "clue": "(-1**** * 1****)",
+      "axes": "X=-1**** Y=* Z=1****",
+      "label": {
+        "id": "Ancient City (Barat Daya)",
+        "en": "Ancient City (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ancient-city-overhaul-4",
+      "dungeonSlug": "ancient-city-overhaul",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-1****",
+      "clue": "(1**** * -1****)",
+      "axes": "X=1**** Y=* Z=-1****",
+      "label": {
+        "id": "Ancient City (Timur Laut)",
+        "en": "Ancient City (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ancient-city-overhaul-5",
+      "dungeonSlug": "ancient-city-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-1****",
+      "clue": "(-1**** * -1****)",
+      "axes": "X=-1**** Y=* Z=-1****",
+      "label": {
+        "id": "Ancient City (Barat Laut)",
+        "en": "Ancient City (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "vanilla-trial-chambers-1",
+      "dungeonSlug": "vanilla-trial-chambers",
+      "dimension": "overworld",
+      "maskedX": "3**",
+      "maskedZ": "2**",
+      "clue": "(3** * 2**)",
+      "axes": "X=3** Y=* Z=2**",
+      "label": {
+        "id": "Trial Chambers (Pusat)",
+        "en": "Trial Chambers (Center)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "vanilla-trial-chambers-2",
+      "dungeonSlug": "vanilla-trial-chambers",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "1****",
+      "clue": "(1**** * 1****)",
+      "axes": "X=1**** Y=* Z=1****",
+      "label": {
+        "id": "Trial Chambers (Tenggara)",
+        "en": "Trial Chambers (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "vanilla-trial-chambers-3",
+      "dungeonSlug": "vanilla-trial-chambers",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "1****",
+      "clue": "(-1**** * 1****)",
+      "axes": "X=-1**** Y=* Z=1****",
+      "label": {
+        "id": "Trial Chambers (Barat Daya)",
+        "en": "Trial Chambers (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "vanilla-trial-chambers-4",
+      "dungeonSlug": "vanilla-trial-chambers",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-1****",
+      "clue": "(1**** * -1****)",
+      "axes": "X=1**** Y=* Z=-1****",
+      "label": {
+        "id": "Trial Chambers (Timur Laut)",
+        "en": "Trial Chambers (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "vanilla-trial-chambers-5",
+      "dungeonSlug": "vanilla-trial-chambers",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-1****",
+      "clue": "(-1**** * -1****)",
+      "axes": "X=-1**** Y=* Z=-1****",
+      "label": {
+        "id": "Trial Chambers (Barat Laut)",
+        "en": "Trial Chambers (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ocean-monument-overhaul-1",
+      "dungeonSlug": "ocean-monument-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-1***",
+      "maskedZ": "-1***",
+      "clue": "(-1*** * -1***)",
+      "axes": "X=-1*** Y=* Z=-1***",
+      "label": {
+        "id": "Ocean Monument (Pusat)",
+        "en": "Ocean Monument (Center)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ocean-monument-overhaul-2",
+      "dungeonSlug": "ocean-monument-overhaul",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "1****",
+      "clue": "(1**** * 1****)",
+      "axes": "X=1**** Y=* Z=1****",
+      "label": {
+        "id": "Ocean Monument (Tenggara)",
+        "en": "Ocean Monument (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ocean-monument-overhaul-3",
+      "dungeonSlug": "ocean-monument-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "1****",
+      "clue": "(-1**** * 1****)",
+      "axes": "X=-1**** Y=* Z=1****",
+      "label": {
+        "id": "Ocean Monument (Barat Daya)",
+        "en": "Ocean Monument (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ocean-monument-overhaul-4",
+      "dungeonSlug": "ocean-monument-overhaul",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-1****",
+      "clue": "(1**** * -1****)",
+      "axes": "X=1**** Y=* Z=-1****",
+      "label": {
+        "id": "Ocean Monument (Timur Laut)",
+        "en": "Ocean Monument (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ocean-monument-overhaul-5",
+      "dungeonSlug": "ocean-monument-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-1****",
+      "clue": "(-1**** * -1****)",
+      "axes": "X=-1**** Y=* Z=-1****",
+      "label": {
+        "id": "Ocean Monument (Barat Laut)",
+        "en": "Ocean Monument (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "woodland-mansion-overhaul-1",
+      "dungeonSlug": "woodland-mansion-overhaul",
+      "dimension": "overworld",
+      "maskedX": "6***",
+      "maskedZ": "6***",
+      "clue": "(6*** * 6***)",
+      "axes": "X=6*** Y=* Z=6***",
+      "label": {
+        "id": "Woodland Mansion (Tenggara)",
+        "en": "Woodland Mansion (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "woodland-mansion-overhaul-2",
+      "dungeonSlug": "woodland-mansion-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "9***",
+      "clue": "(-1**** * 9***)",
+      "axes": "X=-1**** Y=* Z=9***",
+      "label": {
+        "id": "Woodland Mansion (Barat Daya)",
+        "en": "Woodland Mansion (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "woodland-mansion-overhaul-3",
+      "dungeonSlug": "woodland-mansion-overhaul",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-1****",
+      "clue": "(1**** * -1****)",
+      "axes": "X=1**** Y=* Z=-1****",
+      "label": {
+        "id": "Woodland Mansion (Timur Laut)",
+        "en": "Woodland Mansion (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "woodland-mansion-overhaul-4",
+      "dungeonSlug": "woodland-mansion-overhaul",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-1****",
+      "clue": "(-1**** * -1****)",
+      "axes": "X=-1**** Y=* Z=-1****",
+      "label": {
+        "id": "Woodland Mansion (Barat Laut)",
+        "en": "Woodland Mansion (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "cave-chamber-1",
+      "dungeonSlug": "cave-chamber",
+      "dimension": "overworld",
+      "maskedX": "1***",
+      "maskedZ": "1***",
+      "clue": "(1*** * 1***)",
+      "axes": "X=1*** Y=* Z=1***",
+      "label": {
+        "id": "Cave Chamber (Pusat)",
+        "en": "Cave Chamber (Center)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "cave-chamber-2",
+      "dungeonSlug": "cave-chamber",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "1****",
+      "clue": "(1**** * 1****)",
+      "axes": "X=1**** Y=* Z=1****",
+      "label": {
+        "id": "Cave Chamber (Tenggara)",
+        "en": "Cave Chamber (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "cave-chamber-3",
+      "dungeonSlug": "cave-chamber",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "1****",
+      "clue": "(-1**** * 1****)",
+      "axes": "X=-1**** Y=* Z=1****",
+      "label": {
+        "id": "Cave Chamber (Barat Daya)",
+        "en": "Cave Chamber (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "cave-chamber-4",
+      "dungeonSlug": "cave-chamber",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-1****",
+      "clue": "(1**** * -1****)",
+      "axes": "X=1**** Y=* Z=-1****",
+      "label": {
+        "id": "Cave Chamber (Timur Laut)",
+        "en": "Cave Chamber (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "cave-chamber-5",
+      "dungeonSlug": "cave-chamber",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-1****",
+      "clue": "(-1**** * -1****)",
+      "axes": "X=-1**** Y=* Z=-1****",
+      "label": {
+        "id": "Cave Chamber (Barat Laut)",
+        "en": "Cave Chamber (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "creeping-crypt-1",
+      "dungeonSlug": "creeping-crypt",
+      "dimension": "overworld",
+      "maskedX": "1***",
+      "maskedZ": "2***",
+      "clue": "(1*** * 2***)",
+      "axes": "X=1*** Y=* Z=2***",
+      "label": {
+        "id": "Creeping Crypt (Pusat)",
+        "en": "Creeping Crypt (Center)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "creeping-crypt-2",
+      "dungeonSlug": "creeping-crypt",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "1****",
+      "clue": "(1**** * 1****)",
+      "axes": "X=1**** Y=* Z=1****",
+      "label": {
+        "id": "Creeping Crypt (Tenggara)",
+        "en": "Creeping Crypt (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "creeping-crypt-3",
+      "dungeonSlug": "creeping-crypt",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "1****",
+      "clue": "(-1**** * 1****)",
+      "axes": "X=-1**** Y=* Z=1****",
+      "label": {
+        "id": "Creeping Crypt (Barat Daya)",
+        "en": "Creeping Crypt (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "creeping-crypt-4",
+      "dungeonSlug": "creeping-crypt",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-1****",
+      "clue": "(1**** * -1****)",
+      "axes": "X=1**** Y=* Z=-1****",
+      "label": {
+        "id": "Creeping Crypt (Timur Laut)",
+        "en": "Creeping Crypt (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "creeping-crypt-5",
+      "dungeonSlug": "creeping-crypt",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-1****",
+      "clue": "(-1**** * -1****)",
+      "axes": "X=-1**** Y=* Z=-1****",
+      "label": {
+        "id": "Creeping Crypt (Barat Laut)",
+        "en": "Creeping Crypt (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "toxic-lair-1",
+      "dungeonSlug": "toxic-lair",
+      "dimension": "overworld",
+      "maskedX": "-7***",
+      "maskedZ": "-3***",
+      "clue": "(-7*** * -3***)",
+      "axes": "X=-7*** Y=* Z=-3***",
+      "label": {
+        "id": "Toxic Lair (Barat Laut)",
+        "en": "Toxic Lair (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "toxic-lair-2",
+      "dungeonSlug": "toxic-lair",
+      "dimension": "overworld",
+      "maskedX": "-8***",
+      "maskedZ": "5***",
+      "clue": "(-8*** * 5***)",
+      "axes": "X=-8*** Y=* Z=5***",
+      "label": {
+        "id": "Toxic Lair (Barat Daya)",
+        "en": "Toxic Lair (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "toxic-lair-3",
+      "dungeonSlug": "toxic-lair",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-3***",
+      "clue": "(1**** * -3***)",
+      "axes": "X=1**** Y=* Z=-3***",
+      "label": {
+        "id": "Toxic Lair (Timur Laut)",
+        "en": "Toxic Lair (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "lone-citadel-1",
+      "dungeonSlug": "lone-citadel",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-4***",
+      "clue": "(-1**** * -4***)",
+      "axes": "X=-1**** Y=* Z=-4***",
+      "label": {
+        "id": "Lone Citadel (Barat Laut)",
+        "en": "Lone Citadel (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "lone-citadel-2",
+      "dungeonSlug": "lone-citadel",
+      "dimension": "overworld",
+      "maskedX": "7***",
+      "maskedZ": "2****",
+      "clue": "(7*** * 2****)",
+      "axes": "X=7*** Y=* Z=2****",
+      "label": {
+        "id": "Lone Citadel (Tenggara)",
+        "en": "Lone Citadel (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "lone-citadel-3",
+      "dungeonSlug": "lone-citadel",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-2****",
+      "clue": "(1**** * -2****)",
+      "axes": "X=1**** Y=* Z=-2****",
+      "label": {
+        "id": "Lone Citadel (Timur Laut)",
+        "en": "Lone Citadel (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "shrine-1",
+      "dungeonSlug": "shrine",
+      "dimension": "overworld",
+      "maskedX": "9**",
+      "maskedZ": "5**",
+      "clue": "(9** * 5**)",
+      "axes": "X=9** Y=* Z=5**",
+      "label": {
+        "id": "DnT Combat Shrine (Tier 4)",
+        "en": "DnT Combat Shrine (Tier 4)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "shrine-2",
+      "dungeonSlug": "shrine",
+      "dimension": "overworld",
+      "maskedX": "-1***",
+      "maskedZ": "4***",
+      "clue": "(-1*** * 4***)",
+      "axes": "X=-1*** Y=* Z=4***",
+      "label": {
+        "id": "DnT Combat Shrine (Tier 1)",
+        "en": "DnT Combat Shrine (Tier 1)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "dnt-key-free-structures-1",
+      "dungeonSlug": "dnt-key-free-structures",
+      "dimension": "overworld",
+      "maskedX": "-1***",
+      "maskedZ": "1***",
+      "clue": "(-1*** * 1***)",
+      "axes": "X=-1*** Y=* Z=1***",
+      "label": {
+        "id": "DnT Oak Tavern (Peta Eksplorasi)",
+        "en": "DnT Oak Tavern (Explorer Maps)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "dnt-key-free-structures-2",
+      "dungeonSlug": "dnt-key-free-structures",
+      "dimension": "overworld",
+      "maskedX": "1***",
+      "maskedZ": "7***",
+      "clue": "(1*** * 7***)",
+      "axes": "X=1*** Y=* Z=7***",
+      "label": {
+        "id": "DnT Illager Hideout",
+        "en": "DnT Illager Hideout"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "explorify-1",
+      "dungeonSlug": "explorify",
+      "dimension": "overworld",
+      "maskedX": "1***",
+      "maskedZ": "-2**",
+      "clue": "(1*** * -2**)",
+      "axes": "X=1*** Y=* Z=-2**",
+      "label": {
+        "id": "Explorify Mausoleum (Pusat)",
+        "en": "Explorify Mausoleum (Center)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "explorify-2",
+      "dungeonSlug": "explorify",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "1****",
+      "clue": "(1**** * 1****)",
+      "axes": "X=1**** Y=* Z=1****",
+      "label": {
+        "id": "Explorify Mausoleum (Tenggara)",
+        "en": "Explorify Mausoleum (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "explorify-3",
+      "dungeonSlug": "explorify",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "1****",
+      "clue": "(-1**** * 1****)",
+      "axes": "X=-1**** Y=* Z=1****",
+      "label": {
+        "id": "Explorify Mausoleum (Barat Daya)",
+        "en": "Explorify Mausoleum (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "explorify-4",
+      "dungeonSlug": "explorify",
+      "dimension": "overworld",
+      "maskedX": "1****",
+      "maskedZ": "-1****",
+      "clue": "(1**** * -1****)",
+      "axes": "X=1**** Y=* Z=-1****",
+      "label": {
+        "id": "Explorify Mausoleum (Timur Laut)",
+        "en": "Explorify Mausoleum (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "explorify-5",
+      "dungeonSlug": "explorify",
+      "dimension": "overworld",
+      "maskedX": "-1****",
+      "maskedZ": "-1****",
+      "clue": "(-1**** * -1****)",
+      "axes": "X=-1**** Y=* Z=-1****",
+      "label": {
+        "id": "Explorify Mausoleum (Barat Laut)",
+        "en": "Explorify Mausoleum (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "elite-shrines-1",
+      "dungeonSlug": "elite-shrines",
+      "dimension": "overworld",
+      "maskedX": "-2**",
+      "maskedZ": "-4**",
+      "clue": "(-2** * -4**)",
+      "axes": "X=-2** Y=* Z=-4**",
+      "label": {
+        "id": "Elite Shrine Tower (Grassland)",
+        "en": "Elite Shrine Tower (Grassland)"
+      },
+      "regionTag": "NW",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "elite-shrines-2",
+      "dungeonSlug": "elite-shrines",
+      "dimension": "overworld",
+      "maskedX": "2**",
+      "maskedZ": "-5**",
+      "clue": "(2** * -5**)",
+      "axes": "X=2** Y=* Z=-5**",
+      "label": {
+        "id": "Elite Shrine Tower (Desert)",
+        "en": "Elite Shrine Tower (Desert)"
+      },
+      "regionTag": "NE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "elite-shrines-3",
+      "dungeonSlug": "elite-shrines",
+      "dimension": "overworld",
+      "maskedX": "2**",
+      "maskedZ": "-1***",
+      "clue": "(2** * -1***)",
+      "axes": "X=2** Y=* Z=-1***",
+      "label": {
+        "id": "Elite Shrine Circle Temple",
+        "en": "Elite Shrine Circle Temple"
+      },
+      "regionTag": "NE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "elite-shrines-4",
+      "dungeonSlug": "elite-shrines",
+      "dimension": "overworld",
+      "maskedX": "1***",
+      "maskedZ": "1***",
+      "clue": "(1*** * 1***)",
+      "axes": "X=1*** Y=* Z=1***",
+      "label": {
+        "id": "Elite Shrine Surface Dungeon",
+        "en": "Elite Shrine Surface Dungeon"
+      },
+      "regionTag": "SE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-103-default-1",
+      "dungeonSlug": "betterstructures-103-default",
+      "dimension": "overworld",
+      "maskedX": "1**",
+      "maskedZ": "2**",
+      "clue": "(1** * 2**)",
+      "axes": "X=1** Y=* Z=2**",
+      "label": {
+        "id": "BS Circle Temple (Barren)",
+        "en": "BS Circle Temple (Barren)"
+      },
+      "regionTag": "SE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-103-default-2",
+      "dungeonSlug": "betterstructures-103-default",
+      "dimension": "overworld",
+      "maskedX": "4**",
+      "maskedZ": "-1***",
+      "clue": "(4** * -1***)",
+      "axes": "X=4** Y=* Z=-1***",
+      "label": {
+        "id": "BS Tomb (Tundra)",
+        "en": "BS Tomb (Tundra)"
+      },
+      "regionTag": "NE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-103-default-3",
+      "dungeonSlug": "betterstructures-103-default",
+      "dimension": "overworld",
+      "maskedX": "9**",
+      "maskedZ": "1***",
+      "clue": "(9** * 1***)",
+      "axes": "X=9** Y=* Z=1***",
+      "label": {
+        "id": "BS Tower (Tundra)",
+        "en": "BS Tower (Tundra)"
+      },
+      "regionTag": "SE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-103-default-4",
+      "dungeonSlug": "betterstructures-103-default",
+      "dimension": "overworld",
+      "maskedX": "2***",
+      "maskedZ": "1***",
+      "clue": "(2*** * 1***)",
+      "axes": "X=2*** Y=* Z=1***",
+      "label": {
+        "id": "BS Teeth Arena (Grassland)",
+        "en": "BS Teeth Arena (Grassland)"
+      },
+      "regionTag": "SE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-103-default-5",
+      "dungeonSlug": "betterstructures-103-default",
+      "dimension": "overworld",
+      "maskedX": "2***",
+      "maskedZ": "-4**",
+      "clue": "(2*** * -4**)",
+      "axes": "X=2*** Y=* Z=-4**",
+      "label": {
+        "id": "BS Surface Dungeon (Barren)",
+        "en": "BS Surface Dungeon (Barren)"
+      },
+      "regionTag": "NE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-exploration-pack-1",
+      "dungeonSlug": "betterstructures-exploration-pack",
+      "dimension": "overworld",
+      "maskedX": "5**",
+      "maskedZ": "-8**",
+      "clue": "(5** * -8**)",
+      "axes": "X=5** Y=* Z=-8**",
+      "label": {
+        "id": "BS Exploration Temple (Barren)",
+        "en": "BS Exploration Temple (Barren)"
+      },
+      "regionTag": "NE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-exploration-pack-2",
+      "dungeonSlug": "betterstructures-exploration-pack",
+      "dimension": "overworld",
+      "maskedX": "8**",
+      "maskedZ": "2***",
+      "clue": "(8** * 2***)",
+      "axes": "X=8** Y=* Z=2***",
+      "label": {
+        "id": "BS Exploration Temple (Grassland)",
+        "en": "BS Exploration Temple (Grassland)"
+      },
+      "regionTag": "SE",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "betterstructures-exploration-pack-3",
+      "dungeonSlug": "betterstructures-exploration-pack",
+      "dimension": "overworld",
+      "maskedX": "-3***",
+      "maskedZ": "1***",
+      "clue": "(-3*** * 1***)",
+      "axes": "X=-3*** Y=* Z=1***",
+      "label": {
+        "id": "BS Exploration Tower (Tundra)",
+        "en": "BS Exploration Tower (Tundra)"
+      },
+      "regionTag": "SW",
+      "sourceType": "placed_structure"
+    },
+    {
+      "id": "forbidden-castle-1",
+      "dungeonSlug": "forbidden-castle",
+      "dimension": "nether",
+      "maskedX": "1**",
+      "maskedZ": "6**",
+      "clue": "(1** * 6**)",
+      "axes": "X=1** Y=* Z=6**",
+      "label": {
+        "id": "Forbidden Castle (Pusat)",
+        "en": "Forbidden Castle (Center)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "forbidden-castle-2",
+      "dungeonSlug": "forbidden-castle",
+      "dimension": "nether",
+      "maskedX": "3***",
+      "maskedZ": "3***",
+      "clue": "(3*** * 3***)",
+      "axes": "X=3*** Y=* Z=3***",
+      "label": {
+        "id": "Forbidden Castle (Tenggara)",
+        "en": "Forbidden Castle (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "forbidden-castle-3",
+      "dungeonSlug": "forbidden-castle",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "2***",
+      "clue": "(-4*** * 2***)",
+      "axes": "X=-4*** Y=* Z=2***",
+      "label": {
+        "id": "Forbidden Castle (Barat Daya)",
+        "en": "Forbidden Castle (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "forbidden-castle-4",
+      "dungeonSlug": "forbidden-castle",
+      "dimension": "nether",
+      "maskedX": "3***",
+      "maskedZ": "-2***",
+      "clue": "(3*** * -2***)",
+      "axes": "X=3*** Y=* Z=-2***",
+      "label": {
+        "id": "Forbidden Castle (Timur Laut)",
+        "en": "Forbidden Castle (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "forbidden-castle-5",
+      "dungeonSlug": "forbidden-castle",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "-5***",
+      "clue": "(-4*** * -5***)",
+      "axes": "X=-4*** Y=* Z=-5***",
+      "label": {
+        "id": "Forbidden Castle (Barat Laut)",
+        "en": "Forbidden Castle (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sanctum-1",
+      "dungeonSlug": "sanctum",
+      "dimension": "nether",
+      "maskedX": "-8**",
+      "maskedZ": "1***",
+      "clue": "(-8** * 1***)",
+      "axes": "X=-8** Y=* Z=1***",
+      "label": {
+        "id": "Sanctum (Pusat)",
+        "en": "Sanctum (Center)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sanctum-2",
+      "dungeonSlug": "sanctum",
+      "dimension": "nether",
+      "maskedX": "6***",
+      "maskedZ": "3***",
+      "clue": "(6*** * 3***)",
+      "axes": "X=6*** Y=* Z=3***",
+      "label": {
+        "id": "Sanctum (Tenggara)",
+        "en": "Sanctum (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sanctum-3",
+      "dungeonSlug": "sanctum",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "4***",
+      "clue": "(-4*** * 4***)",
+      "axes": "X=-4*** Y=* Z=4***",
+      "label": {
+        "id": "Sanctum (Barat Daya)",
+        "en": "Sanctum (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sanctum-4",
+      "dungeonSlug": "sanctum",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "-7***",
+      "clue": "(4*** * -7***)",
+      "axes": "X=4*** Y=* Z=-7***",
+      "label": {
+        "id": "Sanctum (Timur Laut)",
+        "en": "Sanctum (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sanctum-5",
+      "dungeonSlug": "sanctum",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "-5***",
+      "clue": "(-4*** * -5***)",
+      "axes": "X=-4*** Y=* Z=-5***",
+      "label": {
+        "id": "Sanctum (Barat Laut)",
+        "en": "Sanctum (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "infernal-altar-1",
+      "dungeonSlug": "infernal-altar",
+      "dimension": "nether",
+      "maskedX": "-6**",
+      "maskedZ": "4*",
+      "clue": "(-6** * 4*)",
+      "axes": "X=-6** Y=* Z=4*",
+      "label": {
+        "id": "Infernal Altar (Pusat)",
+        "en": "Infernal Altar (Center)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "infernal-altar-2",
+      "dungeonSlug": "infernal-altar",
+      "dimension": "nether",
+      "maskedX": "5***",
+      "maskedZ": "5***",
+      "clue": "(5*** * 5***)",
+      "axes": "X=5*** Y=* Z=5***",
+      "label": {
+        "id": "Infernal Altar (Tenggara)",
+        "en": "Infernal Altar (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "infernal-altar-3",
+      "dungeonSlug": "infernal-altar",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "5***",
+      "clue": "(-4*** * 5***)",
+      "axes": "X=-4*** Y=* Z=5***",
+      "label": {
+        "id": "Infernal Altar (Barat Daya)",
+        "en": "Infernal Altar (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "infernal-altar-4",
+      "dungeonSlug": "infernal-altar",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "-6***",
+      "clue": "(4*** * -6***)",
+      "axes": "X=4*** Y=* Z=-6***",
+      "label": {
+        "id": "Infernal Altar (Timur Laut)",
+        "en": "Infernal Altar (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "infernal-altar-5",
+      "dungeonSlug": "infernal-altar",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "-5***",
+      "clue": "(-5*** * -5***)",
+      "axes": "X=-5*** Y=* Z=-5***",
+      "label": {
+        "id": "Infernal Altar (Barat Laut)",
+        "en": "Infernal Altar (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "pipeline-1",
+      "dungeonSlug": "pipeline",
+      "dimension": "nether",
+      "maskedX": "-2**",
+      "maskedZ": "3**",
+      "clue": "(-2** * 3**)",
+      "axes": "X=-2** Y=* Z=3**",
+      "label": {
+        "id": "Pipeline (Pusat)",
+        "en": "Pipeline (Center)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "pipeline-2",
+      "dungeonSlug": "pipeline",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "4***",
+      "clue": "(4*** * 4***)",
+      "axes": "X=4*** Y=* Z=4***",
+      "label": {
+        "id": "Pipeline (Tenggara)",
+        "en": "Pipeline (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "pipeline-3",
+      "dungeonSlug": "pipeline",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "5***",
+      "clue": "(-5*** * 5***)",
+      "axes": "X=-5*** Y=* Z=5***",
+      "label": {
+        "id": "Pipeline (Barat Daya)",
+        "en": "Pipeline (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "pipeline-4",
+      "dungeonSlug": "pipeline",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "-5***",
+      "clue": "(4*** * -5***)",
+      "axes": "X=4*** Y=* Z=-5***",
+      "label": {
+        "id": "Pipeline (Timur Laut)",
+        "en": "Pipeline (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "pipeline-5",
+      "dungeonSlug": "pipeline",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "-4***",
+      "clue": "(-4*** * -4***)",
+      "axes": "X=-4*** Y=* Z=-4***",
+      "label": {
+        "id": "Pipeline (Barat Laut)",
+        "en": "Pipeline (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ruined-lab-1",
+      "dungeonSlug": "ruined-lab",
+      "dimension": "nether",
+      "maskedX": "-5**",
+      "maskedZ": "4**",
+      "clue": "(-5** * 4**)",
+      "axes": "X=-5** Y=* Z=4**",
+      "label": {
+        "id": "Ruined Lab (Pusat)",
+        "en": "Ruined Lab (Center)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ruined-lab-2",
+      "dungeonSlug": "ruined-lab",
+      "dimension": "nether",
+      "maskedX": "5***",
+      "maskedZ": "5***",
+      "clue": "(5*** * 5***)",
+      "axes": "X=5*** Y=* Z=5***",
+      "label": {
+        "id": "Ruined Lab (Tenggara)",
+        "en": "Ruined Lab (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ruined-lab-3",
+      "dungeonSlug": "ruined-lab",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "3***",
+      "clue": "(-5*** * 3***)",
+      "axes": "X=-5*** Y=* Z=3***",
+      "label": {
+        "id": "Ruined Lab (Barat Daya)",
+        "en": "Ruined Lab (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ruined-lab-4",
+      "dungeonSlug": "ruined-lab",
+      "dimension": "nether",
+      "maskedX": "5***",
+      "maskedZ": "-4***",
+      "clue": "(5*** * -4***)",
+      "axes": "X=5*** Y=* Z=-4***",
+      "label": {
+        "id": "Ruined Lab (Timur Laut)",
+        "en": "Ruined Lab (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "ruined-lab-5",
+      "dungeonSlug": "ruined-lab",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "-5***",
+      "clue": "(-4*** * -5***)",
+      "axes": "X=-4*** Y=* Z=-5***",
+      "label": {
+        "id": "Ruined Lab (Barat Laut)",
+        "en": "Ruined Lab (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-reactor-1",
+      "dungeonSlug": "nether-reactor",
+      "dimension": "nether",
+      "maskedX": "-2**",
+      "maskedZ": "4*",
+      "clue": "(-2** * 4*)",
+      "axes": "X=-2** Y=* Z=4*",
+      "label": {
+        "id": "Nether Reactor (Pusat)",
+        "en": "Nether Reactor (Center)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-reactor-2",
+      "dungeonSlug": "nether-reactor",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "4***",
+      "clue": "(4*** * 4***)",
+      "axes": "X=4*** Y=* Z=4***",
+      "label": {
+        "id": "Nether Reactor (Tenggara)",
+        "en": "Nether Reactor (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-reactor-3",
+      "dungeonSlug": "nether-reactor",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "4***",
+      "clue": "(-5*** * 4***)",
+      "axes": "X=-5*** Y=* Z=4***",
+      "label": {
+        "id": "Nether Reactor (Barat Daya)",
+        "en": "Nether Reactor (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-reactor-4",
+      "dungeonSlug": "nether-reactor",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "-5***",
+      "clue": "(4*** * -5***)",
+      "axes": "X=4*** Y=* Z=-5***",
+      "label": {
+        "id": "Nether Reactor (Timur Laut)",
+        "en": "Nether Reactor (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-reactor-5",
+      "dungeonSlug": "nether-reactor",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "-6***",
+      "clue": "(-5*** * -6***)",
+      "axes": "X=-5*** Y=* Z=-6***",
+      "label": {
+        "id": "Nether Reactor (Barat Laut)",
+        "en": "Nether Reactor (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "quartz-kitchen-1",
+      "dungeonSlug": "quartz-kitchen",
+      "dimension": "nether",
+      "maskedX": "-1***",
+      "maskedZ": "-1***",
+      "clue": "(-1*** * -1***)",
+      "axes": "X=-1*** Y=* Z=-1***",
+      "label": {
+        "id": "Quartz Kitchen (Pusat)",
+        "en": "Quartz Kitchen (Center)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "quartz-kitchen-2",
+      "dungeonSlug": "quartz-kitchen",
+      "dimension": "nether",
+      "maskedX": "5***",
+      "maskedZ": "6***",
+      "clue": "(5*** * 6***)",
+      "axes": "X=5*** Y=* Z=6***",
+      "label": {
+        "id": "Quartz Kitchen (Tenggara)",
+        "en": "Quartz Kitchen (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "quartz-kitchen-3",
+      "dungeonSlug": "quartz-kitchen",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "4***",
+      "clue": "(-5*** * 4***)",
+      "axes": "X=-5*** Y=* Z=4***",
+      "label": {
+        "id": "Quartz Kitchen (Barat Daya)",
+        "en": "Quartz Kitchen (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "quartz-kitchen-4",
+      "dungeonSlug": "quartz-kitchen",
+      "dimension": "nether",
+      "maskedX": "7***",
+      "maskedZ": "-6***",
+      "clue": "(7*** * -6***)",
+      "axes": "X=7*** Y=* Z=-6***",
+      "label": {
+        "id": "Quartz Kitchen (Timur Laut)",
+        "en": "Quartz Kitchen (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "quartz-kitchen-5",
+      "dungeonSlug": "quartz-kitchen",
+      "dimension": "nether",
+      "maskedX": "-8***",
+      "maskedZ": "-2***",
+      "clue": "(-8*** * -2***)",
+      "axes": "X=-8*** Y=* Z=-2***",
+      "label": {
+        "id": "Quartz Kitchen (Barat Laut)",
+        "en": "Quartz Kitchen (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-village-1",
+      "dungeonSlug": "piglin-village",
+      "dimension": "nether",
+      "maskedX": "3**",
+      "maskedZ": "-5**",
+      "clue": "(3** * -5**)",
+      "axes": "X=3** Y=* Z=-5**",
+      "label": {
+        "id": "Piglin Village (Pusat)",
+        "en": "Piglin Village (Center)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-village-2",
+      "dungeonSlug": "piglin-village",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "5***",
+      "clue": "(4*** * 5***)",
+      "axes": "X=4*** Y=* Z=5***",
+      "label": {
+        "id": "Piglin Village (Tenggara)",
+        "en": "Piglin Village (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-village-3",
+      "dungeonSlug": "piglin-village",
+      "dimension": "nether",
+      "maskedX": "-4***",
+      "maskedZ": "5***",
+      "clue": "(-4*** * 5***)",
+      "axes": "X=-4*** Y=* Z=5***",
+      "label": {
+        "id": "Piglin Village (Barat Daya)",
+        "en": "Piglin Village (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-village-4",
+      "dungeonSlug": "piglin-village",
+      "dimension": "nether",
+      "maskedX": "5***",
+      "maskedZ": "-5***",
+      "clue": "(5*** * -5***)",
+      "axes": "X=5*** Y=* Z=-5***",
+      "label": {
+        "id": "Piglin Village (Timur Laut)",
+        "en": "Piglin Village (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-village-5",
+      "dungeonSlug": "piglin-village",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "-4***",
+      "clue": "(-5*** * -4***)",
+      "axes": "X=-5*** Y=* Z=-4***",
+      "label": {
+        "id": "Piglin Village (Barat Laut)",
+        "en": "Piglin Village (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "abandoned-tower-1",
+      "dungeonSlug": "abandoned-tower",
+      "dimension": "nether",
+      "maskedX": "-6**",
+      "maskedZ": "9**",
+      "clue": "(-6** * 9**)",
+      "axes": "X=-6** Y=* Z=9**",
+      "label": {
+        "id": "Abandoned Tower (Pusat)",
+        "en": "Abandoned Tower (Center)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-keep-1",
+      "dungeonSlug": "nether-keep",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "1***",
+      "clue": "(-5*** * 1***)",
+      "axes": "X=-5*** Y=* Z=1***",
+      "label": {
+        "id": "Nether Keep (Barat)",
+        "en": "Nether Keep (West)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-keep-2",
+      "dungeonSlug": "nether-keep",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "7***",
+      "clue": "(4*** * 7***)",
+      "axes": "X=4*** Y=* Z=7***",
+      "label": {
+        "id": "Nether Keep (Tenggara)",
+        "en": "Nether Keep (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-keep-3",
+      "dungeonSlug": "nether-keep",
+      "dimension": "nether",
+      "maskedX": "5***",
+      "maskedZ": "-3***",
+      "clue": "(5*** * -3***)",
+      "axes": "X=5*** Y=* Z=-3***",
+      "label": {
+        "id": "Nether Keep (Timur Laut)",
+        "en": "Nether Keep (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-keep-4",
+      "dungeonSlug": "nether-keep",
+      "dimension": "nether",
+      "maskedX": "-6***",
+      "maskedZ": "-3***",
+      "clue": "(-6*** * -3***)",
+      "axes": "X=-6*** Y=* Z=-3***",
+      "label": {
+        "id": "Nether Keep (Barat Laut)",
+        "en": "Nether Keep (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-port-1",
+      "dungeonSlug": "nether-port",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "-2***",
+      "clue": "(-5*** * -2***)",
+      "axes": "X=-5*** Y=* Z=-2***",
+      "label": {
+        "id": "Nether Port (Barat Laut)",
+        "en": "Nether Port (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-port-2",
+      "dungeonSlug": "nether-port",
+      "dimension": "nether",
+      "maskedX": "3***",
+      "maskedZ": "6***",
+      "clue": "(3*** * 6***)",
+      "axes": "X=3*** Y=* Z=6***",
+      "label": {
+        "id": "Nether Port (Tenggara)",
+        "en": "Nether Port (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-port-3",
+      "dungeonSlug": "nether-port",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "2***",
+      "clue": "(-5*** * 2***)",
+      "axes": "X=-5*** Y=* Z=2***",
+      "label": {
+        "id": "Nether Port (Barat Daya)",
+        "en": "Nether Port (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-port-4",
+      "dungeonSlug": "nether-port",
+      "dimension": "nether",
+      "maskedX": "3***",
+      "maskedZ": "-6***",
+      "clue": "(3*** * -6***)",
+      "axes": "X=3*** Y=* Z=-6***",
+      "label": {
+        "id": "Nether Port (Timur Laut)",
+        "en": "Nether Port (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "nether-port-5",
+      "dungeonSlug": "nether-port",
+      "dimension": "nether",
+      "maskedX": "-7***",
+      "maskedZ": "-5***",
+      "clue": "(-7*** * -5***)",
+      "axes": "X=-7*** Y=* Z=-5***",
+      "label": {
+        "id": "Nether Port (Barat Laut Jauh)",
+        "en": "Nether Port (Far Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-donjon-1",
+      "dungeonSlug": "piglin-donjon",
+      "dimension": "nether",
+      "maskedX": "-6***",
+      "maskedZ": "5***",
+      "clue": "(-6*** * 5***)",
+      "axes": "X=-6*** Y=* Z=5***",
+      "label": {
+        "id": "Piglin Donjon (Barat Daya)",
+        "en": "Piglin Donjon (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-hamlet-1",
+      "dungeonSlug": "piglin-hamlet",
+      "dimension": "nether",
+      "maskedX": "-5***",
+      "maskedZ": "-3***",
+      "clue": "(-5*** * -3***)",
+      "axes": "X=-5*** Y=* Z=-3***",
+      "label": {
+        "id": "Piglin Hamlet (Barat Laut)",
+        "en": "Piglin Hamlet (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-hamlet-2",
+      "dungeonSlug": "piglin-hamlet",
+      "dimension": "nether",
+      "maskedX": "2***",
+      "maskedZ": "5***",
+      "clue": "(2*** * 5***)",
+      "axes": "X=2*** Y=* Z=5***",
+      "label": {
+        "id": "Piglin Hamlet (Tenggara)",
+        "en": "Piglin Hamlet (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-hamlet-3",
+      "dungeonSlug": "piglin-hamlet",
+      "dimension": "nether",
+      "maskedX": "-6***",
+      "maskedZ": "2***",
+      "clue": "(-6*** * 2***)",
+      "axes": "X=-6*** Y=* Z=2***",
+      "label": {
+        "id": "Piglin Hamlet (Barat Daya)",
+        "en": "Piglin Hamlet (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-hamlet-4",
+      "dungeonSlug": "piglin-hamlet",
+      "dimension": "nether",
+      "maskedX": "4***",
+      "maskedZ": "-6***",
+      "clue": "(4*** * -6***)",
+      "axes": "X=4*** Y=* Z=-6***",
+      "label": {
+        "id": "Piglin Hamlet (Timur Laut)",
+        "en": "Piglin Hamlet (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sealing-halls-1",
+      "dungeonSlug": "sealing-halls",
+      "dimension": "nether",
+      "maskedX": "-6***",
+      "maskedZ": "6**",
+      "clue": "(-6*** * 6**)",
+      "axes": "X=-6*** Y=* Z=6**",
+      "label": {
+        "id": "Sealing Halls (Barat)",
+        "en": "Sealing Halls (West)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sealing-halls-2",
+      "dungeonSlug": "sealing-halls",
+      "dimension": "nether",
+      "maskedX": "9***",
+      "maskedZ": "6***",
+      "clue": "(9*** * 6***)",
+      "axes": "X=9*** Y=* Z=6***",
+      "label": {
+        "id": "Sealing Halls (Tenggara)",
+        "en": "Sealing Halls (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "sealing-halls-3",
+      "dungeonSlug": "sealing-halls",
+      "dimension": "nether",
+      "maskedX": "-9***",
+      "maskedZ": "-7***",
+      "clue": "(-9*** * -7***)",
+      "axes": "X=-9*** Y=* Z=-7***",
+      "label": {
+        "id": "Sealing Halls (Barat Laut)",
+        "en": "Sealing Halls (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-outstation-1",
+      "dungeonSlug": "piglin-outstation",
+      "dimension": "nether",
+      "maskedX": "-8**",
+      "maskedZ": "6***",
+      "clue": "(-8** * 6***)",
+      "axes": "X=-8** Y=* Z=6***",
+      "label": {
+        "id": "Piglin Outstation (Selatan)",
+        "en": "Piglin Outstation (South)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-outstation-2",
+      "dungeonSlug": "piglin-outstation",
+      "dimension": "nether",
+      "maskedX": "6***",
+      "maskedZ": "4***",
+      "clue": "(6*** * 4***)",
+      "axes": "X=6*** Y=* Z=4***",
+      "label": {
+        "id": "Piglin Outstation (Tenggara)",
+        "en": "Piglin Outstation (Southeast)"
+      },
+      "regionTag": "SE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-outstation-3",
+      "dungeonSlug": "piglin-outstation",
+      "dimension": "nether",
+      "maskedX": "-6***",
+      "maskedZ": "4***",
+      "clue": "(-6*** * 4***)",
+      "axes": "X=-6*** Y=* Z=4***",
+      "label": {
+        "id": "Piglin Outstation (Barat Daya)",
+        "en": "Piglin Outstation (Southwest)"
+      },
+      "regionTag": "SW",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-outstation-4",
+      "dungeonSlug": "piglin-outstation",
+      "dimension": "nether",
+      "maskedX": "6***",
+      "maskedZ": "-2***",
+      "clue": "(6*** * -2***)",
+      "axes": "X=6*** Y=* Z=-2***",
+      "label": {
+        "id": "Piglin Outstation (Timur Laut)",
+        "en": "Piglin Outstation (Northeast)"
+      },
+      "regionTag": "NE",
+      "sourceType": "verified_locate"
+    },
+    {
+      "id": "piglin-outstation-5",
+      "dungeonSlug": "piglin-outstation",
+      "dimension": "nether",
+      "maskedX": "-6***",
+      "maskedZ": "-6***",
+      "clue": "(-6*** * -6***)",
+      "axes": "X=-6*** Y=* Z=-6***",
+      "label": {
+        "id": "Piglin Outstation (Barat Laut)",
+        "en": "Piglin Outstation (Northwest)"
+      },
+      "regionTag": "NW",
+      "sourceType": "verified_locate"
+    }
+  ],
+  "proceduralGuides": [
+    {
+      "slug": "decubed-dungeons",
+      "dimension": "overworld",
+      "tip": {
+        "id": "Tersebar merata di gua bawah tanah (Y -48 hingga 40) di chunk Overworld baru dalam border 47.000.",
+        "en": "Generates evenly inside underground caves (Y -48 to 40) across new Overworld chunks within the 47,000 border."
+      }
+    },
+    {
+      "slug": "deadly-deadly-dungeon",
+      "dimension": "overworld",
+      "tip": {
+        "id": "Cari gerbang dungeon DDD di bukit/gua chunk Overworld baru (dalam ±23.500).",
+        "en": "Look for DDD dungeon entrances in hills/caves inside new Overworld chunks (within ±23,500)."
+      }
+    },
+    {
+      "slug": "grim-kingdoms",
+      "dimension": "overworld",
+      "tip": {
+        "id": "Jelajahi daratan luas & perbukitan terbuka untuk kastil/benteng medieval di dalam border 47.000.",
+        "en": "Explore open plains and hills for medieval castles/forts inside the 47,000 border."
+      }
+    },
+    {
+      "slug": "modular-dungeons",
+      "dimension": "overworld",
+      "tip": {
+        "id": "Masuki pintu dungeon modular BetterStructures di chunk Overworld baru (13 pack aktif).",
+        "en": "Enter BetterStructures modular dungeon entrances in new Overworld chunks (13 active packs)."
+      }
+    },
+    {
+      "slug": "voltaic-pylon",
+      "dimension": "nether",
+      "tip": {
+        "id": "Bagian dari bioma Voltaic Heaps (Incendium) di The Nether — ikuti bioma basalt berlistrik dalam ±10.000.",
+        "en": "Generates inside Incendium Voltaic Heaps biome in The Nether (within ±10,000)."
+      }
+    },
+    {
+      "slug": "withered-forest",
+      "dimension": "nether",
+      "tip": {
+        "id": "Bioma Withered Forest (Incendium) di The Nether — waspadai Wither Skeleton & kabut gelap dalam ±10.000.",
+        "en": "Incendium Withered Forest biome in The Nether — watch for Wither Skeletons inside ±10,000."
+      }
+    }
+  ]
+}

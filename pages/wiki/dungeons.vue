@@ -13,6 +13,7 @@
           <NavIcon name="chevron-left" :size="15" />
           <span>{{ t('dungeons.backWiki') }}</span>
         </NuxtLink>
+        <a href="#dungeon-finder" class="btn-slate font-semibold">{{ t('dungeons.jumpFinder') }}</a>
         <a href="#dragon-raid" class="btn-slate font-semibold">{{ t('dungeons.jumpDragon') }}</a>
         <a href="#vault-matrix" class="btn-slate font-semibold">{{ t('dungeons.jumpVaults') }}</a>
         <a href="#creator-credits" class="btn-slate font-semibold">{{ t('dungeons.jumpCredits') }}</a>
@@ -53,6 +54,9 @@
           </ChronicleFrame>
         </div>
       </section>
+
+      <!-- Spoiler-Safe Dungeon Finder -->
+      <DungeonFinderPanel :dungeons="dungeons" @jump-dungeon="jumpToDungeon" />
 
       <!-- Featured Ender Dragon 5-Stage Apex Raid Spotlight -->
       <section
@@ -566,7 +570,7 @@
         </ChronicleFrame>
 
         <!-- Dungeon Cards Grid -->
-        <div v-else class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start min-w-0">
+        <div v-else class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-stretch min-w-0">
           <article
             v-for="dg in filteredDungeons"
             :id="dg.slug === 'ender-dragon-raid' ? undefined : `dg-${dg.slug}`"
@@ -1583,6 +1587,7 @@ onBeforeUnmount(() => {
 .dg-card {
   display: flex;
   flex-direction: column;
+  height: 100%;
   min-width: 0;
   max-width: 100%;
   background: #111620;
@@ -1684,10 +1689,11 @@ onBeforeUnmount(() => {
 }
 
 .dg-card-body {
+  flex: 1;
   padding: 16px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
   min-width: 0;
   max-width: 100%;
 }
@@ -1822,6 +1828,7 @@ onBeforeUnmount(() => {
 
 /* Collapsible Raid Guide */
 .dg-raid-details {
+  margin-top: auto;
   border-radius: 4px;
   background: #0d1118;
   border: 1px solid rgba(201, 162, 75, 0.28);
