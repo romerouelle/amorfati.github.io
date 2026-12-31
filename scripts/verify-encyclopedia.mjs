@@ -227,7 +227,7 @@ function pickLocaleSubset(flatMap, group) {
   return out
 }
 
-function validateLocales(rootDir, errors, requireAllGroups) {
+function validateLocales(rootDir, errors, requireAllGroups, groups = ['tt', 'items', 'dungeons', 'wiki.extra']) {
   const idPath = resolve(rootDir, 'locales/id.json')
   const enPath = resolve(rootDir, 'locales/en.json')
   const hasId = existsSync(idPath)
@@ -249,7 +249,6 @@ function validateLocales(rootDir, errors, requireAllGroups) {
   flattenStrings(idJson, '', idFlat)
   flattenStrings(enJson, '', enFlat)
 
-  const groups = ['tt', 'items', 'dungeons', 'wiki.extra']
   for (const group of groups) {
     const idSub = pickLocaleSubset(idFlat, group)
     const enSub = pickLocaleSubset(enFlat, group)
@@ -500,6 +499,12 @@ export function validateEncyclopedia({ rootDir = process.cwd(), scope = 'all' } 
   }
   if (scope === 'all' || scope === 'locales') {
     validateLocales(rootDir, errors, requireAll)
+  } else if (scope === 'tool-trims') {
+    validateLocales(rootDir, errors, false, ['tt'])
+  } else if (scope === 'items') {
+    validateLocales(rootDir, errors, false, ['items'])
+  } else if (scope === 'dungeons') {
+    validateLocales(rootDir, errors, false, ['dungeons'])
   }
   if (scope === 'all' || scope === 'sync') {
     validateSync(rootDir, errors)

@@ -302,4 +302,62 @@ describe('validateEncyclopedia', () => {
       `Expected dangling #item- error, got: ${JSON.stringify(dgErrors)}`
     )
   })
+
+  it('validates only the matching locale group in scoped page checks', () => {
+    const rootDir = makeFixture({
+      'locales/id.json': {
+        tt: {
+          title: 'Tool Trims',
+          count: 'Total {n}'
+        },
+        items: {
+          onlyId: 'Hanya di items ID'
+        },
+        dungeons: {
+          onlyId: 'Hanya di dungeons ID'
+        }
+      },
+      'locales/en.json': {
+        tt: {
+          title: 'Tool Trims',
+          count: 'Total {qty}'
+        },
+        items: {},
+        dungeons: {}
+      }
+    })
+    const ttErrors = validateEncyclopedia({ rootDir, scope: 'tool-trims' })
+    assert.ok(
+      ttErrors.some((e) => /placeholder/i.test(e) && e.includes('tt.count')),
+      `Expected tt.count placeholder error, got: ${JSON.stringify(ttErrors)}`
+    )
+    assert.ok(
+      !ttErrors.some((e) => e.includes('items.onlyId') || e.includes('dungeons.onlyId')),
+      `Expected unrelated locale mismatches to be ignored in tool-trims scope, got: ${JSON.stringify(ttErrors)}`
+    )
+
+    const itemsErrors = validateEncyclopedia({ rootDir, scope: 'items' })
+    assert.ok(
+      itemsErrors.some((e) => /parity/i.test(e) && e.includes('items.onlyId')),
+      `Expected items.onlyId parity error, got: ${JSON.stringify(itemsErrors)}`
+    )
+    assert.ok(
+      !itemsErrors.some((e) => e.includes('tt.count') || e.includes('dungeons.onlyId')),
+      `Expected unrelated locale mismatches to be ignored in items scope, got: ${JSON.stringify(itemsErrors)}`
+    )
+
+    const absentGroupDir = makeFixture({
+      'locales/id.json': {
+        items: { onlyId: 'Hanya di items ID' }
+      },
+      'locales/en.json': {
+        items: {}
+      }
+    })
+    const cleanTtErrors = validateEncyclopedia({ rootDir: absentGroupDir, scope: 'tool-trims' })
+    assert.ok(
+      !cleanTtErrors.some((e) => /Locale/i.test(e)),
+      `Expected no locale errors when tt group is absent, got: ${JSON.stringify(cleanTtErrors)}`
+    )
+  })
 })
