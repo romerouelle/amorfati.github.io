@@ -64,7 +64,7 @@
     }
   },
   "resourcePacks": {
-    "version": "4.5.3",
+    "version": "4.5.4",
     "updatedAt": "2026-12-31",
     "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs after finishing AuthMe /login to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.13.0 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page (synced 1:1 with Google Drive) or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
     "packages": [
@@ -73,11 +73,11 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.5.3",
+        "version": "4.5.4",
         "date": "2026-12-31",
-        "sizeBytes": 6665991,
-        "sha1": "172b6dc8ff542dce1859abbd76745dde48d1f6ae",
-        "sha256": "212cb90db342e9d3fe60a4680e4b41b95be6900519d0a2642b22cb68ea8ad705",
+        "sizeBytes": 6605515,
+        "sha1": "98598ac8579f1e5e8a842eb18d3a5a729c89b8f2",
+        "sha256": "e475141c144b693d2eef419a3b3ba583268d9b9ac2b6eab8fe1525cd7fe50ae4",
         "status": "AVAILABLE",
         "contents": [
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
@@ -102,11 +102,11 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.5.3",
+        "version": "4.5.4",
         "date": "2026-12-31",
-        "sizeBytes": 14260523,
-        "sha1": "d7dd7b4a90d4c3afe08702e23342e9b1b4390a34",
-        "sha256": "6fc1c2cf7664c2ae0f061f50308ee4eb193f3ca6517fd3e667303e6314038d29",
+        "sizeBytes": 19513860,
+        "sha1": "a2ffedb85ad90c3873f89f696954c5a5c7091a10",
+        "sha256": "491710b4cbe1e5155e58ea1dfe1186cc27bd3e31e924898a836c3a5fb7e0afcc",
         "status": "AVAILABLE",
         "contents": [
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
@@ -132,14 +132,14 @@
         "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-        "mcpackSizeBytes": 265013,
-        "mcpackSha1": "e7998fe9ae9efb6cdeeb8ac463f0a26cf4cac62b",
-        "mcpackSha256": "b5f90518652fb6fd2aac9d2e98059c4f18204a3805279cd152c76c33ccf89fec",
-        "version": "4.5.2",
+        "mcpackSizeBytes": 234590,
+        "mcpackSha1": "0f3571282577b2f49c37ace8aa7820dccfb0f3c8",
+        "mcpackSha256": "064c191d8b6bdda26b0ec51011a24f058d3e27665a2e591f8c6dcf3050ad42a0",
+        "version": "4.5.4",
         "date": "2026-12-31",
-        "sizeBytes": 265013,
-        "sha1": "e7998fe9ae9efb6cdeeb8ac463f0a26cf4cac62b",
-        "sha256": "b5f90518652fb6fd2aac9d2e98059c4f18204a3805279cd152c76c33ccf89fec",
+        "sizeBytes": 234590,
+        "sha1": "0f3571282577b2f49c37ace8aa7820dccfb0f3c8",
+        "sha256": "064c191d8b6bdda26b0ec51011a24f058d3e27665a2e591f8c6dcf3050ad42a0",
         "status": "AVAILABLE",
         "contents": [
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
@@ -160,14 +160,14 @@
         "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-        "mcpackSizeBytes": 2255505,
-        "mcpackSha1": "fe644440526c5467b58f310be62c4c6dd7a1db3d",
-        "mcpackSha256": "0dce608d21cd9488a5e454a6d337e4476f3d6c846f4a1032ed73b3395ee2b92d",
-        "version": "4.5.2",
+        "mcpackSizeBytes": 246654,
+        "mcpackSha1": "e772f48bdfcca204f2840ce6657d7df381ce7f50",
+        "mcpackSha256": "713469e9ffefb350bbe9de5f34f0953316b2b5c2bd06f514eff6f7aff58d9943",
+        "version": "4.5.4",
         "date": "2026-12-31",
-        "sizeBytes": 2255505,
-        "sha1": "fe644440526c5467b58f310be62c4c6dd7a1db3d",
-        "sha256": "0dce608d21cd9488a5e454a6d337e4476f3d6c846f4a1032ed73b3395ee2b92d",
+        "sizeBytes": 246654,
+        "sha1": "e772f48bdfcca204f2840ce6657d7df381ce7f50",
+        "sha256": "713469e9ffefb350bbe9de5f34f0953316b2b5c2bd06f514eff6f7aff58d9943",
         "status": "AVAILABLE",
         "contents": [
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
@@ -184,6 +184,15 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.5.4",
+        "date": "2026-12-31",
+        "notes": [
+          "Fixed invisible Sword of Abyssal on Bedrock (registered amorfati_sword_of_abyssal 134/134 icons + 11-cube 3D geo & attachable in Base/Lite/Full).",
+          "Fixed invisible Custom Bosses on Bedrock: stripped 124 stale v4.2.0 collision files (entity/, materials/entity.material, FMM/EliteMobs/wormhole) so ResourcePackManager_Bedrock.zip v2.5.0 cleanly serves all 33 live entities.",
+          "Added 80 FMM arcane staff/wand assets to Java Lite, 19 Deadly Deadly Dungeon items to Java Full/Lite/Overlay, and True Ending boss music to Java Full."
+        ]
+      },
       {
         "version": "4.5.3",
         "date": "2026-12-31",

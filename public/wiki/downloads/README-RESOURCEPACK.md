@@ -1,4 +1,4 @@
-# AMORFATI Dual Resource Pack — Lite & Full (v4.5.3)
+# AMORFATI Dual Resource Pack — Lite & Full (v4.5.4)
 
 Server AMORFATI tidak lagi memaksa download Resource Pack saat join!
 Mode default adalah **No Pack (Vanilla)** tanpa kotak putih tofu `[]`. Baik pemain Java maupun Bedrock cukup mengetik **`/pack`** atau **`/packs`** setelah selesai **`/login` AuthMe** untuk memilih **No Pack**, **Lite**, atau **Full**.
@@ -7,16 +7,23 @@ Unduhan manual di bawah tersinkronisasi 1:1 dengan folder Google Drive resmi:
 - Java Folder: https://drive.google.com/drive/folders/1Dk0WFB412Mwc1MXvVIBpB3TZnLdok2bG?usp=drive_link
 - Bedrock Folder: https://drive.google.com/drive/folders/18M5Q-DfAq7lLI1Q1uqlZuH9pp9rDpn91?usp=drive_link
 
-## Perbandingan Paket v4.5.3 (Bedrock v4.5.2)
+## Perbandingan Paket v4.5.4 (Java & Bedrock)
 
 | File | Platform | Ukuran | Isi Utama | SHA-1 |
 | --- | --- | --- | --- | --- |
-| AMORFATI-Java-Lite.zip | Java 1.21.11 – 26.4 | 6.36 MB (6665991 B) | Ringan: seluruh aset inti, perbaikan font atlas `<= 256 px` bebas `[ ]`, 4 perbaikan Incendium/`.png.mcmeta` (`46` file), GUI Suite, Tool Trims & Custom Armor ringan. | `172b6dc8ff542dce1859abbd76745dde48d1f6ae` |
-| AMORFATI-Java-Full.zip | Java 1.21.11 – 26.4 | 13.60 MB (14260523 B) | Lengkap: seluruh isi Lite + armor 3D penuh, 6 jubah berpivot bahu dengan fisika interpolasi `ItemDisplay`, 19 Model & Animasi Boss 3D FMM, `48` fix `.png.mcmeta`, audio & efek penuh. | `d7dd7b4a90d4c3afe08702e23342e9b1b4390a34` |
-| AMORFATI-Bedrock-Lite.mcpack / .zip | Bedrock latest | 0.25 MB (265013 B) | Zero-Collision Core v4.5.2 (UUID terpisah dipertahankan): 38 attachable armor 3D, 6 jubah 3-segmen Molang, 54/54 ikon & aset visual `256×256` terverifikasi. | `e7998fe9ae9efb6cdeeb8ac463f0a26cf4cac62b` |
-| AMORFATI-Bedrock-Full.mcpack / .zip | Bedrock latest | 2.15 MB (2255505 B) | Zero-Collision Core v4.5.2 (UUID asli dipertahankan): seluruh isi Lite + 19 Model & Animasi Boss 3D tanpa bentrok Geyser base. | `fe644440526c5467b58f310be62c4c6dd7a1db3d` |
+| AMORFATI-Java-Lite.zip | Java 1.21.11 – 26.4 | 6.30 MB (6605515 B) | Ringan: seluruh aset inti + tongkat/wand sihir FMM (`80` file), **19 item Deadly Deadly Dungeon** (Fiery Axe, 14 kunci, 4 poison), font atlas `<= 256 px` bebas `[ ]`, 4 perbaikan Incendium/`.png.mcmeta`, GUI Suite, Tool Trims & Custom Armor ringan. | `98598ac8579f1e5e8a842eb18d3a5a729c89b8f2` |
+| AMORFATI-Java-Full.zip | Java 1.21.11 – 26.4 | 18.61 MB (19513860 B) | Lengkap: seluruh isi Lite + **musik boss True Ending** (`dragon.ogg`, `free_the_end.ogg`), armor 3D penuh, 6 jubah berpivot bahu, 19 Model & Animasi Boss 3D FMM, audio & efek penuh. | `a2ffedb85ad90c3873f89f696954c5a5c7091a10` |
+| AMORFATI-Bedrock-Lite.mcpack / .zip | Bedrock latest | 0.22 MB (234590 B) | Zero-Collision Core v4.5.4 (UUID terpisah dipertahankan): **134/134 ikon lengkap** (termasuk **Sword of Abyssal 2D + 3D attachable**), bebas 124 file bentrok FMM/RSPM, 38 attachable armor 3D, 6 jubah Molang. | `0f3571282577b2f49c37ace8aa7820dccfb0f3c8` |
+| AMORFATI-Bedrock-Full.mcpack / .zip | Bedrock latest | 0.24 MB (246654 B) | Zero-Collision Core v4.5.4 (UUID asli dipertahankan): seluruh isi Lite + **Magex Ender Dragon**; 33 entitas boss 3D disajikan bersih oleh `ResourcePackManager_Bedrock.zip` v2.5.0 tanpa bentrok entity/material. | `e772f48bdfcca204f2840ce6657d7df381ce7f50` |
 
-## Pembaruan Utama v4.5.3
+## Pembaruan Utama v4.5.4
+
+- **Fix Sword of Abyssal Invisible di Bedrock:** Mendaftarkan kunci ikon `amorfati_sword_of_abyssal` (`134/134` ikon custom mapping valid) + menambahkan model 3D `models/entity/amorfati_sword_of_abyssal.geo.json` (11 kubus) dan `attachables/amorfati_sword_of_abyssal.attachable.json` di Base, Lite, dan Full.
+- **Fix Custom Boss Invisible di Bedrock (Pack Zero-Collision):** Menghapus **124 file bentrok lama v4.2.0** (`entity/`, `materials/entity.material`, `models/entity/freeminecraftmodels/`, `wormhole_marker`, `equipment/elitemobs`) dari ketiga paket Bedrock agar tidak menimpa 33 entitas live FMM / 163 properti di `ResourcePackManager_Bedrock.zip` v2.5.0.
+- **Fix Java Lite FMM Staves & Wands:** Menyalin `80` aset `fmm_default_arcane_staff` / `fmm_default_arcane_wand` dari Java Full ke Java Lite agar tongkat & wand sihir EliteMobs tampil di semua profil.
+- **Audit Lengkap Datapack — Deadly Deadly Dungeon & True Ending:** Mengintegrasikan 19 model/tekstur & item definition `ddd-v.1.0.6` (Fiery Axe merged ke `diamond_axe.json`, 7 Normal Keys, 7 Ominous Keys, 4 Poisons) ke Java Full, Java Lite, dan `AMORFATI_Java263_MasterFix_Overlay.zip`, serta musik boss `true_ending` ke Java Full.
+
+## Pembaruan Sebelumnya v4.5.3
 
 - **Penyempurnaan HUD & Font Atlas (Java Lite & Full):** Elemen antarmuka baru dikemas sebagai 1 glyph utuh di bawah batas `256×256` `FontTexture` Minecraft / ImmediatelyFast agar tampil tajam dan bebas kotak putih `[ ]`.
 - **Stabilitas Cross-Play & Pengiriman `/packs`:** Sinkron dengan upgrade Geyser `2.13.0-b1359`, ViaVersion/ViaBackwards `5.13.3-SNAPSHOT`, ResourcePackManager `2.5.0`, serta pengiriman otomatis pasca-`/login` AuthMe (memperbaiki tombol *Yes/Accept* di Java & auto-delivery Bedrock).
@@ -54,4 +61,4 @@ Unduhan manual di bawah tersinkronisasi 1:1 dengan folder Google Drive resmi:
 1. Unduh **AMORFATI-Bedrock-Lite.mcpack** atau **AMORFATI-Bedrock-Full.mcpack**.
 2. Ketuk file `.mcpack` untuk impor otomatis ke Minecraft.
 3. Aktifkan di **Settings → Global Resources → My Packs**.
-4. Jika tekstur lama masih menempel, bersihkan cache pack lama di **Settings → Storage → Cached Data** lalu aktifkan ulang v4.5.2.
+4. Jika tekstur lama masih menempel, bersihkan cache pack lama di **Settings → Storage → Cached Data** lalu aktifkan ulang v4.5.4.
