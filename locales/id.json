@@ -34,7 +34,7 @@
     },
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
-      "description": "Dokumentasi lengkap seluruh 16 datapack aktif (termasuk Tool Trims v3.0.8 oleh JoeFly) dan 13 content pack BetterStructures aktif di AMORFATI — A Song of Tide and Amber."
+      "description": "Dokumentasi lengkap seluruh 18 datapack aktif (termasuk Tool Trims v3.0.8 oleh JoeFly), 7 content pack gratis BetterStructures aktif (~284 skematik), dan 8 paket resmi EliteMobs (Hub + 15 Dungeon Instanced + 10 Goblin Events)."
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
@@ -695,7 +695,7 @@
     "crumbCurrent": "Datapack Encyclopedia",
     "eyebrow": "Paper 26.3 · Audit Live Server Terverifikasi · 2026-12-28",
     "titleRest": "Encyclopedia",
-    "heroSub": "Dokumentasi resmi seluruh 18 datapack di folder world AMORFATI (termasuk Tool Trims v3.0.8 oleh JoeFly) beserta 6 content pack gratis BetterStructures yang terpasang fisik di server (~277 skematik aktif termasuk Free Elite Shrines v12; winterpack_free nonaktif; 7 stub premium version: 0 belum diunduh), lengkap dalam 12 bagian.",
+    "heroSub": "Dokumentasi resmi seluruh 18 datapack di folder world AMORFATI (termasuk Tool Trims v3.0.8 oleh JoeFly), 7 content pack gratis BetterStructures aktif (~284 skematik / 568 file termasuk Winter Holidays Free; 7 stub premium version: 0 belum diunduh), dan 8 paket resmi EliteMobs (Hub /ag + 15 Dungeon Instanced + 10 Goblin Events).",
     "backWiki": "Kembali ke Wiki",
     "openEnch": "Enchantment Encyclopedia",
     "expandAll": "Buka Semua",
@@ -1172,7 +1172,7 @@
     "crumbCurrent": "Dungeons & Raids",
     "eyebrow": "Ensiklopedia Struktur & Raid",
     "title": "Dungeons, Vaults & Raids",
-    "heroSub": "Jelajahi 47 struktur dungeon lintas Overworld (Border 47.000), The Nether (Border 20.000, 3×), dan pratinjau terkunci The End — lengkap dengan Dungeon Finder mode spoiler, matriks 21 kunci DnT, 90 galeri resmi unik lokal, dan panduan penuh 5-Stage Apex Ender Dragon Raid.",
+    "heroSub": "Jelajahi 56 struktur dungeon lintas Overworld (Border 47.000), The Nether (Border 20.000, 3×), Hub /ag & 15 Dungeon Instanced EliteMobs, serta pratinjau terkunci The End — lengkap dengan Dungeon Finder mode spoiler, matriks 21 kunci DnT, 99 galeri resmi unik lokal, dan panduan penuh 5-Stage Apex Ender Dragon Raid.",
     "backWiki": "Kembali ke Wiki",
     "jumpFinder": "Dungeon Finder",
     "jumpDragon": "Ender Dragon Raid",

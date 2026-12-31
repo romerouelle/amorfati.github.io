@@ -1,12 +1,12 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2027-01-01",
     "serverVersion": "Paper 26.3",
-    "activeDatapacks": 16,
-    "contentPacks": 6,
+    "activeDatapacks": 18,
+    "contentPacks": 8,
     "stagedDatapacks": 0,
-    "totalEntries": 22
+    "totalEntries": 24
   },
   "datapacks": [
     {
@@ -1011,8 +1011,8 @@
       "id": {
         "summary": "Paket konten resmi EliteMobs + BetterStructures versi 12 yang telah terunduh dan aktif: menambahkan 49 shrine boss dan 56 boss EliteMobs.",
         "officialFeatures": "Menambahkan 49 shrine arena tematik untuk bertarung melawan 56 mini-boss dan boss EliteMobs dengan hadiah khusus.",
-        "amorfatiChanges": "Diaktifkan bersama 5 content pack gratis BetterStructures lain (total 6 pack gratis terpasang fisik, ~277 skematik / 554 file; winterpack_free nonaktif; 7 stub premium version: 0 belum diunduh). Sejak Complete Mob Rework Chronicles // 33, boss dikendalikan oleh EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350.000 HP (paritas Blue Dragon, max incoming 1.925), 50 Shrine Miniboss 90.000–135.000 HP (max incoming 500–745, cage-only break), adaptive dmg + cheese immunity. Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
-        "disabledOrUntested": "4/4 shrine awal + 13/13 struktur permukaan multi-pack sudah ditempatkan aman di chunk Overworld lama (total 17/64 struktur, 0 overlap terhadap 113 klaim pemain; jarak terdekat 98b dari klaim 136.yml). 47 varian permukaan lain siap dilanjutkan setelah upgrade scanner tick-sliced. Generasi alami di chunk baru juga aktif.",
+        "amorfatiChanges": "Diaktifkan bersama 6 content pack gratis BetterStructures lain (total 7 pack gratis terpasang fisik & aktif, ~284 skematik / 568 file termasuk Winter Holidays Free; 7 stub premium version: 0 belum diunduh). Sejak Complete Mob Rework Chronicles // 33, boss dikendalikan oleh EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350.000 HP (paritas Blue Dragon, max incoming 1.925), 50 Shrine Miniboss 90.000–135.000 HP (max incoming 500–745, cage-only break), adaptive dmg + cheese immunity. Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
+        "disabledOrUntested": "4/4 shrine awal + 60/60 struktur permukaan multi-pack sudah ditempatkan aman di chunk Overworld lama (total 64/64 eligible, 0 overlap terhadap 113 klaim pemain, buffer 80b, >250b dari spawn, 0 jeda TPS). Generasi alami di chunk baru aktif hingga border 47.000.",
         "sections": {
           "overview": "Free Elite Shrines (v12) adalah content pack resmi MagmaGuy (di luar /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
           "features": "49 arena boss shrine terbuka dengan mekanik pertarungan EliteMobs dan 56 konfigurasi boss khusus.",
@@ -1031,8 +1031,8 @@
       "en": {
         "summary": "Official EliteMobs + BetterStructures content pack (v12), now downloaded and active: adds 49 outdoor boss shrine arenas and 56 EliteMobs bosses.",
         "officialFeatures": "Adds 49 handcrafted shrine arenas built for 56 EliteMobs mini-boss and boss fights with exclusive loot.",
-        "amorfatiChanges": "Enabled alongside 5 additional physically installed BetterStructures free content packs (6 free packs active total, ~277 schematics / 554 files; winterpack_free disabled; 7 premium version: 0 stubs not downloaded). Since Chronicles // 33 Complete Mob Rework, bosses are governed by EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350,000 HP (Ancient Blue Dragon parity, max incoming 1,925), 50 Shrine Minibosses 90,000–135,000 HP (max incoming 500–745, cage-only break), adaptive damage + cheese immunity. Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
-        "disabledOrUntested": "4/4 initial shrines + 13/13 multi-pack surface structures are safely placed in existing Overworld chunks (17/64 total, 0 overlap across all 113 player claims; closest claim 98b at 136.yml). 47 more eligible surface variants are queued for the upgraded tick-sliced scanner. Natural generation on new chunks is also live.",
+        "amorfatiChanges": "Enabled alongside 6 additional physically installed BetterStructures free content packs (7 free packs active total, ~284 schematics / 568 files including Winter Holidays Free; 7 premium version: 0 stubs not downloaded). Since Chronicles // 33 Complete Mob Rework, bosses are governed by EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350,000 HP (Ancient Blue Dragon parity, max incoming 1,925), 50 Shrine Minibosses 90,000–135,000 HP (max incoming 500–745, cage-only break), adaptive damage + cheese immunity. Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
+        "disabledOrUntested": "4/4 initial shrines + 60/60 multi-pack surface structures are safely placed in existing Overworld chunks (64/64 eligible total, 0 overlap across 113 claims, 80b buffer, >250b from spawn, zero TPS pauses). Natural generation on new chunks is live up to the 47,000 border.",
         "sections": {
           "overview": "Free Elite Shrines (v12) is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",
           "features": "49 outdoor shrine boss arenas featuring EliteMobs combat powers and 56 boss configs.",
@@ -1077,7 +1077,7 @@
         "summary": "Paket bawaan BetterStructures berisi 103 struktur permukaan, bawah tanah, dan landmark eksplorasi di seluruh bioma.",
         "officialFeatures": "Menambahkan 103 bangunan siap pakai untuk chunk baru lengkap dengan chest loot BetterStructures.",
         "amorfatiChanges": "Diaktifkan di Chronicles // 30 untuk memperkaya variasi eksplorasi (>60 skematik sesuai permintaan). Dinonaktifkan di world Lobby (fishing) dan pvp_arenas.",
-        "disabledOrUntested": "Struktur permukaan yang aman juga mulai ditempatkan bertahap di chunk lama via /amorfati structures place (13 struktur multi-pack terpasang dari 64 eligible, 0 overlap klaim; sisa 47 menunggu restart patch scanner tick-sliced); gameplay tiap struktur belum diuji satu per satu.",
+        "disabledOrUntested": "Seluruh 36/36 varian permukaan eligible sudah ditempatkan aman di chunk lama via /amorfati structures place (total 64/64 multi-pack, 0 overlap klaim, 0 jeda TPS); generasi alami aktif di chunk baru.",
         "sections": {
           "overview": "Paket struktur inti BetterStructures (v5).",
           "features": "103 struktur tersebar di berbagai bioma.",
@@ -1097,7 +1097,7 @@
         "summary": "Core BetterStructures pack adding 103 surface, underground, and landmark exploration builds across biomes.",
         "officialFeatures": "Adds 103 handcrafted structures on newly generated chunks with BetterStructures loot chests.",
         "amorfatiChanges": "Enabled in Chronicles // 30 to expand exploration variety (>60 requested schematics). Disabled inside Lobby (fishing) and pvp_arenas.",
-        "disabledOrUntested": "Safe surface structures are also rolling out into existing chunks via /amorfati structures place (13 multi-pack structures placed out of 64 eligible, 0 claim overlap; 47 remaining pending the tick-sliced scanner restart); per-structure gameplay testing remains pending.",
+        "disabledOrUntested": "All 36/36 eligible surface variants are safely placed in existing chunks via /amorfati structures place (64/64 multi-pack total, 0 claim overlap, zero TPS pauses); natural generation is live in new chunks.",
         "sections": {
           "overview": "Core BetterStructures default structure collection (v5).",
           "features": "103 biome-distributed landmarks and ruins.",
@@ -1207,7 +1207,7 @@
         "summary": "Paket eksplorasi resmi BetterStructures berisi 49 bangunan permukaan dan landmark perjalanan.",
         "officialFeatures": "Menyajikan 49 struktur tematik baru di permukaan Overworld lengkap dengan variasi bioma.",
         "amorfatiChanges": "Diaktifkan di Chronicles // 30. Pack musiman winterpack_free (7 .schem) tetap dinonaktifkan.",
-        "disabledOrUntested": "Struktur permukaan yang aman juga mulai ditempatkan bertahap di chunk lama via /amorfati structures place (5/12 varian exploration_pack terpasang dari total 17/64, 0 overlap klaim).",
+        "disabledOrUntested": "Seluruh 12/12 varian permukaan exploration_pack sudah ditempatkan aman di chunk lama via /amorfati structures place (total 64/64 multi-pack, 0 overlap klaim, 0 jeda TPS).",
         "sections": {
           "overview": "Paket eksplorasi permukaan v6.",
           "features": "49 struktur perjalanan permukaan.",
@@ -1226,8 +1226,8 @@
       "en": {
         "summary": "Official BetterStructures exploration pack delivering 49 surface landmarks and journey stops.",
         "officialFeatures": "Adds 49 biome-matched surface structures across Overworld exploration routes.",
-        "amorfatiChanges": "Enabled in Chronicles // 30. Seasonal winterpack_free (7 .schem) remains disabled.",
-        "disabledOrUntested": "Safe surface structures are also rolling out into existing chunks via /amorfati structures place (5/12 exploration_pack variants placed out of 17/64 total, 0 claim overlap).",
+        "amorfatiChanges": "Enabled in Chronicles // 30. Seasonal Winter Holidays Free (7 .schem) is now active as of 2027-01-01.",
+        "disabledOrUntested": "All 12/12 exploration_pack surface variants are safely placed in existing chunks via /amorfati structures place (64/64 multi-pack total, 0 claim overlap, zero TPS pauses).",
         "sections": {
           "overview": "Surface exploration structure pack (v6).",
           "features": "49 surface landmark builds.",
@@ -1336,7 +1336,7 @@
       "id": {
         "summary": "12 modul tambang bawah tanah bertema Tommyknockers untuk ekspansi dungeon modular BetterStructures.",
         "officialFeatures": "Menambahkan 12 modul terowongan dan ruang tambang yang dirangkai otomatis pada chunk baru.",
-        "amorfatiChanges": "Diaktifkan di Chronicles // 30. Pack musiman winterpack_free (7 .schem) tetap nonaktif.",
+        "amorfatiChanges": "Diaktifkan di Chronicles // 30. Pack musiman Winter Holidays Free (7 .schem) kini ikut aktif per 2027-01-01.",
         "disabledOrUntested": "Hanya ter-generate pada dungeon modular di chunk baru.",
         "sections": {
           "overview": "Paket modul tambang Tommyknockers v2.",
@@ -1356,7 +1356,7 @@
       "en": {
         "summary": "12 mine-themed Tommyknockers dungeon modules for BetterStructures procedural dungeons.",
         "officialFeatures": "Adds 12 interlocking mine shaft and chamber modules on newly generated chunks.",
-        "amorfatiChanges": "Enabled in Chronicles // 30. Seasonal winterpack_free (7 .schem) remains disabled.",
+        "amorfatiChanges": "Enabled in Chronicles // 30. Seasonal Winter Holidays Free (7 .schem) is now active as of 2027-01-01.",
         "disabledOrUntested": "Spawns inside modular dungeons in new chunks only.",
         "sections": {
           "overview": "Tommyknockers mine module pack (v2).",
@@ -1436,6 +1436,136 @@
           "howToObtain": "Loot natural structure chests in old or new chunks, defeat themed non-spawner mobs/bosses, or fish (manual, Bedrock, and Autoreel supported).",
           "knownIssues": "Held-tool trim overlays render on Java clients only (Java 1.21.4+ minecraft:trim component); Bedrock players can still find, duplicate, and apply templates with lore preserved.",
           "compatibility": "Paper 26.3 with native data-26-3 & assets-26-3 overlays, merged cleanly with AMORFATI's Unified RP so custom weapons and ValhallaTrinkets stay intact. Credit: Tool Trims by JoeFly — https://modrinth.com/datapack/tool-trims"
+        }
+      }
+    },
+    {
+      "slug": "betterstructures-winter-holidays-free",
+      "name": "Winter Holidays Free (BetterStructures)",
+      "version": "3",
+      "developer": "MagmaGuy / Nightbreak",
+      "fileName": "betterstructures_winterpack_free.yml (7 .schem + 7 .yml)",
+      "fileSize": "7 Structures",
+      "status": "ACTIVE",
+      "statusLabel": {
+        "id": "AKTIF (CONTENT PACK)",
+        "en": "ACTIVE (CONTENT PACK)"
+      },
+      "category": "dungeons",
+      "categoryLabel": {
+        "id": "Dungeons & Structures",
+        "en": "Dungeons & Structures"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld",
+        "en": "Overworld"
+      },
+      "sourceUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "sourceLabel": "Nightbreak — Winter Holidays Free",
+      "id": {
+        "summary": "7 bangunan bertema musim dingin/liburan (14 file) dari BetterStructures, kini aktif penuh secara live.",
+        "officialFeatures": "Menambahkan 7 struktur bertema musim dingin untuk eksplorasi permukaan chunk baru.",
+        "amorfatiChanges": "Diaktifkan live via bs reload pada 2027-01-01 (melengkapi total 7 pack gratis BetterStructures aktif: ~284 skematik / 568 file; 7 stub premium version: 0 belum diunduh).",
+        "disabledOrUntested": "Hanya ter-generate pada chunk baru di bioma yang sesuai; seluruh 113 klaim pemain aman.",
+        "sections": {
+          "overview": "Paket musiman resmi gratis Winter Holidays Free (v3).",
+          "features": "7 bangunan bertema musim dingin BetterStructures.",
+          "structures": "7 pasang .schem/.yml di /plugins/BetterStructures/schematics/bs_winterpack_free/.",
+          "mobsBosses": "Mengikuti scaling hostile AMORFATI.",
+          "itemsEquipment": "Loot eksplorasi BetterStructures.",
+          "enchantments": "Tidak ada enchantment baru.",
+          "lootRewards": "Peti eksplorasi musiman dan peluang injeksi Tool Trims v3.0.8.",
+          "recipes": "Tidak ada resep baru.",
+          "abilities": "Tidak ada ability khusus.",
+          "howToObtain": "Jelajahi bioma bersalju di chunk Overworld baru.",
+          "knownIssues": "Aman terhadap chunk lama dan seluruh klaim pemain.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      },
+      "en": {
+        "summary": "7 winter holiday builds (14 files) from BetterStructures, now fully active live.",
+        "officialFeatures": "Adds 7 seasonal winter surface builds across newly generated chunks.",
+        "amorfatiChanges": "Enabled live via bs reload on 2027-01-01 (bringing active free BetterStructures packs to 7: ~284 schematics / 568 files; 7 premium version: 0 stubs not downloaded).",
+        "disabledOrUntested": "Generates only in new chunks matching eligible biomes; all 113 player claims remain safe.",
+        "sections": {
+          "overview": "Official free seasonal pack Winter Holidays Free (v3).",
+          "features": "7 winter holiday BetterStructures builds.",
+          "structures": "7 .schem/.yml pairs inside /plugins/BetterStructures/schematics/bs_winterpack_free/.",
+          "mobsBosses": "Follows AMORFATI hostile scaling.",
+          "itemsEquipment": "BetterStructures exploration loot.",
+          "enchantments": "No new enchantments.",
+          "lootRewards": "Seasonal exploration chests plus Tool Trims v3.0.8 injection chance.",
+          "recipes": "No custom recipes.",
+          "abilities": "No standalone abilities.",
+          "howToObtain": "Explore snowy biomes in newly generated Overworld chunks.",
+          "knownIssues": "Existing chunks and all player claims remain safe.",
+          "compatibility": "Paper 26.3, BetterStructures v2.7.18."
+        }
+      }
+    },
+    {
+      "slug": "elitemobs-opsi-a-dungeons",
+      "name": "EliteMobs Official Free Content Suite (Opsi A)",
+      "version": "10.10.0",
+      "developer": "MagmaGuy / Nightbreak",
+      "fileName": "8 Nightbreak packages (Hub + 15 Blueprints + 10 Goblin Events)",
+      "fileSize": "15 Dungeons + Hub",
+      "status": "ACTIVE",
+      "statusLabel": {
+        "id": "AKTIF (LIVE NIGHTBREAK)",
+        "en": "ACTIVE (LIVE NIGHTBREAK)"
+      },
+      "category": "dungeons",
+      "categoryLabel": {
+        "id": "Dungeons & Structures",
+        "en": "Dungeons & Structures"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Hub & Instanced",
+        "en": "Hub & Instanced"
+      },
+      "sourceUrl": "https://nightbreak.io/plugin/elitemobs/",
+      "sourceLabel": "Nightbreak — EliteMobs Free Suite",
+      "id": {
+        "summary": "8 paket gratis inti EliteMobs (Opsi A) terpasang live: Adventurer's Guild Hub, 10 Story Mode Chapter 1, 10 Goblin Events, Steamworks, Knight's Castle, Sewers, Fireworks, dan Binder of Worlds (Lv 100).",
+        "officialFeatures": "Menyediakan hub terpusat (/ag), 15 blueprint dungeon instanced (Normal/Hard/Mythic), 10 event dunia Goblin, serta audio/model 3D terintegrasi ResourcePackManager.",
+        "amorfatiChanges": "Terpasang live tanpa restart melalui Nightbreak pada EliteMobs v10.10.0. Resource pack Bedrock v4.5.6 tetap utuh (232,32 KiB).",
+        "disabledOrUntested": "Paket musiman (Natal/Halloween) sengaja dilewati demi stabilitas RAM dan TPS (20.0).",
+        "sections": {
+          "overview": "Koleksi dungeon instanced dan hub resmi EliteMobs pilihan Opsi A.",
+          "features": "em_adventurers_guild (/ag), 10 dungeon Story Mode Chapter 1, 10 Goblin Events, 4 Dynamic Dungeons/Lairs, dan Binder of Worlds Lv 100.",
+          "structures": "15 folder blueprint di /plugins/EliteMobs/world_blueprints/ + world hub em_adventurers_guild.",
+          "mobsBosses": "Boss multi-fase Normal/Hard/Mythic hingga level 100 (Binder of Worlds).",
+          "itemsEquipment": "Gear & named item EliteMobs terintegrasi sistem tier dan ekonomi server.",
+          "enchantments": "Menggunakan ekosistem enchantment EliteMobs resmi.",
+          "lootRewards": "Elite coins, skill XP cepat, gear berskala kesulitan, dan peluang Unbind Scroll (Mythic).",
+          "recipes": "Tidak ada resep crafting baru.",
+          "abilities": "Ratusan boss power & skrip khusus bawaan MagmaGuy.",
+          "howToObtain": "Jalankan /ag atau buka /em di dalam game.",
+          "knownIssues": "3 ikon UI banner/redstone minor di Bedrock dilewati otomatis oleh Geyser demi stabilitas.",
+          "compatibility": "Paper 26.3, EliteMobs v10.10.0, FreeMinecraftModels v2.21.0, ResourcePackManager v2.5.0."
+        }
+      },
+      "en": {
+        "summary": "8 core free EliteMobs packages (Option A) installed live: Adventurer's Guild Hub, 10 Story Mode Chapter 1 dungeons, 10 Goblin Events, Steamworks, Knight's Castle, Sewers, Fireworks, and Binder of Worlds (Lv 100).",
+        "officialFeatures": "Delivers the central hub (/ag), 15 instanced dungeon blueprints (Normal/Hard/Mythic), 10 timed Goblin world events, and integrated ResourcePackManager audio/3D models.",
+        "amorfatiChanges": "Installed live without restart via Nightbreak on EliteMobs v10.10.0. Bedrock resource pack v4.5.6 remains intact (232.32 KiB).",
+        "disabledOrUntested": "Seasonal holiday packs were intentionally skipped to preserve RAM headroom and 20.0 TPS.",
+        "sections": {
+          "overview": "Curated Option A official EliteMobs free dungeon & hub collection.",
+          "features": "em_adventurers_guild (/ag), 10 Story Mode Chapter 1 dungeons, 10 Goblin Events, 4 Dynamic Dungeons/Lairs, and Binder of Worlds Lv 100.",
+          "structures": "15 blueprint folders in /plugins/EliteMobs/world_blueprints/ plus hub world em_adventurers_guild.",
+          "mobsBosses": "Multi-phase Normal/Hard/Mythic bosses up to Lv 100 (Binder of Worlds).",
+          "itemsEquipment": "EliteMobs gear and named drops integrated with server tiers and economy.",
+          "enchantments": "Uses official EliteMobs enchantments.",
+          "lootRewards": "Elite coins, accelerated skill XP, difficulty-scaled gear, and Mythic Unbind Scroll chance.",
+          "recipes": "No new crafting recipes.",
+          "abilities": "Bespoke MagmaGuy boss powers and scripts.",
+          "howToObtain": "Run /ag or open /em in-game.",
+          "knownIssues": "3 minor banner/redstone UI icons are safely skipped on Bedrock by Geyser.",
+          "compatibility": "Paper 26.3, EliteMobs v10.10.0, FreeMinecraftModels v2.21.0, ResourcePackManager v2.5.0."
         }
       }
     }

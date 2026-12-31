@@ -1826,8 +1826,8 @@
       "slug": "modular-dungeons",
       "dimension": "overworld",
       "tip": {
-        "id": "Masuki pintu dungeon modular BetterStructures di chunk Overworld baru (6 pack gratis aktif: 2 module pack + 4 schematic pack).",
-        "en": "Enter BetterStructures modular dungeon entrances in new Overworld chunks (6 active free packs: 2 module packs + 4 schematic packs)."
+        "id": "Masuki pintu dungeon modular BetterStructures di chunk Overworld baru (7 pack gratis aktif: 2 module pack + 5 schematic pack; 64/64 struktur permukaan aman telah ditempatkan live).",
+        "en": "Enter BetterStructures modular dungeon entrances in new Overworld chunks (7 active free packs: 2 module packs + 5 schematic packs; 64/64 safe surface structures placed live)."
       }
     },
     {
@@ -1844,6 +1844,30 @@
       "tip": {
         "id": "Bioma Withered Forest (Incendium) di The Nether — waspadai Wither Skeleton & kabut gelap dalam ±10.000.",
         "en": "Incendium Withered Forest biome in The Nether — watch for Wither Skeletons inside ±10,000."
+      }
+    },
+    {
+      "slug": "betterstructures-winter-holidays",
+      "dimension": "overworld",
+      "tip": {
+        "id": "7 bangunan Winter Holidays Free kini aktif di bioma bersalju chunk Overworld baru dalam border 47.000.",
+        "en": "7 Winter Holidays Free builds are now live in snowy biomes across new Overworld chunks within the 47,000 border."
+      }
+    },
+    {
+      "slug": "elitemobs-adventurers-guild-hub",
+      "dimension": "overworld",
+      "tip": {
+        "id": "Tidak perlu mencari koordinat — ketik /ag untuk teleport langsung ke Adventurer's Guild Hub (world em_adventurers_guild).",
+        "en": "No coordinates needed — run /ag to teleport straight into the Adventurer's Guild Hub (world em_adventurers_guild)."
+      }
+    },
+    {
+      "slug": "elitemobs-story-mode-chapter-1",
+      "dimension": "overworld",
+      "tip": {
+        "id": "10 dungeon Story Mode + 4 Dynamic Lairs + Binder of Worlds (Lv 100) semuanya diakses langsung via portal /ag atau menu /em.",
+        "en": "All 10 Story Mode dungeons + 4 Dynamic Lairs + Binder of Worlds (Lv 100) are accessed directly via /ag portals or /em."
       }
     }
   ]

@@ -34,7 +34,7 @@
     },
     "datapacks": {
       "title": "Datapack Encyclopedia — AMORFATI Wiki",
-      "description": "Complete documentation of all 16 active datapacks (including Tool Trims v3.0.8 by JoeFly) and 13 enabled BetterStructures content packs on AMORFATI — A Song of Tide and Amber."
+      "description": "Complete documentation of all 18 active datapacks (including Tool Trims v3.0.8 by JoeFly), 7 active free BetterStructures packs (~284 schematics), and 8 official EliteMobs packs (Hub + 15 Instanced Dungeons + 10 Goblin Events)."
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
@@ -695,7 +695,7 @@
     "crumbCurrent": "Datapack Encyclopedia",
     "eyebrow": "Paper 26.3 · Verified Live Server Audit · 2026-12-28",
     "titleRest": "Encyclopedia",
-    "heroSub": "Official documentation covering all 18 datapack files inside AMORFATI's world folder (including Tool Trims v3.0.8 by JoeFly) plus 6 physically installed BetterStructures free content packs (~277 active schematics including Free Elite Shrines v12; winterpack_free disabled; 7 premium version: 0 stubs not downloaded), organized into 12 sections.",
+    "heroSub": "Official documentation covering all 18 datapack files inside AMORFATI’s world folder (including Tool Trims v3.0.8 by JoeFly), 7 active free BetterStructures packs (~284 schematics / 568 files including Winter Holidays Free; 7 premium version: 0 stubs not downloaded), and 8 official EliteMobs packs (/ag Hub + 15 Instanced Dungeons + 10 Goblin Events).",
     "backWiki": "Back to Wiki",
     "openEnch": "Enchantment Encyclopedia",
     "expandAll": "Expand All",
@@ -1172,7 +1172,7 @@
     "crumbCurrent": "Dungeons & Raids",
     "eyebrow": "Structures & Raid Encyclopedia",
     "title": "Dungeons, Vaults & Raids",
-    "heroSub": "Explore 47 dungeon structures spanning the Overworld (47,000 Border), The Nether (20,000 Border, 3x), and locked End previews — complete with the spoiler-safe Dungeon Finder, 21-key DnT matrix, 90 unique local official WebPs, and the full 5-Stage Apex Ender Dragon Raid guide.",
+    "heroSub": "Explore 56 dungeon structures spanning the Overworld (47,000 Border), The Nether (20,000 Border, 3x), the /ag Hub & 15 instanced EliteMobs dungeons, and locked End previews — complete with the spoiler-safe Dungeon Finder, 21-key DnT matrix, 99 unique local official WebPs, and the full 5-Stage Apex Ender Dragon Raid guide.",
     "backWiki": "Back to Wiki",
     "jumpFinder": "Dungeon Finder",
     "jumpDragon": "Ender Dragon Raid",

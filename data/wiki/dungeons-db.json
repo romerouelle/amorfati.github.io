@@ -3,11 +3,11 @@
     "version": "1.0.0",
     "updatedAt": "2027-01-01",
     "serverVersion": "Paper 26.3",
-    "totalDungeons": 47,
+    "totalDungeons": 56,
     "totalDntKeys": 21,
-    "mirroredPreviewCount": 90,
-    "totalManifestPreviews": 90,
-    "activeCount": 39,
+    "mirroredPreviewCount": 99,
+    "totalManifestPreviews": 99,
+    "activeCount": 48,
     "lockedPreviewCount": 8
   },
   "dragonRaid": {
@@ -2953,8 +2953,8 @@
         },
         "yRange": "Y 62 – 140 (permukaan)",
         "chunkPolicy": {
-          "id": "Buffer exact 80 blok dari 113 klaim GriefPrevention, >250 blok dari spawn, jarak antar-shrine >=500 blok.",
-          "en": "Exact 80-block buffer from all 113 GriefPrevention claims, >250b from spawn, >=500b shrine spacing."
+          "id": "4/4 shrine awal + 60/60 struktur permukaan multi-pack sudah ditempatkan live (total 64/64 eligible, 0 overlap terhadap 113 klaim GriefPrevention, buffer exact 80b, >250b dari spawn). Generasi alami aktif hingga border 47.000.",
+          "en": "4/4 initial shrines + 60/60 multi-pack surface structures placed live (64/64 eligible total, 0 overlap across 113 GriefPrevention claims, exact 80b buffer, >250b from spawn). Natural generation live up to the 47,000 border."
         },
         "howToFind": {
           "id": "Jelajahi chunk Overworld baru atau area shrine yang ditempatkan aman di chunk lama bebas klaim.",
@@ -3255,8 +3255,8 @@
         },
         "yRange": "Y -30 – 160",
         "chunkPolicy": {
-          "id": "Aktif di chunk baru + penempatan aman permukaan di chunk lama bebas klaim.",
-          "en": "Active on new chunks + safe surface placements on unclaimed existing chunks."
+          "id": "Aktif di chunk baru (border 47.000) + seluruh 36/36 varian permukaan eligible sudah ditempatkan aman di chunk lama bebas klaim (total 64/64 multi-pack).",
+          "en": "Active on new chunks (47,000 border) + all 36/36 eligible surface variants safely placed in unclaimed existing chunks (64/64 multi-pack total)."
         },
         "howToFind": {
           "id": "Jelajahi daratan Overworld, pantai, dan pegunungan di luar klaim pemain.",
@@ -3428,8 +3428,8 @@
         },
         "yRange": "Y 62 – 150",
         "chunkPolicy": {
-          "id": "Chunk baru + 5/12 varian aman sudah ditempatkan di chunk lama bebas klaim.",
-          "en": "New chunks + 5/12 safe variants already placed on unclaimed existing chunks."
+          "id": "Aktif di chunk baru (border 47.000) + seluruh 12/12 varian permukaan exploration_pack sudah ditempatkan aman di chunk lama bebas klaim (total 64/64 multi-pack).",
+          "en": "Active on new chunks (47,000 border) + all 12/12 exploration_pack surface variants safely placed in unclaimed existing chunks (64/64 multi-pack total)."
         },
         "howToFind": {
           "id": "Berkelana melintasi bioma daratan baru di luar batas klaim pemain.",
@@ -5798,6 +5798,843 @@
             "en": "Stellar Striker"
           },
           "to": "/wiki/items#item-st_stellar_striker"
+        }
+      ]
+    },
+    {
+      "slug": "betterstructures-winter-holidays",
+      "name": {
+        "id": "Winter Holidays Free (BetterStructures)",
+        "en": "Winter Holidays Free (BetterStructures)"
+      },
+      "sourcePack": "BetterStructures",
+      "creditName": "MagmaGuy / Nightbreak (Winter Holidays Free)",
+      "creditUrl": "https://nightbreak.io/plugin/betterstructures/",
+      "dimension": "overworld",
+      "difficulty": "EARLY",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/winter-holidays-free.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — Winter Holidays Free (BetterStructures)",
+            "en": "Official Nightbreak artwork — Winter Holidays Free (BetterStructures)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/winter-holidays-free.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Bioma Overworld bersalju & daratan chunk baru (7 bangunan bertema musim dingin)",
+          "en": "Snowy & surface Overworld biomes in new chunks (7 winter holiday builds)"
+        },
+        "yRange": "Y 62 – 180 (permukaan)",
+        "chunkPolicy": {
+          "id": "Aktif penuh sejak 2027-01-01 (bs_winterpack_free: 7 .schem + 7 .yml = 14 file). Ter-generate di chunk baru dalam border 47.000; 113 klaim pemain aman.",
+          "en": "Fully enabled since 2027-01-01 (bs_winterpack_free: 7 .schem + 7 .yml = 14 files). Generates in new chunks within the 47,000 border; all 113 player claims remain safe."
+        },
+        "howToFind": {
+          "id": "Jelajahi bioma tundra/taiga bersalju di chunk Overworld baru di luar klaim pemain.",
+          "en": "Explore snowy tundra and taiga biomes in newly generated Overworld chunks outside player claims."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "Adaptive Vanilla & Natural Elite Garrisons",
+          "tier": "EARLY → MEDIUM",
+          "notes": {
+            "id": "Penjaga mengikuti scaling LevelledMobs, InfernalMobsPlus, dan EliteMobs alami.",
+            "en": "Guards follow LevelledMobs, InfernalMobsPlus, and natural EliteMobs scaling."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Peti eksplorasi bertema musim dingin BetterStructures (dengan peluang injeksi Tool Trims v3.0.8 pada peti natural).",
+          "en": "BetterStructures winter exploration chests (including Tool Trims v3.0.8 natural chest injection chance)."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Iron – Diamond Gear • Solo / Duo",
+        "partyAdvice": {
+          "id": "Cocok dijelajahi solo maupun berdua sambil mencari peti eksplorasi dan template Tool Trims.",
+          "en": "Great for solo or duo exploration while hunting chests and Tool Trims templates."
+        },
+        "steps": {
+          "id": [
+            "Jelajahi area bersalju di chunk Overworld baru di luar klaim pemain.",
+            "Bersihkan penjaga permukaan sebelum membuka seluruh peti bertema liburan.",
+            "Cek bangunan lain dalam paket BetterStructures yang kini berjumlah 7 pack gratis aktif (~284 skematik)."
+          ],
+          "en": [
+            "Explore snowy areas in newly generated Overworld chunks outside player claims.",
+            "Clear surface guards before looting every holiday chest.",
+            "Watch for structures from the other 6 active free BetterStructures packs (~284 schematics total)."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Detail Pack BetterStructures",
+            "en": "BetterStructures Pack Details"
+          },
+          "to": "/wiki/datapacks"
+        },
+        {
+          "label": {
+            "id": "Free Elite Shrines",
+            "en": "Free Elite Shrines"
+          },
+          "to": "/wiki/dungeons#dg-elite-shrines"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-adventurers-guild-hub",
+      "name": {
+        "id": "The Adventurer's Guild Hub (EliteMobs)",
+        "en": "The Adventurer's Guild Hub (EliteMobs)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (The Adventurer's Guild)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/#the-adventurers-guild",
+      "dimension": "overworld",
+      "difficulty": "EARLY",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/the-adventurers-guild.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — The Adventurer's Guild Hub (world em_adventurers_guild v32)",
+            "en": "Official Nightbreak artwork — The Adventurer's Guild Hub (em_adventurers_guild v32)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/the-adventurers-guild.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "World hub terisolasi khusus em_adventurers_guild (akses lewat /ag atau /em)",
+          "en": "Isolated hub world em_adventurers_guild (accessible via /ag or /em)"
+        },
+        "yRange": "Y 88 (pusat hub)",
+        "chunkPolicy": {
+          "id": "Terpasang live via Nightbreak v32 (world terlindungi WorldGuard; tidak menggantikan world Overworld utama).",
+          "en": "Installed live via Nightbreak v32 (WorldGuard-protected; does not replace main Overworld terrain)."
+        },
+        "howToFind": {
+          "id": "Ketik /ag untuk langsung teleport ke Adventurer’s Guild Hub, atau buka menu /em.",
+          "en": "Type /ag to teleport straight to the Adventurer’s Guild Hub, or open the /em menu."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "NPC Quest, Trainer & Wood League Arena (50 Wave)",
+          "tier": "HUB • TRAINING & ARENA",
+          "notes": {
+            "id": "Menampung seluruh NPC utama EliteMobs, penjual gear, pelatih skill, papan quest, dan portal menuju 15 instanced dungeon.",
+            "en": "Houses all core EliteMobs NPCs, gear vendors, skill trainers, quest boards, and portals to 15 instanced dungeons."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Akses langsung ke vendor gear EliteMobs, sistem quest guild, pelatihan class, dan teleporter dungeon Normal/Hard/Mythic.",
+          "en": "Direct access to EliteMobs gear vendors, guild quests, class training, and Normal/Hard/Mythic dungeon teleporters."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Semua Level • Hub Utama",
+        "partyAdvice": {
+          "id": "Jadikan titik kumpul /party sebelum masuk ke dungeon instanced bersama tim.",
+          "en": "Use it as your /party gathering point before queuing into instanced dungeons together."
+        },
+        "steps": {
+          "id": [
+            "Jalankan /ag atau buka /em dari luar area combat.",
+            "Ambil quest guild, upgrade gear, atau coba arena latihan di dalam hub.",
+            "Gunakan papan teleport/menu /em untuk masuk ke Story Mode, Dynamic Dungeon, atau Binder of Worlds."
+          ],
+          "en": [
+            "Run /ag or open /em while out of combat.",
+            "Pick up guild quests, upgrade gear, or test the training arena inside the hub.",
+            "Use the hub portals or /em menu to enter Story Mode, Dynamic Dungeons, or Binder of Worlds."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Story Mode Chapter 1 (10 Dungeon)",
+            "en": "Story Mode Chapter 1 (10 Dungeons)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-story-mode-chapter-1"
+        },
+        {
+          "label": {
+            "id": "Binder of Worlds (Lv 100)",
+            "en": "Binder of Worlds (Lv 100)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-binder-of-worlds"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-story-mode-chapter-1",
+      "name": {
+        "id": "Story Mode Dungeons: Chapter 1 (10 Dungeon)",
+        "en": "Story Mode Dungeons: Chapter 1 (10 Dungeons)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (Story Mode Dungeons)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/#story-mode-dungeons",
+      "dimension": "overworld",
+      "difficulty": "MEDIUM",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/story-mode-dungeons.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — Story Mode Dungeons: Chapter 1 (10 blueprint instanced v30)",
+            "en": "Official Nightbreak artwork — Story Mode Dungeons: Chapter 1 (10 instanced blueprints v30)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/story-mode-dungeons.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "10 dungeon instanced terpisah (akses lewat /ag atau /em, tanpa perlu mencari di Overworld)",
+          "en": "10 isolated instanced dungeons (enter via /ag or /em, no Overworld hunting needed)"
+        },
+        "yRange": "Instanced (Blueprint)",
+        "chunkPolicy": {
+          "id": "Terpasang live v30 (10 blueprint di /plugins/EliteMobs/world_blueprints/): The Climb, The Cave, The Mines, The Bridge, The City, The Palace, The Quarry, The Deep Mines, The Nether Wastes, The Nether Bell.",
+          "en": "Installed live v30 (10 blueprints in /plugins/EliteMobs/world_blueprints/): The Climb, The Cave, The Mines, The Bridge, The City, The Palace, The Quarry, The Deep Mines, The Nether Wastes, The Nether Bell."
+        },
+        "howToFind": {
+          "id": "Masuk lewat portal di Adventurer’s Guild (/ag) atau menu /em → Dungeons.",
+          "en": "Enter via the portals in the Adventurer’s Guild (/ag) or /em → Dungeons."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "10 Rangkaian Boss Story Mode (Lv 10 – 55)",
+          "tier": "MEDIUM • STORY PROGRESSION",
+          "notes": {
+            "id": "Dilengkapi model 3D khusus, audio/resource pack tematik (em_id_the_cave_rsp & em_id_the_nether_bell_rsp), dan mekanik fase bertingkat.",
+            "en": "Features custom 3D models, themed audio/resource packs (em_id_the_cave_rsp & em_id_the_nether_bell_rsp), and phased mechanics."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Loot bertingkat Lv 10–55 EliteMobs, XP skill cepat, mata uang elite coin, dan progresi MMR AlonsoLeagues.",
+          "en": "Tiered Lv 10–55 EliteMobs loot, accelerated skill XP, elite coins, and AlonsoLeagues MMR progression."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Midgame Gear • Lv 10–55 • Solo / Party",
+        "partyAdvice": {
+          "id": "Direkomendasikan berurutan dari The Climb hingga The Nether Bell; gunakan /party untuk bonus tim.",
+          "en": "Recommended sequentially from The Climb through The Nether Bell; form a /party for team synergy."
+        },
+        "steps": {
+          "id": [
+            "Kunjungi /ag dan pilih tingkat kesulitan sesuai perlengkapan tim.",
+            "Mulai dari The Climb & The Cave lalu lanjutkan berurutan sampai The Nether Bell.",
+            "Siapkan RAM/resource pack (Full atau Lite) agar model 3D custom & musik dungeon tampil utuh."
+          ],
+          "en": [
+            "Visit /ag and pick a difficulty matching your gear level.",
+            "Start with The Climb & The Cave, then progress in order through The Nether Bell.",
+            "Enable the server resource pack so custom 3D models and dungeon audio render properly."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Adventurer's Guild Hub (/ag)",
+            "en": "Adventurer's Guild Hub (/ag)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-adventurers-guild-hub"
+        },
+        {
+          "label": {
+            "id": "The Steamworks (Dynamic)",
+            "en": "The Steamworks (Dynamic)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-the-steamworks"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-goblin-events",
+      "name": {
+        "id": "10 Free Goblin Events (EliteMobs)",
+        "en": "10 Free Goblin Events (EliteMobs)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (10 Free Goblin Events)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/",
+      "dimension": "overworld",
+      "difficulty": "MEDIUM",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/10-free-elitemobs-goblin-events.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — 10 Free EliteMobs Goblin Events (v10)",
+            "en": "Official Nightbreak artwork — 10 Free EliteMobs Goblin Events (v10)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/10-free-elitemobs-goblin-events.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Timed World Events di seluruh Overworld survival (tidak aktif di Lobby/PvP)",
+          "en": "Timed world events across survival Overworld (disabled in Lobby/PvP)"
+        },
+        "yRange": "Permukaan Overworld",
+        "chunkPolicy": {
+          "id": "Terpasang live v10 (dengan resource pack em_events_goblins_free_rsp).",
+          "en": "Installed live v10 (with em_events_goblins_free_rsp resource pack)."
+        },
+        "howToFind": {
+          "id": "Perhatikan notifikasi event Goblin saat menjelajah Overworld lalu kejar dan kalahkan sebelum waktu habis.",
+          "en": "Watch for Goblin event alerts while exploring the Overworld and defeat the boss before it despawns."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "10 Boss Goblin Khusus (Event Dunia)",
+          "tier": "MEDIUM • WORLD EVENT",
+          "notes": {
+            "id": "10 varian goblin bermodel 3D unik dengan skill dan drop named item tersendiri.",
+            "en": "10 unique custom-modeled goblin bosses with bespoke skills and named item drops."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Named Goblin loot, elite coins, EXP skill cepat, dan hadiah MMR saat event selesai.",
+          "en": "Named Goblin drops, elite coins, fast skill XP, and MMR rewards on defeat."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Midgame Gear • Solo / Party",
+        "partyAdvice": {
+          "id": "Koordinasikan posisi dengan pemain sekitar begitu pengumuman event muncul.",
+          "en": "Coordinate quickly with nearby players when a timed event broadcasts."
+        },
+        "steps": {
+          "id": [
+            "Pantau notifikasi timed event saat berada di world survival.",
+            "Kejar bos goblin sebelum melarikan diri dan waspadai ability khusus tiap varian.",
+            "Ambil seluruh loot named item dan hadiah elite coin."
+          ],
+          "en": [
+            "Keep an eye on timed event announcements while in survival.",
+            "Intercept the goblin boss before it flees and watch for variant-specific abilities.",
+            "Collect named drops and elite coin payouts."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Adventurer's Guild Hub (/ag)",
+            "en": "Adventurer's Guild Hub (/ag)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-adventurers-guild-hub"
+        },
+        {
+          "label": {
+            "id": "Katalog Pack Server",
+            "en": "Server Pack Catalog"
+          },
+          "to": "/wiki/datapacks"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-the-steamworks",
+      "name": {
+        "id": "The Steamworks (Dynamic Lair)",
+        "en": "The Steamworks (Dynamic Lair)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (The Steamworks)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/",
+      "dimension": "overworld",
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/the-steamworks.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — The Steamworks Dynamic Dungeon (blueprint the_steamworks v12)",
+            "en": "Official Nightbreak artwork — The Steamworks Dynamic Dungeon (the_steamworks v12)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/the-steamworks.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Benteng mesin clockwork instanced (Normal / Hard / Mythic via /ag atau /em)",
+          "en": "Instanced clockwork fortress (Normal / Hard / Mythic via /ag or /em)"
+        },
+        "yRange": "Instanced (Blueprint)",
+        "chunkPolicy": {
+          "id": "Terpasang live v12 di /plugins/EliteMobs/world_blueprints/the_steamworks.",
+          "en": "Installed live v12 at /plugins/EliteMobs/world_blueprints/the_steamworks."
+        },
+        "howToFind": {
+          "id": "Buka /em atau kunjungi /ag lalu pilih The Steamworks dan tingkat kesulitan yang diinginkan.",
+          "en": "Open /em or visit /ag, then select The Steamworks and your desired difficulty."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "Gnasuran Inventors & CLK-WRx702",
+          "tier": "HARD • DYNAMIC MULTI-PHASE",
+          "notes": {
+            "id": "Boss automaton multi-fase dengan penskalaan level otomatis (Normal/Hard/Mythic).",
+            "en": "Multi-phase automaton boss with dynamic level scaling across Normal/Hard/Mythic."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Drop dinamis EliteMobs sesuai tingkat kesulitan + koin elite & EXP skill.",
+          "en": "Difficulty-scaled EliteMobs drops plus elite coins and skill XP."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Diamond / Netherite • Party 2–4",
+        "partyAdvice": {
+          "id": "Gunakan mode Normal terlebih dahulu untuk menghafal pola serangan mekanis CLK-WRx702.",
+          "en": "Run Normal first to learn CLK-WRx702’s mechanical attack phases."
+        },
+        "steps": {
+          "id": [
+            "Masuk bersama party lewat /ag atau /em.",
+            "Bersihkan inventor pengawal untuk membuka ruang utama.",
+            "Hindari ledakan fase automaton CLK-WRx702 dan manfaatkan jeda DPS."
+          ],
+          "en": [
+            "Enter with your party through /ag or /em.",
+            "Clear Gnasuran guards to push into the core chamber.",
+            "Dodge CLK-WRx702’s phased bursts and capitalize on DPS windows."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "The Knight's Castle",
+            "en": "The Knight's Castle"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-knights-castle"
+        },
+        {
+          "label": {
+            "id": "Binder of Worlds (Lv 100)",
+            "en": "Binder of Worlds (Lv 100)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-binder-of-worlds"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-knights-castle",
+      "name": {
+        "id": "The Knight's Castle (Dynamic Lair)",
+        "en": "The Knight's Castle (Dynamic Lair)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (The Knight's Castle)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/",
+      "dimension": "overworld",
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/the-knights-castle.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — The Knight's Castle (blueprint the_knight_castle v14)",
+            "en": "Official Nightbreak artwork — The Knight's Castle (the_knight_castle v14)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/the-knights-castle.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Kastil raid instanced (Normal / Hard / Mythic via /ag atau /em)",
+          "en": "Instanced castle raid (Normal / Hard / Mythic via /ag or /em)"
+        },
+        "yRange": "Instanced (Blueprint)",
+        "chunkPolicy": {
+          "id": "Terpasang live v14 di /plugins/EliteMobs/world_blueprints/the_knight_castle.",
+          "en": "Installed live v14 at /plugins/EliteMobs/world_blueprints/the_knight_castle."
+        },
+        "howToFind": {
+          "id": "Akses langsung lewat menu /em atau portal di Adventurer’s Guild (/ag).",
+          "en": "Queue directly via /em or the portal in the Adventurer’s Guild (/ag)."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "Brave/Arcane/Cowardly Knights & Charlemagne",
+          "tier": "HARD • DYNAMIC LAIR",
+          "notes": {
+            "id": "Raid kastil cepat yang berakhir di duel melawan bos Charlemagne dengan scaling dinamis.",
+            "en": "Fast-paced castle gauntlet culminating in a dynamic showdown against Charlemagne."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Senjata & armor bertema ksatria EliteMobs (skala Normal/Hard/Mythic).",
+          "en": "Knight-themed EliteMobs weapons and armor scaled to Normal/Hard/Mythic."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Diamond / Netherite • Party 2–4",
+        "partyAdvice": {
+          "id": "Pisahkan Arcane Knight terlebih dahulu sebelum fokus menyerang Charlemagne.",
+          "en": "Eliminate Arcane Knights first before focusing down Charlemagne."
+        },
+        "steps": {
+          "id": [
+            "Bentuk /party lalu masuk ke The Knight’s Castle dari /ag atau /em.",
+            "Habisi gelombang ksatria (Brave, Arcane, Cowardly) sepanjang jalur kastil.",
+            "Kalahkan Charlemagne di aula utama untuk mengklaim drop Mythic/Hard."
+          ],
+          "en": [
+            "Form a /party and enter The Knight’s Castle via /ag or /em.",
+            "Clear the knight waves (Brave, Arcane, Cowardly) up the keep.",
+            "Defeat Charlemagne in the throne hall to claim your difficulty-scaled drops."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "The Sewers",
+            "en": "The Sewers"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-the-sewers"
+        },
+        {
+          "label": {
+            "id": "The Steamworks",
+            "en": "The Steamworks"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-the-steamworks"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-the-sewers",
+      "name": {
+        "id": "The Sewers (Dynamic Minidungeon)",
+        "en": "The Sewers (Dynamic Minidungeon)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (The Sewers)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/",
+      "dimension": "overworld",
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/the-sewers.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — The Sewers Minidungeon (blueprint the_sewers)",
+            "en": "Official Nightbreak artwork — The Sewers Minidungeon (the_sewers)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/the-sewers.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Labirin saluran air bawah tanah instanced (Normal / Hard / Mythic via /ag atau /em)",
+          "en": "Instanced subterranean waterway labyrinth (Normal / Hard / Mythic via /ag or /em)"
+        },
+        "yRange": "Instanced (Blueprint)",
+        "chunkPolicy": {
+          "id": "Terpasang live di /plugins/EliteMobs/world_blueprints/the_sewers.",
+          "en": "Installed live at /plugins/EliteMobs/world_blueprints/the_sewers."
+        },
+        "howToFind": {
+          "id": "Buka /em atau teleport lewat portal di Adventurer’s Guild (/ag).",
+          "en": "Open /em or enter through the Adventurer’s Guild (/ag) portal."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "12 Mini-Boss & The Drowned King",
+          "tier": "HARD • 12 MINI-BOSSES",
+          "notes": {
+            "id": "Jaringan terowongan berair dengan 12 mini-boss menuju arena bos utama Drowned King.",
+            "en": "Waterlogged tunnel network holding 12 mini-bosses leading to the Drowned King."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "12 sumber drop mini-boss + loot bos utama Drowned King.",
+          "en": "12 mini-boss loot sources plus Drowned King boss drops."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Diamond / Netherite • Party 2–4",
+        "partyAdvice": {
+          "id": "Bawa potion Water Breathing/Respiration karena banyak pertarungan di jalur air sempit.",
+          "en": "Bring Water Breathing or Respiration gear for flooded chokepoints."
+        },
+        "steps": {
+          "id": [
+            "Masuk via /ag atau /em dan tetap bersama party di lorong bercabang.",
+            "Tumbangkan 12 mini-boss di sepanjang saluran bawah tanah.",
+            "Tantang The Drowned King di ruang terdalam."
+          ],
+          "en": [
+            "Enter via /ag or /em and stick together inside branching corridors.",
+            "Clear all 12 mini-bosses along the waterways.",
+            "Challenge The Drowned King inside the deepest chamber."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "The Fireworks",
+            "en": "The Fireworks"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-the-fireworks"
+        },
+        {
+          "label": {
+            "id": "The Knight's Castle",
+            "en": "The Knight's Castle"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-knights-castle"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-the-fireworks",
+      "name": {
+        "id": "The Fireworks (Dynamic Lair)",
+        "en": "The Fireworks (Dynamic Lair)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (The Fireworks)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/",
+      "dimension": "overworld",
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/fireworks.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — The Fireworks Lair (blueprint the_fireworks v14)",
+            "en": "Official Nightbreak artwork — The Fireworks Lair (the_fireworks v14)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/fireworks.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Arena kembang api malam hari instanced (Normal / Hard / Mythic via /ag atau /em)",
+          "en": "Instanced night fireworks arena (Normal / Hard / Mythic via /ag or /em)"
+        },
+        "yRange": "Instanced (Blueprint)",
+        "chunkPolicy": {
+          "id": "Terpasang live v14 di /plugins/EliteMobs/world_blueprints/the_fireworks.",
+          "en": "Installed live v14 at /plugins/EliteMobs/world_blueprints/the_fireworks."
+        },
+        "howToFind": {
+          "id": "Masuk lewat /ag atau menu /em → The Fireworks.",
+          "en": "Enter through /ag or /em → The Fireworks."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "Sparky (Fireworks Boss)",
+          "tier": "HARD • EXPLOSION LAIR",
+          "notes": {
+            "id": "Arena penuh ledakan kembang api dengan scaling Normal/Hard/Mythic.",
+            "en": "Explosive arena encounter featuring Sparky scaled across Normal/Hard/Mythic."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Loot khusus event Sparky berskala Normal/Hard/Mythic.",
+          "en": "Difficulty-scaled Sparky boss drops."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Diamond / Netherite + Blast Protection",
+        "partyAdvice": {
+          "id": "Gunakan armor tahan ledakan/Totem dan jaga jarak dari salvo kembang api.",
+          "en": "Pack Blast Protection or Totems and spread out during firework barrages."
+        },
+        "steps": {
+          "id": [
+            "Masuk via /ag atau /em bersama party.",
+            "Hindari telegraphed explosion saat Sparky melancarkan salvo.",
+            "Selesaikan pertarungan untuk membuka drop skala Mythic."
+          ],
+          "en": [
+            "Enter via /ag or /em with your party.",
+            "Avoid telegraphed blasts during Sparky’s volley phases.",
+            "Finish the fight to unlock difficulty-scaled rewards."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Binder of Worlds (Lv 100)",
+            "en": "Binder of Worlds (Lv 100)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-binder-of-worlds"
+        },
+        {
+          "label": {
+            "id": "The Sewers",
+            "en": "The Sewers"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-the-sewers"
+        }
+      ]
+    },
+    {
+      "slug": "elitemobs-binder-of-worlds",
+      "name": {
+        "id": "Binder of Worlds (Lv 100 Endgame Sanctum)",
+        "en": "Binder of Worlds (Lv 100 Endgame Sanctum)"
+      },
+      "sourcePack": "EliteMobs",
+      "creditName": "MagmaGuy / Nightbreak (Binder of Worlds)",
+      "creditUrl": "https://nightbreak.io/plugin/elitemobs/",
+      "dimension": "overworld",
+      "difficulty": "APEX",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/nightbreak/binder-of-worlds.webp",
+          "caption": {
+            "id": "Artwork resmi Nightbreak — Binder of Worlds Lv 100 (blueprint the_binder_of_worlds v15)",
+            "en": "Official Nightbreak artwork — Binder of Worlds Lv 100 (the_binder_of_worlds v15)"
+          },
+          "sourceUrl": "https://nightbreak.io/shared/thumbs/og/binder-of-worlds.jpg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Sanctum endgame instanced Lv 100 (Normal / Hard / Mythic via /ag atau /em)",
+          "en": "Instanced Lv 100 endgame sanctum (Normal / Hard / Mythic via /ag or /em)"
+        },
+        "yRange": "Instanced (Blueprint)",
+        "chunkPolicy": {
+          "id": "Terpasang live v15 di /plugins/EliteMobs/world_blueprints/the_binder_of_worlds.",
+          "en": "Installed live v15 at /plugins/EliteMobs/world_blueprints/the_binder_of_worlds."
+        },
+        "howToFind": {
+          "id": "Kunjungi /ag atau buka /em → Binder of Worlds (pilih Normal / Hard / Mythic).",
+          "en": "Visit /ag or open /em → Binder of Worlds (choose Normal / Hard / Mythic)."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "Binder of Worlds (Lv 100 Multi-Phase)",
+          "tier": "APEX • ENDGAME SANCTUM",
+          "notes": {
+            "id": "Tantangan endgame utama EliteMobs dengan mekanik lintas-dimensi multi-fase dan peluang drop Unbind Scroll pada tingkat Mythic.",
+            "en": "EliteMobs’ premier multi-phase endgame boss, dropping rare items including the Unbind Scroll on Mythic."
+          },
+          "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Gear endgame EliteMobs Lv 100 + peluang Unbind Scroll (Mythic) & reward koin besar.",
+          "en": "Lv 100 endgame EliteMobs gear, Mythic Unbind Scroll chance, and high coin payouts."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Endgame Netherite / Custom Armor • Party 4+",
+        "partyAdvice": {
+          "id": "Wajib bawa /party lengkap, Totem, dan perlengkapan endgame sebelum mencoba Hard atau Mythic.",
+          "en": "Bring a full /party, Totems, and maxed endgame gear before attempting Hard or Mythic."
+        },
+        "steps": {
+          "id": [
+            "Kumpulkan party endgame di Adventurer’s Guild (/ag).",
+            "Pilih tingkat kesulitan Normal untuk adaptasi fase sebelum naik ke Hard/Mythic.",
+            "Koordinasikan fokus damage dan penyelamatan rekan saat transisi arena."
+          ],
+          "en": [
+            "Gather an endgame party inside the Adventurer’s Guild (/ag).",
+            "Start on Normal to learn phase transitions before moving to Hard or Mythic.",
+            "Coordinate burst windows and revives across reality-shift phases."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Adventurer's Guild Hub (/ag)",
+            "en": "Adventurer's Guild Hub (/ag)"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-adventurers-guild-hub"
+        },
+        {
+          "label": {
+            "id": "Story Mode Chapter 1",
+            "en": "Story Mode Chapter 1"
+          },
+          "to": "/wiki/dungeons#dg-elitemobs-story-mode-chapter-1"
         }
       ]
     }
