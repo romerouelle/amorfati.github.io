@@ -42,7 +42,7 @@ test('mobs-db.json has 37 unique entries with verified local previewImage assets
     assert.ok(mob.slug && !slugs.has(mob.slug), `Duplicate or empty slug: ${mob.slug}`)
     slugs.add(mob.slug)
     assert.ok(mob.previewImage, `Missing previewImage on ${mob.slug}`)
-    assert.ok(typeof mob.previewImage.src === 'string' && mob.previewImage.src.startsWith('/wiki/assets/'), `Bad src on ${mob.slug}`)
+    assert.equal(mob.previewImage.src, `/wiki/assets/mobs/${mob.slug}.webp`, `Expected dedicated mob preview on ${mob.slug}`)
     assert.ok(!/^https?:\/\//i.test(mob.previewImage.src), `External URL forbidden on ${mob.slug}`)
     const disk = join(ROOT, 'public', mob.previewImage.src.replace(/^\/+/, ''))
     assert.ok(existsSync(disk) && statSync(disk).size > 0, `Missing/empty asset file: ${mob.previewImage.src}`)
