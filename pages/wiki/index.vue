@@ -89,17 +89,17 @@
             {{ t('wiki.groupEncyclopedia') }}
           </div>
           <ul class="grid gap-0.5 mb-5">
-            <li v-for="sec in sections" :key="sec.id">
+            <li v-for="ch in WIKI_CHAPTERS" :key="ch.id">
               <button
                 type="button"
                 class="wiki-nav-btn"
-                :class="{ active: activeId === sec.id }"
-                :aria-current="activeId === sec.id ? 'page' : undefined"
-                @click="selectSection(sec.id)"
+                :class="{ active: activeChapter?.id === ch.id }"
+                :aria-current="activeChapter?.id === ch.id ? 'page' : undefined"
+                @click="selectSection(ch.members[0])"
               >
-                <span class="font-mono text-[0.7rem] text-amber-light/90 w-5 shrink-0">{{ sec.num }}</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg(sec.icon)" />
-                <span class="truncate">{{ sec.title }}</span>
+                <span class="font-mono text-[0.7rem] text-amber-light/90 w-5 shrink-0">{{ ch.num }}</span>
+                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg(ch.icon)" />
+                <span class="truncate">{{ t(ch.labelKey) }}</span>
               </button>
             </li>
           </ul>
@@ -108,79 +108,23 @@
             {{ t('wiki.groupDownloads') }}
           </div>
           <ul class="grid gap-0.5 mb-5">
-            <li>
-              <NuxtLink to="/wiki/enchantments" class="wiki-nav-btn font-semibold text-amber-light">
-                <span class="font-mono text-[0.7rem] text-amber-light w-5 shrink-0">EN</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('sparkles')" />
-                <span class="truncate">{{ t('wiki.extraEncLabel') }}</span>
+            <li v-for="link in SIDEBAR_CATALOG_LINKS" :key="link.id">
+              <NuxtLink v-if="link.to" :to="link.to" class="wiki-nav-btn font-semibold" :class="link.toneClass">
+                <span class="font-mono text-[0.7rem] w-5 shrink-0" :class="link.toneClass">{{ link.code }}</span>
+                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg(link.icon)" />
+                <span class="truncate">{{ t(link.labelKey) }}</span>
               </NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/wiki/datapacks" class="wiki-nav-btn font-semibold text-tide-mist">
-                <span class="font-mono text-[0.7rem] text-tide-mist w-5 shrink-0">DP</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('compass')" />
-                <span class="truncate">{{ t('wiki.extraDpLabel') }}</span>
-              </NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/wiki/mobs" class="wiki-nav-btn font-semibold text-tide-mist">
-                <span class="font-mono text-[0.7rem] text-tide-mist w-5 shrink-0">MB</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('skull')" />
-                <span class="truncate">{{ t('wiki.extraMobsLabel') }}</span>
-              </NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/wiki/armors" class="wiki-nav-btn font-semibold text-amber-light">
-                <span class="font-mono text-[0.7rem] text-amber-light w-5 shrink-0">AR</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('shield')" />
-                <span class="truncate">{{ t('wiki.extraArmorsLabel') }}</span>
-              </NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/wiki/tool-trims" class="wiki-nav-btn font-semibold text-tide-mist">
-                <span class="font-mono text-[0.7rem] text-tide-mist w-5 shrink-0">TT</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('sparkles')" />
-                <span class="truncate">{{ t('wiki.extraTtLabel') }}</span>
-              </NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/wiki/items" class="wiki-nav-btn font-semibold text-amber-light">
-                <span class="font-mono text-[0.7rem] text-amber-light w-5 shrink-0">IT</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('sword')" />
-                <span class="truncate">{{ t('wiki.extraItemsLabel') }}</span>
-              </NuxtLink>
-            </li>
-            <li>
-              <NuxtLink to="/wiki/dungeons" class="wiki-nav-btn font-semibold text-tide-mist">
-                <span class="font-mono text-[0.7rem] text-tide-mist w-5 shrink-0">DG</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('compass')" />
-                <span class="truncate">{{ t('wiki.extraDungeonsLabel') }}</span>
-              </NuxtLink>
-            </li>
-            <li>
               <button
+                v-else
                 type="button"
                 class="wiki-nav-btn font-semibold"
-                :class="{ active: activeId === 'downloads-resourcepack' }"
-                :aria-current="activeId === 'downloads-resourcepack' ? 'page' : undefined"
-                @click="selectSection('downloads-resourcepack')"
+                :class="{ active: activeId === link.sectionId }"
+                :aria-current="activeId === link.sectionId ? 'page' : undefined"
+                @click="selectSection(link.sectionId!)"
               >
-                <span class="font-mono text-[0.7rem] text-amber-light/90 w-5 shrink-0">RP</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('download')" />
-                <span class="truncate">{{ t('wiki.extraRpLabel') }}</span>
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="wiki-nav-btn font-semibold"
-                :class="{ active: activeId === 'guidebook-v2' }"
-                :aria-current="activeId === 'guidebook-v2' ? 'page' : undefined"
-                @click="selectSection('guidebook-v2')"
-              >
-                <span class="font-mono text-[0.7rem] text-amber-light/90 w-5 shrink-0">BK</span>
-                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('book')" />
-                <span class="truncate">{{ t('wiki.extraBookLabel') }}</span>
+                <span class="font-mono text-[0.7rem] text-amber-light/90 w-5 shrink-0">{{ link.code }}</span>
+                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg(link.icon)" />
+                <span class="truncate">{{ t(link.labelKey) }}</span>
               </button>
             </li>
           </ul>
@@ -208,6 +152,25 @@
 
         <!-- Main Article Body -->
         <article class="min-w-0 grid gap-6">
+          <!-- Chapter Sub-Tabs (when active merged chapter has multiple member sections) -->
+          <nav
+            v-if="activeChapter && activeChapter.members.length > 1"
+            class="flex flex-wrap items-center gap-2 p-1.5 rounded-[4px] border border-[rgba(212,175,55,0.22)] bg-[rgba(7,13,23,0.78)]"
+            :aria-label="t(activeChapter.labelKey)"
+          >
+            <button
+              v-for="memberId in activeChapter.members"
+              :key="memberId"
+              type="button"
+              class="wiki-tab-btn"
+              :class="{ active: activeId === memberId }"
+              :aria-current="activeId === memberId ? 'page' : undefined"
+              @click="selectSection(memberId)"
+            >
+              {{ getSubtabLabel(memberId) }}
+            </button>
+          </nav>
+
           <!-- ===== RESOURCE PACK DOWNLOADS ===== -->
           <template v-if="activeId === 'downloads-resourcepack'">
             <ChronicleFrame ornate accent-left>
@@ -1053,6 +1016,54 @@
               </section>
             </template>
 
+            <!-- Featured 6-Boss Visual Preview Strip (Dungeon & Boss chapter) -->
+            <ChronicleFrame
+              v-if="activeSection.id === '07-dungeon-boss' && featuredBossPreviews.length"
+              ornate
+              padding-class="p-5 grid gap-4"
+            >
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <h2 class="sec-h2 !mb-0">{{ t('wiki.bossStripTitle') }}</h2>
+                <NuxtLink to="/wiki/mobs" class="btn-amber !min-h-[38px] !px-3.5 text-[0.8rem] font-semibold">
+                  <span>{{ t('wiki.bossStripCta') }}</span>
+                  <NavIcon name="arrow-right" :size="14" />
+                </NuxtLink>
+              </div>
+              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                <div
+                  v-for="(boss, idx) in featuredBossPreviews"
+                  :key="boss.slug"
+                  class="rounded-[4px] border border-[rgba(212,175,55,0.22)] bg-[rgba(7,13,23,0.8)] overflow-hidden flex flex-col"
+                >
+                  <button
+                    type="button"
+                    class="relative aspect-video w-full overflow-hidden border-0 p-0 bg-[#050A12] cursor-pointer group"
+                    :aria-label="`${t('mobs.zoomPreview')}: ${boss.name}`"
+                    @click="bossLightboxIndex = idx"
+                  >
+                    <img
+                      :src="assetUrl(boss.previewImage.src)"
+                      :alt="boss.name"
+                      class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                  </button>
+                  <div class="p-3 flex items-center justify-between gap-2">
+                    <div class="min-w-0">
+                      <div class="text-[0.86rem] font-semibold text-ivory truncate">{{ boss.name }}</div>
+                      <div class="font-mono text-[0.7rem] text-amber-light">{{ boss.hpRange }}</div>
+                    </div>
+                    <NuxtLink
+                      :to="`/wiki/mobs#mob-${boss.slug}`"
+                      class="btn-slate !min-h-[32px] !px-2.5 text-[0.74rem] font-semibold shrink-0"
+                    >
+                      Detail
+                    </NuxtLink>
+                  </div>
+                </div>
+              </div>
+            </ChronicleFrame>
+
             <!-- Prev / Next Chapter Pager -->
             <nav class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-[rgba(212,175,55,0.2)]" :aria-label="t('wiki.pagerAria')">
               <button
@@ -1289,17 +1300,19 @@
         </div>
       </div>
     </Transition>
+    <WikiImageLightbox v-model="bossLightboxIndex" :images="bossLightboxImages" />
   </div>
 </template>
 
 <script setup lang="ts">
 const route = useRoute()
 const { t, lang, isEn } = useI18n()
-const { serverData } = useWikiData()
+const { serverData, mobsDb } = useWikiData()
 const { assetUrl } = useAssetUrl()
 const { showToast } = useToast()
 
 import { RESOURCE_PACK_DRIVE_LINKS } from '~/utils/resourcePackLinks'
+import { WIKI_CHAPTERS, SIDEBAR_CATALOG_LINKS, getChapterForSection, resolveWikiChapterTarget } from '~/utils/wikiChapters'
 import toolTrimsDb from '~/data/wiki/tool-trims-db.json'
 import itemsDb from '~/data/wiki/items-db.json'
 import dungeonsDb from '~/data/wiki/dungeons-db.json'
@@ -1381,8 +1394,59 @@ const selectedTrinket = ref<any>(null)
 
 const activeIndex = computed(() => sections.value.findIndex((s) => s.id === activeId.value))
 const activeSection = computed(() => sections.value[activeIndex.value] || sections.value[0])
+const activeChapter = computed(() => getChapterForSection(activeId.value))
 const prevSection = computed(() => (activeIndex.value > 0 ? sections.value[activeIndex.value - 1] : null))
 const nextSection = computed(() => (activeIndex.value >= 0 && activeIndex.value < sections.value.length - 1 ? sections.value[activeIndex.value + 1] : null))
+
+const SUBTAB_KEY_MAP: Record<string, string> = {
+  '01-getting-started': 'wiki.subtabGettingStarted',
+  'guidebook-v2': 'wiki.subtabGuidebook',
+  '02-player-progression': 'wiki.subtabProgression',
+  '14-valhallammo': 'wiki.subtabValhallaMmo',
+  '15-valhallatrinkets': 'wiki.subtabValhallaTrinkets',
+  '03-combat-equipment': 'wiki.subtabCombat',
+  '13-custom-content': 'wiki.subtabCustomContent',
+  '16-pvp-arena': 'wiki.subtabPvpArena',
+  '05-economy': 'wiki.subtabEconomy',
+  '04-gacha-crates': 'wiki.subtabCrates',
+  '06-quest-battlepass': 'wiki.subtabQuests',
+  '08-farming-gathering': 'wiki.subtabFarming',
+  '09-social-community': 'wiki.subtabSocial',
+  '17-voice-chat': 'wiki.subtabVoice',
+  '10-commands-permissions': 'wiki.subtabCommands',
+  '11-troubleshooting': 'wiki.subtabTroubleshooting',
+  '12-updates-patch-notes': 'wiki.subtabUpdates'
+}
+
+function getSubtabLabel(memberId: string) {
+  const key = SUBTAB_KEY_MAP[memberId]
+  return key ? t(key) : memberId
+}
+
+const FEATURED_BOSS_SLUGS = [
+  'ender-dragon-apex',
+  'stellarity-empress-radiant',
+  'blue-dragon',
+  'tidebreaker-leviathan',
+  'incendium-hovering-inferno',
+  'wither-apex'
+]
+const bossLightboxIndex = ref<number | null>(null)
+const featuredBossPreviews = computed<any[]>(() => {
+  const list = mobsDb?.mobs || []
+  return FEATURED_BOSS_SLUGS
+    .map((slug) => list.find((m: any) => m.slug === slug))
+    .filter((m: any) => m && m.previewImage?.src)
+})
+const bossLightboxImages = computed(() =>
+  featuredBossPreviews.value.map((m: any) => ({
+    src: m.previewImage.src,
+    title: `${m.name} (${m.hpRange || ''})`,
+    caption: m.previewImage.caption,
+    creditName: m.previewImage.creditName,
+    creditUrl: m.previewImage.creditUrl
+  }))
+)
 
 const activeBreadcrumbLabel = computed(() => {
   if (activeId.value === 'downloads-resourcepack') return t('wiki.rpCrumb')
@@ -1817,6 +1881,15 @@ const searchIndex = computed(() => {
       snippet: [dg.slug, dg.creditName, mobsList, keysList, localizeText(dg.vaultAndKeys?.lootHighlights, en)].filter(Boolean).join(' · ')
     })
   }
+  // Bosses & Mobs Encyclopedia (/wiki/mobs — all 37 entries)
+  for (const mob of mobsDb?.mobs || []) {
+    items.push({
+      route: `/wiki/mobs#mob-${mob.slug}`,
+      category: `MB / ${localizeText(mob.categoryLabel, en) || mob.category}`,
+      title: `${mob.name} (${mob.hpRange || ''})`,
+      snippet: [mob.internalId, mob.mmr, localizeText(mob[en ? 'en' : 'id']?.summary, en)].filter(Boolean).join(' · ')
+    })
+  }
   items.push({ route: 'downloads-resourcepack', category: t('wiki.searchRpCat'), title: t('wiki.searchRpTitle'), snippet: t('wiki.searchRpSnippet') })
   items.push({ route: 'guidebook-v2', category: t('wiki.searchBookCat'), title: t('wiki.searchBookTitle'), snippet: t('wiki.searchBookSnippet') })
   return items
@@ -1833,8 +1906,9 @@ const searchHits = computed(() => {
 function syncHash() {
   const h = (route.hash || '').replace(/^#/, '')
   if (!h) return
-  if (h === 'guidebook-v2' || h === 'downloads-resourcepack' || sections.value.some((s) => s.id === h)) {
-    activeId.value = h
+  const resolved = resolveWikiChapterTarget(h)
+  if (resolved && (resolved === 'guidebook-v2' || resolved === 'downloads-resourcepack' || sections.value.some((s) => s.id === resolved))) {
+    activeId.value = resolved
   }
 }
 

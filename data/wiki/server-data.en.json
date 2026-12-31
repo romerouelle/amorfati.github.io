@@ -1466,6 +1466,76 @@
         "cost": "Free",
         "perm": "All Players",
         "role": "player"
+      },
+      {
+        "cmd": "/skin <name>",
+        "desc": "Copy any Java Edition player skin via SkinsRestorer.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.player)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin url <link> [classic|slim]",
+        "desc": "Apply custom 64×64 .png skin via direct image URL.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.set)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skins",
+        "desc": "Open SkinsRestorer GUI catalog menu (/skin gui).",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.gui)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin search <keyword>",
+        "desc": "Search skins from the SkinsRestorer gallery.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.search)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin random",
+        "desc": "Equip a random community skin.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.random)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin favourite",
+        "desc": "Save or browse your favourite skins.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.favourite)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin edit",
+        "desc": "Generate a browser link to edit your skin online.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.edit)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin undo",
+        "desc": "Revert back to your previous skin.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.undo)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin update",
+        "desc": "Refresh your active skin texture from source.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.update)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin clear",
+        "desc": "Reset back to your default/original skin.",
+        "cost": "Free",
+        "perm": "All Players (skinsrestorer.command.clear)",
+        "role": "player"
       }
     ],
     "skills": [
@@ -4773,7 +4843,7 @@
       "id": "09-social-community",
       "num": "09",
       "title": "Social & Community",
-      "subtitle": "Party System, EXP Sharing, Item Sharing, Company Aura, Voice Chat & Community",
+      "subtitle": "Party System, EXP Sharing, Item Sharing, Company Aura, Voice Chat, SkinsRestorer & Community",
       "status": "AVAILABLE",
       "icon": "users",
       "toc": [
@@ -4781,7 +4851,8 @@
         "Party Levels & Company Aura Bonuses",
         "EXP Sharing & Item Sharing (/party shareitem)",
         "Party Ranks & Command Reference",
-        "Voice Chat, Sophy AI & Community"
+        "Voice Chat, Sophy AI & Community",
+        "Skin Guide (/skin & /skinsrestorer)"
       ],
       "blocks": [
         {
@@ -4971,6 +5042,107 @@
               "body": "WhatsApp Group, Discord Server, Instagram (@amorfati_mc), and the latest links live at linktr.ee/amorfatimc."
             }
           ]
+        },
+        {
+          "type": "prose",
+          "heading": "Skin Change Guide (/skin & /skinsrestorer)",
+          "paragraphs": [
+            "AMORFATI runs SkinsRestorer v15 connected directly to Floodgate 2.2.5 and BedrockSkinRestorer. Both Java players (Premium & Offline/Cracked) and Bedrock/MCPE players can switch skins freely in-game without installing client mods.",
+            "You can change your skin in four easy ways: copy any Java username (/skin <name>), paste a direct 64×64 PNG URL (/skin url <link> [classic|slim]), browse the interactive catalog (/skins, /skin search, /skin random), or launch the official web skin editor (/skin edit)."
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Complete /skin & /skinsrestorer Player Commands",
+          "headers": [
+            "Command",
+            "Function",
+            "Example / Notes"
+          ],
+          "rows": [
+            [
+              "/skin <player_name>",
+              "Use an existing Java Edition account skin.",
+              "Example: /skin Notch or /skin Dream"
+            ],
+            [
+              "/skin url <png_link> [classic|slim]",
+              "Apply a custom skin from a direct .png image link.",
+              "Use classic (4px Steve arms) or slim (3px Alex arms)"
+            ],
+            [
+              "/skins (or /skin gui)",
+              "Open the in-game Skin Catalog GUI menu.",
+              "Browse popular skins, your history, and favourites"
+            ],
+            [
+              "/skin search <keyword>",
+              "Search skins from the SkinsRestorer gallery.",
+              "Example: /skin search knight or /skin search anime"
+            ],
+            [
+              "/skin random",
+              "Equip a random skin from the community gallery.",
+              "Great for trying fresh looks instantly"
+            ],
+            [
+              "/skin favourite",
+              "Save or manage your favourite skins list.",
+              "Quickly swap between saved outfits"
+            ],
+            [
+              "/skin edit",
+              "Get a personal link to edit your skin in a browser.",
+              "Finish editing on the web, then re-apply in-game"
+            ],
+            [
+              "/skin update",
+              "Refresh your currently applied skin from Mojang/URL.",
+              "Use after changing your skin on Minecraft.net"
+            ],
+            [
+              "/skin undo",
+              "Revert immediately to your previous skin.",
+              "Restores the last skin you wore before the change"
+            ],
+            [
+              "/skin clear",
+              "Reset back to your default/original skin.",
+              "Aliases: /skinsrestorer or /sr prefix where allowed"
+            ]
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Step-by-Step Skin Tutorials (4 Methods)",
+          "items": [
+            {
+              "meta": "Method 1 • Fastest",
+              "title": "1. Copy a Java Username (NameMC)",
+              "body": "Open namemc.com, search for a skin you like, copy the Java player username currently wearing it, then run /skin <username> in-game. Wait a few seconds for the texture to load."
+            },
+            {
+              "meta": "Method 2 • Custom PNG",
+              "title": "2. Upload Your Own Skin via Direct URL",
+              "body": "Upload your 64×64 .png skin file to MineSkin, Imgur, or a direct image host (ensure the link ends in .png and is NOT a webpage link). Run /skin url <link> classic (4px arms) or /skin url <link> slim (3px arms)."
+            },
+            {
+              "meta": "Method 3 • In-Game & Web Editor",
+              "title": "3. GUI Menu, Search, Random & Web Editor",
+              "body": "Run /skins (or /skin gui) to pick skins visually, /skin search <keyword> to filter themes, /skin favourite to bookmark outfits, /skin random for surprises, or /skin edit to open the web editor directly from chat."
+            },
+            {
+              "meta": "Method 4 • Bedrock & MCPE",
+              "title": "4. Guide for Bedrock / MCPE Players",
+              "body": "Floodgate 2.2.5 + BedrockSkinRestorer automatically syncs your Bedrock skin so Java players see it too. You can keep your default Dressing Room look OR override it anytime with /skin <name> or /skin url <link>."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "SkinsRestorer Tips & Troubleshooting",
+          "body": "If /skin url fails, double-check that your URL is a direct .png image link (not a webpage/gallery URL) and that the image is standard 64×64 or 64×32 Minecraft skin format. If your skin looks unchanged after running the command, run /skin update, switch dimensions (e.g. Lobby ↔ Survival), or relog. Respect the short cooldown between skin changes, use /skin undo to revert quickly, or /skin clear to reset to default."
         }
       ]
     },

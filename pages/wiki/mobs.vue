@@ -93,6 +93,7 @@
             <option value="elitemobs">{{ t('mobs.catElite') }}</option>
             <option value="infernal">{{ t('mobs.catInfernal') }}</option>
             <option value="levelled-apex">{{ t('mobs.catLevelledApex') }}</option>
+            <option value="datapack">{{ t('mobs.catDatapack') }}</option>
           </select>
           <select v-model="selectedDim" class="am-select" aria-label="Filter by dimension">
             <option value="all">{{ t('mobs.dimAll') }}</option>
@@ -139,7 +140,22 @@
           class="chronicle-panel p-5 mb-anchor"
           @toggle="onToggle(mob.slug, $event)"
         >
-          <summary class="cursor-pointer list-none flex flex-wrap items-start justify-between gap-3">
+          <summary class="cursor-pointer list-none flex flex-wrap md:flex-nowrap items-start justify-between gap-4">
+            <button
+              v-if="mob.previewImage?.src"
+              type="button"
+              class="mb-thumb-btn shrink-0 group"
+              :aria-label="`${t('mobs.zoomPreview')}: ${mob.name}`"
+              @click.prevent.stop="openLightboxForSlug(mob.slug)"
+            >
+              <img
+                :src="assetUrl(mob.previewImage.src)"
+                :alt="mob.name"
+                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                loading="lazy"
+              />
+              <span class="mb-zoom-badge">{{ t('mobs.zoomPreview') }}</span>
+            </button>
             <div class="min-w-0 flex-1">
               <div class="flex flex-wrap items-center gap-2 mb-1.5">
                 <span v-if="mob.hpRange" class="font-mono text-[0.7rem] font-semibold px-2 py-0.5 rounded-[3px] border border-[rgba(248,113,113,0.42)] text-[#FCA5A5] bg-[rgba(248,113,113,0.08)]">
@@ -205,6 +221,8 @@
         </details>
       </div>
     </div>
+
+    <WikiImageLightbox v-model="lightboxIndex" :images="lightboxImages" />
   </div>
 </template>
 
@@ -212,6 +230,7 @@
 const route = useRoute()
 const { t, lang, isEn } = useI18n()
 const { mobsDb } = useWikiData()
+const { assetUrl } = useAssetUrl()
 
 useHead({ title: 'Custom Mobs & Spawn Rules: AMORFATI Wiki' })
 
@@ -240,6 +259,24 @@ const selectedDim = ref('all')
 const spawnRules = computed<any[]>(() => mobsDb.spawnRules || [])
 const mobs = computed<any[]>(() => mobsDb.mobs || [])
 const openSlugs = ref<Set<string>>(new Set(mobs.value.slice(0, 5).map((m) => m.slug)))
+const lightboxIndex = ref<number | null>(null)
+const lightboxImages = computed(() =>
+  filtered.value
+    .filter((m) => m.previewImage?.src)
+    .map((m) => ({
+      src: m.previewImage.src,
+      title: `${m.name} (${m.hpRange || ''})`,
+      caption: m.previewImage.caption,
+      creditName: m.previewImage.creditName,
+      creditUrl: m.previewImage.creditUrl
+    }))
+)
+
+function openLightboxForSlug(slug: string) {
+  const list = filtered.value.filter((m) => m.previewImage?.src)
+  const idx = list.findIndex((m) => m.slug === slug)
+  if (idx >= 0) lightboxIndex.value = idx
+}
 
 const categoryCount = computed(() => new Set(mobs.value.map((m) => m.category)).size)
 const fieldLabels = computed(() => FIELD_LABELS[lang.value] || FIELD_LABELS.id)
@@ -366,5 +403,34 @@ watch(() => route.hash, (nextHash) => {
   color: var(--text-primary);
   font-size: 0.88rem;
   width: 100%;
+}
+.mb-thumb-btn {
+  position: relative;
+  width: 168px;
+  aspect-ratio: 16 / 9;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.26);
+  background: #050A12;
+  padding: 0;
+  cursor: zoom-in;
+}
+@media (max-width: 767px) {
+  .mb-thumb-btn {
+    width: 100%;
+  }
+}
+.mb-zoom-badge {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 2px;
+  background: rgba(5, 10, 18, 0.84);
+  color: var(--gold-light);
+  border: 1px solid rgba(212, 175, 55, 0.34);
 }
 </style>

@@ -24,6 +24,8 @@
     </PageHeader>
 
     <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid grid-cols-1 gap-10 min-w-0">
+      <WikiCatalogTabs group="dungeons-datapacks" />
+
       <!-- KPI Strip -->
       <section class="min-w-0" :aria-label="t('dungeons.title')">
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 min-w-0">

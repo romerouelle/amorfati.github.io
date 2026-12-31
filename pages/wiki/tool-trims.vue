@@ -30,6 +30,8 @@
     </PageHeader>
 
     <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid grid-cols-1 gap-10 min-w-0">
+      <WikiCatalogTabs group="equipment" />
+
       <!-- KPI Strip + Official Creator Credit -->
       <section class="grid grid-cols-1 gap-4 min-w-0" :aria-label="t('tt.title')">
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 min-w-0">

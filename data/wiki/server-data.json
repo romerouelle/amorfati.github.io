@@ -1476,6 +1476,76 @@
         "cost": "Gratis",
         "perm": "Semua Pemain",
         "role": "player"
+      },
+      {
+        "cmd": "/skin <nama>",
+        "desc": "Pakai skin pemain Java Edition lewat SkinsRestorer.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.player)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin url <link> [classic|slim]",
+        "desc": "Pasang skin custom .png 64×64 lewat link gambar langsung.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.set)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skins",
+        "desc": "Buka menu GUI katalog SkinsRestorer (/skin gui).",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.gui)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin search <kata_kunci>",
+        "desc": "Cari skin dari galeri SkinsRestorer.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.search)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin random",
+        "desc": "Pasang skin acak dari galeri komunitas.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.random)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin favourite",
+        "desc": "Simpan dan buka daftar skin favorit.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.favourite)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin edit",
+        "desc": "Buat link editor skin online lewat browser.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.edit)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin undo",
+        "desc": "Kembalikan skin ke tampilan sebelumnya.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.undo)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin update",
+        "desc": "Segarkan ulang tekstur skin aktif.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.update)",
+        "role": "player"
+      },
+      {
+        "cmd": "/skin clear",
+        "desc": "Reset kembali ke skin asli/default akunmu.",
+        "cost": "Gratis",
+        "perm": "Semua Pemain (skinsrestorer.command.clear)",
+        "role": "player"
       }
     ],
     "skills": [
@@ -4783,7 +4853,7 @@
       "id": "09-social-community",
       "num": "09",
       "title": "Social & Community",
-      "subtitle": "Sistem Party, EXP Sharing, Item Sharing, Company Aura, Voice Chat & Komunitas",
+      "subtitle": "Sistem Party, EXP Sharing, Item Sharing, Company Aura, Voice Chat, SkinsRestorer & Komunitas",
       "status": "AVAILABLE",
       "icon": "users",
       "toc": [
@@ -4791,7 +4861,8 @@
         "Level Party & Bonus Company Aura",
         "EXP Sharing & Item Sharing (/party shareitem)",
         "Rank Party & Daftar Command",
-        "Voice Chat, AI Sophy & Komunitas"
+        "Voice Chat, AI Sophy & Komunitas",
+        "Panduan Ganti Skin (/skin & /skinsrestorer)"
       ],
       "blocks": [
         {
@@ -4981,6 +5052,107 @@
               "body": "Grup WhatsApp, Server Discord, Instagram (@amorfati_mc), dan informasi terbaru tersedia di linktr.ee/amorfatimc."
             }
           ]
+        },
+        {
+          "type": "prose",
+          "heading": "Panduan Ganti Skin (/skin & /skinsrestorer)",
+          "paragraphs": [
+            "AMORFATI menggunakan SkinsRestorer v15 yang sudah terhubung langsung dengan Floodgate 2.2.5 dan BedrockSkinRestorer. Baik pemain Java (Premium maupun Offline/Cracked) serta pemain Bedrock/MCPE bisa mengganti skin dengan bebas tanpa memasang mod tambahan.",
+            "Tersedia 4 cara utama: memakai username akun Java (/skin <nama>), mengunggah link gambar PNG 64×64 langsung (/skin url <link> [classic|slim]), membuka katalog interaktif (/skins, /skin search, /skin random), atau membuat skin sendiri via web editor (/skin edit)."
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Daftar Command /skin & /skinsrestorer Aktif",
+          "headers": [
+            "Command",
+            "Fungsi",
+            "Contoh & Catatan"
+          ],
+          "rows": [
+            [
+              "/skin <nama_player>",
+              "Memakai skin dari akun Java Edition mana saja.",
+              "Contoh: /skin Notch atau /skin Dream"
+            ],
+            [
+              "/skin url <link_png> [classic|slim]",
+              "Memakai skin custom dari link langsung file .png.",
+              "Pilih classic (lengan 4px Steve) atau slim (3px Alex)"
+            ],
+            [
+              "/skins (atau /skin gui)",
+              "Membuka menu GUI Katalog Skin di dalam game.",
+              "Pilih skin populer, riwayat skin, dan favorit"
+            ],
+            [
+              "/skin search <kata_kunci>",
+              "Mencari skin berdasarkan kata kunci galeri.",
+              "Contoh: /skin search knight atau /skin search samurai"
+            ],
+            [
+              "/skin random",
+              "Memakai skin acak dari galeri SkinsRestorer.",
+              "Cocok jika ingin mencoba tampilan baru secara instan"
+            ],
+            [
+              "/skin favourite",
+              "Menyimpan dan mengelola daftar skin favorit.",
+              "Memudahkan ganti outfit favorit kapan saja"
+            ],
+            [
+              "/skin edit",
+              "Membuat link pribadi untuk mengedit skin via browser.",
+              "Selesai edit di web lalu terapkan ulang di game"
+            ],
+            [
+              "/skin update",
+              "Menyegarkan skin aktif dari server Mojang / URL.",
+              "Gunakan setelah mengubah skin di Minecraft.net"
+            ],
+            [
+              "/skin undo",
+              "Mengembalikan skin ke tampilan sebelumnya.",
+              "Batal cepat jika salah pilih skin"
+            ],
+            [
+              "/skin clear",
+              "Reset kembali ke skin asli / default akunmu.",
+              "Gunakan prefix /skinsrestorer atau /sr jika tersedia"
+            ]
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Tutorial Ganti Skin Lengkap (4 Cara)",
+          "items": [
+            {
+              "meta": "Cara 1 • Paling Cepat",
+              "title": "1. Pakai Username Player Java (NameMC)",
+              "body": "Buka namemc.com, cari skin yang disukai, salin username akun Java yang sedang memakai skin tersebut, lalu ketik /skin <username> di dalam game. Tunggu beberapa detik sampai skin terpasang."
+            },
+            {
+              "meta": "Cara 2 • Upload Custom PNG",
+              "title": "2. Upload Skin Sendiri lewat Link URL",
+              "body": "Upload file skin .png (64×64) ke MineSkin, Imgur, atau host gambar langsung (pastikan link mengarah langsung ke file .png, bukan halaman web!). Ketik /skin url <link> classic (lengan 4px Steve) atau slim (lengan 3px Alex)."
+            },
+            {
+              "meta": "Cara 3 • GUI & Web Editor",
+              "title": "3. Menu /skins, Search, Favorit & Editor Web",
+              "body": "Ketik /skins (atau /skin gui) untuk memilih lewat menu, /skin search <kata_kunci> untuk mencari tema, /skin favourite untuk menyimpan outfit, /skin random untuk acak, atau /skin edit untuk membuka editor web."
+            },
+            {
+              "meta": "Cara 4 • Bedrock & MCPE",
+              "title": "4. Panduan Pemain Bedrock / MCPE",
+              "body": "Floodgate 2.2.5 + BedrockSkinRestorer menyinkronkan skin Bedrock otomatis agar terlihat juga oleh pemain Java. Kamu bebas memakai skin Dressing Room bawaan ATAU menimpanya dengan perintah /skin dan /skin url."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "title": "Tips & Troubleshooting SkinsRestorer",
+          "body": "Jika /skin url gagal, pastikan URL adalah link gambar langsung (.png), bukan link halaman web/album, serta berukuran standar 64×64 atau 64×32. Jika tampilan skin belum berubah, jalankan /skin update, pindah dimensi (misalnya Lobby ↔ Survival), atau relog. Perhatikan cooldown singkat antar ganti skin, gunakan /skin undo untuk kembali ke skin sebelumnya, atau /skin clear untuk reset ke skin asli."
         }
       ]
     },

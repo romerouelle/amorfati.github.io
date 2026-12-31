@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.3.0",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-31",
     "serverVersion": "Paper 26.3",
-    "totalEntries": 20,
+    "totalEntries": 37,
     "categoriesCount": 6,
     "spawnRulesCount": 6
   },
@@ -158,6 +158,14 @@
         "dropsAndMmr": "BOSS_OVER_500K: $850,000 + 50 Lv XP + Legendary Item & Trinket + 500,000 AlonsoLeagues MMR (65%/35% Party Boss MMR Share within 48 blocks).",
         "strategy": "Keep the fight inside the native biome and within the 45-block tether radius so the boss stays engaged. Bring healing, Totems, and a coordinated /party.",
         "knownNotes": "Sets the parity benchmark for Flagship Shrine Boss (350k HP) and Tidebreaker Leviathan (320k HP). Stays tethered inside its native biome."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/blue-dragon.webp",
+        "caption": {
+          "id": "Render 3D voxel Ancient Blue Dragon (350.000 HP)",
+          "en": "3D voxel render of Ancient Blue Dragon (350,000 HP)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -194,6 +202,14 @@
         "dropsAndMmr": "Awards exactly 1,500 AlonsoLeagues MMR per kill (Priority 0). Supports Party Boss MMR Share (65% killer / 35% party within 48 blocks). Chief V+ players receive -80% MMR scaling.",
         "strategy": "Dodge the 1.2s cyan telegraph ring and keep space when engaging a 5–7 storm pack.",
         "knownNotes": "Base-safe by design. Switched to non-emissive Ghast carrier to eliminate phantom silhouettes."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/stormrake-wyvern.webp",
+        "caption": {
+          "id": "Render 3D voxel Stormrake Wyvern (Swarm 5–7 ekor)",
+          "en": "3D voxel render of Stormrake Wyvern (5–7 swarm)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -230,6 +246,14 @@
         "dropsAndMmr": "Awards exactly 1,000 AlonsoLeagues MMR per kill (Priority 0 override). Supports Party Boss MMR Share (65% killer / 35% party within 48 blocks). Chief V+ players receive the -80% high-rank MMR multiplier.",
         "strategy": "Bring AoE/Sweeping weapons, Totems, and /party backup when facing a 5–7 mountain pack.",
         "knownNotes": "BUG-006 (Zelvadia HP & MMR mismatch) fixed in MT 15:30 WIB (Dec 27, 2026). Phantom carrier replaced with non-emissive Ghast."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/zelvadia.webp",
+        "caption": {
+          "id": "Render 3D voxel Zelvadia (Legendary Creature)",
+          "en": "3D voxel render of Zelvadia (Legendary Creature)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -266,6 +290,14 @@
         "dropsAndMmr": "Drop table amorfati_leviathan_drops + BOSS_OVER_500K ($800,000, +50 Lv XP, Leg Item & Trinket). Reward: 500,000 MMR (65%/35% Party Share).",
         "strategy": "Requires a full /party, strong burst sustain, and crowd-control recovery when Maelstrom pulls players under 40% Enrage.",
         "knownNotes": "Tuned in Chronicles // 33 Complete Mob Rework right below Ancient Blue Dragon (350k HP)."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/tidebreaker-leviathan.webp",
+        "caption": {
+          "id": "Render 3D voxel Tidebreaker Leviathan (MythicMobs)",
+          "en": "3D voxel render of Tidebreaker Leviathan (MythicMobs)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -302,6 +334,14 @@
         "dropsAndMmr": "Drop table amorfati_archon_drops + BOSS_OVER_500K ($667,000, +50 Lv XP, Leg Item & Trinket). Reward: 425,000 MMR (65%/35% Party Share).",
         "strategy": "Spread out between vortex cooldowns so Chain Lightning does not hit stacked party members.",
         "knownNotes": "Runs with PreventRandomEquipment and PreventOtherDrops enabled."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/tempest-archon.webp",
+        "caption": {
+          "id": "Render 3D voxel Tempest Archon (MythicMobs)",
+          "en": "3D voxel render of Tempest Archon (MythicMobs)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -338,6 +378,14 @@
         "dropsAndMmr": "Drop table amorfati_sovereign_drops + BOSS_OVER_500K ($600,000, +50 Lv XP, Leg Item & Trinket). Reward: 375,000 MMR (65%/35% Party Share).",
         "strategy": "Maintain permanent Fire Resistance and kite during the Strength Roar window.",
         "knownNotes": "Intentionally retains armored vanilla Piglin Brute visuals (no FMM override assigned)."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/nether-sovereign.webp",
+        "caption": {
+          "id": "Render 3D voxel Nether Sovereign (MythicMobs)",
+          "en": "3D voxel render of Nether Sovereign (MythicMobs)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -374,6 +422,14 @@
         "dropsAndMmr": "Drop table amorfati_colossus_drops + MAJOR_BOSS ($250k–$450k). Reward: 300,000 MMR (65%/35% Party Share).",
         "strategy": "Save burst cooldowns until Molten Shield fades and step outside the 8-block Quake shockwave.",
         "knownNotes": "Backed by an invisible Iron Golem carrier with zero vanilla equipment."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/amber-colossus.webp",
+        "caption": {
+          "id": "Render 3D voxel Amber Colossus (MythicMobs)",
+          "en": "3D voxel render of Amber Colossus (MythicMobs)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -410,6 +466,14 @@
         "dropsAndMmr": "Drop table amorfati_warden_drops + MAJOR_BOSS ($250k–$450k). Reward: 225,000 MMR (65%/35% Party Share).",
         "strategy": "Expect frequent knockback pulses whenever melee hits trigger Brine Nova counters.",
         "knownNotes": "Invisible Wither Skeleton carrier rendered inside the sentinel FMM model."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/abyssal-warden.webp",
+        "caption": {
+          "id": "Render 3D voxel Abyssal Warden (MythicMobs)",
+          "en": "3D voxel render of Abyssal Warden (MythicMobs)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -446,6 +510,14 @@
         "dropsAndMmr": "Drop table SkeletonKingDrops + PACK_BOSS ($60k–$150k). Reward: 55,000 MMR (65%/35% Party Share).",
         "strategy": "Clear SkeletalMinion adds promptly with sweeping AoE and keep healing ready for SmashAttack.",
         "knownNotes": "Spawns both naturally under open skies and via admin summons."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/skeleton-king.webp",
+        "caption": {
+          "id": "Render 3D voxel Skeleton King (MythicMobs)",
+          "en": "3D voxel render of Skeleton King (MythicMobs)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -482,6 +554,14 @@
         "dropsAndMmr": "Drops Gold Coins + MINI_BOSS ($12k–$40k). Reward: 15,000 MMR.",
         "strategy": "Low base movement speed (0.1) makes kiting with bows or timed shield parries reliable.",
         "knownNotes": "Commonly serves as a player's earliest 3D MythicMobs encounter in the Overworld."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/skeletal-knight.webp",
+        "caption": {
+          "id": "Render 3D voxel Skeletal Knight (MythicMobs)",
+          "en": "3D voxel render of Skeletal Knight (MythicMobs)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -518,6 +598,14 @@
         "dropsAndMmr": "Free Elite Shrines relic loot + BOSS_OVER_500K ($850,000, +50 Lv XP, Leg Item & Trinket). Reward: 500,000 MMR (65%/35% Party Share).",
         "strategy": "Coordinate with /party and manage summoned adds against its 350k parity profile.",
         "knownNotes": "Rebalanced in Chronicles // 33 Complete Mob Rework from 700,000 HP down to 350,000 HP (Damage-First)."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/shrine-flagship-boss.webp",
+        "caption": {
+          "id": "Render 3D voxel Flagship Boss Elite Shrines",
+          "en": "3D voxel render of Elite Shrines Flagship Boss"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -554,6 +642,15 @@
         "dropsAndMmr": "Exclusive Free Elite Shrines relic gear + 300,000–425,000 AlonsoLeagues MMR.",
         "strategy": "Stay inside the shrine arena because bosses regenerate to full HP after 10 seconds out of combat range.",
         "knownNotes": "The 5 *_Reinforcement.yml spawns stay minion tier. Rebalanced in Chronicles // 33 from 450k–650k to 90k–135k HP."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/nightbreak/free-elite-shrines.webp",
+        "caption": {
+          "id": "Showcase resmi Nightbreak Free Elite Shrines (50 Miniboss)",
+          "en": "Official showcase of Nightbreak Free Elite Shrines (50 Minibosses)"
+        },
+        "creditName": "Nightbreak / EliteMobs",
+        "creditUrl": "https://nightbreak.io"
       }
     },
     {
@@ -590,6 +687,14 @@
         "dropsAndMmr": "MAJOR_BOSS ($250k–$450k) + modular dungeon loot + 200,000 AlonsoLeagues MMR.",
         "strategy": "Bring sweeping AoE weapons to manage spider spawns across phase transitions.",
         "knownNotes": "Rebalanced in Chronicles // 33 from 350,000 HP to 65,000 HP per phase."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/modular-flesh-egg.webp",
+        "caption": {
+          "id": "Render 3D voxel Modular Flesh Egg Boss",
+          "en": "3D voxel render of Modular Flesh Egg Boss"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -626,6 +731,15 @@
         "dropsAndMmr": "PACK_BOSS ($60k–$150k), unique Tommyknocker gear, and 50,000 AlonsoLeagues MMR.",
         "strategy": "Watch footing inside narrow mine shafts against gravity/push abilities.",
         "knownNotes": "Custom bs_tommyknocker .ogg sound scripts are intentionally commented out until sound assets exist."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/nightbreak/tommyknockers-modules.webp",
+        "caption": {
+          "id": "Showcase resmi Nightbreak Tommyknockers & World Pack Bosses",
+          "en": "Official showcase of Nightbreak Tommyknockers & World Pack Bosses"
+        },
+        "creditName": "Nightbreak / EliteMobs",
+        "creditUrl": "https://nightbreak.io"
       }
     },
     {
@@ -662,6 +776,14 @@
         "dropsAndMmr": "SWARM_ELITE ($2.5k–$6k), scaled RPG gear, ValhallaMMO XP, and 250–8,000 MMR.",
         "strategy": "Maintain clean timed hits (< 5 clicks/s) to avoid triggering the 5-second autoclicker lockout.",
         "knownNotes": "Natural Elite levels follow scaled player combat rating (useScaledCombatForNaturalElites: true) rather than spawn distance."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/natural-elite-mobs.webp",
+        "caption": {
+          "id": "Render 3D voxel Natural EliteMobs Champion",
+          "en": "3D voxel render of Natural EliteMobs Champion"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -698,6 +820,14 @@
         "dropsAndMmr": "Guaranteed per-tier loot: 3–9 Emeralds (100%/tier), 1–3 Diamonds (100%/tier), 1 Netherite Scrap (20%/tier, player kills only), plus server-wide kill broadcast. MMR: Tier 1 (500–12,000), Tier 2 (15,000–45,000).",
         "strategy": "Respect Medium/Strong Infernals such as Wither Skeletons and Creepers—carry shields and blast protection.",
         "knownNotes": "On non-whitelisted vanilla hostiles in Advanced+ encounters, MobEcosystem may assign native traits (10% OW / 18% Nether)."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/infernal-mobs-plus.webp",
+        "caption": {
+          "id": "Render 3D voxel Super InfernalMobsPlus Champion",
+          "en": "3D voxel render of Super InfernalMobsPlus Champion"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -734,6 +864,15 @@
         "dropsAndMmr": "Grants 20–100 AlonsoLeagues MMR scaled by mob HP (passives 20, relocated spawners 0 MMR).",
         "strategy": "Exploring deeper caves below Y 62 or farther than 250+ blocks from spawn steadily raises local mob levels.",
         "knownNotes": "MythicMobs VanillaMobs.yml overrides were disabled on 2026-12-25 to prevent double scaling."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/dnt/illager-manor.webp",
+        "caption": {
+          "id": "Ilustrasi struktur dungeon & sistem LevelledMobs",
+          "en": "Dungeon structure showcase illustrating LevelledMobs scaling"
+        },
+        "creditName": "Dungeons and Taverns (NovaWostra)",
+        "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns"
       }
     },
     {
@@ -770,6 +909,14 @@
         "dropsAndMmr": "Dragon Egg, $1,500,000, +100 Lv EXP, 2x Legendary Items + 2x Destiny Keys + 500,000 AlonsoLeagues MMR (3% contributor threshold; Party Boss MMR Share enabled; Chief V+ -80%).",
         "strategy": "Requires 10+ Lv.500+ players (min-players: 10) with maxed non-Peerless gear, coordinated End Crystal clears, and abundant Totems.",
         "knownNotes": "The End stays closed until official admin announcement (`amorfati.end.bypass` staff only)."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/ender-dragon-apex.webp",
+        "caption": {
+          "id": "Render 3D voxel Final Boss Ender Dragon Apex (1.500.000 HP)",
+          "en": "3D voxel render of Ender Dragon Apex Final Boss (1,500,000 HP)"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -806,6 +953,14 @@
         "dropsAndMmr": "Nether Star + BOSS_OVER_500K (60m reward CD: +50 Lv XP, Leg Item & Trinket) + 300,000–400,000 MMR.",
         "strategy": "Summon away from player bases and pair Sharpness + Smite weapons (now legally combinable!) with Milk Buckets.",
         "knownNotes": "Incoming damage caps prevent burst cheese kills even with endgame gear."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/wither-apex.webp",
+        "caption": {
+          "id": "Render 3D voxel Wither Apex Boss",
+          "en": "3D voxel render of Wither Apex Boss"
+        },
+        "creditName": "AMORFATI Wiki Art"
       }
     },
     {
@@ -842,6 +997,775 @@
         "dropsAndMmr": "Sculk Catalyst + MAJOR_BOSS ($250k–$450k) + 175,000–250,000 MMR.",
         "strategy": "Sneak over Wool around Shriekers unless geared for a 250k+ boss fight; thin walls do not block Sonic Boom.",
         "knownNotes": "Rebalanced in Chronicles // 33 Complete Mob Rework from 250k–450k to 100k–140k HP."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/warden-apex.webp",
+        "caption": {
+          "id": "Render 3D voxel Warden Apex Boss",
+          "en": "3D voxel render of Warden Apex Boss"
+        },
+        "creditName": "AMORFATI Wiki Art"
+      }
+    },
+    {
+      "slug": "stellarity-empress-radiant",
+      "name": "Empress of Light — Radiant",
+      "internalId": "stellarity_empress_radiant",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "end",
+      "dimensionLabel": {
+        "id": "The End — Chapel Siang (LOCKED)",
+        "en": "The End — Daytime Chapel (LOCKED)"
+      },
+      "hpRange": "800.000 HP",
+      "mmr": "450.000 MMR",
+      "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
+      "id": {
+        "summary": "Empress of Light — Radiant (800.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 800.000 (Hard Cap Datapack) • Armor 30 • Toughness 20 • Resistance 50% • Hit masuk cap 1.275 (Party) / 640 (Solo) • Tier VII Final.",
+        "spawnRules": "Dipicu siang hari di Stellarity Chapel (tag stellarity.empress_radiant). Dimensi The End masih terkunci (LOCKED PREVIEW) sampai event End Raid dibuka.",
+        "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • Rasio fase siang meningkat tajam (72% -> 85% di bawah 33% HP) + proteksi durability armor Stellarity.",
+        "dropsAndMmr": "$1.000.000 + +75 Lv EXP + 2x Legendary Item + 1x Destiny Key (100%) + 1x Legendary Trinket + 450.000 MMR.",
+        "strategy": "Wajib Party 3+ pemain (+30% DMG & -30% DMG masuk). Hindari burst solo; manfaatkan potion heal & koordinasi tank/DPS.",
+        "knownNotes": "Boss datapack terkuat dengan batas atas 800.000 HP. Kebal despawn ClearLag dan tersimpan di SQLite BossPersistence."
+      },
+      "en": {
+        "summary": "Empress of Light — Radiant (800.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 800,000 (Datapack Hard Cap) • Armor 30 • Toughness 20 • Resistance 50% • Incoming hit cap 1,275 (Party) / 640 (Solo) • Tier VII Final.",
+        "spawnRules": "Triggered during daytime at the Stellarity Chapel (tag stellarity.empress_radiant). The End dimension remains LOCKED PREVIEW until End Raid opens.",
+        "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • Daytime phase ratio escalates steeply (72% -> 85% below 33% HP) plus armor durability guard.",
+        "dropsAndMmr": "$1,000,000 + +75 Lv EXP + 2x Legendary Items + 1x Destiny Key (100%) + 1x Legendary Trinket + 450,000 MMR.",
+        "strategy": "Requires a 3+ player Party (+30% DMG & -30% incoming DMG). Avoid solo attempts; rotate healing potions and tank/DPS roles.",
+        "knownNotes": "Strongest datapack boss capped at 800,000 HP. Immune to ClearLag despawn and backed by BossPersistence SQLite."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/stellarity-empress-radiant.webp",
+        "caption": {
+          "id": "Render 3D voxel Empress of Light — Radiant (800.000 HP Cap)",
+          "en": "3D voxel render of Empress of Light — Radiant (800,000 HP Cap)"
+        },
+        "creditName": "AMORFATI Wiki Art"
+      }
+    },
+    {
+      "slug": "stellarity-empress-of-light",
+      "name": "Empress of Light (Night)",
+      "internalId": "stellarity_empress_of_light",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "end",
+      "dimensionLabel": {
+        "id": "The End — Chapel Malam (LOCKED)",
+        "en": "The End — Night Chapel (LOCKED)"
+      },
+      "hpRange": "550.000 HP",
+      "mmr": "380.000 MMR",
+      "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
+      "id": {
+        "summary": "Empress of Light (Night) (550.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 550.000 • Armor 28 • Toughness 18 • Resistance 44% • Hit masuk cap 1.400 (Party) / 750 (Solo) • Tier VI Legendary.",
+        "spawnRules": "Spawn di Stellarity Chapel malam hari (tag stellarity.empress_of_light / stellarity.chapel). The End saat ini berstatus LOCKED PREVIEW.",
+        "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • Skala 3-fase HP (52% -> 64% -> 76%) + guard durability armor.",
+        "dropsAndMmr": "$850.000 + +55 Lv EXP + 1x Legendary Item + 1x Legendary Trinket + peluang 35% Destiny Key + 380.000 MMR.",
+        "strategy": "Bawa minimal 2–3 rekan Party, perhatikan pergantian fase di 66% dan 33% HP, serta siapkan bow/magic untuk fase melayang.",
+        "knownNotes": "Terhubung penuh ke BossThreatEngineModule dan PartyBossCombatModule. Kebal ClearLag."
+      },
+      "en": {
+        "summary": "Empress of Light (Night) (550.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 550,000 • Armor 28 • Toughness 18 • Resistance 44% • Incoming hit cap 1,400 (Party) / 750 (Solo) • Tier VI Legendary.",
+        "spawnRules": "Spawns at the Stellarity Chapel at night (tag stellarity.empress_of_light / stellarity.chapel). The End is currently LOCKED PREVIEW.",
+        "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • 3-phase HP ratio scaling (52% -> 64% -> 76%) plus armor durability guard.",
+        "dropsAndMmr": "$850,000 + +55 Lv EXP + 1x Legendary Item + 1x Legendary Trinket + 35% Destiny Key roll + 380,000 MMR.",
+        "strategy": "Bring at least 2–3 Party allies, watch phase transitions at 66% and 33% HP, and pack bow/magic for airborne phases.",
+        "knownNotes": "Fully integrated with BossThreatEngineModule and PartyBossCombatModule. ClearLag-protected."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/stellarity-empress-of-light.webp",
+        "caption": {
+          "id": "Render 3D voxel Empress of Light — Night (550.000 HP)",
+          "en": "3D voxel render of Empress of Light — Night (550,000 HP)"
+        },
+        "creditName": "AMORFATI Wiki Art"
+      }
+    },
+    {
+      "slug": "stellarity-void-guardian",
+      "name": "Void Guardian (Shulking)",
+      "internalId": "stellarity_void_guardian",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "end",
+      "dimensionLabel": {
+        "id": "The End — Outer Islands (LOCKED)",
+        "en": "The End — Outer Islands (LOCKED)"
+      },
+      "hpRange": "220.000–260.000 HP",
+      "mmr": "180.000 MMR",
+      "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
+      "id": {
+        "summary": "Void Guardian (Shulking) (220.000–260.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 220.000–260.000 • Armor 24 • Toughness 14 • Resistance 36% • Hit masuk cap 1.700 (Party) / 1.000 (Solo) • Tier V Boss.",
+        "spawnRules": "Stellarity End City / arena Void (tag stellarity.void_guardian). The End masih LOCKED PREVIEW.",
+        "abilities": "GUARDIAN, PIERCING_STRIKE, SHADOW_STEP, SOUL_DRAIN.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($320.000–$450.000, +35 Lv EXP, peluang item/trinket) + 180.000 MMR.",
+        "strategy": "Waspadai levitasi shulker dan serangan penembus armor. Bawa pearl atau chorus fruit serta senjata jarak jauh.",
+        "knownNotes": "Berbasis entity Shulker yang telah dibuka dari filter MobEcosystemModule."
+      },
+      "en": {
+        "summary": "Void Guardian (Shulking) (220.000–260.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 220,000–260,000 • Armor 24 • Toughness 14 • Resistance 36% • Incoming hit cap 1,700 (Party) / 1,000 (Solo) • Tier V Boss.",
+        "spawnRules": "Stellarity End City / Void arenas (tag stellarity.void_guardian). The End is currently LOCKED PREVIEW.",
+        "abilities": "GUARDIAN, PIERCING_STRIKE, SHADOW_STEP, SOUL_DRAIN.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($320,000–$450,000, +35 Lv EXP, item/trinket rolls) + 180,000 MMR.",
+        "strategy": "Watch out for shulker levitation and armor-piercing strikes. Bring ender pearls/chorus fruit and ranged weapons.",
+        "knownNotes": "Shulker-based boss enabled through the updated MobEcosystemModule datapack promotion filter."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/stellarity-void-guardian.webp",
+        "caption": {
+          "id": "Render 3D voxel Void Guardian / Shulking (Stellarity)",
+          "en": "3D voxel render of Void Guardian / Shulking (Stellarity)"
+        },
+        "creditName": "AMORFATI Wiki Art"
+      }
+    },
+    {
+      "slug": "stellarity-voided-elite",
+      "name": "Voided End Elite",
+      "internalId": "stellarity_voided_elite",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "end",
+      "dimensionLabel": {
+        "id": "The End — Void Biome (LOCKED)",
+        "en": "The End — Void Biome (LOCKED)"
+      },
+      "hpRange": "20.000–32.000 HP",
+      "mmr": "15.000 MMR",
+      "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
+      "id": {
+        "summary": "Voided End Elite (20.000–32.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 20.000–32.000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "spawnRules": "Varian elite Void Stellarity (tag stellarity.voided_elite). The End masih LOCKED PREVIEW.",
+        "abilities": "SHADOW_STEP, PIERCING_STRIKE.",
+        "dropsAndMmr": "Tier MINI_BOSS ($12.000–$28.000) + 15.000 MMR.",
+        "strategy": "Cegah teleport belakang punggung dengan berdiri dekat dinding dan gunakan sweep melee.",
+        "knownNotes": "Berbagi MMR party melalui PartyBossCombatModule (MID_CUSTOM)."
+      },
+      "en": {
+        "summary": "Voided End Elite (20.000–32.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 20,000–32,000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "spawnRules": "Stellarity Void elite variant (tag stellarity.voided_elite). The End is currently LOCKED PREVIEW.",
+        "abilities": "SHADOW_STEP, PIERCING_STRIKE.",
+        "dropsAndMmr": "MINI_BOSS tier ($12,000–$28,000) + 15,000 MMR.",
+        "strategy": "Prevent backstab teleports by fighting near cover and using sweeping melee attacks.",
+        "knownNotes": "Shares party MMR via PartyBossCombatModule (MID_CUSTOM)."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/mobs/stellarity-voided-elite.webp",
+        "caption": {
+          "id": "Render 3D voxel Voided End Elite (Stellarity)",
+          "en": "3D voxel render of Voided End Elite (Stellarity)"
+        },
+        "creditName": "AMORFATI Wiki Art"
+      }
+    },
+    {
+      "slug": "incendium-hovering-inferno",
+      "name": "Hovering Inferno",
+      "internalId": "incendium_hovering_inferno",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "nether",
+      "dimensionLabel": {
+        "id": "The Nether — Infernal Altar",
+        "en": "The Nether — Infernal Altar"
+      },
+      "hpRange": "280.000–320.000 HP",
+      "mmr": "250.000 MMR",
+      "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Incendium",
+      "id": {
+        "summary": "Hovering Inferno (280.000–320.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 280.000–320.000 • Armor 26 • Toughness 16 • Resistance 40% • Hit masuk cap 1.850 (Party) / 1.150 (Solo) • Tier VI Legendary.",
+        "spawnRules": "Dipanggil di struktur Infernal Altar Incendium (tag incendium.hovering_inferno / incendium.altar).",
+        "abilities": "FLAME_BURST, GUARDIAN, SHIELD_BREAKER, EXECUTIONER.",
+        "dropsAndMmr": "Tier BOSS_OVER_500K ($600.000–$750.000, +50 Lv EXP, 1x Legendary Item & Trinket) + 250.000 MMR.",
+        "strategy": "Wajib Fire Resistance & Party 2–3 pemain. Hancurkan celah pertahanan saat jeda gelombang api.",
+        "knownNotes": "Boss datapack aktif di The Nether dan kebal ClearLag."
+      },
+      "en": {
+        "summary": "Hovering Inferno (280.000–320.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 280,000–320,000 • Armor 26 • Toughness 16 • Resistance 40% • Incoming hit cap 1,850 (Party) / 1,150 (Solo) • Tier VI Legendary.",
+        "spawnRules": "Summoned at the Incendium Infernal Altar structure (tag incendium.hovering_inferno / incendium.altar).",
+        "abilities": "FLAME_BURST, GUARDIAN, SHIELD_BREAKER, EXECUTIONER.",
+        "dropsAndMmr": "BOSS_OVER_500K tier ($600,000–$750,000, +50 Lv EXP, 1x Legendary Item & Trinket) + 250,000 MMR.",
+        "strategy": "Fire Resistance and a 2–3 player Party are strongly recommended. Punish openings between flame waves.",
+        "knownNotes": "Active Nether datapack boss with ClearLag despawn protection."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/incendium/hovering-inferno.webp",
+        "caption": {
+          "id": "Showcase resmi Hovering Inferno (Incendium)",
+          "en": "Official showcase of Hovering Inferno (Incendium)"
+        },
+        "creditName": "Stardust Labs (Incendium)",
+        "creditUrl": "https://modrinth.com/datapack/incendium"
+      }
+    },
+    {
+      "slug": "incendium-sanctum-guard",
+      "name": "Sanctum Guard / Castle Knight",
+      "internalId": "incendium_sanctum_guard",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "nether",
+      "dimensionLabel": {
+        "id": "The Nether — Sanctum & Castle",
+        "en": "The Nether — Sanctum & Castle"
+      },
+      "hpRange": "70.000–90.000 HP",
+      "mmr": "45.000 MMR",
+      "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Incendium",
+      "id": {
+        "summary": "Sanctum Guard / Castle Knight (70.000–90.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 70.000–90.000 • Armor 20 • Toughness 12 • Resistance 28% • Tier IV Mini-Boss.",
+        "spawnRules": "Berjaga di Forbidden Castle & Sanctum Incendium (tag incendium.sanctum_guard).",
+        "abilities": "SHIELD_BREAKER, PIERCING_STRIKE, FLAME_BURST.",
+        "dropsAndMmr": "Tier PACK_BOSS ($85.000–$150.000, +15 Lv EXP) + 45.000 MMR.",
+        "strategy": "Jangan mengandalkan perisai terus-menerus karena memiliki Shield Breaker.",
+        "knownNotes": "Auto-restore aktif lewat BossPersistenceRecoveryModule."
+      },
+      "en": {
+        "summary": "Sanctum Guard / Castle Knight (70.000–90.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 70,000–90,000 • Armor 20 • Toughness 12 • Resistance 28% • Tier IV Mini-Boss.",
+        "spawnRules": "Guards Forbidden Castle & Sanctum structures in Incendium (tag incendium.sanctum_guard).",
+        "abilities": "SHIELD_BREAKER, PIERCING_STRIKE, FLAME_BURST.",
+        "dropsAndMmr": "PACK_BOSS tier ($85,000–$150,000, +15 Lv EXP) + 45,000 MMR.",
+        "strategy": "Do not turtle behind a shield — Shield Breaker will crack your guard.",
+        "knownNotes": "Auto-restored safely by BossPersistenceRecoveryModule."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/incendium/quartz-flatz-and-sanctum.webp",
+        "caption": {
+          "id": "Showcase resmi Sanctum & Castle Knight (Incendium)",
+          "en": "Official showcase of Sanctum & Castle Knight (Incendium)"
+        },
+        "creditName": "Stardust Labs (Incendium)",
+        "creditUrl": "https://modrinth.com/datapack/incendium"
+      }
+    },
+    {
+      "slug": "incendium-spirit",
+      "name": "Restless Spirit",
+      "internalId": "incendium_spirit",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "nether",
+      "dimensionLabel": {
+        "id": "The Nether — Incendium Biomes",
+        "en": "The Nether — Incendium Biomes"
+      },
+      "hpRange": "22.000–30.000 HP",
+      "mmr": "10.000 MMR",
+      "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Incendium",
+      "id": {
+        "summary": "Restless Spirit (22.000–30.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 22.000–30.000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "spawnRules": "Varian arwah Incendium di bioma Nether gelap (tag incendium.spirit).",
+        "abilities": "SHADOW_STEP, SOUL_DRAIN, WITHERING_STRIKE.",
+        "dropsAndMmr": "Tier MINI_BOSS ($10.000–$22.000, +4 Lv EXP) + 10.000 MMR.",
+        "strategy": "Bawa milk bucket / healing untuk membersihkan efek Wither & jaga jarak aman.",
+        "knownNotes": "Terdaftar pada MID_CUSTOM party reward tier."
+      },
+      "en": {
+        "summary": "Restless Spirit (22.000–30.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 22,000–30,000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "spawnRules": "Incendium spirit variant haunting dark Nether biomes (tag incendium.spirit).",
+        "abilities": "SHADOW_STEP, SOUL_DRAIN, WITHERING_STRIKE.",
+        "dropsAndMmr": "MINI_BOSS tier ($10,000–$22,000, +4 Lv EXP) + 10,000 MMR.",
+        "strategy": "Carry milk buckets/healing to clear Wither and maintain clean spacing.",
+        "knownNotes": "Registered under the MID_CUSTOM party reward tier."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/incendium/crimson-withered-and-warped-forest.webp",
+        "caption": {
+          "id": "Showcase resmi bioma Restless Spirit (Incendium)",
+          "en": "Official showcase of Restless Spirit biome (Incendium)"
+        },
+        "creditName": "Stardust Labs (Incendium)",
+        "creditUrl": "https://modrinth.com/datapack/incendium"
+      }
+    },
+    {
+      "slug": "dnt-sealing-boss",
+      "name": "Sealing Sovereign",
+      "internalId": "dnt_sealing_boss",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — Sealing Halls (DnT)",
+        "en": "Overworld — Sealing Halls (DnT)"
+      },
+      "hpRange": "160.000–200.000 HP",
+      "mmr": "120.000 MMR",
+      "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
+      "id": {
+        "summary": "Sealing Sovereign (160.000–200.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 160.000–200.000 • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Struktur Sealing Halls Dungeons and Taverns (tag dnt.sealing_boss / nova_structures.sealing).",
+        "abilities": "SOUL_DRAIN, SHIELD_BREAKER, WITHERING_STRIKE, WAR_CRY.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($250.000–$380.000, +30 Lv EXP) + 120.000 MMR + peluang 25% boss_sealing_key.",
+        "strategy": "Serang bersama rekan party untuk menghindari Soul Drain berkepanjangan & klaim vault Sealing Halls.",
+        "knownNotes": "Boss key ID terhubung langsung ke DungeonKeyVaultModule."
+      },
+      "en": {
+        "summary": "Sealing Sovereign (160.000–200.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 160,000–200,000 • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Dungeons and Taverns Sealing Halls structure (tag dnt.sealing_boss / nova_structures.sealing).",
+        "abilities": "SOUL_DRAIN, SHIELD_BREAKER, WITHERING_STRIKE, WAR_CRY.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($250,000–$380,000, +30 Lv EXP) + 120,000 MMR + 25% boss_sealing_key roll.",
+        "strategy": "Coordinate in a party to interrupt sustained Soul Drain and unlock Sealing Halls vaults.",
+        "knownNotes": "Boss key ID maps directly to DungeonKeyVaultModule."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/dnt/sealing-halls.webp",
+        "caption": {
+          "id": "Showcase resmi Sealing Halls — Sealing Sovereign (DnT)",
+          "en": "Official showcase of Sealing Halls — Sealing Sovereign (DnT)"
+        },
+        "creditName": "Dungeons and Taverns (NovaWostra)",
+        "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns"
+      }
+    },
+    {
+      "slug": "dnt-citadel-boss",
+      "name": "Citadel Warden",
+      "internalId": "dnt_citadel_boss",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — Lone Citadel (DnT)",
+        "en": "Overworld — Lone Citadel (DnT)"
+      },
+      "hpRange": "120.000–150.000 HP",
+      "mmr": "90.000 MMR",
+      "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
+      "id": {
+        "summary": "Citadel Warden (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 120.000–150.000 • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Struktur Lone Citadel Dungeons and Taverns (tag dnt.citadel_boss).",
+        "abilities": "FROSTBITE, PIERCING_STRIKE, GUARDIAN, SHOCKWAVE_SLAM.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 90.000 MMR + peluang 25% citadel_boss_key.",
+        "strategy": "Jaga mobilitas dari efek Frostbite dan serang cepat setelah animasi slam.",
+        "knownNotes": "Kebal despawn ClearLag dan terhubung ke katalog vault DnT."
+      },
+      "en": {
+        "summary": "Citadel Warden (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 120,000–150,000 • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Dungeons and Taverns Lone Citadel structure (tag dnt.citadel_boss).",
+        "abilities": "FROSTBITE, PIERCING_STRIKE, GUARDIAN, SHOCKWAVE_SLAM.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 90,000 MMR + 25% citadel_boss_key roll.",
+        "strategy": "Stay mobile against Frostbite and punish recovery frames after Shockwave Slam.",
+        "knownNotes": "ClearLag-protected and linked directly to the DnT vault catalog."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/dnt/lone-citadel.webp",
+        "caption": {
+          "id": "Showcase resmi Lone Citadel — Citadel Warden (DnT)",
+          "en": "Official showcase of Lone Citadel — Citadel Warden (DnT)"
+        },
+        "creditName": "Dungeons and Taverns (NovaWostra)",
+        "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns"
+      }
+    },
+    {
+      "slug": "dnt-toxic-boss",
+      "name": "Toxic Sovereign",
+      "internalId": "dnt_toxic_boss",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — Toxic Lair (DnT)",
+        "en": "Overworld — Toxic Lair (DnT)"
+      },
+      "hpRange": "110.000–140.000 HP",
+      "mmr": "85.000 MMR",
+      "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
+      "id": {
+        "summary": "Toxic Sovereign (110.000–140.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 110.000–140.000 • Armor 20 • Toughness 12 • Resistance 30% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Struktur Toxic Lair Dungeons and Taverns (tag dnt.toxic_boss).",
+        "abilities": "VENOMOUS, REGENERATION, SOUL_DRAIN, SUMMONER.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($190.000–$300.000, +25 Lv EXP) + 85.000 MMR + peluang 25% toxic_boss_key.",
+        "strategy": "Siapkan antidot racun (milk/honey) dan fokus bersihkan summon agar regenerasi boss tidak memanjang.",
+        "knownNotes": "Kebal ClearLag dan menyimpan backup template di SQLite."
+      },
+      "en": {
+        "summary": "Toxic Sovereign (110.000–140.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 110,000–140,000 • Armor 20 • Toughness 12 • Resistance 30% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Dungeons and Taverns Toxic Lair structure (tag dnt.toxic_boss).",
+        "abilities": "VENOMOUS, REGENERATION, SOUL_DRAIN, SUMMONER.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($190,000–$300,000, +25 Lv EXP) + 85,000 MMR + 25% toxic_boss_key roll.",
+        "strategy": "Pack poison cleansers (milk/honey) and clear summoned adds promptly to stop prolonged fights.",
+        "knownNotes": "ClearLag-protected with SQLite persistence recovery template."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/dnt/toxic-lair.webp",
+        "caption": {
+          "id": "Showcase resmi Toxic Lair — Toxic Sovereign (DnT)",
+          "en": "Official showcase of Toxic Lair — Toxic Sovereign (DnT)"
+        },
+        "creditName": "Dungeons and Taverns (NovaWostra)",
+        "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns"
+      }
+    },
+    {
+      "slug": "dnt-ancient-guard",
+      "name": "DnT Ancient Guard",
+      "internalId": "dnt_ancient_guard",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — Ancient/Dungeon Structures (DnT)",
+        "en": "Overworld — Ancient/Dungeon Structures (DnT)"
+      },
+      "hpRange": "48.000–65.000 HP",
+      "mmr": "30.000 MMR",
+      "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
+      "id": {
+        "summary": "DnT Ancient Guard (48.000–65.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 48.000–65.000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "spawnRules": "Penjaga struktur kuno Dungeons and Taverns (tag dnt.ancient_guard).",
+        "abilities": "Serangan kapak jarak dekat dengan bonus armor & knockback resistance tinggi.",
+        "dropsAndMmr": "Tier MINI_BOSS ($35.000–$65.000) + 30.000 MMR + peluang 25% sealing_key.",
+        "strategy": "Gunakan senjata knockback atau tembakan jarak jauh dari lorong sempit.",
+        "knownNotes": "Menjaga pintu masuk ruang vault dungeon DnT."
+      },
+      "en": {
+        "summary": "DnT Ancient Guard (48.000–65.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 48,000–65,000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "spawnRules": "Guardian across Dungeons and Taverns ancient structures (tag dnt.ancient_guard).",
+        "abilities": "High-impact melee axe strikes backed by elevated armor and knockback resistance.",
+        "dropsAndMmr": "MINI_BOSS tier ($35,000–$65,000) + 30,000 MMR + 25% sealing_key roll.",
+        "strategy": "Use knockback weapons or ranged pressure from corridor choke points.",
+        "knownNotes": "Guards entrances leading into DnT dungeon vault rooms."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/ancient-city/ancient-city-enterance.webp",
+        "caption": {
+          "id": "Showcase resmi Ancient City — DnT Ancient Guard",
+          "en": "Official showcase of Ancient City — DnT Ancient Guard"
+        },
+        "creditName": "Dungeons and Taverns (NovaWostra)",
+        "creditUrl": "https://modrinth.com/datapack/dungeons-and-taverns"
+      }
+    },
+    {
+      "slug": "ddd-tower-boss",
+      "name": "Tower Warden (DDD)",
+      "internalId": "ddd_tower_boss",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — DDD Tower",
+        "en": "Overworld — DDD Tower"
+      },
+      "hpRange": "140.000–170.000 HP",
+      "mmr": "100.000 MMR",
+      "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
+      "id": {
+        "summary": "Tower Warden (DDD) (140.000–170.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 140.000–170.000 • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Puncak menara Deadly Deadly Dungeon (tag ddd.tower_boss / ddd.boss).",
+        "abilities": "SHIELD_BREAKER, SHOCKWAVE_SLAM, WAR_CRY, GUARDIAN.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($220.000–$350.000, +28 Lv EXP) + 100.000 MMR.",
+        "strategy": "Hindari area tengah ruangan saat Shockwave Slam dan manfaatkan jarak pilar.",
+        "knownNotes": "Masuk kategori MAJOR_BOSS di PartyBossCombatModule."
+      },
+      "en": {
+        "summary": "Tower Warden (DDD) (140.000–170.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 140,000–170,000 • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Top floor of Deadly Deadly Dungeon Tower (tag ddd.tower_boss / ddd.boss).",
+        "abilities": "SHIELD_BREAKER, SHOCKWAVE_SLAM, WAR_CRY, GUARDIAN.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($220,000–$350,000, +28 Lv EXP) + 100,000 MMR.",
+        "strategy": "Stay clear of the arena center during Shockwave Slam and play around pillar cover.",
+        "knownNotes": "Classified as MAJOR_BOSS inside PartyBossCombatModule."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/ddd/gallery-03.webp",
+        "caption": {
+          "id": "Showcase resmi Deadly Deadly Dungeon — Tower Warden",
+          "en": "Official showcase of Deadly Deadly Dungeon — Tower Warden"
+        },
+        "creditName": "Deadly Deadly Dungeon",
+        "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon"
+      }
+    },
+    {
+      "slug": "ddd-wizard-boss",
+      "name": "Arch Wizard (DDD)",
+      "internalId": "ddd_wizard_boss",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — DDD Sanctum",
+        "en": "Overworld — DDD Sanctum"
+      },
+      "hpRange": "120.000–150.000 HP",
+      "mmr": "95.000 MMR",
+      "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
+      "id": {
+        "summary": "Arch Wizard (DDD) (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 120.000–150.000 • Armor 20 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Ruang penyihir Deadly Deadly Dungeon (tag ddd.wizard_boss).",
+        "abilities": "THUNDERSTRIKE, SUMMONER, REGENERATION, SHADOW_STEP.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 95.000 MMR.",
+        "strategy": "Tekan jarak dekat secepatnya untuk memutus summon vex/pengawal dan hindari sambaran petir.",
+        "knownNotes": "Memiliki proteksi penuh anti-despawn ClearLag."
+      },
+      "en": {
+        "summary": "Arch Wizard (DDD) (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 120,000–150,000 • Armor 20 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Arch Wizard chamber in Deadly Deadly Dungeon (tag ddd.wizard_boss).",
+        "abilities": "THUNDERSTRIKE, SUMMONER, REGENERATION, SHADOW_STEP.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 95,000 MMR.",
+        "strategy": "Apply melee pressure early to interrupt summons and strafe away from Thunderstrike.",
+        "knownNotes": "Protected from ClearLag despawns."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/ddd/gallery-05.webp",
+        "caption": {
+          "id": "Showcase resmi Deadly Deadly Dungeon — Arch Wizard",
+          "en": "Official showcase of Deadly Deadly Dungeon — Arch Wizard"
+        },
+        "creditName": "Deadly Deadly Dungeon",
+        "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon"
+      }
+    },
+    {
+      "slug": "ddd-mater-octavia",
+      "name": "Mater Octavia (DDD)",
+      "internalId": "ddd_mater_octavia",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — DDD Crypt",
+        "en": "Overworld — DDD Crypt"
+      },
+      "hpRange": "120.000–150.000 HP",
+      "mmr": "95.000 MMR",
+      "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
+      "id": {
+        "summary": "Mater Octavia (DDD) (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 120.000–150.000 • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Sarang laba-laba Deadly Deadly Dungeon (tag ddd.mater_octavia / ddd.spider_boss).",
+        "abilities": "VENOMOUS, SUMMONER, SHADOW_STEP, AMBUSHER.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 95.000 MMR.",
+        "strategy": "Bawa Bane of Arthropods/bow & antidot racun untuk menahan serangan anak laba-laba.",
+        "knownNotes": "Sering bertarung bersama pasangan Pater Fidelis."
+      },
+      "en": {
+        "summary": "Mater Octavia (DDD) (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 120,000–150,000 • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Spider crypt in Deadly Deadly Dungeon (tag ddd.mater_octavia / ddd.spider_boss).",
+        "abilities": "VENOMOUS, SUMMONER, SHADOW_STEP, AMBUSHER.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 95,000 MMR.",
+        "strategy": "Bring Bane of Arthropods/ranged weapons and poison cleansers to handle spider adds.",
+        "knownNotes": "Frequently paired alongside Pater Fidelis."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/ddd/gallery-01.webp",
+        "caption": {
+          "id": "Showcase resmi Deadly Deadly Dungeon — Mater Octavia",
+          "en": "Official showcase of Deadly Deadly Dungeon — Mater Octavia"
+        },
+        "creditName": "Deadly Deadly Dungeon",
+        "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon"
+      }
+    },
+    {
+      "slug": "ddd-pater-fidelis",
+      "name": "Pater Fidelis (DDD)",
+      "internalId": "ddd_pater_fidelis",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — DDD Crypt",
+        "en": "Overworld — DDD Crypt"
+      },
+      "hpRange": "120.000–150.000 HP",
+      "mmr": "95.000 MMR",
+      "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
+      "id": {
+        "summary": "Pater Fidelis (DDD) (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 120.000–150.000 • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Kamar crypt Deadly Deadly Dungeon (tag ddd.pater_fidelis).",
+        "abilities": "VENOMOUS, BERSERKER, AMBUSHER, PIERCING_STRIKE.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 95.000 MMR.",
+        "strategy": "Pisahkan dari Mater Octavia agar serangan Berserker + Piercing tidak menumpuk pada satu pemain.",
+        "knownNotes": "Dilengkapi backup template SQLite BossPersistence."
+      },
+      "en": {
+        "summary": "Pater Fidelis (DDD) (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 120,000–150,000 • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Crypt chamber in Deadly Deadly Dungeon (tag ddd.pater_fidelis).",
+        "abilities": "VENOMOUS, BERSERKER, AMBUSHER, PIERCING_STRIKE.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 95,000 MMR.",
+        "strategy": "Separate from Mater Octavia so Berserker and Piercing strikes do not stack on one target.",
+        "knownNotes": "Backed by SQLite BossPersistence recovery templates."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/ddd/gallery-02.webp",
+        "caption": {
+          "id": "Showcase resmi Deadly Deadly Dungeon — Pater Fidelis",
+          "en": "Official showcase of Deadly Deadly Dungeon — Pater Fidelis"
+        },
+        "creditName": "Deadly Deadly Dungeon",
+        "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon"
+      }
+    },
+    {
+      "slug": "ddd-room-guardian",
+      "name": "DDD Room Guardian",
+      "internalId": "ddd_room_guardian",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — DDD Rooms",
+        "en": "Overworld — DDD Rooms"
+      },
+      "hpRange": "45.000–60.000 HP",
+      "mmr": "28.000 MMR",
+      "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
+      "id": {
+        "summary": "DDD Room Guardian (45.000–60.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 45.000–60.000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "spawnRules": "Penjaga ruangan Deadly Deadly Dungeon (tag ddd.room_guardian).",
+        "abilities": "GUARDIAN, WAR_CRY, SHOCKWAVE_SLAM.",
+        "dropsAndMmr": "Tier PACK_BOSS ($40.000–$85.000, +10 Lv EXP) + 28.000 MMR.",
+        "strategy": "Tarik satu per satu keluar ruangan agar tidak dikepung Guardian bersamaan.",
+        "knownNotes": "Bagian dari 17 boss datapack terverifikasi."
+      },
+      "en": {
+        "summary": "DDD Room Guardian (45.000–60.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 45,000–60,000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "spawnRules": "Room guardian throughout Deadly Deadly Dungeon (tag ddd.room_guardian).",
+        "abilities": "GUARDIAN, WAR_CRY, SHOCKWAVE_SLAM.",
+        "dropsAndMmr": "PACK_BOSS tier ($40,000–$85,000, +10 Lv EXP) + 28,000 MMR.",
+        "strategy": "Lure one guardian out at a time to avoid overlapping Shockwave Slams.",
+        "knownNotes": "Part of the 17 verified datapack bosses."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/ddd/gallery-06.webp",
+        "caption": {
+          "id": "Showcase resmi Deadly Deadly Dungeon — Room Guardian",
+          "en": "Official showcase of Deadly Deadly Dungeon — Room Guardian"
+        },
+        "creditName": "Deadly Deadly Dungeon",
+        "creditUrl": "https://modrinth.com/datapack/deadly-deadly-dungeon"
+      }
+    },
+    {
+      "slug": "grim-kingdoms-boss",
+      "name": "Grim Sovereign",
+      "internalId": "grim_kingdoms_boss",
+      "category": "datapack",
+      "categoryLabel": {
+        "id": "Datapack Bosses",
+        "en": "Datapack Bosses"
+      },
+      "dimension": "overworld",
+      "dimensionLabel": {
+        "id": "Overworld — Grim Kingdoms",
+        "en": "Overworld — Grim Kingdoms"
+      },
+      "hpRange": "145.000–180.000 HP",
+      "mmr": "105.000 MMR",
+      "verifiedSource": "AmorfatiCore + Grim Kingdoms",
+      "id": {
+        "summary": "Grim Sovereign (145.000–180.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
+        "stats": "Max HP 145.000–180.000 • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "spawnRules": "Kastel / benteng Grim Kingdoms (tag grim_kingdoms.boss / grim.boss).",
+        "abilities": "Kombinasi melee berat, ketahanan tinggi, serta aura intimidasi kastel.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($240.000–$360.000, +30 Lv EXP) + 105.000 MMR.",
+        "strategy": "Gunakan armor Protection tinggi dan koordinasikan Party untuk menghemat durability.",
+        "knownNotes": "Kebal ClearLag dan terintegrasi penuh dengan AlonsoMMR."
+      },
+      "en": {
+        "summary": "Grim Sovereign (145.000–180.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
+        "stats": "Max HP 145,000–180,000 • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "spawnRules": "Fortresses and keeps of Grim Kingdoms (tag grim_kingdoms.boss / grim.boss).",
+        "abilities": "Heavy melee combo pressure, high armor resistance, and fortress intimidation aura.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($240,000–$360,000, +30 Lv EXP) + 105,000 MMR.",
+        "strategy": "Equip high Protection armor and coordinate in a Party to conserve durability.",
+        "knownNotes": "ClearLag-protected and fully wired into AlonsoMMR."
+      },
+      "previewImage": {
+        "src": "/wiki/assets/dungeons/grim-kingdoms/gallery-01.webp",
+        "caption": {
+          "id": "Showcase resmi Grim Kingdoms — Grim Sovereign",
+          "en": "Official showcase of Grim Kingdoms — Grim Sovereign"
+        },
+        "creditName": "Grim Kingdoms",
+        "creditUrl": "https://modrinth.com/datapack/grim-kingdoms"
       }
     }
   ]

@@ -35,6 +35,8 @@
     </PageHeader>
 
     <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid gap-6">
+      <WikiCatalogTabs group="dungeons-datapacks" />
+
       <!-- KPIs -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
         <ChronicleFrame ornate padding-class="p-4">

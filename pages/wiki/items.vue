@@ -24,6 +24,8 @@
     </PageHeader>
 
     <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid gap-10">
+      <WikiCatalogTabs group="equipment" />
+
       <!-- KPI Strip -->
       <section :aria-label="t('items.title')">
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
