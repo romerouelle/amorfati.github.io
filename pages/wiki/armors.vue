@@ -13,6 +13,18 @@
           <NavIcon name="chevron-left" :size="15" />
           <span>{{ t('armors.backWiki') }}</span>
         </NuxtLink>
+        <NuxtLink to="/wiki/items" class="btn-slate font-semibold">
+          <span>{{ isEn ? 'Items & Recipes' : 'Item & Resep' }}</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
+        <NuxtLink to="/wiki/tool-trims" class="btn-slate font-semibold">
+          <span>Tool Trims</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
+        <NuxtLink to="/wiki/dungeons" class="btn-slate font-semibold">
+          <span>{{ isEn ? 'Dungeons & Raids' : 'Dungeon & Raid' }}</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
         <a href="#forge-upgrades" class="btn-slate font-semibold">{{ t('armors.jumpForge') }}</a>
         <a href="#preview-sheets" class="btn-amber font-semibold">{{ t('armors.jumpGallery') }}</a>
       </template>

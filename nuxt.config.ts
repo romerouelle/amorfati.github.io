@@ -72,7 +72,10 @@ export default defineNuxtConfig({
         '/wiki/datapacks',
         '/wiki/enchantments',
         '/wiki/mobs',
-        '/wiki/armors'
+        '/wiki/armors',
+        '/wiki/tool-trims',
+        '/wiki/items',
+        '/wiki/dungeons'
       ]
     }
   },

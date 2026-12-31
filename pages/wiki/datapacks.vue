@@ -17,6 +17,18 @@
           <span>{{ t('dp.openEnch') }}</span>
           <NavIcon name="arrow-right" :size="15" />
         </NuxtLink>
+        <NuxtLink to="/wiki/tool-trims" class="btn-slate font-semibold">
+          <span>Tool Trims</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
+        <NuxtLink to="/wiki/items" class="btn-slate font-semibold">
+          <span>{{ isEn ? 'Items & Recipes' : 'Item & Resep' }}</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
+        <NuxtLink to="/wiki/dungeons" class="btn-slate font-semibold">
+          <span>{{ isEn ? 'Dungeons & Raids' : 'Dungeon & Raid' }}</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
         <button type="button" class="btn-slate font-semibold" @click="expandAll">{{ t('dp.expandAll') }}</button>
         <button type="button" class="btn-slate font-semibold" @click="collapseAll">{{ t('dp.collapseAll') }}</button>
       </template>
@@ -196,6 +208,17 @@
               </span>
               <span v-if="dp.fileName">File: <code class="text-ivory/85">{{ dp.fileName }}</code></span>
             </div>
+            <div v-if="packWikiLinks(dp.slug).length" class="flex flex-wrap gap-2 pt-1">
+              <NuxtLink
+                v-for="lnk in packWikiLinks(dp.slug)"
+                :key="lnk.to"
+                :to="lnk.to"
+                class="btn-slate !min-h-[34px] !px-3 text-[0.76rem] font-semibold"
+              >
+                <span>{{ lnk.label }}</span>
+                <NavIcon name="arrow-right" :size="13" />
+              </NuxtLink>
+            </div>
           </div>
         </details>
       </div>
@@ -281,6 +304,39 @@ const filtered = computed(() => {
     }).toLowerCase().includes(q)
   })
 })
+
+const DUNGEON_PACK_SLUGS = new Set([
+  'decubed-dungeons',
+  'dnt-ancient-city-overhaul',
+  'dnt-woodland-mansion-overhaul',
+  'dungeons-and-taverns',
+  'explorify',
+  'grim-kingdoms',
+  'incendium',
+  'stellarity',
+  'deadly-deadly-dungeon',
+  'true-ending',
+  'free-elite-shrines',
+  'betterstructures-103-default',
+  'caves-and-lost-civilizations-free',
+  'betterstructures-exploration-pack',
+  'dungeoneering-modules-free',
+  'tommyknockers-modules-free'
+])
+
+function packWikiLinks(slug: string): Array<{ to: string; label: string }> {
+  const links: Array<{ to: string; label: string }> = []
+  if (slug === 'tool-trims') {
+    links.push({ to: '/wiki/tool-trims', label: isEn.value ? 'Open Tool Trims Simulator' : 'Buka Simulator Tool Trims' })
+  }
+  if (DUNGEON_PACK_SLUGS.has(slug)) {
+    links.push({ to: '/wiki/dungeons', label: isEn.value ? 'Open Dungeons & Raids' : 'Buka Dungeon & Raid' })
+  }
+  if (slug === 'incendium' || slug === 'stellarity') {
+    links.push({ to: '/wiki/items', label: isEn.value ? 'Browse Pack Items' : 'Lihat Item Pack' })
+  }
+  return links
+}
 
 function openOne(slug: string) {
   const next = new Set(openSlugs.value)

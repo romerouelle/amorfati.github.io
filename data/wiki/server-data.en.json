@@ -4454,7 +4454,7 @@
           "type": "callout",
           "tone": "warning",
           "title": "Chronicles // 35 — Complete Mob Rework, 2-Hour Global Boss CD & 1.5M HP Final Boss",
-          "body": "• Ender Dragon (Final Boss): 1,500,000 HP (Max In 1,100 | Solo 550), 500,000 MMR, Peerless-immune (except admin weapon), tuned for 10+ Lv.500+ players. The End remains STRICTLY LOCKED!\n• Anti-Grind Global World Boss CD: Max 1 natural World Boss spawn every 2 hours (SQLite-persisted across restarts, max-global: 1 per boss across Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, and Abyssal Warden).\n• Zelvadia (4,500–6,500 HP, 5–7 pack, max 15 global, 30m CD, 1,000 MMR each) & Stormrake Wyvern (6,000–9,000 HP, 5–7 storm pack, 30m CD, 1,500 MMR each).\n• Wither Apex Reward Cooldown: 2 hours (120 minutes) per player.\n• Party Boss MMR Share (65% killer / 35% party within 48 blocks) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+          "body": "• Ender Dragon (Final Boss): 1,500,000 HP 5-Stage HP bar (Max In 1,275 | Solo/<10p 640, min-players: 10, max Void Regen 1,750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1.40×/1.70×/2.00×, Magex's Better Ender Dragon RP / custom-model.enabled: false), 500,000 MMR, peerless-immunity: true (exempt-sword-of-godness: false). The End remains STRICTLY LOCKED!\n• Anti-Grind Global World Boss CD: Max 1 natural World Boss spawn every 2 hours (SQLite-persisted across restarts, max-global: 1 per boss across Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, and Abyssal Warden).\n• Zelvadia (4,500–6,500 HP, 5–7 pack, max 15 global, 30m CD, 1,000 MMR each) & Stormrake Wyvern (6,000–9,000 HP, 5–7 storm pack, 30m CD, 1,500 MMR each).\n• Wither Apex Reward Cooldown: 2 hours (120 minutes) per player.\n• Party Boss MMR Share (65% killer / 35% party within 48 blocks) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
         },
         {
           "type": "table",
@@ -4583,7 +4583,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "The End: 1,500,000 HP Ender Dragon & Per-Target Endermen",
-          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 1,500,000 HP Ender Dragon (Max Incoming 1,100, Solo 550, <= 40% HP / 600,000 HP Enrage, Anti-Vanish Persistence Watchdog)."
+          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 1,500,000 HP Ender Dragon 5-Stage HP bar (Max In 1,275 | Solo/<10p 640, min-players: 10, max Void Regen 1,750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1.40×/1.70×/2.00×, <= 40% HP / 600,000 HP Enrage, peerless-immunity: true, exempt-sword-of-godness: false, custom-model.enabled: false Magex's Better Ender Dragon RP, Anti-Vanish Persistence Watchdog)."
         },
         {
           "type": "callout",

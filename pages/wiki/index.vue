@@ -137,6 +137,27 @@
               </NuxtLink>
             </li>
             <li>
+              <NuxtLink to="/wiki/tool-trims" class="wiki-nav-btn font-semibold text-tide-mist">
+                <span class="font-mono text-[0.7rem] text-tide-mist w-5 shrink-0">TT</span>
+                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('sparkles')" />
+                <span class="truncate">{{ t('wiki.extraTtLabel') }}</span>
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/wiki/items" class="wiki-nav-btn font-semibold text-amber-light">
+                <span class="font-mono text-[0.7rem] text-amber-light w-5 shrink-0">IT</span>
+                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('sword')" />
+                <span class="truncate">{{ t('wiki.extraItemsLabel') }}</span>
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink to="/wiki/dungeons" class="wiki-nav-btn font-semibold text-tide-mist">
+                <span class="font-mono text-[0.7rem] text-tide-mist w-5 shrink-0">DG</span>
+                <span class="wiki-nav-icon shrink-0" aria-hidden="true" v-html="getIconSvg('compass')" />
+                <span class="truncate">{{ t('wiki.extraDungeonsLabel') }}</span>
+              </NuxtLink>
+            </li>
+            <li>
               <button
                 type="button"
                 class="wiki-nav-btn font-semibold"
@@ -1279,6 +1300,10 @@ const { assetUrl } = useAssetUrl()
 const { showToast } = useToast()
 
 import { RESOURCE_PACK_DRIVE_LINKS } from '~/utils/resourcePackLinks'
+import toolTrimsDb from '~/data/wiki/tool-trims-db.json'
+import itemsDb from '~/data/wiki/items-db.json'
+import dungeonsDb from '~/data/wiki/dungeons-db.json'
+import { localizeText } from '~/utils/encyclopediaFilters'
 
 useHead({ title: 'Wiki: AMORFATI: A Song of Tide and Amber' })
 
@@ -1713,6 +1738,85 @@ const searchIndex = computed(() => {
   for (const tk of dataTables.value.trinketCatalog || []) {
     items.push({ route: '15-valhallatrinkets', category: `15 / Trinket (${tk.category})`, title: `${tk.name} (${tk.crate})`, snippet: `${tk.stats}. ${tk.trigger}` })
   }
+  const en = isEn.value
+  // Tool Trims Encyclopedia (/wiki/tool-trims)
+  items.push({
+    route: '/wiki/tool-trims',
+    category: 'TT / Tool Trims',
+    title: en ? 'Tool Trims v3.0.8 Encyclopedia (4 × 11 × 46)' : 'Ensiklopedia Tool Trims v3.0.8 (4 × 11 × 46)',
+    snippet: en
+      ? 'Interactive Smithing trim simulator, 4 templates, 11 materials, 46 tools, duplication recipes, drop rates & weapon guard (JoeFly).'
+      : 'Simulator trim Smithing interaktif, 4 template, 11 material, 46 tool, resep duplikasi, drop rate & proteksi senjata (JoeFly).'
+  })
+  for (const tpl of (toolTrimsDb as any).templates || []) {
+    items.push({
+      route: '/wiki/tool-trims',
+      category: 'TT / Tool Trim Template',
+      title: localizeText(tpl.name, en),
+      snippet: [tpl.id, localizeText(tpl.description, en), localizeText(tpl.vanillaSources, en), tpl.amorfatiChestRate ? `Chest ${tpl.amorfatiChestRate}` : ''].filter(Boolean).join(' · ')
+    })
+  }
+  for (const mat of (toolTrimsDb as any).materials || []) {
+    items.push({
+      route: '/wiki/tool-trims',
+      category: 'TT / Trim Material',
+      title: localizeText(mat.name, en),
+      snippet: [mat.id, mat.itemId, mat.hex].filter(Boolean).join(' · ')
+    })
+  }
+  for (const tool of (toolTrimsDb as any).tools || []) {
+    items.push({
+      route: '/wiki/tool-trims',
+      category: `TT / Trim Tool (${tool.group || tool.tier || 'tool'})`,
+      title: localizeText(tool.name, en),
+      snippet: [tool.id, tool.group, tool.tier].filter(Boolean).join(' · ')
+    })
+  }
+  for (const dup of (toolTrimsDb as any).duplicationRecipes || []) {
+    items.push({
+      route: '/wiki/tool-trims',
+      category: 'TT / Duplication Recipe',
+      title: localizeText(dup.title, en),
+      snippet: [dup.id, dup.templateId, localizeText(dup.badgeLabel, en)].filter(Boolean).join(' · ')
+    })
+  }
+  if ((toolTrimsDb as any).protectedWeapons) {
+    items.push({
+      route: '/wiki/tool-trims',
+      category: 'TT / Protected Weapons',
+      title: en ? 'Custom / 3D Weapon Trim Guard' : 'Proteksi Trim Senjata Kustom / 3D',
+      snippet: localizeText((toolTrimsDb as any).protectedWeapons.summary, en)
+    })
+  }
+  for (const adv of (toolTrimsDb as any).advancements || []) {
+    items.push({
+      route: '/wiki/tool-trims',
+      category: 'TT / Advancement',
+      title: localizeText(adv.title || adv.name, en),
+      snippet: [adv.id, localizeText(adv.description, en)].filter(Boolean).join(' · ')
+    })
+  }
+  // Custom Items & Recipes Encyclopedia (/wiki/items — all 316 items)
+  for (const it of (itemsDb as any).items || []) {
+    const bossLabel = it.boss || it.stats?.boss || ''
+    items.push({
+      route: `/wiki/items#item-${it.id}`,
+      category: `IT / ${it.category}${it.subCategory ? ` · ${it.subCategory}` : ''}`,
+      title: localizeText(it.name, en),
+      snippet: [it.id, bossLabel, localizeText(it.effects, en), localizeText(it.obtain, en)].filter(Boolean).join(' · ')
+    })
+  }
+  // Dungeons, Vaults & Raids Encyclopedia (/wiki/dungeons — all 47 dungeons)
+  for (const dg of (dungeonsDb as any).dungeons || []) {
+    const mobsList = (dg.mobsAndBosses || []).map((m: any) => m?.name).filter(Boolean).join(', ')
+    const keysList = (dg.vaultAndKeys?.keys || []).map((k: any) => `${k?.name || ''} ${k?.id || ''}`.trim()).filter(Boolean).join(', ')
+    items.push({
+      route: `/wiki/dungeons#dg-${dg.slug}`,
+      category: `DG / ${dg.sourcePack} · ${dg.dimension}`,
+      title: localizeText(dg.name, en),
+      snippet: [dg.slug, dg.creditName, mobsList, keysList, localizeText(dg.vaultAndKeys?.lootHighlights, en)].filter(Boolean).join(' · ')
+    })
+  }
   items.push({ route: 'downloads-resourcepack', category: t('wiki.searchRpCat'), title: t('wiki.searchRpTitle'), snippet: t('wiki.searchRpSnippet') })
   items.push({ route: 'guidebook-v2', category: t('wiki.searchBookCat'), title: t('wiki.searchBookTitle'), snippet: t('wiki.searchBookSnippet') })
   return items
@@ -1810,6 +1914,11 @@ function onSearchInputKeydown(ev: KeyboardEvent) {
 
 function jumpToHit(id: string) {
   searchOpen.value = false
+  sidebarOpen.value = false
+  if (id.startsWith('/')) {
+    navigateTo(id)
+    return
+  }
   selectSection(id)
 }
 

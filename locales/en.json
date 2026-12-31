@@ -594,6 +594,9 @@
     "extraDpLabel": "Datapack Encyclopedia",
     "extraMobsLabel": "Mobs & Spawn Rules",
     "extraArmorsLabel": "Custom Armor & 3D",
+    "extraTtLabel": "Tool Trims (4×11×46)",
+    "extraItemsLabel": "Items & Recipes (316)",
+    "extraDungeonsLabel": "Dungeons & Raids (47)",
     "encBannerTitle": "Official Enchantment Encyclopedia (314 Verified Definitions)",
     "encBannerBody": "Explore the full cross-source catalog (SuperEnchants, Enchants Squared, ValhallaMMO-ES, Vanilla 26.3, Incendium, Stellarity, DnT, EliteMobs & FreeMinecraftModels) with live search, status filters, compatibility matrix, and duplicate-effect audit.",
     "encBannerCta": "Open Enchantment Encyclopedia"

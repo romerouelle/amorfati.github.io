@@ -17,6 +17,14 @@
           <span>{{ t('mobs.openDp') }}</span>
           <NavIcon name="arrow-right" :size="15" />
         </NuxtLink>
+        <NuxtLink to="/wiki/dungeons" class="btn-slate font-semibold">
+          <span>{{ isEn ? 'Dungeons & Raids' : 'Dungeon & Raid' }}</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
+        <NuxtLink to="/wiki/items" class="btn-slate font-semibold">
+          <span>{{ isEn ? 'Items & Recipes' : 'Item & Resep' }}</span>
+          <NavIcon name="arrow-right" :size="14" />
+        </NuxtLink>
         <button type="button" class="btn-amber font-semibold" @click="expandAll">{{ t('mobs.expandAll') }}</button>
         <button type="button" class="btn-slate font-semibold" @click="collapseAll">{{ t('mobs.collapseAll') }}</button>
       </template>
@@ -30,7 +38,7 @@
           <div class="text-[0.8rem] text-mist">{{ isEn ? 'Verified Boss & Mob Systems' : 'Sistem Boss & Mob Terverifikasi' }}</div>
         </ChronicleFrame>
         <ChronicleFrame ornate padding-class="p-4">
-          <div class="font-display text-[1.45rem] font-semibold text-amber-light">{{ isEn ? '1,000,000' : '1.000.000' }}</div>
+          <div class="font-display text-[1.45rem] font-semibold text-amber-light">{{ isEn ? '1,500,000' : '1.500.000' }}</div>
           <div class="text-[0.8rem] text-mist">{{ isEn ? 'Max Boss HP (Ender Dragon)' : 'HP Boss Tertinggi (Ender Dragon)' }}</div>
         </ChronicleFrame>
         <ChronicleFrame ornate padding-class="p-4">
@@ -48,7 +56,7 @@
         <h2 class="sec-heading">{{ t('mobs.rulesHeading') }}</h2>
         <p class="text-mist text-[0.92rem] mb-4">{{ t('mobs.rulesSub') }}</p>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-          <ChronicleFrame v-for="rule in spawnRules" :key="rule.slug" ornate padding-class="p-5 flex flex-col gap-2">
+          <ChronicleFrame v-for="rule in spawnRules" :id="`rule-${rule.slug}`" :key="rule.slug" ornate padding-class="p-5 flex flex-col gap-2 mb-anchor">
             <span
               v-if="rule.badge"
               class="self-start font-mono text-[0.7rem] font-semibold px-2 py-0.5 rounded-[3px] border border-[rgba(212,175,55,0.38)] text-amber-light bg-[rgba(212,175,55,0.08)]"
@@ -179,9 +187,19 @@
                 </p>
               </div>
             </div>
-            <div v-if="mob.verifiedSource" class="text-[0.78rem] text-muted pt-1">
-              {{ isEn ? 'Verified Source' : 'Sumber Terverifikasi' }}:
-              <code class="text-ivory/85">{{ mob.verifiedSource }}</code>
+            <div v-if="mob.verifiedSource || mob.slug === 'ender-dragon-apex'" class="flex flex-wrap items-center justify-between gap-2 text-[0.78rem] text-muted pt-1">
+              <span v-if="mob.verifiedSource">
+                {{ isEn ? 'Verified Source' : 'Sumber Terverifikasi' }}:
+                <code class="text-ivory/85">{{ mob.verifiedSource }}</code>
+              </span>
+              <NuxtLink
+                v-if="mob.slug === 'ender-dragon-apex'"
+                to="/wiki/dungeons#dg-ender-dragon-raid"
+                class="btn-slate !min-h-[34px] !px-3 text-[0.76rem] font-semibold"
+              >
+                <span>{{ isEn ? 'Open Ender Dragon Raid Guide' : 'Buka Panduan Raid Ender Dragon' }}</span>
+                <NavIcon name="arrow-right" :size="13" />
+              </NuxtLink>
             </div>
           </div>
         </details>
@@ -191,6 +209,7 @@
 </template>
 
 <script setup lang="ts">
+const route = useRoute()
 const { t, lang, isEn } = useI18n()
 const { mobsDb } = useWikiData()
 
@@ -277,6 +296,37 @@ function onToggle(slug: string, ev: Event) {
   else next.delete(slug)
   openSlugs.value = next
 }
+
+async function applyHashAnchor(rawHash?: string) {
+  if (!import.meta.client) return
+  const hash = String(rawHash || '').replace(/^#/, '')
+  if (!hash) return
+  if (hash.startsWith('mob-')) {
+    const slug = hash.slice(4)
+    if (!mobs.value.some((m) => m.slug === slug)) return
+    if (!filtered.value.some((m) => m.slug === slug)) {
+      resetFilters()
+    }
+    openOne(slug)
+    await nextTick()
+    document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    return
+  }
+  if (hash.startsWith('rule-')) {
+    const slug = hash.slice(5)
+    if (!spawnRules.value.some((r) => r.slug === slug)) return
+    await nextTick()
+    document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+}
+
+onMounted(() => {
+  applyHashAnchor(route.hash)
+})
+
+watch(() => route.hash, (nextHash) => {
+  applyHashAnchor(nextHash)
+})
 </script>
 
 <style scoped>

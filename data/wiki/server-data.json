@@ -4464,7 +4464,7 @@
           "type": "callout",
           "tone": "warning",
           "title": "Chronicles // 35 — Complete Mob Rework, Global Boss CD 2 Jam & Final Boss 1.5M HP",
-          "body": "• Ender Dragon (Final Boss): 1.500.000 HP (Max In 1.100 | Solo 550), 500.000 MMR, kebal senjata Peerless (kecuali senjata admin), rekomendasi 10+ player Lv.500+. The End masih TERKUNCI penuh!\n• Anti-Grind Global World Boss CD: Maksimal 1× spawn natural World Boss setiap 2 Jam (persisten SQLite lintas restart, maks 1 aktif per boss: Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden).\n• Zelvadia (4.500–6.500 HP, swarm 5–7, maks 15 global, CD 30 menit, 1.000 MMR/ekor) & Stormrake Wyvern (6.000–9.000 HP, swarm 5–7 saat badai, CD 30 menit, 1.500 MMR/ekor).\n• Wither Apex Reward Cooldown: 2 Jam (120 menit) per pemain.\n• Party Boss MMR Share (65% killer / 35% party radius 48 blok) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+          "body": "• Ender Dragon (Final Boss): 1.500.000 HP 5-Stage HP bar (Max In 1.275 | Solo/<10p 640, min-players: 10, Void Regen maks 1.750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1,40×/1,70×/2,00×, RP Magex's Better Ender Dragon / custom-model.enabled: false), 500.000 MMR, peerless-immunity: true (exempt-sword-of-godness: false). The End masih TERKUNCI penuh!\n• Anti-Grind Global World Boss CD: Maksimal 1× spawn natural World Boss setiap 2 Jam (persisten SQLite lintas restart, maks 1 aktif per boss: Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden).\n• Zelvadia (4.500–6.500 HP, swarm 5–7, maks 15 global, CD 30 menit, 1.000 MMR/ekor) & Stormrake Wyvern (6.000–9.000 HP, swarm 5–7 saat badai, CD 30 menit, 1.500 MMR/ekor).\n• Wither Apex Reward Cooldown: 2 Jam (120 menit) per pemain.\n• Party Boss MMR Share (65% killer / 35% party radius 48 blok) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
         },
         {
           "type": "table",
@@ -4593,7 +4593,7 @@
           "type": "callout",
           "tone": "amber",
           "title": "The End: Ender Dragon 1.500.000 HP & Enderman Per-Target",
-          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.500.000 HP (Max Incoming 1.100, Solo 550, Enrage ≤ 40% HP / 600.000 HP, Anti-Vanish Persistence Watchdog)."
+          "body": "Endermen khusus di dimensi The End dibatasi proporsional per target (40–180 HP, kecepatan terkunci 1,00×, damage 0,90–1,50×) agar fokus pertarungan tetap pada Boss utama Ender Dragon 1.500.000 HP 5-Stage HP bar (Max In 1.275 | Solo/<10p 640, min-players: 10, Void Regen maks 1.750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1,40×/1,70×/2,00×, Enrage ≤ 40% HP / 600.000 HP, peerless-immunity: true, exempt-sword-of-godness: false, custom-model.enabled: false RP Magex's Better Ender Dragon, Anti-Vanish Persistence Watchdog)."
         },
         {
           "type": "callout",
