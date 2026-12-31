@@ -65,11 +65,11 @@
         </div>
 
         <ChronicleFrame ornate accent-left padding-class="p-5 grid gap-4">
-          <div class="grid gap-3 md:grid-cols-2 lg:grid-cols-5">
+          <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
             <!-- Slots 1-3 Default Open -->
-            <div class="it-slot-card is-default">
-              <div class="flex items-center justify-between gap-2">
-                <div class="flex items-center gap-1.5">
+            <div class="it-slot-card is-default md:col-span-full">
+              <div class="flex flex-wrap items-center gap-3 min-w-0">
+                <div class="flex items-center gap-1.5 shrink-0">
                   <span
                     v-for="n in trinketProg.defaultUnlocked"
                     :key="n"
@@ -78,15 +78,19 @@
                     {{ n }}
                   </span>
                 </div>
-                <span class="it-mono-pill is-active">{{ t('items.statusACTIVE') }}</span>
+                <div class="grid gap-0.5 min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-[0.9rem] font-semibold text-ivory">
+                      {{ t('items.slotsDefaultTitle') }}
+                    </span>
+                    <span class="it-mono-pill is-active">{{ t('items.statusACTIVE') }}</span>
+                  </div>
+                  <p class="text-[0.8rem] text-mist leading-relaxed">
+                    {{ t('items.slotsDefaultBody') }}
+                  </p>
+                </div>
               </div>
-              <div class="text-[0.88rem] font-semibold text-ivory mt-1">
-                {{ t('items.slotsDefaultTitle') }}
-              </div>
-              <p class="text-[0.8rem] text-mist leading-relaxed">
-                {{ t('items.slotsDefaultBody') }}
-              </p>
-              <code class="it-inline-code mt-auto">{{ trinketProg.menuCommand }}</code>
+              <code class="it-inline-code shrink-0 self-start md:self-center">{{ trinketProg.menuCommand }}</code>
             </div>
 
             <!-- Slots 4-7 Unlockable -->
@@ -142,7 +146,7 @@
               </dl>
 
               <div class="it-cmd-bar mt-auto">
-                <code class="font-mono text-[0.72rem] text-amber-light truncate">{{ slot.command }}</code>
+                <code class="it-cmd-code" :title="slot.command">{{ slot.command }}</code>
                 <button
                   type="button"
                   class="it-copy-btn shrink-0"
@@ -295,7 +299,7 @@
       </section>
 
       <!-- Main Item Catalog -->
-      <section id="item-catalog" class="scroll-anchor grid gap-5">
+      <section id="item-catalog" tabindex="-1" class="scroll-anchor grid gap-5">
         <div class="grid gap-1.5">
           <h2 class="it-sec-heading">{{ t('items.catalogHeading') }}</h2>
           <p class="it-sec-lead">{{ t('items.catalogLead') }}</p>
@@ -681,7 +685,7 @@
             </button>
           </header>
 
-          <div class="it-modal-body">
+          <div ref="modalBodyRef" class="it-modal-body">
             <!-- Badges Row -->
             <div class="flex flex-wrap gap-2">
               <span class="it-rarity-pill" :style="{ color: rarityColor(selectedItem.rarity), borderColor: rarityBorder(selectedItem.rarity) }">
@@ -1162,8 +1166,10 @@ const selectedItemId = ref<string | null>(null)
 const highlightedId = ref<string | null>(null)
 const copiedKey = ref('')
 const modalCloseBtnRef = ref<HTMLButtonElement | null>(null)
+const modalBodyRef = ref<HTMLElement | null>(null)
 
 let lastTriggerEl: HTMLElement | null = null
+let lastTriggerItemId: string | null = null
 let prevBodyOverflow: string | null = null
 let copyTimer: ReturnType<typeof setTimeout> | null = null
 let suppressPageReset = false
@@ -1391,7 +1397,20 @@ function resetFilters() {
   currentPage.value = 1
 }
 
+function escapeCssIdent(value: string): string {
+  if (typeof CSS !== 'undefined' && typeof CSS.escape === 'function') {
+    return CSS.escape(value)
+  }
+  return value.replace(/[^a-zA-Z0-9_-]/g, '\\$&')
+}
+
+function findCardTrigger(itemId: string): HTMLButtonElement | null {
+  if (!import.meta.client) return null
+  return document.querySelector<HTMLButtonElement>(`#item-${escapeCssIdent(itemId)} .it-card-btn`)
+}
+
 function jumpToKeysCategory() {
+  resetFilters()
   selectedCategory.value = 'keys'
   currentPage.value = 1
   if (import.meta.client) {
@@ -1410,16 +1429,32 @@ function openModal(item: ItemEntry, event?: Event) {
   if (import.meta.client && event?.currentTarget instanceof HTMLElement) {
     lastTriggerEl = event.currentTarget
   }
+  lastTriggerItemId = item.id
   selectedItemId.value = item.id
   highlightedId.value = item.id
 }
 
 function closeModal() {
+  const prevEl = lastTriggerEl
+  const prevId = lastTriggerItemId
+  lastTriggerEl = null
+  lastTriggerItemId = null
   selectedItemId.value = null
-  if (import.meta.client && lastTriggerEl) {
-    const el = lastTriggerEl
-    lastTriggerEl = null
-    nextTick(() => el.focus())
+  if (import.meta.client) {
+    nextTick(() => {
+      if (prevEl && prevEl.isConnected) {
+        prevEl.focus()
+      } else if (prevId) {
+        const fallbackBtn = findCardTrigger(prevId)
+        if (fallbackBtn) {
+          fallbackBtn.focus()
+        } else {
+          document.getElementById('item-catalog')?.focus()
+        }
+      } else {
+        document.getElementById('item-catalog')?.focus()
+      }
+    })
   }
 }
 
@@ -1442,14 +1477,21 @@ async function openItemById(targetId: string, scrollCard = true) {
     currentPage.value = filteredMatch.page
   }
   highlightedId.value = targetId
+  lastTriggerItemId = targetId
   selectedItemId.value = targetId
 
   await nextTick()
   suppressPageReset = false
 
-  if (import.meta.client && scrollCard) {
-    const targetEl = document.getElementById(`item-${targetId}`)
-    targetEl?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  if (modalBodyRef.value) {
+    modalBodyRef.value.scrollTop = 0
+  }
+  if (import.meta.client) {
+    lastTriggerEl = findCardTrigger(targetId)
+    if (scrollCard) {
+      const targetEl = document.getElementById(`item-${targetId}`)
+      targetEl?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    }
   }
 }
 
@@ -1676,6 +1718,15 @@ onBeforeUnmount(() => {
   border-color: rgba(52, 211, 153, 0.28);
 }
 
+@media (min-width: 768px) {
+  .it-slot-card.is-default {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+}
+
 .it-slot-num {
   width: 24px;
   height: 24px;
@@ -1742,13 +1793,29 @@ onBeforeUnmount(() => {
 
 .it-cmd-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 6px;
-  padding: 6px 8px;
+  gap: 8px;
+  padding: 7px 10px;
   border-radius: 3px;
   background: #090c11;
   border: 1px solid rgba(201, 162, 75, 0.28);
+}
+
+.it-cmd-code {
+  min-width: 0;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.3;
+  color: #d8b460;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .it-copy-btn {
