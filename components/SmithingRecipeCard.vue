@@ -7,19 +7,22 @@
 
     <div class="smith-stage">
       <div class="smith-inputs">
-        <div class="smith-slot" :title="templateLabel">
-          <img
-            v-if="templateIcon"
-            :src="assetUrl(templateIcon)"
-            :alt="templateLabel"
-            width="36"
-            height="36"
-            class="smith-img pixelated"
-          />
-          <span class="smith-tip">{{ templateLabel }}</span>
-        </div>
+        <template v-if="hasTemplate">
+          <div class="smith-slot" :title="templateLabel || ''">
+            <img
+              v-if="templateIcon"
+              :src="assetUrl(templateIcon)"
+              :alt="templateLabel || ''"
+              width="36"
+              height="36"
+              class="smith-img pixelated"
+            />
+            <span v-else-if="templateLabel" class="smith-slot-token">{{ templateLabel.slice(0, 6) }}</span>
+            <span v-if="templateLabel" class="smith-tip">{{ templateLabel }}</span>
+          </div>
 
-        <span class="smith-op" aria-hidden="true">+</span>
+          <span class="smith-op" aria-hidden="true">+</span>
+        </template>
 
         <div class="smith-slot" :title="baseLabel">
           <img
@@ -30,6 +33,7 @@
             height="36"
             class="smith-img pixelated"
           />
+          <span v-else class="smith-slot-token">{{ baseLabel.slice(0, 6) }}</span>
           <span class="smith-tip">{{ baseLabel }}</span>
         </div>
 
@@ -44,6 +48,7 @@
             height="36"
             class="smith-img pixelated"
           />
+          <span v-else class="smith-slot-token">{{ materialLabel.slice(0, 6) }}</span>
           <span class="smith-tip">{{ materialLabel }}</span>
         </div>
       </div>
@@ -70,8 +75,8 @@
       </div>
     </div>
 
-    <div class="smith-legend">
-      <div class="smith-leg-item">
+    <div class="smith-legend" :class="{ 'is-two-col': !hasTemplate }">
+      <div v-if="hasTemplate" class="smith-leg-item">
         <span class="smith-leg-role">{{ isEn ? 'Template' : 'Template' }}</span>
         <span class="smith-leg-name">{{ templateLabel }}</span>
       </div>
@@ -92,11 +97,11 @@ const { isEn } = useI18n()
 const { assetUrl } = useAssetUrl()
 
 const props = defineProps<{
-  templateIcon: string
-  templateLabel: string
-  baseIcon: string
+  templateIcon?: string | null
+  templateLabel?: string | null
+  baseIcon?: string | null
   baseLabel: string
-  materialIcon: string
+  materialIcon?: string | null
   materialLabel: string
   resultIcon?: string | null
   resultLabel?: string
@@ -104,6 +109,10 @@ const props = defineProps<{
   badgeLabel?: string
   compact?: boolean
 }>()
+
+const hasTemplate = computed(() =>
+  Boolean(props.templateIcon || props.templateLabel)
+)
 
 const resolvedTitle = computed(() =>
   props.title || (isEn.value ? 'Smithing Recipe' : 'Resep Smithing Table')
@@ -266,6 +275,20 @@ const resolvedTitle = computed(() =>
   gap: 8px;
   border-top: 1px solid rgba(236, 232, 223, 0.09);
   padding-top: 10px;
+}
+
+.smith-legend.is-two-col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.smith-slot-token {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  color: #ece8df;
+  text-align: center;
+  line-height: 1.1;
+  padding: 2px;
+  word-break: break-word;
 }
 
 .smith-leg-item {
