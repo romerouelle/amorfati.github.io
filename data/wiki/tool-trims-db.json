@@ -1,0 +1,2710 @@
+{
+  "meta": {
+    "version": "3.0.8",
+    "datapackId": "tool-trims",
+    "serverModule": "AmorfatiCore (ToolTrimsModule)",
+    "keyPalettePath": "/wiki/assets/tool-trims/palettes/key.png",
+    "combinationCount": 2024,
+    "totalTextureVariants": 2112,
+    "cmdRange": {
+      "min": 311001,
+      "max": 311044
+    },
+    "adminCommand": "/amorfati tooltrim <linear|tracks|charge|frost> [player]",
+    "minecraftSupport": "1.21.11 – 26.4",
+    "summary": {
+      "id": "Panduan resmi Tool Trims v3.0.8 di AMORFATI: 4 template, 11 material trim, dan 46 senjata/perkakas vanilla dengan distribusi aktif untuk chunk lama maupun chunk baru.",
+      "en": "Official Tool Trims v3.0.8 guide on AMORFATI: 4 templates, 11 trim materials, and 46 vanilla weapons/tools with active distribution across both old and new chunks."
+    },
+    "bedrockNote": {
+      "id": "Template, duplikasi 3×3, dan distribusi peti/mob/mancing berfungsi penuh untuk pemain Bedrock (Geyser). Tampilan overlay trim paling akurat pada Java Edition dengan AMORFATI Resource Pack Lite/Full.",
+      "en": "Templates, 3×3 duplication, and chest/mob/fishing distribution work fully for Bedrock (Geyser) players. Trim overlay visuals are most accurate on Java Edition with the AMORFATI Lite/Full Resource Pack."
+    }
+  },
+  "credit": {
+    "name": "JoeFly (Tool Trims)",
+    "author": "JoeFly",
+    "project": "Tool Trims",
+    "version": "v3.0.8",
+    "url": "https://modrinth.com/datapack/tool-trims",
+    "note": {
+      "id": "Tool Trims dibuat oleh JoeFly. Halaman ini mencantumkan kredit resmi dan tautan langsung ke Modrinth sesuai lisensi kreator.",
+      "en": "Tool Trims is created by JoeFly. This page includes official attribution and a direct Modrinth link per creator terms."
+    }
+  },
+  "templates": [
+    {
+      "id": "linear",
+      "name": {
+        "id": "Linear Tool Trim",
+        "en": "Linear Tool Trim"
+      },
+      "lootTableKey": "tooltrims:linear_template",
+      "eggMaterial": "TADPOLE_SPAWN_EGG",
+      "icon": "/wiki/assets/tool-trims/templates/linear_template.png",
+      "themeBlockId": "terracotta",
+      "themeBlockLabel": {
+        "id": "Terracotta",
+        "en": "Terracotta"
+      },
+      "themeBlockIcon": "/wiki/assets/items/vanilla/terracotta.png",
+      "description": {
+        "id": "Pola garis presisi bergaya arkeologi dan tambang kuno.",
+        "en": "Clean linear stripe pattern inspired by ruins and ancient mines."
+      },
+      "vanillaSources": {
+        "id": "Trail Ruins (7.6%) & Mineshaft (5.6%)",
+        "en": "Trail Ruins (7.6%) & Mineshaft (5.6%)"
+      },
+      "amorfatiChestRate": "8%",
+      "amorfatiChestKeywords": [
+        "trail_ruins",
+        "mineshaft",
+        "simple_dungeon",
+        "abandoned",
+        "catacomb",
+        "crypt",
+        "cave"
+      ]
+    },
+    {
+      "id": "tracks",
+      "name": {
+        "id": "Tracks Tool Trim",
+        "en": "Tracks Tool Trim"
+      },
+      "lootTableKey": "tooltrims:tracks_template",
+      "eggMaterial": "SILVERFISH_SPAWN_EGG",
+      "icon": "/wiki/assets/tool-trims/templates/tracks_template.png",
+      "themeBlockId": "cobblestone",
+      "themeBlockLabel": {
+        "id": "Cobblestone",
+        "en": "Cobblestone"
+      },
+      "themeBlockIcon": "/wiki/assets/items/vanilla/cobblestone.png",
+      "description": {
+        "id": "Pola jejak simetris khas benteng, pos pengintai, dan mansion Illager.",
+        "en": "Symmetric track pattern themed around fortresses, outposts, and Illager mansions."
+      },
+      "vanillaSources": {
+        "id": "Pillager Outpost (37.5%) & Woodland Mansion (50%)",
+        "en": "Pillager Outpost (37.5%) & Woodland Mansion (50%)"
+      },
+      "amorfatiChestRate": "10%",
+      "amorfatiChestKeywords": [
+        "pillager",
+        "outpost",
+        "mansion",
+        "stronghold",
+        "bastion",
+        "fortress",
+        "tower",
+        "bandit",
+        "castle"
+      ]
+    },
+    {
+      "id": "charge",
+      "name": {
+        "id": "Charge Tool Trim",
+        "en": "Charge Tool Trim"
+      },
+      "lootTableKey": "tooltrims:charge_template",
+      "eggMaterial": "COD_SPAWN_EGG",
+      "icon": "/wiki/assets/tool-trims/templates/charge_template.png",
+      "themeBlockId": "cobbled_deepslate",
+      "themeBlockLabel": {
+        "id": "Cobbled Deepslate",
+        "en": "Cobbled Deepslate"
+      },
+      "themeBlockIcon": "/wiki/assets/items/vanilla/cobbled_deepslate.png",
+      "description": {
+        "id": "Pola muatan energi gelap dari kedalaman Ancient City dan ruang vault.",
+        "en": "Charged energy motif sourced from Ancient Cities and vaulted depths."
+      },
+      "vanillaSources": {
+        "id": "Ancient City (5%)",
+        "en": "Ancient City (5%)"
+      },
+      "amorfatiChestRate": "5%",
+      "amorfatiChestKeywords": [
+        "ancient_city",
+        "deep_dark",
+        "sculk",
+        "trial_chambers",
+        "vault"
+      ]
+    },
+    {
+      "id": "frost",
+      "name": {
+        "id": "Frost Tool Trim",
+        "en": "Frost Tool Trim"
+      },
+      "lootTableKey": "tooltrims:frost_template",
+      "eggMaterial": "SNOW_GOLEM_SPAWN_EGG",
+      "icon": "/wiki/assets/tool-trims/templates/frost_template.png",
+      "themeBlockId": "snow_block",
+      "themeBlockLabel": {
+        "id": "Snow Block",
+        "en": "Snow Block"
+      },
+      "themeBlockIcon": "/wiki/assets/items/vanilla/snow_block.png",
+      "description": {
+        "id": "Pola kristal beku tajam dari igloo dan wilayah bersalju.",
+        "en": "Sharp crystalline frost pattern native to igloos and frozen biomes."
+      },
+      "vanillaSources": {
+        "id": "Igloo (40%)",
+        "en": "Igloo (40%)"
+      },
+      "amorfatiChestRate": "12%",
+      "amorfatiChestKeywords": [
+        "igloo",
+        "snow",
+        "ice",
+        "frost",
+        "tundra",
+        "frozen",
+        "taiga"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "iron",
+      "itemId": "iron_ingot",
+      "name": {
+        "id": "Iron Ingot",
+        "en": "Iron Ingot"
+      },
+      "hex": "#B5C0C4",
+      "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/iron.png"
+    },
+    {
+      "id": "copper",
+      "itemId": "copper_ingot",
+      "name": {
+        "id": "Copper Ingot",
+        "en": "Copper Ingot"
+      },
+      "hex": "#D47D60",
+      "icon": "/wiki/assets/items/vanilla/copper_ingot.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/copper.png"
+    },
+    {
+      "id": "gold",
+      "itemId": "gold_ingot",
+      "name": {
+        "id": "Gold Ingot",
+        "en": "Gold Ingot"
+      },
+      "hex": "#FAD64A",
+      "icon": "/wiki/assets/items/vanilla/gold_ingot.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/gold.png"
+    },
+    {
+      "id": "lapis",
+      "itemId": "lapis_lazuli",
+      "name": {
+        "id": "Lapis Lazuli",
+        "en": "Lapis Lazuli"
+      },
+      "hex": "#2360AB",
+      "icon": "/wiki/assets/items/vanilla/lapis_lazuli.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/lapis.png"
+    },
+    {
+      "id": "emerald",
+      "itemId": "emerald",
+      "name": {
+        "id": "Emerald",
+        "en": "Emerald"
+      },
+      "hex": "#17DD62",
+      "icon": "/wiki/assets/items/vanilla/emerald.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/emerald.png"
+    },
+    {
+      "id": "diamond",
+      "itemId": "diamond",
+      "name": {
+        "id": "Diamond",
+        "en": "Diamond"
+      },
+      "hex": "#46D3C2",
+      "icon": "/wiki/assets/items/vanilla/diamond.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/diamond.png"
+    },
+    {
+      "id": "netherite",
+      "itemId": "netherite_ingot",
+      "name": {
+        "id": "Netherite Ingot",
+        "en": "Netherite Ingot"
+      },
+      "hex": "#5F555F",
+      "icon": "/wiki/assets/items/vanilla/netherite_ingot.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/netherite.png"
+    },
+    {
+      "id": "redstone",
+      "itemId": "redstone",
+      "name": {
+        "id": "Redstone Dust",
+        "en": "Redstone Dust"
+      },
+      "hex": "#F62A2A",
+      "icon": "/wiki/assets/items/vanilla/redstone.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/redstone.png"
+    },
+    {
+      "id": "amethyst",
+      "itemId": "amethyst_shard",
+      "name": {
+        "id": "Amethyst Shard",
+        "en": "Amethyst Shard"
+      },
+      "hex": "#B38EF3",
+      "icon": "/wiki/assets/items/vanilla/amethyst_shard.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/amethyst.png"
+    },
+    {
+      "id": "quartz",
+      "itemId": "quartz",
+      "name": {
+        "id": "Nether Quartz",
+        "en": "Nether Quartz"
+      },
+      "hex": "#E3DBC4",
+      "icon": "/wiki/assets/items/vanilla/quartz.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/quartz.png"
+    },
+    {
+      "id": "resin",
+      "itemId": "resin_brick",
+      "name": {
+        "id": "Resin Brick",
+        "en": "Resin Brick"
+      },
+      "hex": "#F48224",
+      "icon": "/wiki/assets/items/vanilla/resin_brick.png",
+      "palettePath": "/wiki/assets/tool-trims/palettes/resin.png"
+    }
+  ],
+  "tools": [
+    {
+      "id": "wooden_sword",
+      "name": {
+        "id": "Wooden Sword (Pedang Kayu)",
+        "en": "Wooden Sword"
+      },
+      "group": "sword",
+      "tier": "wooden",
+      "icon": "/wiki/assets/items/vanilla/wooden_sword.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_sword_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_sword_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_sword_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_sword_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_sword_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_sword_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_sword_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_sword_frost.png"
+        }
+      }
+    },
+    {
+      "id": "stone_sword",
+      "name": {
+        "id": "Stone Sword (Pedang Batu)",
+        "en": "Stone Sword"
+      },
+      "group": "sword",
+      "tier": "stone",
+      "icon": "/wiki/assets/items/vanilla/stone_sword.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/stone_sword_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_sword_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/stone_sword_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_sword_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/stone_sword_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_sword_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/stone_sword_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_sword_frost.png"
+        }
+      }
+    },
+    {
+      "id": "copper_sword",
+      "name": {
+        "id": "Copper Sword (Pedang Tembaga)",
+        "en": "Copper Sword"
+      },
+      "group": "sword",
+      "tier": "copper",
+      "icon": "/wiki/assets/items/vanilla/copper_sword.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/copper_sword_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_sword_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/copper_sword_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_sword_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/copper_sword_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_sword_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/copper_sword_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_sword_frost.png"
+        }
+      }
+    },
+    {
+      "id": "iron_sword",
+      "name": {
+        "id": "Iron Sword (Pedang Besi)",
+        "en": "Iron Sword"
+      },
+      "group": "sword",
+      "tier": "iron",
+      "icon": "/wiki/assets/items/vanilla/iron_sword.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/iron_sword_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_sword_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/iron_sword_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_sword_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/iron_sword_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_sword_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/iron_sword_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_sword_frost.png"
+        }
+      }
+    },
+    {
+      "id": "golden_sword",
+      "name": {
+        "id": "Golden Sword (Pedang Emas)",
+        "en": "Golden Sword"
+      },
+      "group": "sword",
+      "tier": "golden",
+      "icon": "/wiki/assets/items/vanilla/golden_sword.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/golden_sword_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_sword_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/golden_sword_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_sword_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/golden_sword_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_sword_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/golden_sword_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_sword_frost.png"
+        }
+      }
+    },
+    {
+      "id": "diamond_sword",
+      "name": {
+        "id": "Diamond Sword (Pedang Berlian)",
+        "en": "Diamond Sword"
+      },
+      "group": "sword",
+      "tier": "diamond",
+      "icon": "/wiki/assets/items/vanilla/diamond_sword.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_sword_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_sword_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_sword_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_sword_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_sword_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_sword_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_sword_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_sword_frost.png"
+        }
+      }
+    },
+    {
+      "id": "netherite_sword",
+      "name": {
+        "id": "Netherite Sword (Pedang Netherite)",
+        "en": "Netherite Sword"
+      },
+      "group": "sword",
+      "tier": "netherite",
+      "icon": "/wiki/assets/items/vanilla/netherite_sword.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_sword_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_sword_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_sword_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_sword_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_sword_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_sword_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_sword_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_sword_frost.png"
+        }
+      }
+    },
+    {
+      "id": "wooden_pickaxe",
+      "name": {
+        "id": "Wooden Pickaxe (Beliung Kayu)",
+        "en": "Wooden Pickaxe"
+      },
+      "group": "pickaxe",
+      "tier": "wooden",
+      "icon": "/wiki/assets/items/vanilla/wooden_pickaxe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_pickaxe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_pickaxe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_pickaxe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_pickaxe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_pickaxe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_pickaxe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_pickaxe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_pickaxe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "stone_pickaxe",
+      "name": {
+        "id": "Stone Pickaxe (Beliung Batu)",
+        "en": "Stone Pickaxe"
+      },
+      "group": "pickaxe",
+      "tier": "stone",
+      "icon": "/wiki/assets/items/vanilla/stone_pickaxe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/stone_pickaxe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_pickaxe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/stone_pickaxe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_pickaxe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/stone_pickaxe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_pickaxe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/stone_pickaxe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_pickaxe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "copper_pickaxe",
+      "name": {
+        "id": "Copper Pickaxe (Beliung Tembaga)",
+        "en": "Copper Pickaxe"
+      },
+      "group": "pickaxe",
+      "tier": "copper",
+      "icon": "/wiki/assets/items/vanilla/copper_pickaxe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/copper_pickaxe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_pickaxe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/copper_pickaxe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_pickaxe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/copper_pickaxe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_pickaxe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/copper_pickaxe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_pickaxe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "iron_pickaxe",
+      "name": {
+        "id": "Iron Pickaxe (Beliung Besi)",
+        "en": "Iron Pickaxe"
+      },
+      "group": "pickaxe",
+      "tier": "iron",
+      "icon": "/wiki/assets/items/vanilla/iron_pickaxe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/iron_pickaxe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_pickaxe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/iron_pickaxe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_pickaxe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/iron_pickaxe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_pickaxe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/iron_pickaxe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_pickaxe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "golden_pickaxe",
+      "name": {
+        "id": "Golden Pickaxe (Beliung Emas)",
+        "en": "Golden Pickaxe"
+      },
+      "group": "pickaxe",
+      "tier": "golden",
+      "icon": "/wiki/assets/items/vanilla/golden_pickaxe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/golden_pickaxe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_pickaxe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/golden_pickaxe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_pickaxe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/golden_pickaxe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_pickaxe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/golden_pickaxe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_pickaxe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "diamond_pickaxe",
+      "name": {
+        "id": "Diamond Pickaxe (Beliung Berlian)",
+        "en": "Diamond Pickaxe"
+      },
+      "group": "pickaxe",
+      "tier": "diamond",
+      "icon": "/wiki/assets/items/vanilla/diamond_pickaxe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_pickaxe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_pickaxe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_pickaxe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_pickaxe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_pickaxe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_pickaxe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_pickaxe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_pickaxe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "netherite_pickaxe",
+      "name": {
+        "id": "Netherite Pickaxe (Beliung Netherite)",
+        "en": "Netherite Pickaxe"
+      },
+      "group": "pickaxe",
+      "tier": "netherite",
+      "icon": "/wiki/assets/items/vanilla/netherite_pickaxe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_pickaxe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_pickaxe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_pickaxe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_pickaxe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_pickaxe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_pickaxe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_pickaxe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_pickaxe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "wooden_axe",
+      "name": {
+        "id": "Wooden Axe (Kapak Kayu)",
+        "en": "Wooden Axe"
+      },
+      "group": "axe",
+      "tier": "wooden",
+      "icon": "/wiki/assets/items/vanilla/wooden_axe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_axe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_axe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_axe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_axe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_axe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_axe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_axe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_axe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "stone_axe",
+      "name": {
+        "id": "Stone Axe (Kapak Batu)",
+        "en": "Stone Axe"
+      },
+      "group": "axe",
+      "tier": "stone",
+      "icon": "/wiki/assets/items/vanilla/stone_axe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/stone_axe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_axe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/stone_axe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_axe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/stone_axe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_axe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/stone_axe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_axe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "copper_axe",
+      "name": {
+        "id": "Copper Axe (Kapak Tembaga)",
+        "en": "Copper Axe"
+      },
+      "group": "axe",
+      "tier": "copper",
+      "icon": "/wiki/assets/items/vanilla/copper_axe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/copper_axe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_axe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/copper_axe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_axe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/copper_axe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_axe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/copper_axe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_axe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "iron_axe",
+      "name": {
+        "id": "Iron Axe (Kapak Besi)",
+        "en": "Iron Axe"
+      },
+      "group": "axe",
+      "tier": "iron",
+      "icon": "/wiki/assets/items/vanilla/iron_axe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/iron_axe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_axe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/iron_axe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_axe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/iron_axe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_axe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/iron_axe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_axe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "golden_axe",
+      "name": {
+        "id": "Golden Axe (Kapak Emas)",
+        "en": "Golden Axe"
+      },
+      "group": "axe",
+      "tier": "golden",
+      "icon": "/wiki/assets/items/vanilla/golden_axe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/golden_axe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_axe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/golden_axe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_axe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/golden_axe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_axe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/golden_axe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_axe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "diamond_axe",
+      "name": {
+        "id": "Diamond Axe (Kapak Berlian)",
+        "en": "Diamond Axe"
+      },
+      "group": "axe",
+      "tier": "diamond",
+      "icon": "/wiki/assets/items/vanilla/diamond_axe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_axe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_axe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_axe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_axe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_axe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_axe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_axe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_axe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "netherite_axe",
+      "name": {
+        "id": "Netherite Axe (Kapak Netherite)",
+        "en": "Netherite Axe"
+      },
+      "group": "axe",
+      "tier": "netherite",
+      "icon": "/wiki/assets/items/vanilla/netherite_axe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_axe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_axe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_axe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_axe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_axe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_axe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_axe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_axe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "wooden_shovel",
+      "name": {
+        "id": "Wooden Shovel (Sekop Kayu)",
+        "en": "Wooden Shovel"
+      },
+      "group": "shovel",
+      "tier": "wooden",
+      "icon": "/wiki/assets/items/vanilla/wooden_shovel.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_shovel_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_shovel_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_shovel_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_shovel_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_shovel_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_shovel_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_shovel_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_shovel_frost.png"
+        }
+      }
+    },
+    {
+      "id": "stone_shovel",
+      "name": {
+        "id": "Stone Shovel (Sekop Batu)",
+        "en": "Stone Shovel"
+      },
+      "group": "shovel",
+      "tier": "stone",
+      "icon": "/wiki/assets/items/vanilla/stone_shovel.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/stone_shovel_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_shovel_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/stone_shovel_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_shovel_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/stone_shovel_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_shovel_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/stone_shovel_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_shovel_frost.png"
+        }
+      }
+    },
+    {
+      "id": "copper_shovel",
+      "name": {
+        "id": "Copper Shovel (Sekop Tembaga)",
+        "en": "Copper Shovel"
+      },
+      "group": "shovel",
+      "tier": "copper",
+      "icon": "/wiki/assets/items/vanilla/copper_shovel.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/copper_shovel_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_shovel_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/copper_shovel_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_shovel_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/copper_shovel_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_shovel_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/copper_shovel_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_shovel_frost.png"
+        }
+      }
+    },
+    {
+      "id": "iron_shovel",
+      "name": {
+        "id": "Iron Shovel (Sekop Besi)",
+        "en": "Iron Shovel"
+      },
+      "group": "shovel",
+      "tier": "iron",
+      "icon": "/wiki/assets/items/vanilla/iron_shovel.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/iron_shovel_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_shovel_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/iron_shovel_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_shovel_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/iron_shovel_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_shovel_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/iron_shovel_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_shovel_frost.png"
+        }
+      }
+    },
+    {
+      "id": "golden_shovel",
+      "name": {
+        "id": "Golden Shovel (Sekop Emas)",
+        "en": "Golden Shovel"
+      },
+      "group": "shovel",
+      "tier": "golden",
+      "icon": "/wiki/assets/items/vanilla/golden_shovel.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/golden_shovel_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_shovel_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/golden_shovel_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_shovel_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/golden_shovel_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_shovel_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/golden_shovel_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_shovel_frost.png"
+        }
+      }
+    },
+    {
+      "id": "diamond_shovel",
+      "name": {
+        "id": "Diamond Shovel (Sekop Berlian)",
+        "en": "Diamond Shovel"
+      },
+      "group": "shovel",
+      "tier": "diamond",
+      "icon": "/wiki/assets/items/vanilla/diamond_shovel.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_shovel_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_shovel_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_shovel_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_shovel_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_shovel_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_shovel_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_shovel_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_shovel_frost.png"
+        }
+      }
+    },
+    {
+      "id": "netherite_shovel",
+      "name": {
+        "id": "Netherite Shovel (Sekop Netherite)",
+        "en": "Netherite Shovel"
+      },
+      "group": "shovel",
+      "tier": "netherite",
+      "icon": "/wiki/assets/items/vanilla/netherite_shovel.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_shovel_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_shovel_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_shovel_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_shovel_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_shovel_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_shovel_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_shovel_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_shovel_frost.png"
+        }
+      }
+    },
+    {
+      "id": "wooden_hoe",
+      "name": {
+        "id": "Wooden Hoe (Cangkul Kayu)",
+        "en": "Wooden Hoe"
+      },
+      "group": "hoe",
+      "tier": "wooden",
+      "icon": "/wiki/assets/items/vanilla/wooden_hoe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_hoe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_hoe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_hoe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_hoe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_hoe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_hoe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_hoe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_hoe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "stone_hoe",
+      "name": {
+        "id": "Stone Hoe (Cangkul Batu)",
+        "en": "Stone Hoe"
+      },
+      "group": "hoe",
+      "tier": "stone",
+      "icon": "/wiki/assets/items/vanilla/stone_hoe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/stone_hoe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_hoe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/stone_hoe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_hoe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/stone_hoe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_hoe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/stone_hoe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_hoe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "copper_hoe",
+      "name": {
+        "id": "Copper Hoe (Cangkul Tembaga)",
+        "en": "Copper Hoe"
+      },
+      "group": "hoe",
+      "tier": "copper",
+      "icon": "/wiki/assets/items/vanilla/copper_hoe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/copper_hoe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_hoe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/copper_hoe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_hoe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/copper_hoe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_hoe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/copper_hoe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_hoe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "iron_hoe",
+      "name": {
+        "id": "Iron Hoe (Cangkul Besi)",
+        "en": "Iron Hoe"
+      },
+      "group": "hoe",
+      "tier": "iron",
+      "icon": "/wiki/assets/items/vanilla/iron_hoe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/iron_hoe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_hoe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/iron_hoe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_hoe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/iron_hoe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_hoe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/iron_hoe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_hoe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "golden_hoe",
+      "name": {
+        "id": "Golden Hoe (Cangkul Emas)",
+        "en": "Golden Hoe"
+      },
+      "group": "hoe",
+      "tier": "golden",
+      "icon": "/wiki/assets/items/vanilla/golden_hoe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/golden_hoe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_hoe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/golden_hoe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_hoe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/golden_hoe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_hoe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/golden_hoe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_hoe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "diamond_hoe",
+      "name": {
+        "id": "Diamond Hoe (Cangkul Berlian)",
+        "en": "Diamond Hoe"
+      },
+      "group": "hoe",
+      "tier": "diamond",
+      "icon": "/wiki/assets/items/vanilla/diamond_hoe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_hoe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_hoe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_hoe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_hoe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_hoe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_hoe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_hoe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_hoe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "netherite_hoe",
+      "name": {
+        "id": "Netherite Hoe (Cangkul Netherite)",
+        "en": "Netherite Hoe"
+      },
+      "group": "hoe",
+      "tier": "netherite",
+      "icon": "/wiki/assets/items/vanilla/netherite_hoe.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_hoe_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_hoe_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_hoe_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_hoe_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_hoe_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_hoe_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_hoe_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_hoe_frost.png"
+        }
+      }
+    },
+    {
+      "id": "wooden_spear",
+      "name": {
+        "id": "Wooden Spear (Tombak Kayu)",
+        "en": "Wooden Spear"
+      },
+      "group": "spear",
+      "tier": "wooden",
+      "icon": "/wiki/assets/items/vanilla/wooden_spear.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_spear_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_spear_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_spear_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_spear_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_spear_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_spear_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/wooden_spear_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/wooden_spear_frost.png"
+        }
+      }
+    },
+    {
+      "id": "stone_spear",
+      "name": {
+        "id": "Stone Spear (Tombak Batu)",
+        "en": "Stone Spear"
+      },
+      "group": "spear",
+      "tier": "stone",
+      "icon": "/wiki/assets/items/vanilla/stone_spear.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/stone_spear_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_spear_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/stone_spear_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_spear_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/stone_spear_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_spear_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/stone_spear_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/stone_spear_frost.png"
+        }
+      }
+    },
+    {
+      "id": "copper_spear",
+      "name": {
+        "id": "Copper Spear (Tombak Tembaga)",
+        "en": "Copper Spear"
+      },
+      "group": "spear",
+      "tier": "copper",
+      "icon": "/wiki/assets/items/vanilla/copper_spear.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/copper_spear_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_spear_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/copper_spear_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_spear_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/copper_spear_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_spear_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/copper_spear_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/copper_spear_frost.png"
+        }
+      }
+    },
+    {
+      "id": "iron_spear",
+      "name": {
+        "id": "Iron Spear (Tombak Besi)",
+        "en": "Iron Spear"
+      },
+      "group": "spear",
+      "tier": "iron",
+      "icon": "/wiki/assets/items/vanilla/iron_spear.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/iron_spear_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_spear_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/iron_spear_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_spear_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/iron_spear_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_spear_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/iron_spear_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/iron_spear_frost.png"
+        }
+      }
+    },
+    {
+      "id": "golden_spear",
+      "name": {
+        "id": "Golden Spear (Tombak Emas)",
+        "en": "Golden Spear"
+      },
+      "group": "spear",
+      "tier": "golden",
+      "icon": "/wiki/assets/items/vanilla/golden_spear.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/golden_spear_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_spear_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/golden_spear_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_spear_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/golden_spear_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_spear_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/golden_spear_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/golden_spear_frost.png"
+        }
+      }
+    },
+    {
+      "id": "diamond_spear",
+      "name": {
+        "id": "Diamond Spear (Tombak Berlian)",
+        "en": "Diamond Spear"
+      },
+      "group": "spear",
+      "tier": "diamond",
+      "icon": "/wiki/assets/items/vanilla/diamond_spear.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_spear_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_spear_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_spear_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_spear_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_spear_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_spear_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/diamond_spear_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/diamond_spear_frost.png"
+        }
+      }
+    },
+    {
+      "id": "netherite_spear",
+      "name": {
+        "id": "Netherite Spear (Tombak Netherite)",
+        "en": "Netherite Spear"
+      },
+      "group": "spear",
+      "tier": "netherite",
+      "icon": "/wiki/assets/items/vanilla/netherite_spear.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_spear_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_spear_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_spear_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_spear_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_spear_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_spear_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/netherite_spear_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/netherite_spear_frost.png"
+        }
+      }
+    },
+    {
+      "id": "bow",
+      "name": {
+        "id": "Bow (Busur)",
+        "en": "Bow"
+      },
+      "group": "ranged",
+      "tier": "special",
+      "icon": "/wiki/assets/items/vanilla/bow.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/bow_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/bow_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/bow_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/bow_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/bow_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/bow_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/bow_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/bow_frost.png"
+        }
+      }
+    },
+    {
+      "id": "crossbow",
+      "name": {
+        "id": "Crossbow (Panah Silang)",
+        "en": "Crossbow"
+      },
+      "group": "ranged",
+      "tier": "special",
+      "icon": "/wiki/assets/items/vanilla/crossbow_standby.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/crossbow_standby_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/crossbow_standby_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/crossbow_standby_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/crossbow_standby_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_frost.png"
+        }
+      },
+      "states": [
+        {
+          "id": "standby",
+          "label": {
+            "id": "Siaga",
+            "en": "Standby"
+          },
+          "icon": "/wiki/assets/items/vanilla/crossbow_standby.png",
+          "templates": {
+            "linear": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_standby_linear.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_linear.png"
+            },
+            "tracks": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_standby_tracks.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_tracks.png"
+            },
+            "charge": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_standby_charge.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_charge.png"
+            },
+            "frost": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_standby_frost.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_standby_frost.png"
+            }
+          }
+        },
+        {
+          "id": "arrow",
+          "label": {
+            "id": "Terisi Panah",
+            "en": "Arrow Loaded"
+          },
+          "icon": "/wiki/assets/items/vanilla/crossbow_arrow.png",
+          "templates": {
+            "linear": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_arrow_linear.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_arrow_linear.png"
+            },
+            "tracks": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_arrow_tracks.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_arrow_tracks.png"
+            },
+            "charge": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_arrow_charge.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_arrow_charge.png"
+            },
+            "frost": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_arrow_frost.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_arrow_frost.png"
+            }
+          }
+        },
+        {
+          "id": "firework",
+          "label": {
+            "id": "Terisi Kembang Api",
+            "en": "Firework Loaded"
+          },
+          "icon": "/wiki/assets/items/vanilla/crossbow_firework.png",
+          "templates": {
+            "linear": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_firework_linear.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_firework_linear.png"
+            },
+            "tracks": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_firework_tracks.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_firework_tracks.png"
+            },
+            "charge": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_firework_charge.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_firework_charge.png"
+            },
+            "frost": {
+              "base": "/wiki/assets/tool-trims/bases/crossbow_firework_frost.png",
+              "overlay": "/wiki/assets/tool-trims/overlays/crossbow_firework_frost.png"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mace",
+      "name": {
+        "id": "Mace (Gada)",
+        "en": "Mace"
+      },
+      "group": "ranged",
+      "tier": "special",
+      "icon": "/wiki/assets/items/vanilla/mace.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/mace_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/mace_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/mace_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/mace_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/mace_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/mace_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/mace_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/mace_frost.png"
+        }
+      }
+    },
+    {
+      "id": "trident",
+      "name": {
+        "id": "Trident (Trisula)",
+        "en": "Trident"
+      },
+      "group": "ranged",
+      "tier": "special",
+      "icon": "/wiki/assets/items/vanilla/trident.png",
+      "templates": {
+        "linear": {
+          "base": "/wiki/assets/tool-trims/bases/trident_linear.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/trident_linear.png"
+        },
+        "tracks": {
+          "base": "/wiki/assets/tool-trims/bases/trident_tracks.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/trident_tracks.png"
+        },
+        "charge": {
+          "base": "/wiki/assets/tool-trims/bases/trident_charge.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/trident_charge.png"
+        },
+        "frost": {
+          "base": "/wiki/assets/tool-trims/bases/trident_frost.png",
+          "overlay": "/wiki/assets/tool-trims/overlays/trident_frost.png"
+        }
+      }
+    }
+  ],
+  "duplicationRecipes": [
+    {
+      "id": "dup_linear_template",
+      "templateId": "linear",
+      "title": {
+        "id": "Duplikasi Linear Tool Trim",
+        "en": "Duplicate Linear Tool Trim"
+      },
+      "badgeLabel": {
+        "id": "Duplikasi 2× Template",
+        "en": "2× Template Duplication"
+      },
+      "badgeTone": "neutral",
+      "resultIcon": "/wiki/assets/tool-trims/templates/linear_template.png",
+      "resultLabel": {
+        "id": "Linear Tool Trim",
+        "en": "Linear Tool Trim"
+      },
+      "resultAmount": 2,
+      "recipe": {
+        "id": "dup_linear_template",
+        "resultId": "tooltrims:linear_template",
+        "allowNetherite": false,
+        "grid": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:linear_template",
+            "id": "linear_template",
+            "label": "Linear Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/linear_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "TERRACOTTA",
+            "id": "terracotta",
+            "label": "Terracotta",
+            "icon": "/wiki/assets/items/vanilla/terracotta.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totals": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 7,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:linear_template",
+            "id": "linear_template",
+            "label": "Linear Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/linear_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "TERRACOTTA",
+            "id": "terracotta",
+            "label": "Terracotta",
+            "icon": "/wiki/assets/items/vanilla/terracotta.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totalItemCount": 9
+      }
+    },
+    {
+      "id": "dup_tracks_template",
+      "templateId": "tracks",
+      "title": {
+        "id": "Duplikasi Tracks Tool Trim",
+        "en": "Duplicate Tracks Tool Trim"
+      },
+      "badgeLabel": {
+        "id": "Duplikasi 2× Template",
+        "en": "2× Template Duplication"
+      },
+      "badgeTone": "neutral",
+      "resultIcon": "/wiki/assets/tool-trims/templates/tracks_template.png",
+      "resultLabel": {
+        "id": "Tracks Tool Trim",
+        "en": "Tracks Tool Trim"
+      },
+      "resultAmount": 2,
+      "recipe": {
+        "id": "dup_tracks_template",
+        "resultId": "tooltrims:tracks_template",
+        "allowNetherite": false,
+        "grid": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:tracks_template",
+            "id": "tracks_template",
+            "label": "Tracks Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/tracks_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "COBBLESTONE",
+            "id": "cobblestone",
+            "label": "Cobblestone",
+            "icon": "/wiki/assets/items/vanilla/cobblestone.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totals": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 7,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:tracks_template",
+            "id": "tracks_template",
+            "label": "Tracks Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/tracks_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "COBBLESTONE",
+            "id": "cobblestone",
+            "label": "Cobblestone",
+            "icon": "/wiki/assets/items/vanilla/cobblestone.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totalItemCount": 9
+      }
+    },
+    {
+      "id": "dup_charge_template",
+      "templateId": "charge",
+      "title": {
+        "id": "Duplikasi Charge Tool Trim",
+        "en": "Duplicate Charge Tool Trim"
+      },
+      "badgeLabel": {
+        "id": "Duplikasi 2× Template",
+        "en": "2× Template Duplication"
+      },
+      "badgeTone": "neutral",
+      "resultIcon": "/wiki/assets/tool-trims/templates/charge_template.png",
+      "resultLabel": {
+        "id": "Charge Tool Trim",
+        "en": "Charge Tool Trim"
+      },
+      "resultAmount": 2,
+      "recipe": {
+        "id": "dup_charge_template",
+        "resultId": "tooltrims:charge_template",
+        "allowNetherite": false,
+        "grid": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:charge_template",
+            "id": "charge_template",
+            "label": "Charge Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/charge_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "COBBLED_DEEPSLATE",
+            "id": "cobbled_deepslate",
+            "label": "Cobbled Deepslate",
+            "icon": "/wiki/assets/items/vanilla/cobbled_deepslate.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totals": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 7,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:charge_template",
+            "id": "charge_template",
+            "label": "Charge Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/charge_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "COBBLED_DEEPSLATE",
+            "id": "cobbled_deepslate",
+            "label": "Cobbled Deepslate",
+            "icon": "/wiki/assets/items/vanilla/cobbled_deepslate.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totalItemCount": 9
+      }
+    },
+    {
+      "id": "dup_frost_template",
+      "templateId": "frost",
+      "title": {
+        "id": "Duplikasi Frost Tool Trim",
+        "en": "Duplicate Frost Tool Trim"
+      },
+      "badgeLabel": {
+        "id": "Duplikasi 2× Template",
+        "en": "2× Template Duplication"
+      },
+      "badgeTone": "neutral",
+      "resultIcon": "/wiki/assets/tool-trims/templates/frost_template.png",
+      "resultLabel": {
+        "id": "Frost Tool Trim",
+        "en": "Frost Tool Trim"
+      },
+      "resultAmount": 2,
+      "recipe": {
+        "id": "dup_frost_template",
+        "resultId": "tooltrims:frost_template",
+        "allowNetherite": false,
+        "grid": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:frost_template",
+            "id": "frost_template",
+            "label": "Frost Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/frost_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "SNOW_BLOCK",
+            "id": "snow_block",
+            "label": "Snow Block",
+            "icon": "/wiki/assets/items/vanilla/snow_block.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          },
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totals": [
+          {
+            "rawId": "DIAMOND",
+            "id": "diamond",
+            "label": "Diamond",
+            "icon": "/wiki/assets/items/vanilla/diamond.png",
+            "amount": 7,
+            "isCustom": false
+          },
+          {
+            "rawId": "tooltrims:frost_template",
+            "id": "frost_template",
+            "label": "Frost Tool Trim",
+            "icon": "/wiki/assets/tool-trims/templates/frost_template.png",
+            "amount": 1,
+            "isCustom": true
+          },
+          {
+            "rawId": "SNOW_BLOCK",
+            "id": "snow_block",
+            "label": "Snow Block",
+            "icon": "/wiki/assets/items/vanilla/snow_block.png",
+            "amount": 1,
+            "isCustom": false
+          }
+        ],
+        "totalItemCount": 9
+      }
+    }
+  ],
+  "dropTables": {
+    "vanillaDefaults": [
+      {
+        "templateId": "linear",
+        "templateName": {
+          "id": "Linear Tool Trim",
+          "en": "Linear Tool Trim"
+        },
+        "sources": [
+          {
+            "structure": {
+              "id": "Trail Ruins",
+              "en": "Trail Ruins"
+            },
+            "chance": "7.6%"
+          },
+          {
+            "structure": {
+              "id": "Mineshaft",
+              "en": "Mineshaft"
+            },
+            "chance": "5.6%"
+          }
+        ]
+      },
+      {
+        "templateId": "tracks",
+        "templateName": {
+          "id": "Tracks Tool Trim",
+          "en": "Tracks Tool Trim"
+        },
+        "sources": [
+          {
+            "structure": {
+              "id": "Pillager Outpost",
+              "en": "Pillager Outpost"
+            },
+            "chance": "37.5%"
+          },
+          {
+            "structure": {
+              "id": "Woodland Mansion",
+              "en": "Woodland Mansion"
+            },
+            "chance": "50%"
+          }
+        ]
+      },
+      {
+        "templateId": "charge",
+        "templateName": {
+          "id": "Charge Tool Trim",
+          "en": "Charge Tool Trim"
+        },
+        "sources": [
+          {
+            "structure": {
+              "id": "Ancient City",
+              "en": "Ancient City"
+            },
+            "chance": "5%"
+          }
+        ]
+      },
+      {
+        "templateId": "frost",
+        "templateName": {
+          "id": "Frost Tool Trim",
+          "en": "Frost Tool Trim"
+        },
+        "sources": [
+          {
+            "structure": {
+              "id": "Igloo",
+              "en": "Igloo"
+            },
+            "chance": "40%"
+          }
+        ]
+      }
+    ],
+    "amorfatiChests": {
+      "enabled": true,
+      "event": "LootGenerateEvent",
+      "antiDoubleDrop": true,
+      "zeroPlayerChests": true,
+      "note": {
+        "id": "Berjalan pada peti struktur alami (termasuk Dungeons & Taverns dan BetterStructures) di chunk lama maupun baru. Anti-double-drop mencegah duplikasi bila loot table asli Tool Trims sudah menjatuhkan template. Peti buatan pemain tidak pernah terpengaruh.",
+        "en": "Runs on natural structure chests (including Dungeons & Taverns and BetterStructures) in both old and new chunks. Anti-double-drop skips rolling if Tool Trims native loot already injected a template. Player-placed chests are never affected."
+      },
+      "entries": [
+        {
+          "templateId": "linear",
+          "chance": "8%",
+          "chanceValue": 0.08,
+          "keywords": [
+            "trail_ruins",
+            "mineshaft",
+            "simple_dungeon",
+            "abandoned",
+            "catacomb",
+            "crypt",
+            "cave"
+          ]
+        },
+        {
+          "templateId": "tracks",
+          "chance": "10%",
+          "chanceValue": 0.1,
+          "keywords": [
+            "pillager",
+            "outpost",
+            "mansion",
+            "stronghold",
+            "bastion",
+            "fortress",
+            "tower",
+            "bandit",
+            "castle"
+          ]
+        },
+        {
+          "templateId": "charge",
+          "chance": "5%",
+          "chanceValue": 0.05,
+          "keywords": [
+            "ancient_city",
+            "deep_dark",
+            "sculk",
+            "trial_chambers",
+            "vault"
+          ]
+        },
+        {
+          "templateId": "frost",
+          "chance": "12%",
+          "chanceValue": 0.12,
+          "keywords": [
+            "igloo",
+            "snow",
+            "ice",
+            "frost",
+            "tundra",
+            "frozen",
+            "taiga"
+          ]
+        }
+      ]
+    },
+    "amorfatiMobs": {
+      "enabled": true,
+      "event": "EntityDeathEvent",
+      "chance": "1.5%",
+      "chanceValue": 0.015,
+      "cooldownSeconds": 180,
+      "nonSpawnerOnly": true,
+      "playerKillOnly": true,
+      "note": {
+        "id": "Hanya aktif dari bunuhan pemain langsung terhadap mob non-spawner dengan cooldown 180 detik per pemain.",
+        "en": "Only triggers on direct player kills of non-spawner mobs with a 180-second per-player cooldown."
+      },
+      "entries": [
+        {
+          "templateId": "charge",
+          "mobs": [
+            "WARDEN"
+          ],
+          "nameKeywords": [
+            "abyssal",
+            "warden"
+          ],
+          "condition": {
+            "id": "Warden atau mob/boss bernama kustom mengandung abyssal / warden.",
+            "en": "Warden or any custom-named mob/boss containing abyssal / warden."
+          }
+        },
+        {
+          "templateId": "tracks",
+          "mobs": [
+            "PILLAGER",
+            "VINDICATOR",
+            "EVOKER",
+            "RAVAGER",
+            "ILLUSIONER"
+          ],
+          "nameKeywords": [],
+          "condition": {
+            "id": "Semua Illager & Ravager non-spawner.",
+            "en": "All non-spawner Illagers and Ravagers."
+          }
+        },
+        {
+          "templateId": "frost",
+          "mobs": [
+            "STRAY",
+            "BREEZE"
+          ],
+          "nameKeywords": [
+            "blue dragon",
+            "frost",
+            "rime",
+            "yeti"
+          ],
+          "biomeKeywords": [
+            "snow",
+            "frozen",
+            "ice"
+          ],
+          "condition": {
+            "id": "Stray, Breeze, nama kustom mengandung blue dragon / frost / rime / yeti, atau Skeleton/Zombie di biome snow / frozen / ice.",
+            "en": "Stray, Breeze, custom names containing blue dragon / frost / rime / yeti, or Skeleton/Zombie in snow / frozen / ice biomes."
+          }
+        },
+        {
+          "templateId": "linear",
+          "mobs": [
+            "CAVE_SPIDER",
+            "HUSK",
+            "SILVERFISH"
+          ],
+          "nameKeywords": [],
+          "biomeKeywords": [
+            "dripstone",
+            "lush"
+          ],
+          "maxYExclusive": 32,
+          "condition": {
+            "id": "Cave Spider, Husk, Silverfish, atau Zombie/Skeleton/Spider di bawah Y < 32 pada biome dripstone / lush.",
+            "en": "Cave Spider, Husk, Silverfish, or Zombie/Skeleton/Spider below Y < 32 in dripstone / lush biomes."
+          }
+        }
+      ]
+    },
+    "amorfatiFishing": {
+      "enabled": true,
+      "event": "PlayerFishEvent (CAUGHT_FISH)",
+      "baseChance": "0.8%",
+      "baseChanceValue": 0.008,
+      "luckBonusPerLevel": "0.4%",
+      "luckBonusValue": 0.004,
+      "maxChance": "3.0%",
+      "maxChanceValue": 0.03,
+      "cooldownSeconds": 300,
+      "compatibleWith": [
+        "Manual",
+        "Bedrock",
+        "Autoreel"
+      ],
+      "note": {
+        "id": "Peluang dihitung dari 0.8% + 0.4% per level Luck of the Sea (maksimum 3.0%), dengan cooldown 300 detik per pemain. Kompatibel dengan mancing manual, Bedrock, dan Autoreel.",
+        "en": "Chance scales at 0.8% + 0.4% per Luck of the Sea level (capped at 3.0%), with a 300-second per-player cooldown. Works with manual fishing, Bedrock, and Autoreel."
+      },
+      "luckTable": [
+        {
+          "level": "0",
+          "chance": "0.8%"
+        },
+        {
+          "level": "1",
+          "chance": "1.2%"
+        },
+        {
+          "level": "2",
+          "chance": "1.6%"
+        },
+        {
+          "level": "3",
+          "chance": "2.0%"
+        },
+        {
+          "level": "4",
+          "chance": "2.4%"
+        },
+        {
+          "level": "5",
+          "chance": "2.8%"
+        },
+        {
+          "level": "6+",
+          "chance": "3.0%"
+        }
+      ],
+      "biomeRouting": [
+        {
+          "templateId": "frost",
+          "biomeKeywords": [
+            "snow",
+            "frozen",
+            "ice",
+            "peaks"
+          ],
+          "priority": 1
+        },
+        {
+          "templateId": "charge",
+          "biomeKeywords": [
+            "deep_dark"
+          ],
+          "priority": 2
+        },
+        {
+          "templateId": "tracks",
+          "biomeKeywords": [
+            "dark_forest",
+            "pale_garden"
+          ],
+          "priority": 3
+        }
+      ],
+      "fallbackWeights": [
+        {
+          "templateId": "linear",
+          "weight": "50%",
+          "weightValue": 0.5
+        },
+        {
+          "templateId": "tracks",
+          "weight": "20%",
+          "weightValue": 0.2
+        },
+        {
+          "templateId": "frost",
+          "weight": "20%",
+          "weightValue": 0.2
+        },
+        {
+          "templateId": "charge",
+          "weight": "10%",
+          "weightValue": 0.1
+        }
+      ]
+    }
+  },
+  "protectedWeapons": {
+    "enabled": true,
+    "safeCmdRange": {
+      "min": 311001,
+      "max": 311044
+    },
+    "allowedItemModelNamespaces": [
+      "minecraft",
+      "tooltrims"
+    ],
+    "warningCooldownSeconds": 5,
+    "summary": {
+      "id": "ToolTrimsModule otomatis memblokir pemasangan Tool Trim pada senjata kustom/3D AMORFATI di Smithing Table agar model 3D, CustomModelData, dan teksturnya tidak terhapus.",
+      "en": "ToolTrimsModule automatically blocks applying Tool Trims to AMORFATI custom/3D weapons at the Smithing Table so their 3D models, CustomModelData, and textures are never stripped."
+    },
+    "categories": [
+      {
+        "id": "relics",
+        "title": {
+          "id": "Relik Mythic & Admin",
+          "en": "Mythic & Admin Relics"
+        },
+        "examples": [
+          "Sword of Godness",
+          "Sword of Abyssal"
+        ]
+      },
+      {
+        "id": "boss-exclusives",
+        "title": {
+          "id": "Boss Exclusives (16 Senjata)",
+          "en": "Boss Exclusives (16 Weapons)"
+        },
+        "examples": [
+          "Voidrend Greatsword",
+          "Witherbone Scythe",
+          "Sculk Resonance Hammer"
+        ]
+      },
+      {
+        "id": "moreswords",
+        "title": {
+          "id": "MoreSwords (64 Senjata)",
+          "en": "MoreSwords (64 Weapons)"
+        },
+        "examples": [
+          "Greataxe",
+          "Greatsword",
+          "Broadsword",
+          "Polearm",
+          "Battle Axe",
+          "Skeleton Axe"
+        ]
+      },
+      {
+        "id": "custom-model",
+        "title": {
+          "id": "Custom item_model / CMD di Luar 311001–311044",
+          "en": "Custom item_model / CMD Outside 311001–311044"
+        },
+        "examples": [
+          "item_model namespace != minecraft / tooltrims",
+          "CustomModelData < 311001 or > 311044"
+        ]
+      }
+    ],
+    "blockedKeywords": [
+      "sword of godness",
+      "sword of abyssal",
+      "greataxe",
+      "greatsword",
+      "broadsword",
+      "polearm",
+      "bludgeon",
+      "cleaver",
+      "battle axe",
+      "greatshovel",
+      "talonshovel",
+      "treacherous",
+      "demonic sword",
+      "dragon sword",
+      "nature sword",
+      "spider sword",
+      "demonslayer",
+      "phantomguard",
+      "gilded phoenix",
+      "gloomsteel",
+      "black iron",
+      "viridian",
+      "azure",
+      "skeleton axe",
+      "iron mace"
+    ]
+  },
+  "advancements": [
+    {
+      "id": "shiny_tools",
+      "icon": "/wiki/assets/items/vanilla/diamond_sword.png",
+      "title": {
+        "id": "Shiny Tools",
+        "en": "Shiny Tools"
+      },
+      "description": {
+        "id": "Buat perkakas atau senjata yang telah dipasang trim di Smithing Table.",
+        "en": "Craft a trimmed tool at a Smithing Table"
+      },
+      "key": "advancements.adventure.shiny_tools"
+    },
+    {
+      "id": "tools_of_all_styles",
+      "icon": "/wiki/assets/tool-trims/templates/tracks_template.png",
+      "title": {
+        "id": "Tools of All Styles",
+        "en": "Tools of All Styles"
+      },
+      "description": {
+        "id": "Pasang keempat Smithing Template Tool Trim setidaknya sekali.",
+        "en": "Apply all tool trim smithing templates at least once"
+      },
+      "key": "advancements.adventure.tools_of_all_styles"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/wiki/assets/tool-trims/gallery/tool-trims-v3-0.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/17f0c7c9b099a6d89a58ab2df1a0f6c011f13c92.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Tool Trims v3.0",
+      "caption": {
+        "id": "Ringkasan resmi Tool Trims v3.0 — sistem trim untuk senjata dan perkakas Minecraft.",
+        "en": "Official Tool Trims v3.0 overview — trimming system for Minecraft weapons and tools."
+      }
+    },
+    {
+      "src": "/wiki/assets/tool-trims/gallery/combinations.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/abf2e6e9e5384ad54e86279d4da4cde5c9313c99.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Combinations",
+      "caption": {
+        "id": "Pratinjau kombinasi warna trim pada berbagai senjata dan perkakas vanilla.",
+        "en": "Preview of trim color combinations across vanilla weapons and tools."
+      }
+    },
+    {
+      "src": "/wiki/assets/tool-trims/gallery/structures.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/8150414aa8b293eb6b2abe28423810c6c2afbb65.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Structures",
+      "caption": {
+        "id": "Struktur vanilla tempat Smithing Template Tool Trims ditemukan secara alami.",
+        "en": "Vanilla structures where Tool Trims Smithing Templates spawn naturally."
+      }
+    },
+    {
+      "src": "/wiki/assets/tool-trims/gallery/recipes.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/38156c8012fa7cda33d882a07c072cc02d858c7b.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Recipes",
+      "caption": {
+        "id": "Ilustrasi resmi resep duplikasi template 3×3 dan aplikasi di Smithing Table.",
+        "en": "Official showcase of 3×3 template duplication and Smithing Table recipes."
+      }
+    },
+    {
+      "src": "/wiki/assets/tool-trims/gallery/advancements.webp",
+      "sourceUrl": "https://cdn.modrinth.com/data/uXeEiQk1/images/9577d5a2c164f9d50b7736f50c24f259f7e9ca26.png",
+      "creditName": "JoeFly (Tool Trims)",
+      "creditUrl": "https://modrinth.com/datapack/tool-trims",
+      "title": "Advancements",
+      "caption": {
+        "id": "Advancement Tool Trims: Shiny Tools dan Tools of All Styles.",
+        "en": "Tool Trims advancements: Shiny Tools and Tools of All Styles."
+      }
+    }
+  ],
+  "crossLinks": [
+    {
+      "label": {
+        "id": "Katalog Custom Items",
+        "en": "Custom Items Catalog"
+      },
+      "to": "/wiki/items"
+    },
+    {
+      "label": {
+        "id": "Panduan Dungeon & Vault",
+        "en": "Dungeons & Vaults Guide"
+      },
+      "to": "/wiki/dungeons"
+    },
+    {
+      "label": {
+        "id": "Daftar Datapack Server",
+        "en": "Server Datapacks List"
+      },
+      "to": "/wiki/datapacks"
+    },
+    {
+      "label": {
+        "id": "Armor 3D & Resep Forge",
+        "en": "3D Armors & Forge Recipes"
+      },
+      "to": "/wiki/armors"
+    }
+  ]
+}

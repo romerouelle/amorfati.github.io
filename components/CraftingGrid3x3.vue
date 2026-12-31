@@ -4,11 +4,9 @@
       <span class="craft-label">{{ title || (isEn ? '3×3 Crafting Recipe' : 'Resep Crafting 3×3') }}</span>
       <span
         class="craft-pill"
-        :class="recipe.allowNetherite ? 'is-netherite' : 'is-overworld'"
+        :class="resolvedBadgeClass"
       >
-        {{ recipe.allowNetherite
-          ? (isEn ? 'Netherite Exception' : 'Pengecualian Netherite')
-          : (isEn ? 'Zero Netherite' : 'Tanpa Netherite') }}
+        {{ resolvedBadgeLabel }}
       </span>
     </div>
 
@@ -57,6 +55,7 @@
           class="pixelated"
         />
         <span v-else class="craft-token text-[0.72rem]">{{ shortToken(recipe.resultId) }}</span>
+        <span v-if="resolvedResultAmount > 1" class="craft-result-qty">×{{ resolvedResultAmount }}</span>
       </div>
     </div>
 
@@ -105,7 +104,29 @@ const props = defineProps<{
   resultLabel?: string
   title?: string
   compact?: boolean
+  badgeLabel?: string
+  badgeTone?: 'overworld' | 'netherite' | 'neutral'
+  resultAmount?: number
 }>()
+
+const resolvedBadgeClass = computed(() => {
+  const tone = props.badgeTone ?? (props.recipe.allowNetherite ? 'netherite' : 'overworld')
+  if (tone === 'netherite') return 'is-netherite'
+  if (tone === 'neutral') return 'is-neutral'
+  return 'is-overworld'
+})
+
+const resolvedBadgeLabel = computed(() => {
+  if (props.badgeLabel) return props.badgeLabel
+  return props.recipe.allowNetherite
+    ? (isEn.value ? 'Netherite Exception' : 'Pengecualian Netherite')
+    : (isEn.value ? 'Zero Netherite' : 'Tanpa Netherite')
+})
+
+const resolvedResultAmount = computed(() => {
+  const n = props.resultAmount
+  return typeof n === 'number' && Number.isFinite(n) && n > 1 ? Math.floor(n) : 1
+})
 
 const normalizedGrid = computed(() => {
   const arr = Array.isArray(props.recipe?.grid) ? props.recipe.grid.slice(0, 9) : []
@@ -192,6 +213,11 @@ function shortToken(raw: string): string {
   color: #fca5a5;
   border-color: rgba(248, 113, 113, 0.45);
   background: rgba(248, 113, 113, 0.12);
+}
+.craft-pill.is-neutral {
+  color: #d8b460;
+  border-color: rgba(201, 162, 75, 0.44);
+  background: rgba(201, 162, 75, 0.1);
 }
 .craft-stage {
   display: flex;
@@ -311,6 +337,7 @@ function shortToken(raw: string): string {
   color: var(--gold-primary);
 }
 .craft-result {
+  position: relative;
   width: 64px;
   height: 64px;
   border-radius: 4px;
@@ -320,6 +347,16 @@ function shortToken(raw: string): string {
   background: radial-gradient(circle, rgba(212, 175, 55, 0.18), #0d1624);
   border: 2px solid rgba(212, 175, 55, 0.65);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+.craft-result-qty {
+  position: absolute;
+  right: 3px;
+  bottom: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fde68a;
+  text-shadow: 0 1px 2px #000, 1px 0 0 #000;
 }
 .craft-summary {
   border-top: 1px solid rgba(212, 175, 55, 0.14);
