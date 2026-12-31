@@ -3,11 +3,11 @@
     "version": "1.0.0",
     "updatedAt": "2026-12-31",
     "serverVersion": "Paper 26.3",
-    "totalDungeons": 45,
+    "totalDungeons": 47,
     "totalDntKeys": 21,
     "mirroredPreviewCount": 84,
     "totalManifestPreviews": 84,
-    "activeCount": 37,
+    "activeCount": 39,
     "lockedPreviewCount": 8
   },
   "dragonRaid": {
@@ -602,7 +602,7 @@
             "id": "5 stage berurutan (300.000 HP/stage), Boss Bar 5-warna cyan → indigo → void ungu, kebal Peerless (Sword of Abyssal) & cheese damage.",
             "en": "5 sequential stages (300,000 HP/stage), 5-color cyan → indigo → void plum boss bar, immune to Peerless (Sword of Abyssal) & cheese damage."
           },
-          "mobsLink": "/wiki/mobs#ender-dragon-apex"
+          "mobsLink": "/wiki/mobs#mob-ender-dragon-apex"
         },
         {
           "name": "End Crystals (Arena Anchors)",
@@ -717,7 +717,7 @@
             "id": "Profil Mob Ender Dragon",
             "en": "Ender Dragon Mob Profile"
           },
-          "to": "/wiki/mobs#ender-dragon-apex"
+          "to": "/wiki/mobs#mob-ender-dragon-apex"
         }
       ]
     },
@@ -1071,7 +1071,7 @@
             "id": "Elder Guardian berpeluang 25% menjatuhkan Abyssal Prism Trident; waspadai Mining Fatigue III.",
             "en": "Elder Guardian has a 25% chance to drop Abyssal Prism Trident; beware Mining Fatigue III."
           },
-          "mobsLink": "/wiki/mobs#priority-hierarchy"
+          "mobsLink": "/wiki/mobs#rule-priority-hierarchy"
         }
       ],
       "vaultAndKeys": {
@@ -2623,7 +2623,7 @@
             "id": "Armor 24, Toughness 16, hit masuk cap 1.170, melee cap 190, sonic cap 155, 175k–250k MMR, drop 25% Sculk Resonance Hammer.",
             "en": "Armor 24, Toughness 16, 1,170 incoming cap, 190 melee cap, 155 sonic cap, 175k–250k MMR, 25% Sculk Resonance Hammer drop."
           },
-          "mobsLink": "/wiki/mobs#warden-apex"
+          "mobsLink": "/wiki/mobs#mob-warden-apex"
         }
       ],
       "vaultAndKeys": {
@@ -2667,7 +2667,7 @@
             "id": "Profil Warden Apex",
             "en": "Warden Apex Profile"
           },
-          "to": "/wiki/mobs#warden-apex"
+          "to": "/wiki/mobs#mob-warden-apex"
         }
       ]
     },
@@ -2966,7 +2966,7 @@
             "id": "Armor 26, Toughness 16, hit masuk cap 3.275, dmg 85–240, reward $850k + 50 Lv + 500k MMR, drop 25% Mortician's Soul Lantern.",
             "en": "Armor 26, Toughness 16, 3,275 incoming cap, 85–240 dmg, $850k + 50 Lv + 500k MMR reward, 25% Mortician's Soul Lantern drop."
           },
-          "mobsLink": "/wiki/mobs#shrine-flagship-boss"
+          "mobsLink": "/wiki/mobs#mob-shrine-flagship-boss"
         }
       ],
       "vaultAndKeys": {
@@ -3017,7 +3017,7 @@
             "id": "Profil Flagship Shrine Boss",
             "en": "Flagship Shrine Boss Profile"
           },
-          "to": "/wiki/mobs#shrine-flagship-boss"
+          "to": "/wiki/mobs#mob-shrine-flagship-boss"
         }
       ]
     },
@@ -3066,7 +3066,7 @@
             "id": "Armor 26, Toughness 16, hit masuk cap 3.275, MMR 300k–425k, drop 25% Shrinekeeper's Relic Blade.",
             "en": "Armor 26, Toughness 16, 3,275 incoming cap, 300k–425k MMR, 25% Shrinekeeper's Relic Blade drop."
           },
-          "mobsLink": "/wiki/mobs#shrine-50-minibosses"
+          "mobsLink": "/wiki/mobs#mob-shrine-50-minibosses"
         }
       ],
       "vaultAndKeys": {
@@ -3110,7 +3110,7 @@
             "id": "Profil 50 Shrine Minibosses",
             "en": "50 Shrine Minibosses Profile"
           },
-          "to": "/wiki/mobs#shrine-50-minibosses"
+          "to": "/wiki/mobs#mob-shrine-50-minibosses"
         }
       ]
     },
@@ -3167,7 +3167,7 @@
             "id": "Drop 25% Broodmother Fang Bow (Venom Volley fan arrows).",
             "en": "25% drop chance for Broodmother Fang Bow (Venom Volley fan arrows)."
           },
-          "mobsLink": "/wiki/mobs#modular-flesh-egg"
+          "mobsLink": "/wiki/mobs#mob-modular-flesh-egg"
         },
         {
           "name": "Named Pack Bosses (Skeleton King / Tommy)",
@@ -3176,7 +3176,7 @@
             "id": "Drop 25% Gravecrown Executioner (+50% DMG vs <40% HP).",
             "en": "25% drop chance for Gravecrown Executioner (+50% DMG vs <40% HP)."
           },
-          "mobsLink": "/wiki/mobs#world-pack-bosses"
+          "mobsLink": "/wiki/mobs#mob-world-pack-bosses"
         }
       ],
       "vaultAndKeys": {
@@ -3227,7 +3227,7 @@
             "id": "Profil Flesh Egg (P1–P3)",
             "en": "Flesh Egg Profile (P1–P3)"
           },
-          "to": "/wiki/mobs#modular-flesh-egg"
+          "to": "/wiki/mobs#mob-modular-flesh-egg"
         }
       ]
     },
@@ -3615,7 +3615,7 @@
             "id": "Bagian dari pool boss paket bernama — drop 25% Gravecrown Executioner.",
             "en": "Part of the named pack boss roster — 25% drop chance for Gravecrown Executioner."
           },
-          "mobsLink": "/wiki/mobs#world-pack-bosses"
+          "mobsLink": "/wiki/mobs#mob-world-pack-bosses"
         }
       ],
       "vaultAndKeys": {
@@ -3657,7 +3657,7 @@
             "id": "Profil Named Pack Bosses",
             "en": "Named Pack Bosses Profile"
           },
-          "to": "/wiki/mobs#world-pack-bosses"
+          "to": "/wiki/mobs#mob-world-pack-bosses"
         }
       ]
     },
@@ -4989,6 +4989,195 @@
             "en": "Warping Witherblade"
           },
           "to": "/wiki/items#item-inc_warping_witherblade"
+        }
+      ]
+    },
+    {
+      "slug": "abandoned-tower",
+      "name": {
+        "id": "Abandoned Tower (Incendium)",
+        "en": "Abandoned Tower (Incendium)"
+      },
+      "sourcePack": "Incendium",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://wiki.catter.dev/",
+      "dimension": "nether",
+      "difficulty": "MEDIUM",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/incendium/warped-and-inverted-forest.webp",
+          "caption": {
+            "id": "Galeri resmi Incendium — pratinjau pack Nether (Abandoned Tower) — Warped and Inverted Forest",
+            "en": "Official Incendium gallery — Nether pack preview (Abandoned Tower) — Warped and Inverted Forest"
+          },
+          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/8fe702b851547f8a0a3faeea46f0a4e7f8d65503.png"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Nether Wastes & bioma hutan Incendium (The Nether)",
+          "en": "Nether Wastes & Incendium forest biomes (The Nether)"
+        },
+        "yRange": "Y 32 – 105",
+        "chunkPolicy": {
+          "id": "Chunk Nether baru. Wajib skala The Nether AMORFATI: Base HP/Damage/Ability 3,0×, kecepatan gerak 1,20×, dan Adaptive Target Scaling aktif.",
+          "en": "New Nether chunks. AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
+        },
+        "howToFind": {
+          "id": "Jelajahi daratan tinggi The Nether di chunk baru untuk menemukan menara batu terlantar Incendium.",
+          "en": "Explore newly generated Nether ledges to locate Incendium's abandoned stone watchtowers."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "Tower Hostile Guards (Nether 3×)",
+          "tier": "MEDIUM • NETHER 3×",
+          "notes": {
+            "id": "Wajib skala The Nether AMORFATI: Base HP/Damage/Ability 3,0×, kecepatan gerak 1,20×, dan Adaptive Target Scaling aktif.",
+            "en": "AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
+          }
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Chest perbekalan eksplorasi The Nether, material dasar, dan peluang loot standar datapack Incendium Legacy v5.5.4+26.3 (tidak memakai Trial Vault maupun drop eksklusif boss khusus).",
+          "en": "Standard Nether exploration supply chests and Incendium Legacy v5.5.4+26.3 pack loot (no Trial Vault or exclusive boss weapon drops)."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Diamond/Netherite • Fire Resistance",
+        "partyAdvice": {
+          "id": "Struktur ringkas untuk solo scouting, namun tetap waspadai skala wajib Nether 3× & kecepatan 1,20×.",
+          "en": "Compact structure suitable for solo scouting, while still respecting mandatory 3x Nether scaling & 1.20x speed."
+        },
+        "steps": {
+          "id": [
+            "Gunakan Fire Resistance sebelum menaiki tangga menara.",
+            "Amankan tiap lantai sebelum membuka chest agar tidak tersudut di ruang sempit."
+          ],
+          "en": [
+            "Drink Fire Resistance before climbing tower stairwells.",
+            "Clear each floor before looting chests to avoid getting cornered."
+          ]
+        },
+        "hazards": {
+          "id": [
+            "Wajib skala The Nether AMORFATI: Base HP/Damage/Ability 3,0×, kecepatan gerak 1,20×, dan Adaptive Target Scaling aktif."
+          ],
+          "en": [
+            "AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Datapack Incendium Legacy",
+            "en": "Incendium Legacy Datapack"
+          },
+          "to": "/wiki/datapacks"
+        }
+      ]
+    },
+    {
+      "slug": "piglin-village",
+      "name": {
+        "id": "Piglin Village (Incendium)",
+        "en": "Piglin Village (Incendium)"
+      },
+      "sourcePack": "Incendium",
+      "creditName": "Stardust Labs (Incendium)",
+      "creditUrl": "https://wiki.catter.dev/",
+      "dimension": "nether",
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewImages": [
+        {
+          "src": "/wiki/assets/dungeons/incendium/magma-marsh.webp",
+          "caption": {
+            "id": "Galeri resmi Incendium — pratinjau pack Nether (Piglin Village) — Magma Marsh",
+            "en": "Official Incendium gallery — Nether pack preview (Piglin Village) — Magma Marsh"
+          },
+          "sourceUrl": "https://cdn.modrinth.com/data/q9hZRo4d/images/1e4d280ae141b5fa78c8949f46c5cb882e469ed1.jpeg"
+        }
+      ],
+      "location": {
+        "biomes": {
+          "id": "Crimson Forest / Nether Wastes (The Nether)",
+          "en": "Crimson Forest / Nether Wastes (The Nether)"
+        },
+        "yRange": "Y 32 – 96",
+        "chunkPolicy": {
+          "id": "Chunk Nether baru. Wajib skala The Nether AMORFATI: Base HP/Damage/Ability 3,0×, kecepatan gerak 1,20×, dan Adaptive Target Scaling aktif.",
+          "en": "New Nether chunks. AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
+        },
+        "howToFind": {
+          "id": "Jelajahi The Nether mencari permukiman bertema Piglin pada struktur resmi Incendium Legacy.",
+          "en": "Explore The Nether for Piglin settlements added by Incendium Legacy."
+        }
+      },
+      "mobsAndBosses": [
+        {
+          "name": "Piglin Villagers & Piglin Brute Guards (Nether 3×)",
+          "tier": "HARD • NETHER 3×",
+          "notes": {
+            "id": "Wajib skala The Nether AMORFATI: Base HP/Damage/Ability 3,0×, kecepatan gerak 1,20×, dan Adaptive Target Scaling aktif.",
+            "en": "AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
+          }
+        }
+      ],
+      "vaultAndKeys": {
+        "hasVault": false,
+        "keyType": "NONE",
+        "keys": [],
+        "lootHighlights": {
+          "id": "Chest permukiman Piglin, suplai emas, dan loot pack Incendium Legacy v5.5.4+26.3. Catatan: di Incendium Reignited, Unstable Powder juga bisa diperoleh lewat barter Warren Crest di Piglin Village; pada AMORFATI Legacy rujukan utama item tetap di Forbidden Castle.",
+          "en": "Piglin settlement chests, gold supplies, and Incendium Legacy v5.5.4+26.3 loot. Note: in Incendium Reignited, Unstable Powder is also bartered via Warren Crest in Piglin Villages; on AMORFATI Legacy its primary listed source remains Forbidden Castle."
+        }
+      },
+      "raidGuide": {
+        "recommendedPower": "Netherite Armor • Gold Piece + Fire Resistance",
+        "partyAdvice": {
+          "id": "Kenakan 1 bagian armor emas dan waspadai aggro massal Piglin saat membuka chest di dekat penjaga Nether 3×.",
+          "en": "Wear one gold armor piece and expect Piglin aggro when opening chests around 3x Nether guards."
+        },
+        "steps": {
+          "id": [
+            "Pakai Fire Resistance dan satu piece armor emas saat mengintai desa.",
+            "Bereskan Piglin Brute dari jarak aman sebelum menjarah bangunan utama."
+          ],
+          "en": [
+            "Equip Fire Resistance and one gold armor piece while scouting.",
+            "Clear Piglin Brutes carefully before looting central buildings."
+          ]
+        },
+        "hazards": {
+          "id": [
+            "Wajib skala The Nether AMORFATI: Base HP/Damage/Ability 3,0×, kecepatan gerak 1,20×, dan Adaptive Target Scaling aktif."
+          ],
+          "en": [
+            "AMORFATI Nether scaling applies: 3.0x Base HP/Damage/Ability, 1.20x movement speed, and Adaptive Target Scaling active."
+          ]
+        }
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Unstable Powder (Referensi Pack)",
+            "en": "Unstable Powder (Pack Ref)"
+          },
+          "to": "/wiki/items#item-inc_powder"
+        },
+        {
+          "label": {
+            "id": "Datapack Incendium Legacy",
+            "en": "Incendium Legacy Datapack"
+          },
+          "to": "/wiki/datapacks"
         }
       ]
     },
