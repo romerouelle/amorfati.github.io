@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "lastUpdated": "2026-12-31",
     "counts": {
-      "totalItems": 294,
+      "totalItems": 316,
       "trinkets": 37,
       "customTrinkets": 16,
       "valhallaTrinkets": 21,
@@ -12,8 +12,8 @@
       "mythicRelics": 2,
       "stoneRecipes": 10,
       "moreSwords": 64,
-      "incendium": 27,
-      "stellarity": 112,
+      "incendium": 32,
+      "stellarity": 129,
       "keys": 26,
       "dntKeys": 21,
       "crateKeys": 5
@@ -30,16 +30,16 @@
         "name": "Incendium (Stardust Labs)",
         "url": "https://wiki.catter.dev/",
         "note": {
-          "id": "27 item unik sesuai sprite RP yang diekstrak; Infernal Wings berstatus TEMPORARILY_DISABLED.",
-          "en": "27 unique items matching extracted RP sprites; Infernal Wings marked TEMPORARILY_DISABLED."
+          "id": "32 item Incendium Legacy (27 sprite kustom + 5 item vanilla-textured: Cake Batter & 4x Hazmat Suit); Infernal Wings berstatus TEMPORARILY_DISABLED.",
+          "en": "32 Incendium Legacy items (27 custom sprites + 5 vanilla-textured items: Cake Batter & 4x Hazmat Suit); Infernal Wings marked TEMPORARILY_DISABLED."
         }
       },
       {
         "name": "Stellarity (Kohara/Stellarity)",
         "url": "https://prismaticshards.wiki.gg/",
         "note": {
-          "id": "112 item player-obtainable sesuai sprite RP; item eksklusif The End berstatus LOCKED_PREVIEW dan 3 sayap Elytra berstatus TEMPORARILY_DISABLED.",
-          "en": "112 player-obtainable items matching extracted RP sprites; End-exclusive items marked LOCKED_PREVIEW and 3 Elytra wings marked TEMPORARILY_DISABLED."
+          "id": "129 item player-obtainable (112 sprite items/ + 17 tambahan dari font/icon/ & sprite vanilla); item eksklusif The End berstatus LOCKED_PREVIEW dan 3 sayap Elytra berstatus TEMPORARILY_DISABLED.",
+          "en": "129 player-obtainable items (112 items/ sprites + 17 additions from font/icon/ & vanilla sprites); End-exclusive items marked LOCKED_PREVIEW and 3 Elytra wings marked TEMPORARILY_DISABLED."
         }
       }
     ],
@@ -63,12 +63,20 @@
     "excludedTextures": {
       "incendium": [
         "piglin_sword.png (byte-identical dupe of piglin_slayer.png)",
-        "sacrifice.png (byte-identical dupe of greatsword.png)"
+        "sacrifice.png (byte-identical dupe of greatsword.png)",
+        "dawnlight (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)",
+        "permafrost_pike (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)",
+        "infernal_key (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)",
+        "warren_crest (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)"
       ],
       "stellarity": [
         "akasha_3d.png (3D .bbmodel texture, non-item)",
         "ghosty_little_sword.png (unused texture, no item JSON/wiki/lang)",
         "hallowed_repeater.png (unused texture, no item JSON/wiki/lang)",
+        "bell_flower (en_us.json & placeholder lavender doc only — absent from prismaticshards.wiki.gg, no item JSON or texture)",
+        "chorus_petal (en_us.json flavor text only — absent from prismaticshards.wiki.gg, no item JSON or texture)",
+        "prismatic_shield (en_us.json name only — absent from prismaticshards.wiki.gg, no item JSON or texture; active Empress shield is Starstruck Shield)",
+        "endurance_potion.png (font/icon duplicate of endurance_brew.png; represented by st_endurance_brew)",
         "flesh_piglin_spawn_egg.png (admin/creative spawn egg)",
         "voided_silverfish_spawn_egg.png (admin/creative spawn egg)",
         "voided_skeleton_spawn_egg.png (admin/creative spawn egg)",
@@ -138,26 +146,26 @@
     {
       "id": "incendium",
       "label": {
-        "id": "Incendium (27)",
-        "en": "Incendium (27)"
+        "id": "Incendium (32)",
+        "en": "Incendium (32)"
       },
       "description": {
         "id": "Item & artefak Nether dari Incendium (Stardust Labs).",
         "en": "Nether items & artifacts from Incendium (Stardust Labs)."
       },
-      "count": 27
+      "count": 32
     },
     {
       "id": "stellarity",
       "label": {
-        "id": "Stellarity (112)",
-        "en": "Stellarity (112)"
+        "id": "Stellarity (129)",
+        "en": "Stellarity (129)"
       },
       "description": {
         "id": "Item, senjata, armor, spellbook, ikan & brew Stellarity.",
         "en": "Stellarity items, weapons, armor, spellbooks, fish & brews."
       },
-      "count": 112
+      "count": 129
     },
     {
       "id": "keys",
@@ -275,7 +283,7 @@
         "minPowerLevel": 120,
         "requiredMaterial": "ECHO_SHARD",
         "requiredMaterialLabel": "Echo Shard",
-        "requiredMaterialIcon": null,
+        "requiredMaterialIcon": "/wiki/assets/items/vanilla/echo_shard.png",
         "requiredAmount": 8,
         "command": "/trinketslots unlock 5"
       },
@@ -289,7 +297,7 @@
         "minPowerLevel": 200,
         "requiredMaterial": "HEART_OF_THE_SEA",
         "requiredMaterialLabel": "Heart Of The Sea",
-        "requiredMaterialIcon": null,
+        "requiredMaterialIcon": "/wiki/assets/items/vanilla/heart_of_the_sea.png",
         "requiredAmount": 2,
         "command": "/trinketslots unlock 6"
       },
@@ -303,7 +311,7 @@
         "minPowerLevel": 300,
         "requiredMaterial": "NETHER_STAR",
         "requiredMaterialLabel": "Nether Star",
-        "requiredMaterialIcon": null,
+        "requiredMaterialIcon": "/wiki/assets/items/vanilla/nether_star.png",
         "requiredAmount": 2,
         "command": "/trinketslots unlock 7"
       }
@@ -3379,21 +3387,29 @@
       "craftable": true,
       "recipe": {
         "kind": "crafting_3x3",
+        "id": "amorfati:diorite_from_cobble_quartz",
+        "resultId": "minecraft:diorite",
         "resultLabel": "Diorite",
         "resultIcon": "/wiki/assets/items/vanilla/diorite.png",
         "resultAmount": 4,
         "grid": [
           {
+            "id": "minecraft:cobblestone",
+            "rawId": "COBBLESTONE",
             "label": "Cobblestone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/cobblestone.png"
           },
           {
+            "id": "minecraft:cobblestone",
+            "rawId": "COBBLESTONE",
             "label": "Cobblestone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/cobblestone.png"
           },
           {
+            "id": "minecraft:quartz",
+            "rawId": "QUARTZ",
             "label": "Quartz",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/quartz.png"
@@ -3407,11 +3423,15 @@
         ],
         "totals": [
           {
+            "id": "minecraft:cobblestone",
+            "rawId": "COBBLESTONE",
             "label": "Cobblestone",
             "amount": 2,
             "icon": "/wiki/assets/items/vanilla/cobblestone.png"
           },
           {
+            "id": "minecraft:quartz",
+            "rawId": "QUARTZ",
             "label": "Quartz",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/quartz.png"
@@ -3460,16 +3480,22 @@
       "craftable": true,
       "recipe": {
         "kind": "crafting_3x3",
+        "id": "amorfati:andesite_from_stone_gravel",
+        "resultId": "minecraft:andesite",
         "resultLabel": "Andesite",
         "resultIcon": "/wiki/assets/items/vanilla/andesite.png",
         "resultAmount": 2,
         "grid": [
           {
+            "id": "minecraft:stone",
+            "rawId": "STONE",
             "label": "Stone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/stone.png"
           },
           {
+            "id": "minecraft:gravel",
+            "rawId": "GRAVEL",
             "label": "Gravel",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/gravel.png"
@@ -3484,11 +3510,15 @@
         ],
         "totals": [
           {
+            "id": "minecraft:stone",
+            "rawId": "STONE",
             "label": "Stone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/stone.png"
           },
           {
+            "id": "minecraft:gravel",
+            "rawId": "GRAVEL",
             "label": "Gravel",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/gravel.png"
@@ -3537,16 +3567,22 @@
       "craftable": true,
       "recipe": {
         "kind": "crafting_3x3",
+        "id": "amorfati:granite_from_stone_red_sand",
+        "resultId": "minecraft:granite",
         "resultLabel": "Granite",
         "resultIcon": "/wiki/assets/items/vanilla/granite.png",
         "resultAmount": 2,
         "grid": [
           {
+            "id": "minecraft:stone",
+            "rawId": "STONE",
             "label": "Stone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/stone.png"
           },
           {
+            "id": "minecraft:red_sand",
+            "rawId": "RED_SAND",
             "label": "Red Sand",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/red_sand.png"
@@ -3561,11 +3597,15 @@
         ],
         "totals": [
           {
+            "id": "minecraft:stone",
+            "rawId": "STONE",
             "label": "Stone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/stone.png"
           },
           {
+            "id": "minecraft:red_sand",
+            "rawId": "RED_SAND",
             "label": "Red Sand",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/red_sand.png"
@@ -3614,16 +3654,22 @@
       "craftable": true,
       "recipe": {
         "kind": "crafting_3x3",
+        "id": "amorfati:granite_from_stone_clay",
+        "resultId": "minecraft:granite",
         "resultLabel": "Granite",
         "resultIcon": "/wiki/assets/items/vanilla/granite.png",
         "resultAmount": 2,
         "grid": [
           {
+            "id": "minecraft:stone",
+            "rawId": "STONE",
             "label": "Stone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/stone.png"
           },
           {
+            "id": "minecraft:clay_ball",
+            "rawId": "CLAY_BALL",
             "label": "Clay Ball",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/clay_ball.png"
@@ -3638,11 +3684,15 @@
         ],
         "totals": [
           {
+            "id": "minecraft:stone",
+            "rawId": "STONE",
             "label": "Stone",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/stone.png"
           },
           {
+            "id": "minecraft:clay_ball",
+            "rawId": "CLAY_BALL",
             "label": "Clay Ball",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/clay_ball.png"
@@ -3691,7 +3741,11 @@
       "craftable": true,
       "recipe": {
         "kind": "stonecutter",
+        "id": "amorfati:stonecut_stone_to_andesite",
+        "resultId": "minecraft:andesite",
         "input": {
+          "id": "minecraft:stone",
+          "rawId": "STONE",
           "label": "Stone",
           "amount": 1,
           "icon": "/wiki/assets/items/vanilla/stone.png"
@@ -3741,7 +3795,11 @@
       "craftable": true,
       "recipe": {
         "kind": "stonecutter",
+        "id": "amorfati:stonecut_stone_to_diorite",
+        "resultId": "minecraft:diorite",
         "input": {
+          "id": "minecraft:stone",
+          "rawId": "STONE",
           "label": "Stone",
           "amount": 1,
           "icon": "/wiki/assets/items/vanilla/stone.png"
@@ -3791,7 +3849,11 @@
       "craftable": true,
       "recipe": {
         "kind": "stonecutter",
+        "id": "amorfati:stonecut_stone_to_granite",
+        "resultId": "minecraft:granite",
         "input": {
+          "id": "minecraft:stone",
+          "rawId": "STONE",
           "label": "Stone",
           "amount": 1,
           "icon": "/wiki/assets/items/vanilla/stone.png"
@@ -3841,7 +3903,11 @@
       "craftable": true,
       "recipe": {
         "kind": "stonecutter",
+        "id": "amorfati:stonecut_andesite_to_polished",
+        "resultId": "minecraft:polished_andesite",
         "input": {
+          "id": "minecraft:andesite",
+          "rawId": "ANDESITE",
           "label": "Andesite",
           "amount": 1,
           "icon": "/wiki/assets/items/vanilla/andesite.png"
@@ -3891,7 +3957,11 @@
       "craftable": true,
       "recipe": {
         "kind": "stonecutter",
+        "id": "amorfati:stonecut_diorite_to_polished",
+        "resultId": "minecraft:polished_diorite",
         "input": {
+          "id": "minecraft:diorite",
+          "rawId": "DIORITE",
           "label": "Diorite",
           "amount": 1,
           "icon": "/wiki/assets/items/vanilla/diorite.png"
@@ -3941,7 +4011,11 @@
       "craftable": true,
       "recipe": {
         "kind": "stonecutter",
+        "id": "amorfati:stonecut_granite_to_polished",
+        "resultId": "minecraft:polished_granite",
         "input": {
+          "id": "minecraft:granite",
+          "rawId": "GRANITE",
           "label": "Granite",
           "amount": 1,
           "icon": "/wiki/assets/items/vanilla/granite.png"
@@ -7041,6 +7115,54 @@
       ]
     },
     {
+      "id": "inc_cake_batter",
+      "name": {
+        "id": "Cake Batter",
+        "en": "Cake Batter"
+      },
+      "category": "incendium",
+      "subCategory": "mob-drop",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/vanilla/cake.png",
+      "sourcePlugin": "Incendium (Stardust Labs)",
+      "obtainSources": [
+        "mob-drop"
+      ],
+      "obtain": {
+        "id": "Drop acak dari boss koki skeleton Torte di struktur Quartz Kitchen.",
+        "en": "Randomly dropped by the skeleton chef Torte inside the Quartz Kitchen."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Cake",
+        "officialWiki": "https://wiki.catter.dev/items/cake-batter/"
+      },
+      "effects": {
+        "id": "Base Item: Cake (DMG 2, Speed 2.1). Memukul musuh memicu peluang memberi Saturation II atau Hunger VI (5s) kepada target dan pengguna. Kebal lava/ledakan.",
+        "en": "Base Item: Cake (2 DMG, 2.1 Speed). Striking foes triggers a chance to apply either Saturation II or Hunger VI (5s) to both target and user. Lava/explosion immune."
+      },
+      "cooldown": {
+        "id": "On-hit",
+        "en": "On-hit"
+      },
+      "usage": {
+        "id": "Item trofi humoris dari Quartz Kitchen (memakai tekstur vanilla Cake).",
+        "en": "Novelty trophy drop from Quartz Kitchen (uses vanilla Cake texture)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Struktur: Quartz Kitchen",
+            "en": "Structure: Quartz Kitchen"
+          },
+          "to": "/wiki/dungeons#dg-quartz-kitchen"
+        }
+      ]
+    },
+    {
       "id": "inc_charm",
       "name": {
         "id": "Infernal Charm",
@@ -7063,66 +7185,90 @@
       "craftable": true,
       "recipe": {
         "kind": "crafting_3x3",
+        "id": "incendium:infernal_charm",
+        "resultId": "incendium:infernal_charm",
         "resultLabel": "Infernal Charm",
         "resultIcon": "/wiki/assets/items/incendium/charm.png",
         "resultAmount": 1,
         "grid": [
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:nether_star",
+            "rawId": "NETHER_STAR",
             "label": "Nether Star",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/nether_star.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           }
         ],
         "totals": [
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 8,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           },
           {
+            "id": "minecraft:nether_star",
+            "rawId": "NETHER_STAR",
             "label": "Nether Star",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/nether_star.png"
           }
         ],
         "totalItemCount": 9,
@@ -7270,8 +7416,8 @@
         "vault-loot"
       ],
       "obtain": {
-        "id": "Vault Infernal Altar (dibuka dengan Infernal Key dari Hovering Inferno).",
-        "en": "Infernal Altar Vault (unlocked using an Infernal Key from the Hovering Inferno)."
+        "id": "Struktur Infernal Altar / reward Hovering Inferno (pada Incendium Reignited melalui Infernal Altar Vault).",
+        "en": "Infernal Altar / Hovering Inferno reward (in Incendium Reignited via the Infernal Altar Vault)."
       },
       "craftable": false,
       "recipe": null,
@@ -7346,6 +7492,198 @@
             "en": "Structure: Forbidden Castle"
           },
           "to": "/wiki/dungeons#dg-forbidden-castle"
+        }
+      ]
+    },
+    {
+      "id": "inc_hazmat_helmet",
+      "name": {
+        "id": "Hazmat Helmet",
+        "en": "Hazmat Helmet"
+      },
+      "category": "incendium",
+      "subCategory": "structure-loot",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/vanilla/leather_helmet.png",
+      "sourcePlugin": "Incendium (Stardust Labs)",
+      "obtainSources": [
+        "structure-loot"
+      ],
+      "obtain": {
+        "id": "Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.",
+        "en": "Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Leather Helmet",
+        "officialWiki": "https://wiki.catter.dev/items/hazmat-armor/"
+      },
+      "effects": {
+        "id": "Base Item: Leather Helmet (Durability 225, +3 Armor, hex #5EE516). Dilengkapi enchant Poison Protection untuk menahan racun Toxic Heap/Reactor.",
+        "en": "Base Item: Leather Helmet (225 Durability, +3 Armor, hex #5EE516). Includes Poison Protection against Toxic Heap/Reactor hazards."
+      },
+      "cooldown": {
+        "id": "Pasif",
+        "en": "Passive"
+      },
+      "usage": {
+        "id": "Bagian dari set Hazmat Suit (memakai ikon Leather Helmet vanilla terwarnai).",
+        "en": "Part of the Hazmat Suit set (uses dyed vanilla Leather Helmet sprite)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Struktur: Nether Reactor",
+            "en": "Structure: Nether Reactor"
+          },
+          "to": "/wiki/dungeons#dg-nether-reactor"
+        }
+      ]
+    },
+    {
+      "id": "inc_hazmat_chestplate",
+      "name": {
+        "id": "Hazmat Chestplate",
+        "en": "Hazmat Chestplate"
+      },
+      "category": "incendium",
+      "subCategory": "structure-loot",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/vanilla/leather_chestplate.png",
+      "sourcePlugin": "Incendium (Stardust Labs)",
+      "obtainSources": [
+        "structure-loot"
+      ],
+      "obtain": {
+        "id": "Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.",
+        "en": "Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Leather Chestplate",
+        "officialWiki": "https://wiki.catter.dev/items/hazmat-armor/"
+      },
+      "effects": {
+        "id": "Base Item: Leather Chestplate (Durability 240, +7 Armor, hex #5EE516). Dilengkapi enchant Poison Protection.",
+        "en": "Base Item: Leather Chestplate (240 Durability, +7 Armor, hex #5EE516). Includes Poison Protection."
+      },
+      "cooldown": {
+        "id": "Pasif",
+        "en": "Passive"
+      },
+      "usage": {
+        "id": "Bagian dari set Hazmat Suit (memakai ikon Leather Chestplate vanilla terwarnai).",
+        "en": "Part of the Hazmat Suit set (uses dyed vanilla Leather Chestplate sprite)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Struktur: Nether Reactor",
+            "en": "Structure: Nether Reactor"
+          },
+          "to": "/wiki/dungeons#dg-nether-reactor"
+        }
+      ]
+    },
+    {
+      "id": "inc_hazmat_leggings",
+      "name": {
+        "id": "Hazmat Leggings",
+        "en": "Hazmat Leggings"
+      },
+      "category": "incendium",
+      "subCategory": "structure-loot",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/vanilla/leather_leggings.png",
+      "sourcePlugin": "Incendium (Stardust Labs)",
+      "obtainSources": [
+        "structure-loot"
+      ],
+      "obtain": {
+        "id": "Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.",
+        "en": "Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Leather Leggings",
+        "officialWiki": "https://wiki.catter.dev/items/hazmat-armor/"
+      },
+      "effects": {
+        "id": "Base Item: Leather Leggings (Durability 165, +5 Armor, hex #5EE516). Dilengkapi enchant Poison Protection.",
+        "en": "Base Item: Leather Leggings (165 Durability, +5 Armor, hex #5EE516). Includes Poison Protection."
+      },
+      "cooldown": {
+        "id": "Pasif",
+        "en": "Passive"
+      },
+      "usage": {
+        "id": "Bagian dari set Hazmat Suit (memakai ikon Leather Leggings vanilla terwarnai).",
+        "en": "Part of the Hazmat Suit set (uses dyed vanilla Leather Leggings sprite)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Struktur: Nether Reactor",
+            "en": "Structure: Nether Reactor"
+          },
+          "to": "/wiki/dungeons#dg-nether-reactor"
+        }
+      ]
+    },
+    {
+      "id": "inc_hazmat_boots",
+      "name": {
+        "id": "Hazmat Boots",
+        "en": "Hazmat Boots"
+      },
+      "category": "incendium",
+      "subCategory": "structure-loot",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/vanilla/leather_boots.png",
+      "sourcePlugin": "Incendium (Stardust Labs)",
+      "obtainSources": [
+        "structure-loot"
+      ],
+      "obtain": {
+        "id": "Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.",
+        "en": "Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Leather Boots",
+        "officialWiki": "https://wiki.catter.dev/items/hazmat-armor/"
+      },
+      "effects": {
+        "id": "Base Item: Leather Boots (Durability 195, +3 Armor, hex #5EE516). Dilengkapi enchant Poison Protection.",
+        "en": "Base Item: Leather Boots (195 Durability, +3 Armor, hex #5EE516). Includes Poison Protection."
+      },
+      "cooldown": {
+        "id": "Pasif",
+        "en": "Passive"
+      },
+      "usage": {
+        "id": "Bagian dari set Hazmat Suit (memakai ikon Leather Boots vanilla terwarnai).",
+        "en": "Part of the Hazmat Suit set (uses dyed vanilla Leather Boots sprite)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Struktur: Nether Reactor",
+            "en": "Structure: Nether Reactor"
+          },
+          "to": "/wiki/dungeons#dg-nether-reactor"
         }
       ]
     },
@@ -7452,7 +7790,7 @@
         "en": "Infernal Wings"
       },
       "category": "incendium",
-      "subCategory": "vault-loot",
+      "subCategory": "smithing",
       "rarity": "MYTHIC",
       "availabilityStatus": "TEMPORARILY_DISABLED",
       "availabilityNote": {
@@ -7462,36 +7800,38 @@
       "icon": "/wiki/assets/items/incendium/infernal_elytra.png",
       "sourcePlugin": "Incendium (Stardust Labs)",
       "obtainSources": [
-        "vault-loot"
+        "smithing"
       ],
       "obtain": {
-        "id": "Upgrade Tattered Infernal Wings (Vault Infernal Altar dengan Infernal Key) + Elytra.",
-        "en": "Upgraded from Tattered Infernal Wings (Infernal Altar Vault with Infernal Key) + Elytra."
+        "id": "Smithing Table (Incendium Legacy): gabungkan Elytra + Infernal Feather (tanpa template terpisah; Infernal Feather ~20% drop dari Hovering Inferno). Catatan: upgrade menghapus enchant Elytra lama. (Pada Incendium Reignited, Tattered Infernal Wings menggantikan Infernal Feather.)",
+        "en": "Smithing Table (Incendium Legacy): combine Elytra + Infernal Feather (no separate template; Infernal Feather ~20% drop from Hovering Inferno). Note: upgrading removes prior Elytra enchantments. (Incendium Reignited replaces Infernal Feather with Tattered Infernal Wings.)"
       },
       "craftable": true,
       "recipe": {
         "kind": "smithing",
-        "template": {
+        "id": "incendium:infernal_wings",
+        "resultId": "incendium:infernal_elytra",
+        "template": null,
+        "base": {
+          "id": "minecraft:elytra",
+          "rawId": "ELYTRA",
+          "label": "Elytra",
+          "amount": 1,
+          "icon": "/wiki/assets/items/vanilla/elytra.png"
+        },
+        "material": {
+          "id": "incendium:infernal_feather",
+          "rawId": "INFERNAL_FEATHER",
           "label": "Infernal Feather",
           "amount": 1,
           "icon": "/wiki/assets/items/incendium/infernal_feather.png"
-        },
-        "base": {
-          "label": "Elytra",
-          "amount": 1,
-          "icon": null
-        },
-        "material": {
-          "label": "Tattered Infernal Wings",
-          "amount": 1,
-          "icon": "/wiki/assets/items/incendium/infernal_elytra.png"
         },
         "resultLabel": "Infernal Wings",
         "resultIcon": "/wiki/assets/items/incendium/infernal_elytra.png",
         "resultAmount": 1,
         "notes": {
-          "id": "Penggunaan Elytra sedang dinonaktifkan sementara di server AMORFATI.",
-          "en": "Elytra usage is temporarily disabled on the AMORFATI server."
+          "id": "Incendium Legacy: Elytra + Infernal Feather di Smithing Table (tanpa template; menghapus enchant lama). Elytra saat ini nonaktif sementara di AMORFATI.",
+          "en": "Incendium Legacy: Elytra + Infernal Feather at a Smithing Table (no template; strips prior enchants). Elytras are temporarily disabled on AMORFATI."
         }
       },
       "stats": {
@@ -7537,8 +7877,8 @@
         "boss-drop"
       ],
       "obtain": {
-        "id": "Drop/pecahan dari perisai boss Hovering Inferno (Infernal Altar).",
-        "en": "Forged scrap dropped from the Hovering Inferno boss (Infernal Altar)."
+        "id": "Drop (~20%) dari boss Hovering Inferno di Infernal Altar (Incendium Legacy).",
+        "en": "~20% drop from the Hovering Inferno boss at the Infernal Altar (Incendium Legacy)."
       },
       "craftable": false,
       "recipe": null,
@@ -7547,16 +7887,16 @@
         "officialWiki": "https://wiki.catter.dev/items/infernal-wings/"
       },
       "effects": {
-        "id": "Material Smithing Table untuk meng-upgrade Elytra menjadi Infernal Wings (saat fitur Elytra aktif).",
-        "en": "Smithing Table upgrade material to forge Infernal Wings from an Elytra (when Elytras are enabled)."
+        "id": "Material Smithing Table (tanpa template) untuk meng-upgrade Elytra → Infernal Wings di Incendium Legacy. Catatan: proses upgrade menghapus enchant Elytra sebelumnya.",
+        "en": "Smithing Table addition material (no template needed) to upgrade Elytra → Infernal Wings in Incendium Legacy. Note: upgrading removes existing Elytra enchantments."
       },
       "cooldown": {
         "id": "Material",
         "en": "Material"
       },
       "usage": {
-        "id": "Simpan untuk crafting Infernal Wings ketika mode Elytra dibuka kembali.",
-        "en": "Keep as material for Infernal Wings once Elytra mode is re-enabled."
+        "id": "Simpan untuk meng-upgrade Elytra menjadi Infernal Wings ketika mode Elytra dibuka kembali. (Pada Incendium Reignited, item ini digantikan Tattered Infernal Wings.)",
+        "en": "Save to upgrade an Elytra into Infernal Wings once Elytra mode is re-enabled. (In Incendium Reignited, replaced by Tattered Infernal Wings.)"
       },
       "crossLinks": [
         {
@@ -7777,8 +8117,8 @@
         "structure-loot"
       ],
       "obtain": {
-        "id": "Barrel & drop Piglin Alchemist di Forbidden Castle, atau barter Warren Crest di Piglin Village.",
-        "en": "Barrels & Piglin Alchemist drops in Forbidden Castle, or bartering a Warren Crest in Piglin Villages."
+        "id": "Barrel & drop Piglin Alchemist di Forbidden Castle (pada Incendium Reignited juga lewat barter Warren Crest di Piglin Village).",
+        "en": "Barrels & Piglin Alchemist drops in Forbidden Castle (in Incendium Reignited also via Warren Crest bartering in Piglin Villages)."
       },
       "craftable": false,
       "recipe": null,
@@ -7835,8 +8175,8 @@
         "officialWiki": "https://wiki.catter.dev/items/prismatica/"
       },
       "effects": {
-        "id": "Durability 1,021. Menyimpan hingga 5 charge Prismatic Sword (7.5s/charge) yang mengejar & meledak 3.5 dmg + Glowing 10s saat menangkis. Sinergi dengan Dawnlight, Daybreaker, Holy Wrath, Withersbane.",
-        "en": "1,021 Durability. Stores up to 5 Prismatic Sword charges (7.5s each) homing for 3.5 explosion dmg + 10s Glowing on block. Synergizes with Dawnlight, Daybreaker, Holy Wrath, Withersbane."
+        "id": "Durability 1,021. Menyimpan hingga 5 charge Prismatic Sword (7.5s/charge) yang mengejar & meledak 3.5 dmg + Glowing 10s saat menangkis. Sinergi dengan Daybreaker, Holy Wrath, & Withersbane.",
+        "en": "1,021 Durability. Stores up to 5 Prismatic Sword charges (7.5s each) homing for 3.5 explosion dmg + 10s Glowing on block. Synergizes with Daybreaker, Holy Wrath, & Withersbane."
       },
       "cooldown": {
         "id": "7.5 detik / charge",
@@ -8209,8 +8549,8 @@
         "vault-loot"
       ],
       "obtain": {
-        "id": "Vault Infernal Altar (dibuka dengan Infernal Key).",
-        "en": "Infernal Altar Vault (unlocked using an Infernal Key)."
+        "id": "Struktur Infernal Altar / reward Hovering Inferno (pada Incendium Reignited melalui Infernal Altar Vault).",
+        "en": "Infernal Altar / Hovering Inferno reward (in Incendium Reignited via the Infernal Altar Vault)."
       },
       "craftable": false,
       "recipe": null,
@@ -8926,26 +9266,36 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:tamaris",
+        "resultId": "tamaris",
         "resultLabel": "Tamaris",
         "resultIcon": "/wiki/assets/items/stellarity/tamaris.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_sword",
+            "rawId": "NETHERITE_SWORD",
             "label": "Netherite Sword",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/netherite_sword.png"
           },
           {
+            "id": "minecraft:wither_skeleton_skull",
+            "rawId": "WITHER_SKELETON_SKULL",
             "label": "Wither Skeleton Skull",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_shard",
+            "rawId": "ENDERITE_SHARD",
             "label": "Enderite Shard",
             "amount": 8,
             "icon": "/wiki/assets/items/stellarity/enderite_shard.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -9325,46 +9675,14 @@
       "icon": "/wiki/assets/items/stellarity/spectral_fury.png",
       "sourcePlugin": "Stellarity (Kohara)",
       "obtainSources": [
-        "altar-craft"
+        "legacy-removed"
       ],
       "obtain": {
-        "id": "Altar of the Accursed (versi lama): Sharanga + 3 Diamond + 8 Phantom Membrane + Enderite Smithing Template.",
-        "en": "Legacy Altar of the Accursed: Sharanga + 3 Diamonds + 8 Phantom Membranes + Enderite Smithing Template."
+        "id": "Tidak lagi dapat di-craft di v2.2.0+ (resep Altar of the Accursed lama: Sharanga + 3 Diamond + 8 Phantom Membrane + Enderite Smithing Template).",
+        "en": "No longer craftable in v2.2.0+ (historical legacy Altar recipe: Sharanga + 3 Diamonds + 8 Phantom Membranes + Enderite Smithing Template)."
       },
-      "craftable": true,
-      "recipe": {
-        "kind": "altar",
-        "resultLabel": "Spectral Fury",
-        "resultIcon": "/wiki/assets/items/stellarity/spectral_fury.png",
-        "resultAmount": 1,
-        "ingredients": [
-          {
-            "label": "Sharanga",
-            "amount": 1,
-            "icon": "/wiki/assets/items/stellarity/sharanga.png"
-          },
-          {
-            "label": "Diamond",
-            "amount": 3,
-            "icon": "/wiki/assets/items/vanilla/diamond.png"
-          },
-          {
-            "label": "Phantom Membrane",
-            "amount": 8,
-            "icon": null
-          },
-          {
-            "label": "Enderite Smithing Template",
-            "amount": 1,
-            "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
-          }
-        ],
-        "totalItemCount": 13,
-        "notes": {
-          "id": "Resep referensi wiki Stellarity (ditandai non-aktif di v2.2.0+).",
-          "en": "Reference recipe from Stellarity wiki (legacy/v2.2.0+)."
-        }
-      },
+      "craftable": false,
+      "recipe": null,
       "stats": {
         "subType": "weapons",
         "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
@@ -9374,8 +9692,8 @@
         "en": "636 Durability. 1.5s+ draw with Spectral Arrows launches a homing Wisp (16-block radius, pierces 3 foes)."
       },
       "usage": {
-        "id": "Bow homing praktis melawan mob terbang atau gesit.",
-        "en": "Homing bow effective against agile or airborne enemies."
+        "id": "Item legacy Stellarity — resep Altar historis sudah nonaktif per wiki resmi (tidak ditandai craftable).",
+        "en": "Legacy Stellarity item — historical Altar recipe is inactive per official wiki (not marked craftable)."
       },
       "crossLinks": [
         {
@@ -9601,26 +9919,36 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:sandstorm_trident",
+        "resultId": "sandstorm_trident",
         "resultLabel": "Sandstorm Trident",
         "resultIcon": "/wiki/assets/items/stellarity/sandstorm_trident.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:sand_rune",
+            "rawId": "SAND_RUNE",
             "label": "Sand Rune",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/sand_rune.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
           },
           {
+            "id": "minecraft:trident",
+            "rawId": "TRIDENT",
             "label": "Trident",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/trident.png"
           },
           {
+            "id": "minecraft:breeze_rod",
+            "rawId": "BREEZE_ROD",
             "label": "Breeze Rod",
             "amount": 2,
             "icon": null
@@ -9676,11 +10004,15 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:ancient_wooden_sword",
+        "resultId": "ancient_wooden_sword",
         "resultLabel": "Ancient Wooden Sword",
         "resultIcon": "/wiki/assets/items/stellarity/ancient_wooden_sword.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:wooden_sword",
+            "rawId": "WOODEN_SWORD",
             "label": "Wooden Sword",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/wooden_sword.png"
@@ -9783,21 +10115,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:book_of_conveyance",
+        "resultId": "book_of_conveyance",
         "resultLabel": "Book of Conveyance",
         "resultIcon": "/wiki/assets/items/stellarity/book_of_conveyance.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:book",
+            "rawId": "BOOK",
             "label": "Book",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_shard",
+            "rawId": "ENDERITE_SHARD",
             "label": "Enderite Shard",
             "amount": 32,
             "icon": "/wiki/assets/items/stellarity/enderite_shard.png"
           },
           {
+            "id": "minecraft:ender_pearl",
+            "rawId": "ENDER_PEARL",
             "label": "Ender Pearl",
             "amount": 16,
             "icon": null
@@ -9853,21 +10193,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:book_of_jinx",
+        "resultId": "book_of_jinx",
         "resultLabel": "Book of Jinx",
         "resultIcon": "/wiki/assets/items/stellarity/book_of_jinx.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:book",
+            "rawId": "BOOK",
             "label": "Book",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_shard",
+            "rawId": "ENDERITE_SHARD",
             "label": "Enderite Shard",
             "amount": 10,
             "icon": "/wiki/assets/items/stellarity/enderite_shard.png"
           },
           {
+            "id": "minecraft:chorus_plating",
+            "rawId": "CHORUS_PLATING",
             "label": "Chorus Plating",
             "amount": 8,
             "icon": "/wiki/assets/items/stellarity/chorus_plating.png"
@@ -10440,31 +10788,43 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:satchel_of_voids",
+        "resultId": "satchel_of_voids",
         "resultLabel": "Satchel of Voids",
         "resultIcon": "/wiki/assets/items/stellarity/satchel_of_voids.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:bundle",
+            "rawId": "BUNDLE",
             "label": "Bundle",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:nether_star",
+            "rawId": "NETHER_STAR",
             "label": "Nether Star",
             "amount": 2,
             "icon": null
           },
           {
+            "id": "minecraft:netherite_ingot",
+            "rawId": "NETHERITE_INGOT",
             "label": "Netherite Ingot",
             "amount": 4,
             "icon": "/wiki/assets/items/vanilla/netherite_ingot.png"
           },
           {
+            "id": "minecraft:enderite_shard",
+            "rawId": "ENDERITE_SHARD",
             "label": "Enderite Shard",
             "amount": 64,
             "icon": "/wiki/assets/items/stellarity/enderite_shard.png"
           },
           {
+            "id": "minecraft:starlight_soot",
+            "rawId": "STARLIGHT_SOOT",
             "label": "Starlight Soot",
             "amount": 64,
             "icon": "/wiki/assets/items/stellarity/pixie_dust.png"
@@ -10553,38 +10913,11 @@
         "mob-drop"
       ],
       "obtain": {
-        "id": "3% Zombified Piglin di Flesh Tundra (Altar legacy: Netherite Pickaxe + Living Flesh + Template).",
-        "en": "3% held by Zombified Piglins in Flesh Tundra (legacy Altar: Netherite Pickaxe + Living Flesh + Template)."
+        "id": "Drop 3% dari Zombified Piglin di Flesh Tundra (resep Altar lama sudah nonaktif di v4.0.0+: Netherite Pickaxe + Living Flesh + Enderite Smithing Template).",
+        "en": "3% held by Zombified Piglins in Flesh Tundra (historical Altar recipe removed in v4.0.0+: Netherite Pickaxe + Living Flesh + Enderite Smithing Template)."
       },
-      "craftable": true,
-      "recipe": {
-        "kind": "altar",
-        "resultLabel": "Hematic Pickaxe",
-        "resultIcon": "/wiki/assets/items/stellarity/hematic_pickaxe.png",
-        "resultAmount": 1,
-        "ingredients": [
-          {
-            "label": "Netherite Pickaxe",
-            "amount": 1,
-            "icon": "/wiki/assets/items/vanilla/netherite_pickaxe.png"
-          },
-          {
-            "label": "Living Flesh",
-            "amount": 1,
-            "icon": "/wiki/assets/items/stellarity/living_flesh.png"
-          },
-          {
-            "label": "Enderite Smithing Template",
-            "amount": 1,
-            "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
-          }
-        ],
-        "totalItemCount": 3,
-        "notes": {
-          "id": "Resep Altar legacy (v4.0.0+ di-drop mob).",
-          "en": "Legacy Altar recipe (v4.0.0+ mob drop)."
-        }
-      },
+      "craftable": false,
+      "recipe": null,
       "stats": {
         "subType": "tools",
         "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
@@ -10594,8 +10927,8 @@
         "en": "1,561 Durability. Mining stone yields bonus loot (flint, gunpowder, bones, coal, nuggets, redstone, lapis)."
       },
       "usage": {
-        "id": "Pickaxe farming bonus resource saat menggali lorong.",
-        "en": "Resource-farming pickaxe for tunnel digging."
+        "id": "Pickaxe farming bonus resource saat menggali lorong (diperoleh dari mob drop, bukan Altar crafting).",
+        "en": "Resource-farming pickaxe for tunnel digging (mob drop only, not currently craftable)."
       },
       "crossLinks": [
         {
@@ -10633,21 +10966,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_sword",
+        "resultId": "shulker_sword",
         "resultLabel": "Shulker Sword",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_sword.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_sword",
+            "rawId": "NETHERITE_SWORD",
             "label": "Netherite Sword",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/netherite_sword.png"
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -10703,21 +11044,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_axe",
+        "resultId": "shulker_axe",
         "resultLabel": "Shulker Axe",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_axe.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_axe",
+            "rawId": "NETHERITE_AXE",
             "label": "Netherite Axe",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/netherite_axe.png"
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -10773,21 +11122,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_spear",
+        "resultId": "shulker_spear",
         "resultLabel": "Shulker Spear",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_spear.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_spear",
+            "rawId": "NETHERITE_SPEAR",
             "label": "Netherite Spear",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/netherite_spear.png"
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -10843,21 +11200,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_pickaxe",
+        "resultId": "shulker_pickaxe",
         "resultLabel": "Shulker Pickaxe",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_pickaxe.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_pickaxe",
+            "rawId": "NETHERITE_PICKAXE",
             "label": "Netherite Pickaxe",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/netherite_pickaxe.png"
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -10913,21 +11278,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_shovel",
+        "resultId": "shulker_shovel",
         "resultLabel": "Shulker Shovel",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_shovel.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_shovel",
+            "rawId": "NETHERITE_SHOVEL",
             "label": "Netherite Shovel",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/netherite_shovel.png"
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -10983,21 +11356,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_hoe",
+        "resultId": "shulker_hoe",
         "resultLabel": "Shulker Hoe",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_hoe.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_hoe",
+            "rawId": "NETHERITE_HOE",
             "label": "Netherite Hoe",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/netherite_hoe.png"
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11053,21 +11434,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:champion_helmet",
+        "resultId": "champion_helmet",
         "resultLabel": "Champion Helmet",
         "resultIcon": "/wiki/assets/items/stellarity/champion_helmet.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_helmet",
+            "rawId": "NETHERITE_HELMET",
             "label": "Netherite Helmet",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:chorus_plating",
+            "rawId": "CHORUS_PLATING",
             "label": "Chorus Plating",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/chorus_plating.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11123,21 +11512,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:champion_chestplate",
+        "resultId": "champion_chestplate",
         "resultLabel": "Champion Chestplate",
         "resultIcon": "/wiki/assets/items/stellarity/champion_chestplate.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_chestplate",
+            "rawId": "NETHERITE_CHESTPLATE",
             "label": "Netherite Chestplate",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:chorus_plating",
+            "rawId": "CHORUS_PLATING",
             "label": "Chorus Plating",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/chorus_plating.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11193,21 +11590,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:champion_leggings",
+        "resultId": "champion_leggings",
         "resultLabel": "Champion Leggings",
         "resultIcon": "/wiki/assets/items/stellarity/champion_leggings.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_leggings",
+            "rawId": "NETHERITE_LEGGINGS",
             "label": "Netherite Leggings",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:chorus_plating",
+            "rawId": "CHORUS_PLATING",
             "label": "Chorus Plating",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/chorus_plating.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11263,21 +11668,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:champion_boots",
+        "resultId": "champion_boots",
         "resultLabel": "Champion Boots",
         "resultIcon": "/wiki/assets/items/stellarity/champion_boots.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_boots",
+            "rawId": "NETHERITE_BOOTS",
             "label": "Netherite Boots",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:chorus_plating",
+            "rawId": "CHORUS_PLATING",
             "label": "Chorus Plating",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/chorus_plating.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11333,21 +11746,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:floral_helmet",
+        "resultId": "floral_helmet",
         "resultLabel": "Floral Helmet",
         "resultIcon": "/wiki/assets/items/stellarity/floral_helmet.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_helmet",
+            "rawId": "NETHERITE_HELMET",
             "label": "Netherite Helmet",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:cherry_leaves",
+            "rawId": "CHERRY_LEAVES",
             "label": "Cherry Leaves",
             "amount": 8,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11403,21 +11824,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:floral_chestplate",
+        "resultId": "floral_chestplate",
         "resultLabel": "Floral Chestplate",
         "resultIcon": "/wiki/assets/items/stellarity/floral_chestplate.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_chestplate",
+            "rawId": "NETHERITE_CHESTPLATE",
             "label": "Netherite Chestplate",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:cherry_leaves",
+            "rawId": "CHERRY_LEAVES",
             "label": "Cherry Leaves",
             "amount": 8,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11473,21 +11902,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:floral_leggings",
+        "resultId": "floral_leggings",
         "resultLabel": "Floral Leggings",
         "resultIcon": "/wiki/assets/items/stellarity/floral_leggings.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_leggings",
+            "rawId": "NETHERITE_LEGGINGS",
             "label": "Netherite Leggings",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:cherry_leaves",
+            "rawId": "CHERRY_LEAVES",
             "label": "Cherry Leaves",
             "amount": 8,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11543,21 +11980,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:floral_boots",
+        "resultId": "floral_boots",
         "resultLabel": "Floral Boots",
         "resultIcon": "/wiki/assets/items/stellarity/floral_boots.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_boots",
+            "rawId": "NETHERITE_BOOTS",
             "label": "Netherite Boots",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:cherry_leaves",
+            "rawId": "CHERRY_LEAVES",
             "label": "Cherry Leaves",
             "amount": 8,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11613,21 +12058,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:hallowed_helmet",
+        "resultId": "hallowed_helmet",
         "resultLabel": "Hallowed Helmet",
         "resultIcon": "/wiki/assets/items/stellarity/hallowed_helmet.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_helmet",
+            "rawId": "NETHERITE_HELMET",
             "label": "Netherite Helmet",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:hallowed_ingot",
+            "rawId": "HALLOWED_INGOT",
             "label": "Hallowed Ingot",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/hallowed_ingot.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11683,21 +12136,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:hallowed_chestplate",
+        "resultId": "hallowed_chestplate",
         "resultLabel": "Hallowed Chestplate",
         "resultIcon": "/wiki/assets/items/stellarity/hallowed_chestplate.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_chestplate",
+            "rawId": "NETHERITE_CHESTPLATE",
             "label": "Netherite Chestplate",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:hallowed_ingot",
+            "rawId": "HALLOWED_INGOT",
             "label": "Hallowed Ingot",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/hallowed_ingot.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11753,21 +12214,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:hallowed_leggings",
+        "resultId": "hallowed_leggings",
         "resultLabel": "Hallowed Leggings",
         "resultIcon": "/wiki/assets/items/stellarity/hallowed_leggings.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_leggings",
+            "rawId": "NETHERITE_LEGGINGS",
             "label": "Netherite Leggings",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:hallowed_ingot",
+            "rawId": "HALLOWED_INGOT",
             "label": "Hallowed Ingot",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/hallowed_ingot.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11823,21 +12292,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:hallowed_boots",
+        "resultId": "hallowed_boots",
         "resultLabel": "Hallowed Boots",
         "resultIcon": "/wiki/assets/items/stellarity/hallowed_boots.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_boots",
+            "rawId": "NETHERITE_BOOTS",
             "label": "Netherite Boots",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:hallowed_ingot",
+            "rawId": "HALLOWED_INGOT",
             "label": "Hallowed Ingot",
             "amount": 4,
             "icon": "/wiki/assets/items/stellarity/hallowed_ingot.png"
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11893,21 +12370,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_helmet",
+        "resultId": "shulker_helmet",
         "resultLabel": "Shulker Helmet",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_helmet.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_helmet",
+            "rawId": "NETHERITE_HELMET",
             "label": "Netherite Helmet",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -11963,21 +12448,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_chestplate",
+        "resultId": "shulker_chestplate",
         "resultLabel": "Shulker Chestplate",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_chestplate.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_chestplate",
+            "rawId": "NETHERITE_CHESTPLATE",
             "label": "Netherite Chestplate",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -12033,21 +12526,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_leggings",
+        "resultId": "shulker_leggings",
         "resultLabel": "Shulker Leggings",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_leggings.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_leggings",
+            "rawId": "NETHERITE_LEGGINGS",
             "label": "Netherite Leggings",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -12103,21 +12604,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shulker_boots",
+        "resultId": "shulker_boots",
         "resultLabel": "Shulker Boots",
         "resultIcon": "/wiki/assets/items/stellarity/shulker_boots.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:netherite_boots",
+            "rawId": "NETHERITE_BOOTS",
             "label": "Netherite Boots",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:shulker_shell",
+            "rawId": "SHULKER_SHELL",
             "label": "Shulker Shell",
             "amount": 4,
             "icon": null
           },
           {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
             "label": "Enderite Smithing Template",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
@@ -12314,16 +12823,22 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:enderite_smithing_template",
+        "resultId": "enderite_smithing_template",
         "resultLabel": "Enderite Smithing Template",
         "resultIcon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:enderite_shard",
+            "rawId": "ENDERITE_SHARD",
             "label": "Enderite Shard",
             "amount": 5,
             "icon": "/wiki/assets/items/stellarity/enderite_shard.png"
           },
           {
+            "id": "minecraft:purpur_block",
+            "rawId": "PURPUR_BLOCK",
             "label": "Purpur Block",
             "amount": 9,
             "icon": null
@@ -12520,11 +13035,15 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:endonomicon",
+        "resultId": "endonomicon",
         "resultLabel": "Endonomicon",
         "resultIcon": "/wiki/assets/items/stellarity/endonomicon.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:enchanted_book",
+            "rawId": "ENCHANTED_BOOK",
             "label": "Enchanted Book",
             "amount": 1,
             "icon": null
@@ -13659,16 +14178,22 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:candied_chorus_fruit",
+        "resultId": "candied_chorus_fruit",
         "resultLabel": "Candied Chorus Fruit",
         "resultIcon": "/wiki/assets/items/stellarity/candied_chorus_fruit.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:chorus_fruit",
+            "rawId": "CHORUS_FRUIT",
             "label": "Chorus Fruit",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:sugar",
+            "rawId": "SUGAR",
             "label": "Sugar",
             "amount": 2,
             "icon": null
@@ -13720,21 +14245,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:chorus_pie",
+        "resultId": "chorus_pie",
         "resultLabel": "Chorus Pie",
         "resultIcon": "/wiki/assets/items/stellarity/chorus_pie.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:chorus_fruit",
+            "rawId": "CHORUS_FRUIT",
             "label": "Chorus Fruit",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:sugar",
+            "rawId": "SUGAR",
             "label": "Sugar",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:ender_egg",
+            "rawId": "ENDER_EGG",
             "label": "Ender Egg",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/ender_egg.png"
@@ -13786,21 +14319,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:chorus_stew",
+        "resultId": "chorus_stew",
         "resultLabel": "Chorus Stew",
         "resultIcon": "/wiki/assets/items/stellarity/chorus_stew.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:chorus_fruit",
+            "rawId": "CHORUS_FRUIT",
             "label": "Chorus Fruit",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:bowl",
+            "rawId": "BOWL",
             "label": "Bowl",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:chorus_flower",
+            "rawId": "CHORUS_FLOWER",
             "label": "Chorus Flower",
             "amount": 1,
             "icon": null
@@ -13852,26 +14393,36 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:endurance_potion",
+        "resultId": "endurance_potion",
         "resultLabel": "Endurance Potion",
         "resultIcon": "/wiki/assets/items/stellarity/endurance_brew.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
             "label": "Nether Wart",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
             "label": "Glass Bottle",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:iron_ingot",
+            "rawId": "IRON_INGOT",
             "label": "Iron Ingot",
             "amount": 1,
             "icon": "/wiki/assets/items/vanilla/iron_ingot.png"
           },
           {
+            "id": "minecraft:popped_chorus_fruit",
+            "rawId": "POPPED_CHORUS_FRUIT",
             "label": "Popped Chorus Fruit",
             "amount": 1,
             "icon": null
@@ -13923,21 +14474,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:fried_chorus_fruit",
+        "resultId": "fried_chorus_fruit",
         "resultLabel": "Fried Chorus Fruit",
         "resultIcon": "/wiki/assets/items/stellarity/fried_chorus_fruit.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:chorus_fruit",
+            "rawId": "CHORUS_FRUIT",
             "label": "Chorus Fruit",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:wheat",
+            "rawId": "WHEAT",
             "label": "Wheat",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
             "icon": null
@@ -13989,16 +14548,22 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:frozen_carpaccio",
+        "resultId": "frozen_carpaccio",
         "resultLabel": "Frozen Carpaccio",
         "resultIcon": "/wiki/assets/items/stellarity/frozen_carpaccio.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:enderman_flesh",
+            "rawId": "ENDERMAN_FLESH",
             "label": "Enderman Flesh",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderman_flesh.png"
           },
           {
+            "id": "minecraft:ice",
+            "rawId": "ICE",
             "label": "Ice",
             "amount": 1,
             "icon": null
@@ -14050,16 +14615,22 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:golden_chorus_fruit",
+        "resultId": "golden_chorus_fruit",
         "resultLabel": "Golden Chorus Fruit",
         "resultIcon": "/wiki/assets/items/stellarity/golden_chorus_fruit.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:chorus_fruit",
+            "rawId": "CHORUS_FRUIT",
             "label": "Chorus Fruit",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:block_of_gold",
+            "rawId": "BLOCK_OF_GOLD",
             "label": "Block of Gold",
             "amount": 1,
             "icon": null
@@ -14111,16 +14682,22 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:grilled_enderman_flesh",
+        "resultId": "grilled_enderman_flesh",
         "resultLabel": "Grilled Enderman Flesh",
         "resultIcon": "/wiki/assets/items/stellarity/grilled_enderman_flesh.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:enderman_flesh",
+            "rawId": "ENDERMAN_FLESH",
             "label": "Enderman Flesh",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/enderman_flesh.png"
           },
           {
+            "id": "minecraft:blaze_powder",
+            "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
             "icon": null
@@ -14172,21 +14749,29 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:pho",
+        "resultId": "pho",
         "resultLabel": "Pho",
         "resultIcon": "/wiki/assets/items/stellarity/pho.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:golden_chorus_fruit",
+            "rawId": "GOLDEN_CHORUS_FRUIT",
             "label": "Golden Chorus Fruit",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/golden_chorus_fruit.png"
           },
           {
+            "id": "minecraft:bowl",
+            "rawId": "BOWL",
             "label": "Bowl",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:grilled_enderman_flesh",
+            "rawId": "GRILLED_ENDERMAN_FLESH",
             "label": "Grilled Enderman Flesh",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/grilled_enderman_flesh.png"
@@ -14238,16 +14823,22 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:prismatic_sushi",
+        "resultId": "prismatic_sushi",
         "resultLabel": "Prismatic Sushi",
         "resultIcon": "/wiki/assets/items/stellarity/prismatic_sushi.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:prismite",
+            "rawId": "PRISMITE",
             "label": "Prismite",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/prismite.png"
           },
           {
+            "id": "minecraft:dried_kelp",
+            "rawId": "DRIED_KELP",
             "label": "Dried Kelp",
             "amount": 1,
             "icon": null
@@ -14299,26 +14890,36 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:shepherd_s_pie",
+        "resultId": "shepherd_s_pie",
         "resultLabel": "Shepherd's Pie",
         "resultIcon": "/wiki/assets/items/stellarity/shepherd_pie.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:shulker_body",
+            "rawId": "SHULKER_BODY",
             "label": "Shulker Body",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/shulker_body.png"
           },
           {
+            "id": "minecraft:golden_carrot",
+            "rawId": "GOLDEN_CARROT",
             "label": "Golden Carrot",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:baked_potato",
+            "rawId": "BAKED_POTATO",
             "label": "Baked Potato",
             "amount": 1,
             "icon": null
           },
           {
+            "id": "minecraft:chorus_fruit",
+            "rawId": "CHORUS_FRUIT",
             "label": "Chorus Fruit",
             "amount": 2,
             "icon": null
@@ -14417,16 +15018,22 @@
       "craftable": true,
       "recipe": {
         "kind": "altar",
+        "id": "altar:sushi",
+        "resultId": "sushi",
         "resultLabel": "Sushi",
         "resultIcon": "/wiki/assets/items/stellarity/sushi.png",
         "resultAmount": 1,
         "ingredients": [
           {
+            "id": "minecraft:ender_koi",
+            "rawId": "ENDER_KOI",
             "label": "Ender Koi",
             "amount": 1,
             "icon": "/wiki/assets/items/stellarity/ender_koi.png"
           },
           {
+            "id": "minecraft:dried_kelp",
+            "rawId": "DRIED_KELP",
             "label": "Dried Kelp",
             "amount": 1,
             "icon": null
@@ -14451,6 +15058,1259 @@
         "en": "Cheap light food for End exploration."
       },
       "crossLinks": []
+    },
+    {
+      "id": "st_copper_elektra_shield",
+      "name": {
+        "id": "Copper Elektra Shield",
+        "en": "Copper Elektra Shield"
+      },
+      "category": "stellarity",
+      "subCategory": "trinkets",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/stellarity/shield.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "mob-drop"
+      ],
+      "obtain": {
+        "id": "Drop pasti dari Vindicator di Stronghold Overworld (peluang spawn membawanya 8%).",
+        "en": "Guaranteed drop from Vindicators in Overworld Strongholds (8% spawn-equipped chance)."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "subType": "trinkets",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Durability 336. Menyimpan hingga 3 dash petir (tiap 7s, charge ke-3 14s). Sneak untuk dash 7 blok (4 damage, memantulkan Shulker Bullet, 25% mengubah Creeper jadi Charged).",
+        "en": "336 Durability. Charges up to 3 dashes (7s each, 14s for 3rd). Sneak to dash 7 blocks (4 dmg, zaps Shulker Bullets, 25% charges Creepers)."
+      },
+      "usage": {
+        "id": "Alat mobilitas & pembuka ruang tempur yang aktif di Overworld (ikon memakai sprite shield resmi RP Stellarity).",
+        "en": "Active Overworld mobility & engage shield (uses official Stellarity RP shield font icon)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Referensi: End Dungeon",
+            "en": "Reference: End Dungeon"
+          },
+          "to": "/wiki/dungeons#dg-end-dungeon"
+        }
+      ]
+    },
+    {
+      "id": "st_crest_of_the_end",
+      "name": {
+        "id": "Crest of the End",
+        "en": "Crest of the End"
+      },
+      "category": "stellarity",
+      "subCategory": "trinkets",
+      "rarity": "EPIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/shield.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "altar-craft"
+      ],
+      "obtain": {
+        "id": "Altar of the Accursed: 1 Shield + 1 Enderite Smithing Template + 1 Netherite Ingot.",
+        "en": "Altar of the Accursed: 1 Shield + 1 Enderite Smithing Template + 1 Netherite Ingot."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:crest_of_the_end",
+        "resultId": "crest_of_the_end",
+        "resultLabel": "Crest of the End",
+        "resultIcon": "/wiki/assets/items/stellarity/shield.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:shield",
+            "rawId": "SHIELD",
+            "label": "Shield",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/shield.png"
+          },
+          {
+            "id": "minecraft:enderite_smithing_template",
+            "rawId": "ENDERITE_SMITHING_TEMPLATE",
+            "label": "Enderite Smithing Template",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/enderite_upgrade_smithing_template.png"
+          },
+          {
+            "id": "minecraft:netherite_ingot",
+            "rawId": "NETHERITE_INGOT",
+            "label": "Netherite Ingot",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/netherite_ingot.png"
+          }
+        ],
+        "totalItemCount": 3,
+        "notes": {
+          "id": "Lempar semua bahan ke atas Altar of the Accursed.",
+          "en": "Drop all ingredients onto the Altar of the Accursed."
+        }
+      },
+      "stats": {
+        "subType": "trinkets",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Menangkis serangan menambah +15% damage ke serangan melee berikutnya (stack 3× hingga +45%, reset setelah hit / 2.5s). Menangkis kapak melepaskan ledakan AoE 14 dmg (4 blok).",
+        "en": "Blocking stores +15% bonus damage for your next melee hit (stacks 3× to +45%, resets on hit / 2.5s). Blocking an axe triggers a 14-dmg AoE blast (4 blocks)."
+      },
+      "usage": {
+        "id": "Perisai balasan melee kuat untuk boss & duel.",
+        "en": "Strong melee-retaliation shield for bosses and duels."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Referensi: Altar Of The Accursed",
+            "en": "Reference: Altar Of The Accursed"
+          },
+          "to": "/wiki/dungeons#dg-altar-of-the-accursed"
+        }
+      ]
+    },
+    {
+      "id": "st_blind_rage_potion",
+      "name": {
+        "id": "Blind Rage Potion",
+        "en": "Blind Rage Potion"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "RARE",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/blind_rage_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: 1 Fleshy Piranha + 1 Glowstone Dust + 1 Glass Bottle + 1 Nether Wart (+Redstone untuk Extended).",
+        "en": "Cauldron Crafting: 1 Fleshy Piranha + 1 Glowstone Dust + 1 Glass Bottle + 1 Nether Wart (+Redstone for Extended)."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:blind_rage_potion",
+        "resultId": "blind_rage_potion",
+        "resultLabel": "Blind Rage Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/blind_rage_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:fleshy_piranha",
+            "rawId": "FLESHY_PIRANHA",
+            "label": "Fleshy Piranha",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/fleshy_piranha.png"
+          },
+          {
+            "id": "minecraft:glowstone_dust",
+            "rawId": "GLOWSTONE_DUST",
+            "label": "Glowstone Dust",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 4,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Memberi Strength III & Darkness selama 15 detik (Extended: 22 detik).",
+        "en": "Grants Strength III & Darkness for 15s (Extended: 22s)."
+      },
+      "usage": {
+        "id": "Burst damage berisiko tinggi dengan penalti Darkness.",
+        "en": "High-risk burst brew trading vision for Strength III."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_entanglement_potion",
+      "name": {
+        "id": "Entanglement Potion",
+        "en": "Entanglement Potion"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "RARE",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/entanglement_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Nether Wart + Glass Bottle + Overgrown Cod + Gunpowder (+Redstone/Glowstone untuk extend/II).",
+        "en": "Cauldron Crafting: Nether Wart + Glass Bottle + Overgrown Cod + Gunpowder (+Redstone/Glowstone for ext/II)."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:entanglement_potion",
+        "resultId": "entanglement_potion",
+        "resultLabel": "Entanglement Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/entanglement_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:overgrown_cod",
+            "rawId": "OVERGROWN_COD",
+            "label": "Overgrown Cod",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/overgrown_cod.png"
+          },
+          {
+            "id": "minecraft:gunpowder",
+            "rawId": "GUNPOWDER",
+            "label": "Gunpowder",
+            "amount": 1,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 4,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Splash potion: Slowness V 11s (Extended 14s / Tier II Slowness VI 8s).",
+        "en": "Splash potion: Slowness V for 11s (Extended 14s / Tier II Slowness VI 8s)."
+      },
+      "usage": {
+        "id": "Lempar untuk mengunci mob cepat di tempat.",
+        "en": "Throw to immobilize fast enemies."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_frost_cloud_potion",
+      "name": {
+        "id": "Frost Cloud Potion",
+        "en": "Frost Cloud Potion"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "RARE",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/frost_cloud_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Nether Wart + Glass Bottle + Frost Minnow + 3 Packed Ice.",
+        "en": "Cauldron Crafting: Nether Wart + Glass Bottle + Frost Minnow + 3 Packed Ice."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:frost_cloud_potion",
+        "resultId": "frost_cloud_potion",
+        "resultLabel": "Frost Cloud Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/frost_cloud_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:frost_minnow",
+            "rawId": "FROST_MINNOW",
+            "label": "Frost Minnow",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/frost_minnow.png"
+          },
+          {
+            "id": "minecraft:packed_ice",
+            "rawId": "PACKED_ICE",
+            "label": "Packed Ice",
+            "amount": 3,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 6,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Lingering potion: menciptakan awan es yang memberi Slowness 99 selama 6 tick.",
+        "en": "Lingering potion: creates an icy cloud applying Slowness 99 for 6 ticks."
+      },
+      "usage": {
+        "id": "Area denial singkat untuk memotong serangan musuh.",
+        "en": "Brief area freeze for interrupting engagements."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_hellfire_treader_potion",
+      "name": {
+        "id": "Hellfire Treader Potion",
+        "en": "Hellfire Treader Potion"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "RARE",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/hellfire_treader_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Flarefin Koi + Nether Wart + Sugar + Glass Bottle (+Redstone/Glowstone untuk extend/II).",
+        "en": "Cauldron Crafting: Flarefin Koi + Nether Wart + Sugar + Glass Bottle (+Redstone/Glowstone for ext/II)."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:hellfire_treader_potion",
+        "resultId": "hellfire_treader_potion",
+        "resultLabel": "Hellfire Treader Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/hellfire_treader_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:flarefin_koi",
+            "rawId": "FLAREFIN_KOI",
+            "label": "Flarefin Koi",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/flarefin_koi.png"
+          },
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:sugar",
+            "rawId": "SUGAR",
+            "label": "Sugar",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 4,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Speed I & Fire Resistance 4m (Extended 8m / Tier II: Speed II & Fire Resistance II 2m).",
+        "en": "Speed I & Fire Resistance 4m (Extended 8m / Tier II: Speed II & Fire Resistance II 2m)."
+      },
+      "usage": {
+        "id": "Brew mobilitas & anti-api terbaik untuk Nether.",
+        "en": "Top mobility & fire-immunity brew for Nether runs."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_lifeforce_potion",
+      "name": {
+        "id": "Lifeforce Potion",
+        "en": "Lifeforce Potion"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "EPIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/lifeforce_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Nether Wart + Glass Bottle + Prismite + Starlight Soot (+Redstone/Glowstone untuk extend/II).",
+        "en": "Cauldron Crafting: Nether Wart + Glass Bottle + Prismite + Starlight Soot (+Redstone/Glowstone for ext/II)."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:lifeforce_potion",
+        "resultId": "lifeforce_potion",
+        "resultLabel": "Lifeforce Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/lifeforce_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:prismite",
+            "rawId": "PRISMITE",
+            "label": "Prismite",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/prismite.png"
+          },
+          {
+            "id": "minecraft:starlight_soot",
+            "rawId": "STARLIGHT_SOOT",
+            "label": "Starlight Soot",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/pixie_dust.png"
+          }
+        ],
+        "totalItemCount": 4,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Health Boost 3m (Extended 6m / Tier II Health Boost II 1m 30s).",
+        "en": "Health Boost 3m (Extended 6m / Tier II Health Boost II 1m 30s)."
+      },
+      "usage": {
+        "id": "Masukkan Starlight Soot terakhir agar Cauldron tidak masuk mode Consecration!",
+        "en": "Toss Starlight Soot in last so the Cauldron does not switch to Consecration mode!"
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_luck_potion",
+      "name": {
+        "id": "Luck Potion (Potion of Luck)",
+        "en": "Luck Potion (Potion of Luck)"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "RARE",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/luck_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Nether Wart + Glass Bottle + 2 Short Grass + Diamond.",
+        "en": "Cauldron Crafting: Nether Wart + Glass Bottle + 2 Short Grass + Diamond."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:luck_potion",
+        "resultId": "luck_potion",
+        "resultLabel": "Luck Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/luck_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:short_grass",
+            "rawId": "SHORT_GRASS",
+            "label": "Short Grass",
+            "amount": 2,
+            "icon": null
+          },
+          {
+            "id": "minecraft:diamond",
+            "rawId": "DIAMOND",
+            "label": "Diamond",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/diamond.png"
+          }
+        ],
+        "totalItemCount": 5,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Memberikan efek vanilla Luck untuk meningkatkan peluang loot tabel yang mendukung Luck.",
+        "en": "Grants vanilla Luck effect, improving Luck-sensitive loot tables."
+      },
+      "usage": {
+        "id": "Minum sebelum membuka peti loot atau memancing.",
+        "en": "Drink prior to looting chests or fishing."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_poseidons_nectar",
+      "name": {
+        "id": "Poseidon's Nectar",
+        "en": "Poseidon's Nectar"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "EPIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/poseidons_nectar.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Bubblefish + Nautilus Shell + Prismarine Shard + Honey Bottle + Kelp.",
+        "en": "Cauldron Crafting: Bubblefish + Nautilus Shell + Prismarine Shard + Honey Bottle + Kelp."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:poseidon_s_nectar",
+        "resultId": "poseidon_s_nectar",
+        "resultLabel": "Poseidon's Nectar",
+        "resultIcon": "/wiki/assets/items/stellarity/poseidons_nectar.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:bubblefish",
+            "rawId": "BUBBLEFISH",
+            "label": "Bubblefish",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/bubblefish.png"
+          },
+          {
+            "id": "minecraft:nautilus_shell",
+            "rawId": "NAUTILUS_SHELL",
+            "label": "Nautilus Shell",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:prismarine_shard",
+            "rawId": "PRISMARINE_SHARD",
+            "label": "Prismarine Shard",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:honey_bottle",
+            "rawId": "HONEY_BOTTLE",
+            "label": "Honey Bottle",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/honey_bottle.png"
+          },
+          {
+            "id": "minecraft:kelp",
+            "rawId": "KELP",
+            "label": "Kelp",
+            "amount": 1,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 5,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Conduit Power, Absorption, & Dolphin's Grace selama 6 menit 30 detik.",
+        "en": "Conduit Power, Absorption, & Dolphin's Grace for 6m 30s."
+      },
+      "usage": {
+        "id": "Brew penjelajahan Ocean Monument & bawah air paling kuat.",
+        "en": "Premier underwater & Ocean Monument exploration brew."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Referensi: Ocean Monument Overhaul",
+            "en": "Reference: Ocean Monument Overhaul"
+          },
+          "to": "/wiki/dungeons#dg-ocean-monument-overhaul"
+        }
+      ]
+    },
+    {
+      "id": "st_red_potion",
+      "name": {
+        "id": "Red Potion",
+        "en": "Red Potion"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/red_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Wither Rose + Wither Skeleton Skull + Red Dye + Sweet Berries + Nether Wart Block + Glass Bottle.",
+        "en": "Cauldron Crafting: Wither Rose + Wither Skeleton Skull + Red Dye + Sweet Berries + Nether Wart Block + Glass Bottle."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:red_potion",
+        "resultId": "red_potion",
+        "resultLabel": "Red Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/red_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:wither_rose",
+            "rawId": "WITHER_ROSE",
+            "label": "Wither Rose",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:wither_skeleton_skull",
+            "rawId": "WITHER_SKELETON_SKULL",
+            "label": "Wither Skeleton Skull",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:red_dye",
+            "rawId": "RED_DYE",
+            "label": "Red Dye",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:sweet_berries",
+            "rawId": "SWEET_BERRIES",
+            "label": "Sweet Berries",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:nether_wart_block",
+            "rawId": "NETHER_WART_BLOCK",
+            "label": "Nether Wart Block",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 6,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Kutukan ekstrem: Bad Omen X (1m) serta Blindness, Darkness X, Weakness X, Mining Fatigue X, Nausea, Hunger X, Wither X, Poison X, Slowness X, Glowing, & Bad Luck X permanen!",
+        "en": "Extreme curse brew: Bad Omen X (1m) plus permanent Blindness, Darkness X, Weakness X, Mining Fatigue X, Nausea, Hunger X, Wither X, Poison X, Slowness X, Glowing, & Bad Luck X!"
+      },
+      "usage": {
+        "id": "Item jebakan/koleksi (referensi Terraria) — JANGAN diminum sembarangan!",
+        "en": "Trap/collector novelty brew (Terraria reference) — do NOT drink casually!"
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_regeneraga",
+      "name": {
+        "id": "Regeneraga",
+        "en": "Regeneraga"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "EPIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/regeneraga.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Crimson Tigerfish + Prismite + Glistering Melon Slice + Ghast Tear + Nether Wart + Glass Bottle (+Starlight Soot untuk II).",
+        "en": "Cauldron Crafting: Crimson Tigerfish + Prismite + Glistering Melon Slice + Ghast Tear + Nether Wart + Glass Bottle (+Starlight Soot for II)."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:regeneraga",
+        "resultId": "regeneraga",
+        "resultLabel": "Regeneraga",
+        "resultIcon": "/wiki/assets/items/stellarity/regeneraga.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:crimson_tigerfish",
+            "rawId": "CRIMSON_TIGERFISH",
+            "label": "Crimson Tigerfish",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/crimson_tigerfish.png"
+          },
+          {
+            "id": "minecraft:prismite",
+            "rawId": "PRISMITE",
+            "label": "Prismite",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/prismite.png"
+          },
+          {
+            "id": "minecraft:glistering_melon_slice",
+            "rawId": "GLISTERING_MELON_SLICE",
+            "label": "Glistering Melon Slice",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:ghast_tear",
+            "rawId": "GHAST_TEAR",
+            "label": "Ghast Tear",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 6,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Instant Health II & Regeneration III 10s (Regeneraga II: Instant Health II & Regeneration V 3s).",
+        "en": "Instant Health II & Regeneration III for 10s (Regeneraga II: Instant Health II & Regeneration V for 3s)."
+      },
+      "usage": {
+        "id": "Eliksir pemulihan HP darurat terkuat untuk pertempuran boss.",
+        "en": "Strongest emergency HP recovery elixir for boss raids."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_spelunker_potion",
+      "name": {
+        "id": "Spelunker Potion",
+        "en": "Spelunker Potion"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "RARE",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/spelunker_potion.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: Red/Brown Mushroom + Nether Wart + Glass Bottle + Gold Ingot (+Redstone/Glowstone untuk extend/II).",
+        "en": "Cauldron Crafting: Red/Brown Mushroom + Nether Wart + Glass Bottle + Gold Ingot (+Redstone/Glowstone for ext/II)."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:spelunker_potion",
+        "resultId": "spelunker_potion",
+        "resultLabel": "Spelunker Potion",
+        "resultIcon": "/wiki/assets/items/stellarity/spelunker_potion.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:red_brown_mushroom",
+            "rawId": "RED_BROWN_MUSHROOM",
+            "label": "Red/Brown Mushroom",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:nether_wart",
+            "rawId": "NETHER_WART",
+            "label": "Nether Wart",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          },
+          {
+            "id": "minecraft:gold_ingot",
+            "rawId": "GOLD_INGOT",
+            "label": "Gold Ingot",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/gold_ingot.png"
+          }
+        ],
+        "totalItemCount": 4,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Night Vision & Haste 3m (Extended 6m / Tier II: Night Vision & Haste II 1m 30s).",
+        "en": "Night Vision & Haste 3m (Extended 6m / Tier II: Night Vision & Haste II 1m 30s)."
+      },
+      "usage": {
+        "id": "Brew wajib untuk sesi mining panjang di bawah tanah.",
+        "en": "Go-to brew for long underground mining sessions."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_royal_jelly",
+      "name": {
+        "id": "Royal Jelly",
+        "en": "Royal Jelly"
+      },
+      "category": "stellarity",
+      "subCategory": "foods",
+      "rarity": "EPIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/vanilla/honey_bottle.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: 1 Honey Bottle + 1 Starlight Soot + 2 Amethyst Shard (upgrade II: +1 Starlight Soot).",
+        "en": "Cauldron Crafting: 1 Honey Bottle + 1 Starlight Soot + 2 Amethyst Shards (tier II: +1 Starlight Soot)."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:royal_jelly",
+        "resultId": "royal_jelly",
+        "resultLabel": "Royal Jelly",
+        "resultIcon": "/wiki/assets/items/vanilla/honey_bottle.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:honey_bottle",
+            "rawId": "HONEY_BOTTLE",
+            "label": "Honey Bottle",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/honey_bottle.png"
+          },
+          {
+            "id": "minecraft:starlight_soot",
+            "rawId": "STARLIGHT_SOOT",
+            "label": "Starlight Soot",
+            "amount": 1,
+            "icon": "/wiki/assets/items/stellarity/pixie_dust.png"
+          },
+          {
+            "id": "minecraft:amethyst_shard",
+            "rawId": "AMETHYST_SHARD",
+            "label": "Amethyst Shard",
+            "amount": 2,
+            "icon": "/wiki/assets/items/vanilla/amethyst_shard.png"
+          }
+        ],
+        "totalItemCount": 4,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "foods",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "6 hunger, 3.6 saturation, dapat dimakan penuh. Menghapus seluruh debuff + Absorption I 1m (II: Absorption II 30s).",
+        "en": "6 hunger, 3.6 saturation, edible while full. Cleanses all debuffs + Absorption I for 1m (II: Absorption II for 30s)."
+      },
+      "usage": {
+        "id": "Masukkan Starlight Soot terakhir agar Cauldron tidak masuk mode Consecration!",
+        "en": "Add Starlight Soot last so the Cauldron does not trigger Consecration!"
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_chorus_juice",
+      "name": {
+        "id": "Chorus Juice",
+        "en": "Chorus Juice"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/chorus_juice.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "cauldron-craft"
+      ],
+      "obtain": {
+        "id": "Cauldron Crafting: 2 Chorus Fruit + 1 Glass Bottle.",
+        "en": "Cauldron Crafting: 2 Chorus Fruit + 1 Glass Bottle."
+      },
+      "craftable": true,
+      "recipe": {
+        "kind": "altar",
+        "id": "altar:chorus_juice",
+        "resultId": "chorus_juice",
+        "resultLabel": "Chorus Juice",
+        "resultIcon": "/wiki/assets/items/stellarity/chorus_juice.png",
+        "resultAmount": 1,
+        "ingredients": [
+          {
+            "id": "minecraft:chorus_fruit",
+            "rawId": "CHORUS_FRUIT",
+            "label": "Chorus Fruit",
+            "amount": 2,
+            "icon": null
+          },
+          {
+            "id": "minecraft:glass_bottle",
+            "rawId": "GLASS_BOTTLE",
+            "label": "Glass Bottle",
+            "amount": 1,
+            "icon": null
+          }
+        ],
+        "totalItemCount": 3,
+        "notes": {
+          "id": "Cauldron air + Dragon's Breath.",
+          "en": "Dragon's Breath Cauldron."
+        }
+      },
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Memberi efek Speed & Jump Boost selama 50 detik.",
+        "en": "Grants Speed & Jump Boost for 50 seconds."
+      },
+      "usage": {
+        "id": "Minuman mobilitas murah untuk eksplorasi pulau The End.",
+        "en": "Cheap mobility drink for End island traversal."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_loaf_of_plenty",
+      "name": {
+        "id": "Loaf of Plenty",
+        "en": "Loaf of Plenty"
+      },
+      "category": "stellarity",
+      "subCategory": "foods",
+      "rarity": "EPIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/vanilla/bread.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "villager-trade"
+      ],
+      "obtain": {
+        "id": "Master Farmer di End Village: 10 Bread + 64 Enderite Shard.",
+        "en": "Master Farmer in End Villages: 10 Bread + 64 Enderite Shards."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "subType": "foods",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "5 hunger, 6 saturation, CD 10s, dapat dimakan penuh. Tidak pernah habis (infinite food item; tekstur vanilla Bread).",
+        "en": "5 hunger, 6 saturation, 10s CD, edible while full. Never consumed (infinite food; uses vanilla Bread texture)."
+      },
+      "usage": {
+        "id": "Sangat hemat slot untuk perjalanan jauh; bawa makanan kedua untuk boss fight.",
+        "en": "Great travel staple; bring a secondary food for intense boss fights."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Referensi: End Village",
+            "en": "Reference: End Village"
+          },
+          "to": "/wiki/dungeons#dg-end-village"
+        }
+      ]
+    },
+    {
+      "id": "st_amarene",
+      "name": {
+        "id": "Amarene",
+        "en": "Amarene"
+      },
+      "category": "stellarity",
+      "subCategory": "brews",
+      "rarity": "RARE",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/amarene.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "unknown-end"
+      ],
+      "obtain": {
+        "id": "Item minuman Stellarity (tercatat di RP en_us.json & font/icon/amarene.png; tidak memiliki halaman di prismaticshards.wiki.gg).",
+        "en": "Stellarity drink item (present in RP en_us.json & font/icon/amarene.png; no page on prismaticshards.wiki.gg)."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "subType": "brews",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Tooltip resmi RP: \"Looks like wine, but it really isn't — 'forbidden juice'\". Detail resep & efek numerik belum terverifikasi di wiki resmi.",
+        "en": "Official RP tooltip: \"Looks like wine, but it really isn't — 'forbidden juice'\". Exact recipe & numeric effects are not documented on the official wiki."
+      },
+      "usage": {
+        "id": "Cek status efek & cara perolehan langsung di dalam game saat The End dibuka.",
+        "en": "Check exact effects & obtain method in-game once The End unlocks."
+      },
+      "crossLinks": []
+    },
+    {
+      "id": "st_pixie_in_a_jar",
+      "name": {
+        "id": "Pixie in a Jar",
+        "en": "Pixie in a Jar"
+      },
+      "category": "stellarity",
+      "subCategory": "utility",
+      "rarity": "EPIC",
+      "availabilityStatus": "LOCKED_PREVIEW",
+      "availabilityNote": {
+        "id": "Preview terkunci — dimensi The End masih ditutup oleh EndDimensionGuardModule sampai rilis resmi.",
+        "en": "Locked preview — The End remains closed by EndDimensionGuardModule until official release."
+      },
+      "icon": "/wiki/assets/items/stellarity/pixie_in_a_jar.png",
+      "sourcePlugin": "Stellarity (Kohara)",
+      "obtainSources": [
+        "boss-drop"
+      ],
+      "obtain": {
+        "id": "Drop 20% (varian default) / 30% (siang hari) dari Empress of Light.",
+        "en": "20% (default) / 30% (daytime) drop from the Empress of Light."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "subType": "utility",
+        "officialWiki": "https://prismaticshards.wiki.gg/wiki/Stellarity"
+      },
+      "effects": {
+        "id": "Blok sumber cahaya dekoratif berisi Pixie mini (4 varian: Light Blue, Magenta, Lime, Yellow). Selalu drop kembali saat dipukul.",
+        "en": "Decorative light-emitting block holding a tiny Pixie (4 variants: Light Blue, Magenta, Lime, Yellow). Always drops when hit."
+      },
+      "usage": {
+        "id": "Dekorasi langka untuk markas & taman pemain.",
+        "en": "Rare decorative trophy block for player bases."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Referensi: Chapel Of Light",
+            "en": "Reference: Chapel Of Light"
+          },
+          "to": "/wiki/dungeons#dg-chapel-of-light"
+        }
+      ]
     },
     {
       "id": "boss_sealing_key",

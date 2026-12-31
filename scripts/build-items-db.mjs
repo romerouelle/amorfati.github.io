@@ -55,15 +55,30 @@ function prettyMaterial(mat) {
     .join(' ')
 }
 
-function slot(label, amount = 1, icon = null, id = undefined) {
-  const out = { label, amount, icon: icon || null }
-  if (id) out.id = id
-  return out
+function slugId(label) {
+  return String(label || 'item')
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '_')
+    .replace(/^_+|_+$/g, '')
+}
+
+function slot(label, amount = 1, icon = null, id = undefined, rawId = undefined) {
+  const derivedSlug = slugId(label)
+  return {
+    id: id || `minecraft:${derivedSlug}`,
+    rawId: rawId || derivedSlug.toUpperCase(),
+    label,
+    amount,
+    icon: icon || null
+  }
 }
 
 function makeAltarRecipe(ingredients, resultLabel, resultIcon, notes) {
   return {
     kind: 'altar',
+    id: `altar:${slugId(resultLabel)}`,
+    resultId: slugId(resultLabel),
     resultLabel,
     resultIcon: resultIcon || null,
     resultAmount: 1,
@@ -73,9 +88,11 @@ function makeAltarRecipe(ingredients, resultLabel, resultIcon, notes) {
   }
 }
 
-function makeSmithingRecipe(template, base, material, resultLabel, resultIcon, notes) {
+function makeSmithingRecipe(id, resultId, template, base, material, resultLabel, resultIcon, notes) {
   return {
     kind: 'smithing',
+    id,
+    resultId,
     template,
     base,
     material,
@@ -86,11 +103,11 @@ function makeSmithingRecipe(template, base, material, resultLabel, resultIcon, n
   }
 }
 
-function makeCrafting3x3(grid, resultLabel, resultIcon, resultAmount = 1, notes = null) {
+function makeCrafting3x3(id, resultId, grid, resultLabel, resultIcon, resultAmount = 1, notes = null) {
   const totalsMap = new Map()
   for (const cell of grid) {
     if (!cell) continue
-    const key = cell.label
+    const key = cell.id || cell.label
     const prev = totalsMap.get(key)
     if (prev) prev.amount += cell.amount || 1
     else totalsMap.set(key, { ...cell, amount: cell.amount || 1 })
@@ -98,6 +115,8 @@ function makeCrafting3x3(grid, resultLabel, resultIcon, resultAmount = 1, notes 
   const totals = [...totalsMap.values()]
   return {
     kind: 'crafting_3x3',
+    id,
+    resultId,
     resultLabel,
     resultIcon: resultIcon || null,
     resultAmount,
@@ -108,9 +127,11 @@ function makeCrafting3x3(grid, resultLabel, resultIcon, resultAmount = 1, notes 
   }
 }
 
-function makeStonecutterRecipe(input, resultLabel, resultIcon, resultAmount = 1, notes = null) {
+function makeStonecutterRecipe(id, resultId, input, resultLabel, resultIcon, resultAmount = 1, notes = null) {
   return {
     kind: 'stonecutter',
+    id,
+    resultId,
     input,
     resultLabel,
     resultIcon: resultIcon || null,
@@ -521,11 +542,15 @@ const stoneRecipesSummary = []
 for (const sp of stoneSpecs) {
   const outLabel = prettyMaterial(sp.output)
   const outIcon = vIcon(sp.output.toLowerCase())
-  const ingSlots = sp.ingredients.map((mat) => slot(prettyMaterial(mat), 1, vIcon(mat.toLowerCase())))
+  const ingSlots = sp.ingredients.map((mat) => slot(prettyMaterial(mat), 1, vIcon(mat.toLowerCase()), `minecraft:${mat.toLowerCase()}`, mat))
   const isCut = sp.kind === 'STONECUTTING'
+  const recipeNsId = `amorfati:${sp.keyName}`
+  const resultMcId = `minecraft:${sp.output.toLowerCase()}`
   let recipe
   if (isCut) {
     recipe = makeStonecutterRecipe(
+      recipeNsId,
+      resultMcId,
       ingSlots[0],
       outLabel,
       outIcon,
@@ -539,6 +564,8 @@ for (const sp of stoneSpecs) {
     const grid = Array(9).fill(null)
     for (let i = 0; i < ingSlots.length && i < 9; i++) grid[i] = ingSlots[i]
     recipe = makeCrafting3x3(
+      recipeNsId,
+      resultMcId,
       grid,
       outLabel,
       outIcon,
@@ -665,7 +692,7 @@ const moreSwordsItems = swordDefs.map((sw) => {
   }
 })
 
-// ---------- 8. Build 27 Unique Incendium Items (wiki.catter.dev + RP en_us.json; excludes 2 identical dupes) ----------
+// ---------- 8. Build Incendium Items (27 custom-sprite + 5 Legacy vanilla-textured = 32; excludes 2 identical dupes & Reignited-only items) ----------
 const INC_BASE_URL = 'https://wiki.catter.dev/items/'
 const incendiumSpecs = [
   ['blazing', 'Blazing Hatchet', 'EPIC', 'ACTIVE', 'Netherite Axe', 'structure-loot',
@@ -674,17 +701,37 @@ const incendiumSpecs = [
     L('2 detik', '2s'),
     L('Kapak bertarung & tebang kayu otomatis jadi Charcoal di Nether.', 'Combat axe and automatic charcoal-making logger in the Nether.'),
     'forbidden-castle'],
+  ['cake_batter', 'Cake Batter', 'UNCOMMON', 'ACTIVE', 'Cake', 'mob-drop',
+    L('Drop acak dari boss koki skeleton Torte di struktur Quartz Kitchen.', 'Randomly dropped by the skeleton chef Torte inside the Quartz Kitchen.'),
+    L('Base Item: Cake (DMG 2, Speed 2.1). Memukul musuh memicu peluang memberi Saturation II atau Hunger VI (5s) kepada target dan pengguna. Kebal lava/ledakan.', 'Base Item: Cake (2 DMG, 2.1 Speed). Striking foes triggers a chance to apply either Saturation II or Hunger VI (5s) to both target and user. Lava/explosion immune.'),
+    L('On-hit', 'On-hit'),
+    L('Item trofi humoris dari Quartz Kitchen (memakai tekstur vanilla Cake).', 'Novelty trophy drop from Quartz Kitchen (uses vanilla Cake texture).'),
+    'quartz-kitchen', null, vIcon('cake')],
   ['charm', 'Infernal Charm', 'RARE', 'ACTIVE', 'Nether Star', 'crafting',
     L('Crafting Table: 1 Nether Star dikelilingi 8 Blaze Powder (resep juga terbuka dari lectern Infernal Altar).', 'Crafting Table: 1 Nether Star surrounded by 8 Blaze Powder (unlocked via Infernal Altar lectern).'),
     L('Dalam radius 20 blok dari Infernal Altar: memanggil boss Hovering Inferno (item habis). Dalam 256 blok: mengeluarkan partikel penunjuk arah ke altar terdekat.', 'Within 20 blocks of an Infernal Altar: summons the Hovering Inferno (consumed). Within 256 blocks: spawns guiding particles toward the nearest altar.'),
     L('5 detik (use time)', '5s use time'),
     L('Gunakan untuk melacak Infernal Altar dan memulai pertarungan Hovering Inferno.', 'Use to locate Infernal Altars and summon the Hovering Inferno.'),
     'infernal-altar',
-    makeCrafting3x3([
-      slot('Blaze Powder', 1), slot('Blaze Powder', 1), slot('Blaze Powder', 1),
-      slot('Blaze Powder', 1), slot('Nether Star', 1), slot('Blaze Powder', 1),
-      slot('Blaze Powder', 1), slot('Blaze Powder', 1), slot('Blaze Powder', 1)
-    ], 'Infernal Charm', iIcon('charm'), 1, L('Dapat di-craft di Crafting Table biasa.', 'Craftable at a standard Crafting Table.'))],
+    makeCrafting3x3(
+      'incendium:infernal_charm',
+      'incendium:infernal_charm',
+      [
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER'),
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER'),
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER'),
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER'),
+        slot('Nether Star', 1, vIcon('nether_star'), 'minecraft:nether_star', 'NETHER_STAR'),
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER'),
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER'),
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER'),
+        slot('Blaze Powder', 1, vIcon('blaze_powder'), 'minecraft:blaze_powder', 'BLAZE_POWDER')
+      ],
+      'Infernal Charm',
+      iIcon('charm'),
+      1,
+      L('Dapat di-craft di Crafting Table biasa.', 'Craftable at a standard Crafting Table.')
+    )],
   ['chilling', 'Chilling Blade', 'RARE', 'ACTIVE', 'Diamond Sword', 'structure-loot',
     L('Chest Coolant Room di struktur Forbidden Castle.', 'Coolant Room chests inside the Forbidden Castle.'),
     L('Memberi efek Slowness pada musuh saat dipukul dan langsung membekukan jiwa Restless Spirit menjadi es saat dikalahkan.', 'Applies Slowness to struck mobs and freezes Restless Spirit souls into ice when defeated.'),
@@ -698,7 +745,7 @@ const incendiumSpecs = [
     L('Pedang kombo cepat untuk tekanan konstan & farming emas.', 'Fast combo blade for constant pressure and gold farming.'),
     'sanctum'],
   ['firestorm', 'Firestorm', 'LEGENDARY', 'ACTIVE', 'Crossbow', 'vault-loot',
-    L('Vault Infernal Altar (dibuka dengan Infernal Key dari Hovering Inferno).', 'Infernal Altar Vault (unlocked using an Infernal Key from the Hovering Inferno).'),
+    L('Struktur Infernal Altar / reward Hovering Inferno (pada Incendium Reignited melalui Infernal Altar Vault).', 'Infernal Altar / Hovering Inferno reward (in Incendium Reignited via the Infernal Altar Vault).'),
     L('Projectile Damage 12, Durability 465. Menyimpan hingga 5 Spectral Arrow untuk tembakan cepat beruntun yang meledak (radius 2.5 blok, 6 dmg + api 4.5s).', '12 Projectile Damage, 465 Durability. Stores up to 5 Spectral Arrows for rapid explosive fire streams (2.5-block radius, 6 dmg + 4.5s burn).'),
     L('2 detik charge', '2s charge'),
     L('Sneak sambil memegang Firestorm untuk mengisi hingga 5 tembakan Spectral Arrow.', 'Sneak while holding Firestorm to bank up to 5 Spectral Arrow charges.'),
@@ -709,6 +756,30 @@ const incendiumSpecs = [
     L('Pasif per hit', 'Passive per hit'),
     L('Pedang burst high-risk untuk menghabisi target keras saat HP aman.', 'High-risk burst greatsword for breaking tough targets when your HP allows.'),
     'forbidden-castle'],
+  ['hazmat_helmet', 'Hazmat Helmet', 'UNCOMMON', 'ACTIVE', 'Leather Helmet', 'structure-loot',
+    L('Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.', 'Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director.'),
+    L('Base Item: Leather Helmet (Durability 225, +3 Armor, hex #5EE516). Dilengkapi enchant Poison Protection untuk menahan racun Toxic Heap/Reactor.', 'Base Item: Leather Helmet (225 Durability, +3 Armor, hex #5EE516). Includes Poison Protection against Toxic Heap/Reactor hazards.'),
+    L('Pasif', 'Passive'),
+    L('Bagian dari set Hazmat Suit (memakai ikon Leather Helmet vanilla terwarnai).', 'Part of the Hazmat Suit set (uses dyed vanilla Leather Helmet sprite).'),
+    'nether-reactor', null, vIcon('leather_helmet')],
+  ['hazmat_chestplate', 'Hazmat Chestplate', 'UNCOMMON', 'ACTIVE', 'Leather Chestplate', 'structure-loot',
+    L('Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.', 'Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director.'),
+    L('Base Item: Leather Chestplate (Durability 240, +7 Armor, hex #5EE516). Dilengkapi enchant Poison Protection.', 'Base Item: Leather Chestplate (240 Durability, +7 Armor, hex #5EE516). Includes Poison Protection.'),
+    L('Pasif', 'Passive'),
+    L('Bagian dari set Hazmat Suit (memakai ikon Leather Chestplate vanilla terwarnai).', 'Part of the Hazmat Suit set (uses dyed vanilla Leather Chestplate sprite).'),
+    'nether-reactor', null, vIcon('leather_chestplate')],
+  ['hazmat_leggings', 'Hazmat Leggings', 'UNCOMMON', 'ACTIVE', 'Leather Leggings', 'structure-loot',
+    L('Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.', 'Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director.'),
+    L('Base Item: Leather Leggings (Durability 165, +5 Armor, hex #5EE516). Dilengkapi enchant Poison Protection.', 'Base Item: Leather Leggings (165 Durability, +5 Armor, hex #5EE516). Includes Poison Protection.'),
+    L('Pasif', 'Passive'),
+    L('Bagian dari set Hazmat Suit (memakai ikon Leather Leggings vanilla terwarnai).', 'Part of the Hazmat Suit set (uses dyed vanilla Leather Leggings sprite).'),
+    'nether-reactor', null, vIcon('leather_leggings')],
+  ['hazmat_boots', 'Hazmat Boots', 'UNCOMMON', 'ACTIVE', 'Leather Boots', 'structure-loot',
+    L('Oxidized Copper Chest di Nether Reactor atau drop dari Reactor Director.', 'Oxidized Copper Chests in the Nether Reactor or dropped by the Reactor Director.'),
+    L('Base Item: Leather Boots (Durability 195, +3 Armor, hex #5EE516). Dilengkapi enchant Poison Protection.', 'Base Item: Leather Boots (195 Durability, +3 Armor, hex #5EE516). Includes Poison Protection.'),
+    L('Pasif', 'Passive'),
+    L('Bagian dari set Hazmat Suit (memakai ikon Leather Boots vanilla terwarnai).', 'Part of the Hazmat Suit set (uses dyed vanilla Leather Boots sprite).'),
+    'nether-reactor', null, vIcon('leather_boots')],
   ['hefty', 'Hefty Pickaxe', 'EPIC', 'ACTIVE', 'Netherite Pickaxe', 'structure-loot',
     L('Armor stand di ruang Blacksmith 2×1 Forbidden Castle.', 'Armor stand in the 2×1 Blacksmith room of the Forbidden Castle.'),
     L('Durability 4,062. Kecepatan gali meningkat makin dalam di Nether (+0.6 di Y>=97 hingga +5.5 di Y<=16). Tidak kompatibel dengan Efficiency.', '4,062 Durability. Mining speed scales deeper in the Nether (+0.6 at Y>=97 up to +5.5 at Y<=16). Incompatible with Efficiency.'),
@@ -721,25 +792,27 @@ const incendiumSpecs = [
     L('Charge crossbow', 'Crossbow charge'),
     L('Crossbow AoE api kuat untuk membersihkan ruang dungeon padat.', 'Strong AoE fire crossbow for clearing dense dungeon rooms.'),
     'sanctum'],
-  ['infernal_elytra', 'Infernal Wings', 'MYTHIC', 'TEMPORARILY_DISABLED', 'Elytra', 'vault-loot',
-    L('Upgrade Tattered Infernal Wings (Vault Infernal Altar dengan Infernal Key) + Elytra.', 'Upgraded from Tattered Infernal Wings (Infernal Altar Vault with Infernal Key) + Elytra.'),
+  ['infernal_elytra', 'Infernal Wings', 'MYTHIC', 'TEMPORARILY_DISABLED', 'Elytra', 'smithing',
+    L('Smithing Table (Incendium Legacy): gabungkan Elytra + Infernal Feather (tanpa template terpisah; Infernal Feather ~20% drop dari Hovering Inferno). Catatan: upgrade menghapus enchant Elytra lama. (Pada Incendium Reignited, Tattered Infernal Wings menggantikan Infernal Feather.)', 'Smithing Table (Incendium Legacy): combine Elytra + Infernal Feather (no separate template; Infernal Feather ~20% drop from Hovering Inferno). Note: upgrading removes prior Elytra enchantments. (Incendium Reignited replaces Infernal Feather with Tattered Infernal Wings.)'),
     L('Durability 432, +6 Armor, +1 Toughness, -5% Movement Speed, -33% waktu terbakar. Kebal lava/ledakan.', '432 Durability, +6 Armor, +1 Toughness, -5% Movement Speed, -33% burn duration. Lava/explosion immune.'),
     L('Pasif', 'Passive'),
     L('Dinonaktifkan sementara oleh ElytraControlModule AMORFATI (semua Elytra diblokir untuk pemain non-bypass).', 'Temporarily disabled by AMORFATI ElytraControlModule (all Elytras blocked for non-bypass players).'),
     'infernal-altar',
     makeSmithingRecipe(
-      slot('Infernal Feather', 1, iIcon('infernal_feather')),
-      slot('Elytra', 1, null),
-      slot('Tattered Infernal Wings', 1, iIcon('infernal_elytra')),
+      'incendium:infernal_wings',
+      'incendium:infernal_elytra',
+      null,
+      slot('Elytra', 1, vIcon('elytra'), 'minecraft:elytra', 'ELYTRA'),
+      slot('Infernal Feather', 1, iIcon('infernal_feather'), 'incendium:infernal_feather', 'INFERNAL_FEATHER'),
       'Infernal Wings',
       iIcon('infernal_elytra'),
-      L('Penggunaan Elytra sedang dinonaktifkan sementara di server AMORFATI.', 'Elytra usage is temporarily disabled on the AMORFATI server.')
+      L('Incendium Legacy: Elytra + Infernal Feather di Smithing Table (tanpa template; menghapus enchant lama). Elytra saat ini nonaktif sementara di AMORFATI.', 'Incendium Legacy: Elytra + Infernal Feather at a Smithing Table (no template; strips prior enchants). Elytras are temporarily disabled on AMORFATI.')
     )],
   ['infernal_feather', 'Infernal Feather', 'EPIC', 'ACTIVE', 'Item', 'boss-drop',
-    L('Drop/pecahan dari perisai boss Hovering Inferno (Infernal Altar).', 'Forged scrap dropped from the Hovering Inferno boss (Infernal Altar).'),
-    L('Material Smithing Table untuk meng-upgrade Elytra menjadi Infernal Wings (saat fitur Elytra aktif).', 'Smithing Table upgrade material to forge Infernal Wings from an Elytra (when Elytras are enabled).'),
+    L('Drop (~20%) dari boss Hovering Inferno di Infernal Altar (Incendium Legacy).', '~20% drop from the Hovering Inferno boss at the Infernal Altar (Incendium Legacy).'),
+    L('Material Smithing Table (tanpa template) untuk meng-upgrade Elytra → Infernal Wings di Incendium Legacy. Catatan: proses upgrade menghapus enchant Elytra sebelumnya.', 'Smithing Table addition material (no template needed) to upgrade Elytra → Infernal Wings in Incendium Legacy. Note: upgrading removes existing Elytra enchantments.'),
     L('Material', 'Material'),
-    L('Simpan untuk crafting Infernal Wings ketika mode Elytra dibuka kembali.', 'Keep as material for Infernal Wings once Elytra mode is re-enabled.'),
+    L('Simpan untuk meng-upgrade Elytra menjadi Infernal Wings ketika mode Elytra dibuka kembali. (Pada Incendium Reignited, item ini digantikan Tattered Infernal Wings.)', 'Save to upgrade an Elytra into Infernal Wings once Elytra mode is re-enabled. (In Incendium Reignited, replaced by Tattered Infernal Wings.)'),
     'infernal-altar'],
   ['lunacy', 'Torch of Lunacy', 'RARE', 'ACTIVE', 'Blaze Rod (Soul Torch)', 'mob-drop',
     L('Drop dari Pipeline Sentry di struktur Pipeline.', 'Dropped by Pipeline Sentries in the Pipeline.'),
@@ -766,14 +839,14 @@ const incendiumSpecs = [
     L('Nama asli tampil teracak (Zalgo). Efektif untuk membersihkan bastion atau kastil Piglin.', 'Displayed with Zalgo text in-game. Effective for clearing Piglin castles or bastions.'),
     'ruined-lab'],
   ['powder', 'Unstable Powder', 'UNCOMMON', 'ACTIVE', 'Lingering Potion', 'structure-loot',
-    L('Barrel & drop Piglin Alchemist di Forbidden Castle, atau barter Warren Crest di Piglin Village.', 'Barrels & Piglin Alchemist drops in Forbidden Castle, or bartering a Warren Crest in Piglin Villages.'),
+    L('Barrel & drop Piglin Alchemist di Forbidden Castle (pada Incendium Reignited juga lewat barter Warren Crest di Piglin Village).', 'Barrels & Piglin Alchemist drops in Forbidden Castle (in Incendium Reignited also via Warren Crest bartering in Piglin Villages).'),
     L('Stack hingga 16. Lempar untuk ledakan cahaya tanpa merusak blok dan memberi efek Glowing ke seluruh entity dalam radius 35 blok.', 'Stacks to 16. Throw for a harmless flash granting Glowing to all entities within a 35-block radius.'),
     L('Sekali pakai', 'Consumable'),
     L('Berguna melacak mob atau musuh tersembunyi di balik dinding dungeon.', 'Great for revealing hidden mobs and threats behind dungeon walls.'),
     'forbidden-castle'],
   ['prismatic_shield', 'Prismatica (Prismatic Shield)', 'LEGENDARY', 'ACTIVE', 'Shield', 'structure-loot',
     L('Struktur Incendium (dua varian kosmetik Prismatica).', 'Incendium structures (exists in two cosmetic variants).'),
-    L('Durability 1,021. Menyimpan hingga 5 charge Prismatic Sword (7.5s/charge) yang mengejar & meledak 3.5 dmg + Glowing 10s saat menangkis. Sinergi dengan Dawnlight, Daybreaker, Holy Wrath, Withersbane.', '1,021 Durability. Stores up to 5 Prismatic Sword charges (7.5s each) homing for 3.5 explosion dmg + 10s Glowing on block. Synergizes with Dawnlight, Daybreaker, Holy Wrath, Withersbane.'),
+    L('Durability 1,021. Menyimpan hingga 5 charge Prismatic Sword (7.5s/charge) yang mengejar & meledak 3.5 dmg + Glowing 10s saat menangkis. Sinergi dengan Daybreaker, Holy Wrath, & Withersbane.', '1,021 Durability. Stores up to 5 Prismatic Sword charges (7.5s each) homing for 3.5 explosion dmg + 10s Glowing on block. Synergizes with Daybreaker, Holy Wrath, & Withersbane.'),
     L('7.5 detik / charge', '7.5s / charge'),
     L('Repair dengan Diamond. Perisai endgame utama untuk gaya main parry & combo.', 'Repair with Diamonds. Premier endgame shield for parry & synergy combos.'),
     'sanctum'],
@@ -820,7 +893,7 @@ const incendiumSpecs = [
     L('Tunggu partikel merah CD selesai sebelum menembak ulang. Bisa diarahkan ulang oleh Ragnarok.', 'Wait for the red CD particles to clear before firing again. Redirectable by Ragnarok.'),
     'forbidden-castle'],
   ['trailblazer', 'Trailblazer', 'LEGENDARY', 'ACTIVE', 'Bow', 'vault-loot',
-    L('Vault Infernal Altar (dibuka dengan Infernal Key).', 'Infernal Altar Vault (unlocked using an Infernal Key).'),
+    L('Struktur Infernal Altar / reward Hovering Inferno (pada Incendium Reignited melalui Infernal Altar Vault).', 'Infernal Altar / Hovering Inferno reward (in Incendium Reignited via the Infernal Altar Vault).'),
     L('Durability 384, CD 2.5s. Hanya Spectral Arrow + tarikan penuh: ledakan api yang skala damage-nya mengikuti jarak (3 hingga 22.5 dmg, +0.5/Power) + knockback besar.', '384 Durability, 2.5s CD. Full draw + Spectral Arrows only: distance-scaling blast (3 to 22.5 dmg, +0.5/Power) + heavy knockback.'),
     L('2.5 detik', '2.5s'),
     L('Juga dapat ditembak ke bawah kaki untuk melompat tinggi (rocket jump).', 'Can also be shot underfoot for weak-damage launch jumps.'),
@@ -847,10 +920,15 @@ const incendiumSpecs = [
 
 const INC_WIKI_SLUG = {
   blazing: 'blazing-hatchet',
+  cake_batter: 'cake-batter',
   charm: 'infernal-charm',
   daybreaker: 'daybreaker',
   firestorm: 'firestorm',
   greatsword: 'greatsword-of-sacrifice',
+  hazmat_helmet: 'hazmat-armor',
+  hazmat_chestplate: 'hazmat-armor',
+  hazmat_leggings: 'hazmat-armor',
+  hazmat_boots: 'hazmat-armor',
   hefty: 'hefty-pickaxe',
   holy_wrath: 'holy-wrath',
   infernal_elytra: 'infernal-wings',
@@ -874,7 +952,9 @@ const INC_WIKI_SLUG = {
 }
 
 const incendiumItems = incendiumSpecs.map((sp) => {
-  const [tex, name, rarity, status, baseMat, srcType, obtain, effects, cd, usage, dgSlug, recipe = null] = sp
+  const [tex, name, rarity, status, baseMat, srcType, obtain, effects, cd, usage, dgSlug, recipe = null, iconOverride = null] = sp
+  const icon = iconOverride || iIcon(tex)
+  if (!icon) throw new Error(`Missing Incendium icon on disk: ${tex}`)
   return {
     id: `inc_${tex}`,
     name: L(name, name),
@@ -888,7 +968,7 @@ const incendiumItems = incendiumSpecs.map((sp) => {
           'Temporarily disabled — all Elytra items are blocked by AMORFATI ElytraControlModule.'
         )
       : null,
-    icon: iIcon(tex),
+    icon,
     sourcePlugin: 'Incendium (Stardust Labs)',
     obtainSources: [srcType],
     obtain,
@@ -1026,11 +1106,11 @@ const stellaritySpecs = [
     L('Durability 424. Panah jadi Void Arrow (+8% speed/dmg, Voided I) & pecah menjadi 9–11 pecahan 4 dmg.', '424 Durability. Turns Arrows into Void Arrows (+8% speed/dmg, Voided I) shattering into 9–11 shrapnel pieces (4 dmg each).'),
     L('Bow shrapnel AoE terbaik untuk grup mob & boss besar.', 'Shrapnel AoE bow excels against clustered mobs and huge bosses.'),
     null, 'end-dungeon'],
-  ['spectral_fury', 'Spectral Fury', 'weapons', 'LEGENDARY', 'LOCKED_PREVIEW', 'altar-craft',
-    L('Altar of the Accursed (versi lama): Sharanga + 3 Diamond + 8 Phantom Membrane + Enderite Smithing Template.', 'Legacy Altar of the Accursed: Sharanga + 3 Diamonds + 8 Phantom Membranes + Enderite Smithing Template.'),
+  ['spectral_fury', 'Spectral Fury', 'weapons', 'LEGENDARY', 'LOCKED_PREVIEW', 'legacy-removed',
+    L('Tidak lagi dapat di-craft di v2.2.0+ (resep Altar of the Accursed lama: Sharanga + 3 Diamond + 8 Phantom Membrane + Enderite Smithing Template).', 'No longer craftable in v2.2.0+ (historical legacy Altar recipe: Sharanga + 3 Diamonds + 8 Phantom Membranes + Enderite Smithing Template).'),
     L('Durability 636. Tarikan ≥1.5s dengan Spectral Arrow menembakkan Wisp pelacak (radius 16 blok, tembus 3 musuh).', '636 Durability. 1.5s+ draw with Spectral Arrows launches a homing Wisp (16-block radius, pierces 3 foes).'),
-    L('Bow homing praktis melawan mob terbang atau gesit.', 'Homing bow effective against agile or airborne enemies.'),
-    makeAltarRecipe([slot('Sharanga', 1, sIcon('sharanga')), slot('Diamond', 3, vIcon('diamond')), slot('Phantom Membrane', 8), enderTemplateSlot()], 'Spectral Fury', sIcon('spectral_fury'), L('Resep referensi wiki Stellarity (ditandai non-aktif di v2.2.0+).', 'Reference recipe from Stellarity wiki (legacy/v2.2.0+).')),
+    L('Item legacy Stellarity — resep Altar historis sudah nonaktif per wiki resmi (tidak ditandai craftable).', 'Legacy Stellarity item — historical Altar recipe is inactive per official wiki (not marked craftable).'),
+    null,
     'altar-of-the-accursed'],
   ['prismatic_punch', 'Prismatic Punch', 'weapons', 'MYTHIC', 'LOCKED_PREVIEW', 'boss-drop',
     L('Drop 50% dari Empress of Light (The End atau malam hari).', '50% drop from Empress of Light (The End or nighttime).'),
@@ -1150,10 +1230,10 @@ const stellaritySpecs = [
     L('Gunakan untuk memancing ikan & crate eksklusif The End.', 'Use to reel in exclusive End fish and crates.'),
     null, null],
   ['hematic_pickaxe', 'Hematic Pickaxe', 'tools', 'EPIC', 'LOCKED_PREVIEW', 'mob-drop',
-    L('3% Zombified Piglin di Flesh Tundra (Altar legacy: Netherite Pickaxe + Living Flesh + Template).', '3% held by Zombified Piglins in Flesh Tundra (legacy Altar: Netherite Pickaxe + Living Flesh + Template).'),
+    L('Drop 3% dari Zombified Piglin di Flesh Tundra (resep Altar lama sudah nonaktif di v4.0.0+: Netherite Pickaxe + Living Flesh + Enderite Smithing Template).', '3% held by Zombified Piglins in Flesh Tundra (historical Altar recipe removed in v4.0.0+: Netherite Pickaxe + Living Flesh + Enderite Smithing Template).'),
     L('Durability 1,561. Menambang batu berpeluang menjatuhkan loot tambahan (flint, gunpowder, tulang, coal, nuggets, redstone, lapis).', '1,561 Durability. Mining stone yields bonus loot (flint, gunpowder, bones, coal, nuggets, redstone, lapis).'),
-    L('Pickaxe farming bonus resource saat menggali lorong.', 'Resource-farming pickaxe for tunnel digging.'),
-    makeAltarRecipe([slot('Netherite Pickaxe', 1, vIcon('netherite_pickaxe')), slot('Living Flesh', 1, sIcon('living_flesh')), enderTemplateSlot()], 'Hematic Pickaxe', sIcon('hematic_pickaxe'), L('Resep Altar legacy (v4.0.0+ di-drop mob).', 'Legacy Altar recipe (v4.0.0+ mob drop).')),
+    L('Pickaxe farming bonus resource saat menggali lorong (diperoleh dari mob drop, bukan Altar crafting).', 'Resource-farming pickaxe for tunnel digging (mob drop only, not currently craftable).'),
+    null,
     'altar-of-the-accursed'],
 
   // --- Shulker Tools (6 pieces, Altar of the Accursed) ---
@@ -1448,12 +1528,101 @@ const stellaritySpecs = [
     L('Cauldron Crafting: 1 Ender Koi + 1 Dried Kelp.', 'Cauldron Crafting: 1 Ender Koi + 1 Dried Kelp.'),
     L('Memulihkan 4 hunger & 2.4 saturation.', 'Restores 4 hunger & 2.4 saturation.'),
     L('Makanan ringan murah selama eksplorasi End.', 'Cheap light food for End exploration.'),
-    makeAltarRecipe([slot('Ender Koi', 1, sIcon('ender_koi')), slot('Dried Kelp', 1)], 'Sushi', sIcon('sushi'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null]
+    makeAltarRecipe([slot('Ender Koi', 1, sIcon('ender_koi')), slot('Dried Kelp', 1)], 'Sushi', sIcon('sushi'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+
+  // --- Fix Round 1 additions: Overworld Shield + End Shield + Brews/Potions + Foods/Utility (extracted font/icon & vanilla sprites) ---
+  ['copper_elektra_shield', 'Copper Elektra Shield', 'trinkets', 'EPIC', 'ACTIVE', 'mob-drop',
+    L('Drop pasti dari Vindicator di Stronghold Overworld (peluang spawn membawanya 8%).', 'Guaranteed drop from Vindicators in Overworld Strongholds (8% spawn-equipped chance).'),
+    L('Durability 336. Menyimpan hingga 3 dash petir (tiap 7s, charge ke-3 14s). Sneak untuk dash 7 blok (4 damage, memantulkan Shulker Bullet, 25% mengubah Creeper jadi Charged).', '336 Durability. Charges up to 3 dashes (7s each, 14s for 3rd). Sneak to dash 7 blocks (4 dmg, zaps Shulker Bullets, 25% charges Creepers).'),
+    L('Alat mobilitas & pembuka ruang tempur yang aktif di Overworld (ikon memakai sprite shield resmi RP Stellarity).', 'Active Overworld mobility & engage shield (uses official Stellarity RP shield font icon).'),
+    null, 'end-dungeon', sIcon('shield')],
+  ['crest_of_the_end', 'Crest of the End', 'trinkets', 'EPIC', 'LOCKED_PREVIEW', 'altar-craft',
+    L('Altar of the Accursed: 1 Shield + 1 Enderite Smithing Template + 1 Netherite Ingot.', 'Altar of the Accursed: 1 Shield + 1 Enderite Smithing Template + 1 Netherite Ingot.'),
+    L('Menangkis serangan menambah +15% damage ke serangan melee berikutnya (stack 3× hingga +45%, reset setelah hit / 2.5s). Menangkis kapak melepaskan ledakan AoE 14 dmg (4 blok).', 'Blocking stores +15% bonus damage for your next melee hit (stacks 3× to +45%, resets on hit / 2.5s). Blocking an axe triggers a 14-dmg AoE blast (4 blocks).'),
+    L('Perisai balasan melee kuat untuk boss & duel.', 'Strong melee-retaliation shield for bosses and duels.'),
+    makeAltarRecipe([slot('Shield', 1, sIcon('shield')), enderTemplateSlot(), slot('Netherite Ingot', 1, vIcon('netherite_ingot'))], 'Crest of the End', sIcon('shield'), L('Lempar semua bahan ke atas Altar of the Accursed.', 'Drop all ingredients onto the Altar of the Accursed.')),
+    'altar-of-the-accursed', sIcon('shield')],
+  ['blind_rage_potion', 'Blind Rage Potion', 'brews', 'RARE', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: 1 Fleshy Piranha + 1 Glowstone Dust + 1 Glass Bottle + 1 Nether Wart (+Redstone untuk Extended).', 'Cauldron Crafting: 1 Fleshy Piranha + 1 Glowstone Dust + 1 Glass Bottle + 1 Nether Wart (+Redstone for Extended).'),
+    L('Memberi Strength III & Darkness selama 15 detik (Extended: 22 detik).', 'Grants Strength III & Darkness for 15s (Extended: 22s).'),
+    L('Burst damage berisiko tinggi dengan penalti Darkness.', 'High-risk burst brew trading vision for Strength III.'),
+    makeAltarRecipe([slot('Fleshy Piranha', 1, sIcon('fleshy_piranha')), slot('Glowstone Dust', 1), slot('Glass Bottle', 1), slot('Nether Wart', 1)], 'Blind Rage Potion', sIcon('blind_rage_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['entanglement_potion', 'Entanglement Potion', 'brews', 'RARE', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Nether Wart + Glass Bottle + Overgrown Cod + Gunpowder (+Redstone/Glowstone untuk extend/II).', 'Cauldron Crafting: Nether Wart + Glass Bottle + Overgrown Cod + Gunpowder (+Redstone/Glowstone for ext/II).'),
+    L('Splash potion: Slowness V 11s (Extended 14s / Tier II Slowness VI 8s).', 'Splash potion: Slowness V for 11s (Extended 14s / Tier II Slowness VI 8s).'),
+    L('Lempar untuk mengunci mob cepat di tempat.', 'Throw to immobilize fast enemies.'),
+    makeAltarRecipe([slot('Nether Wart', 1), slot('Glass Bottle', 1), slot('Overgrown Cod', 1, sIcon('overgrown_cod')), slot('Gunpowder', 1)], 'Entanglement Potion', sIcon('entanglement_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['frost_cloud_potion', 'Frost Cloud Potion', 'brews', 'RARE', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Nether Wart + Glass Bottle + Frost Minnow + 3 Packed Ice.', 'Cauldron Crafting: Nether Wart + Glass Bottle + Frost Minnow + 3 Packed Ice.'),
+    L('Lingering potion: menciptakan awan es yang memberi Slowness 99 selama 6 tick.', 'Lingering potion: creates an icy cloud applying Slowness 99 for 6 ticks.'),
+    L('Area denial singkat untuk memotong serangan musuh.', 'Brief area freeze for interrupting engagements.'),
+    makeAltarRecipe([slot('Nether Wart', 1), slot('Glass Bottle', 1), slot('Frost Minnow', 1, sIcon('frost_minnow')), slot('Packed Ice', 3)], 'Frost Cloud Potion', sIcon('frost_cloud_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['hellfire_treader_potion', 'Hellfire Treader Potion', 'brews', 'RARE', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Flarefin Koi + Nether Wart + Sugar + Glass Bottle (+Redstone/Glowstone untuk extend/II).', 'Cauldron Crafting: Flarefin Koi + Nether Wart + Sugar + Glass Bottle (+Redstone/Glowstone for ext/II).'),
+    L('Speed I & Fire Resistance 4m (Extended 8m / Tier II: Speed II & Fire Resistance II 2m).', 'Speed I & Fire Resistance 4m (Extended 8m / Tier II: Speed II & Fire Resistance II 2m).'),
+    L('Brew mobilitas & anti-api terbaik untuk Nether.', 'Top mobility & fire-immunity brew for Nether runs.'),
+    makeAltarRecipe([slot('Flarefin Koi', 1, sIcon('flarefin_koi')), slot('Nether Wart', 1), slot('Sugar', 1), slot('Glass Bottle', 1)], 'Hellfire Treader Potion', sIcon('hellfire_treader_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['lifeforce_potion', 'Lifeforce Potion', 'brews', 'EPIC', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Nether Wart + Glass Bottle + Prismite + Starlight Soot (+Redstone/Glowstone untuk extend/II).', 'Cauldron Crafting: Nether Wart + Glass Bottle + Prismite + Starlight Soot (+Redstone/Glowstone for ext/II).'),
+    L('Health Boost 3m (Extended 6m / Tier II Health Boost II 1m 30s).', 'Health Boost 3m (Extended 6m / Tier II Health Boost II 1m 30s).'),
+    L('Masukkan Starlight Soot terakhir agar Cauldron tidak masuk mode Consecration!', 'Toss Starlight Soot in last so the Cauldron does not switch to Consecration mode!'),
+    makeAltarRecipe([slot('Nether Wart', 1), slot('Glass Bottle', 1), slot('Prismite', 1, sIcon('prismite')), slot('Starlight Soot', 1, sIcon('pixie_dust'))], 'Lifeforce Potion', sIcon('lifeforce_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['luck_potion', 'Luck Potion (Potion of Luck)', 'brews', 'RARE', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Nether Wart + Glass Bottle + 2 Short Grass + Diamond.', 'Cauldron Crafting: Nether Wart + Glass Bottle + 2 Short Grass + Diamond.'),
+    L('Memberikan efek vanilla Luck untuk meningkatkan peluang loot tabel yang mendukung Luck.', 'Grants vanilla Luck effect, improving Luck-sensitive loot tables.'),
+    L('Minum sebelum membuka peti loot atau memancing.', 'Drink prior to looting chests or fishing.'),
+    makeAltarRecipe([slot('Nether Wart', 1), slot('Glass Bottle', 1), slot('Short Grass', 2), slot('Diamond', 1, vIcon('diamond'))], 'Luck Potion', sIcon('luck_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['poseidons_nectar', "Poseidon's Nectar", 'brews', 'EPIC', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Bubblefish + Nautilus Shell + Prismarine Shard + Honey Bottle + Kelp.', 'Cauldron Crafting: Bubblefish + Nautilus Shell + Prismarine Shard + Honey Bottle + Kelp.'),
+    L('Conduit Power, Absorption, & Dolphin\'s Grace selama 6 menit 30 detik.', 'Conduit Power, Absorption, & Dolphin\'s Grace for 6m 30s.'),
+    L('Brew penjelajahan Ocean Monument & bawah air paling kuat.', 'Premier underwater & Ocean Monument exploration brew.'),
+    makeAltarRecipe([slot('Bubblefish', 1, sIcon('bubblefish')), slot('Nautilus Shell', 1), slot('Prismarine Shard', 1), slot('Honey Bottle', 1, vIcon('honey_bottle')), slot('Kelp', 1)], "Poseidon's Nectar", sIcon('poseidons_nectar'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), 'ocean-monument-overhaul'],
+  ['red_potion', 'Red Potion', 'brews', 'MYTHIC', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Wither Rose + Wither Skeleton Skull + Red Dye + Sweet Berries + Nether Wart Block + Glass Bottle.', 'Cauldron Crafting: Wither Rose + Wither Skeleton Skull + Red Dye + Sweet Berries + Nether Wart Block + Glass Bottle.'),
+    L('Kutukan ekstrem: Bad Omen X (1m) serta Blindness, Darkness X, Weakness X, Mining Fatigue X, Nausea, Hunger X, Wither X, Poison X, Slowness X, Glowing, & Bad Luck X permanen!', 'Extreme curse brew: Bad Omen X (1m) plus permanent Blindness, Darkness X, Weakness X, Mining Fatigue X, Nausea, Hunger X, Wither X, Poison X, Slowness X, Glowing, & Bad Luck X!'),
+    L('Item jebakan/koleksi (referensi Terraria) — JANGAN diminum sembarangan!', 'Trap/collector novelty brew (Terraria reference) — do NOT drink casually!'),
+    makeAltarRecipe([slot('Wither Rose', 1), slot('Wither Skeleton Skull', 1), slot('Red Dye', 1), slot('Sweet Berries', 1), slot('Nether Wart Block', 1), slot('Glass Bottle', 1)], 'Red Potion', sIcon('red_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['regeneraga', 'Regeneraga', 'brews', 'EPIC', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Crimson Tigerfish + Prismite + Glistering Melon Slice + Ghast Tear + Nether Wart + Glass Bottle (+Starlight Soot untuk II).', 'Cauldron Crafting: Crimson Tigerfish + Prismite + Glistering Melon Slice + Ghast Tear + Nether Wart + Glass Bottle (+Starlight Soot for II).'),
+    L('Instant Health II & Regeneration III 10s (Regeneraga II: Instant Health II & Regeneration V 3s).', 'Instant Health II & Regeneration III for 10s (Regeneraga II: Instant Health II & Regeneration V for 3s).'),
+    L('Eliksir pemulihan HP darurat terkuat untuk pertempuran boss.', 'Strongest emergency HP recovery elixir for boss raids.'),
+    makeAltarRecipe([slot('Crimson Tigerfish', 1, sIcon('crimson_tigerfish')), slot('Prismite', 1, sIcon('prismite')), slot('Glistering Melon Slice', 1), slot('Ghast Tear', 1), slot('Nether Wart', 1), slot('Glass Bottle', 1)], 'Regeneraga', sIcon('regeneraga'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['spelunker_potion', 'Spelunker Potion', 'brews', 'RARE', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: Red/Brown Mushroom + Nether Wart + Glass Bottle + Gold Ingot (+Redstone/Glowstone untuk extend/II).', 'Cauldron Crafting: Red/Brown Mushroom + Nether Wart + Glass Bottle + Gold Ingot (+Redstone/Glowstone for ext/II).'),
+    L('Night Vision & Haste 3m (Extended 6m / Tier II: Night Vision & Haste II 1m 30s).', 'Night Vision & Haste 3m (Extended 6m / Tier II: Night Vision & Haste II 1m 30s).'),
+    L('Brew wajib untuk sesi mining panjang di bawah tanah.', 'Go-to brew for long underground mining sessions.'),
+    makeAltarRecipe([slot('Red/Brown Mushroom', 1), slot('Nether Wart', 1), slot('Glass Bottle', 1), slot('Gold Ingot', 1, vIcon('gold_ingot'))], 'Spelunker Potion', sIcon('spelunker_potion'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['royal_jelly', 'Royal Jelly', 'foods', 'EPIC', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: 1 Honey Bottle + 1 Starlight Soot + 2 Amethyst Shard (upgrade II: +1 Starlight Soot).', 'Cauldron Crafting: 1 Honey Bottle + 1 Starlight Soot + 2 Amethyst Shards (tier II: +1 Starlight Soot).'),
+    L('6 hunger, 3.6 saturation, dapat dimakan penuh. Menghapus seluruh debuff + Absorption I 1m (II: Absorption II 30s).', '6 hunger, 3.6 saturation, edible while full. Cleanses all debuffs + Absorption I for 1m (II: Absorption II for 30s).'),
+    L('Masukkan Starlight Soot terakhir agar Cauldron tidak masuk mode Consecration!', 'Add Starlight Soot last so the Cauldron does not trigger Consecration!'),
+    makeAltarRecipe([slot('Honey Bottle', 1, vIcon('honey_bottle')), slot('Starlight Soot', 1, sIcon('pixie_dust')), slot('Amethyst Shard', 2, vIcon('amethyst_shard'))], 'Royal Jelly', vIcon('honey_bottle'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')),
+    null, vIcon('honey_bottle')],
+  ['chorus_juice', 'Chorus Juice', 'brews', 'UNCOMMON', 'LOCKED_PREVIEW', 'cauldron-craft',
+    L('Cauldron Crafting: 2 Chorus Fruit + 1 Glass Bottle.', 'Cauldron Crafting: 2 Chorus Fruit + 1 Glass Bottle.'),
+    L('Memberi efek Speed & Jump Boost selama 50 detik.', 'Grants Speed & Jump Boost for 50 seconds.'),
+    L('Minuman mobilitas murah untuk eksplorasi pulau The End.', 'Cheap mobility drink for End island traversal.'),
+    makeAltarRecipe([slot('Chorus Fruit', 2), slot('Glass Bottle', 1)], 'Chorus Juice', sIcon('chorus_juice'), L('Cauldron air + Dragon\'s Breath.', 'Dragon\'s Breath Cauldron.')), null],
+  ['loaf_of_plenty', 'Loaf of Plenty', 'foods', 'EPIC', 'LOCKED_PREVIEW', 'villager-trade',
+    L('Master Farmer di End Village: 10 Bread + 64 Enderite Shard.', 'Master Farmer in End Villages: 10 Bread + 64 Enderite Shards.'),
+    L('5 hunger, 6 saturation, CD 10s, dapat dimakan penuh. Tidak pernah habis (infinite food item; tekstur vanilla Bread).', '5 hunger, 6 saturation, 10s CD, edible while full. Never consumed (infinite food; uses vanilla Bread texture).'),
+    L('Sangat hemat slot untuk perjalanan jauh; bawa makanan kedua untuk boss fight.', 'Great travel staple; bring a secondary food for intense boss fights.'),
+    null, 'end-village', vIcon('bread')],
+  ['amarene', 'Amarene', 'brews', 'RARE', 'LOCKED_PREVIEW', 'unknown-end',
+    L('Item minuman Stellarity (tercatat di RP en_us.json & font/icon/amarene.png; tidak memiliki halaman di prismaticshards.wiki.gg).', 'Stellarity drink item (present in RP en_us.json & font/icon/amarene.png; no page on prismaticshards.wiki.gg).'),
+    L('Tooltip resmi RP: "Looks like wine, but it really isn\'t — \'forbidden juice\'". Detail resep & efek numerik belum terverifikasi di wiki resmi.', 'Official RP tooltip: "Looks like wine, but it really isn\'t — \'forbidden juice\'". Exact recipe & numeric effects are not documented on the official wiki.'),
+    L('Cek status efek & cara perolehan langsung di dalam game saat The End dibuka.', 'Check exact effects & obtain method in-game once The End unlocks.'),
+    null, null],
+  ['pixie_in_a_jar', 'Pixie in a Jar', 'utility', 'EPIC', 'LOCKED_PREVIEW', 'boss-drop',
+    L('Drop 20% (varian default) / 30% (siang hari) dari Empress of Light.', '20% (default) / 30% (daytime) drop from the Empress of Light.'),
+    L('Blok sumber cahaya dekoratif berisi Pixie mini (4 varian: Light Blue, Magenta, Lime, Yellow). Selalu drop kembali saat dipukul.', 'Decorative light-emitting block holding a tiny Pixie (4 variants: Light Blue, Magenta, Lime, Yellow). Always drops when hit.'),
+    L('Dekorasi langka untuk markas & taman pemain.', 'Rare decorative trophy block for player bases.'),
+    null, 'chapel-of-light']
 ]
 
 const stellarityItems = stellaritySpecs.map((sp) => {
-  const [tex, name, subCat, rarity, status, srcType, obtain, effects, usage, recipe = null, dgSlug = null] = sp
-  const icon = sIcon(tex)
+  const [tex, name, subCat, rarity, status, srcType, obtain, effects, usage, recipe = null, dgSlug = null, iconOverride = null] = sp
+  const icon = iconOverride || sIcon(tex)
   if (!icon) throw new Error(`Missing Stellarity icon on disk: ${tex}.png`)
   return {
     id: `st_${tex}`,
@@ -1636,8 +1805,8 @@ const output = {
     counts: stats,
     sources: [
       { name: 'AmorfatiCore', note: L('Modul lokal authoritative: Trinkets, Boss Exclusives, Mythic Relics, Stone Recipes, Dungeon Keys, Elytra & End Guard.', 'Authoritative local modules: Trinkets, Boss Exclusives, Mythic Relics, Stone Recipes, Dungeon Keys, Elytra & End Guard.') },
-      { name: 'Incendium (Stardust Labs)', url: 'https://wiki.catter.dev/', note: L('27 item unik sesuai sprite RP yang diekstrak; Infernal Wings berstatus TEMPORARILY_DISABLED.', '27 unique items matching extracted RP sprites; Infernal Wings marked TEMPORARILY_DISABLED.') },
-      { name: 'Stellarity (Kohara/Stellarity)', url: 'https://prismaticshards.wiki.gg/', note: L('112 item player-obtainable sesuai sprite RP; item eksklusif The End berstatus LOCKED_PREVIEW dan 3 sayap Elytra berstatus TEMPORARILY_DISABLED.', '112 player-obtainable items matching extracted RP sprites; End-exclusive items marked LOCKED_PREVIEW and 3 Elytra wings marked TEMPORARILY_DISABLED.') }
+      { name: 'Incendium (Stardust Labs)', url: 'https://wiki.catter.dev/', note: L('32 item Incendium Legacy (27 sprite kustom + 5 item vanilla-textured: Cake Batter & 4x Hazmat Suit); Infernal Wings berstatus TEMPORARILY_DISABLED.', '32 Incendium Legacy items (27 custom sprites + 5 vanilla-textured items: Cake Batter & 4x Hazmat Suit); Infernal Wings marked TEMPORARILY_DISABLED.') },
+      { name: 'Stellarity (Kohara/Stellarity)', url: 'https://prismaticshards.wiki.gg/', note: L('129 item player-obtainable (112 sprite items/ + 17 tambahan dari font/icon/ & sprite vanilla); item eksklusif The End berstatus LOCKED_PREVIEW dan 3 sayap Elytra berstatus TEMPORARILY_DISABLED.', '129 player-obtainable items (112 items/ sprites + 17 additions from font/icon/ & vanilla sprites); End-exclusive items marked LOCKED_PREVIEW and 3 Elytra wings marked TEMPORARILY_DISABLED.') }
     ],
     moreSwordsCaveat: MORESWORDS_CAVEAT,
     trialKeyCallout: {
@@ -1651,11 +1820,22 @@ const output = {
       customSampleIcon: '/wiki/assets/items/keys/shrine_key.png'
     },
     excludedTextures: {
-      incendium: ['piglin_sword.png (byte-identical dupe of piglin_slayer.png)', 'sacrifice.png (byte-identical dupe of greatsword.png)'],
+      incendium: [
+        'piglin_sword.png (byte-identical dupe of piglin_slayer.png)',
+        'sacrifice.png (byte-identical dupe of greatsword.png)',
+        'dawnlight (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)',
+        'permafrost_pike (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)',
+        'infernal_key (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)',
+        'warren_crest (Incendium Reignited wiki only — absent from AMORFATI Incendium Legacy en_us.json/RP)'
+      ],
       stellarity: [
         'akasha_3d.png (3D .bbmodel texture, non-item)',
         'ghosty_little_sword.png (unused texture, no item JSON/wiki/lang)',
         'hallowed_repeater.png (unused texture, no item JSON/wiki/lang)',
+        'bell_flower (en_us.json & placeholder lavender doc only — absent from prismaticshards.wiki.gg, no item JSON or texture)',
+        'chorus_petal (en_us.json flavor text only — absent from prismaticshards.wiki.gg, no item JSON or texture)',
+        'prismatic_shield (en_us.json name only — absent from prismaticshards.wiki.gg, no item JSON or texture; active Empress shield is Starstruck Shield)',
+        'endurance_potion.png (font/icon duplicate of endurance_brew.png; represented by st_endurance_brew)',
         'flesh_piglin_spawn_egg.png (admin/creative spawn egg)',
         'voided_silverfish_spawn_egg.png (admin/creative spawn egg)',
         'voided_skeleton_spawn_egg.png (admin/creative spawn egg)',
