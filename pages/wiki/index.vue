@@ -1029,15 +1029,15 @@
                   <NavIcon name="arrow-right" :size="14" />
                 </NuxtLink>
               </div>
-              <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+              <div class="grid md:grid-cols-2 gap-4">
                 <div
                   v-for="(boss, idx) in featuredBossPreviews"
                   :key="boss.slug"
-                  class="rounded-[4px] border border-[rgba(212,175,55,0.22)] bg-[rgba(7,13,23,0.8)] overflow-hidden flex flex-col"
+                  class="rounded-[4px] border border-[rgba(212,175,55,0.24)] bg-[rgba(7,13,23,0.82)] overflow-hidden flex flex-col"
                 >
                   <button
                     type="button"
-                    class="relative aspect-video w-full overflow-hidden border-0 p-0 bg-[#050A12] cursor-pointer group"
+                    class="relative aspect-video w-full overflow-hidden border-0 p-0 bg-[#0a1017] cursor-zoom-in group"
                     :aria-label="`${t('mobs.zoomPreview')}: ${boss.name}`"
                     @click="bossLightboxIndex = idx"
                   >
@@ -1047,6 +1047,9 @@
                       class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                       loading="lazy"
                     />
+                    <span class="absolute right-2 bottom-2 font-mono text-[0.68rem] font-semibold px-2 py-0.5 rounded-[3px] bg-[rgba(5,10,18,0.86)] text-amber-light border border-[rgba(212,175,55,0.38)]">
+                      {{ t('mobs.zoomPreview') }}
+                    </span>
                   </button>
                   <div class="p-3 flex items-center justify-between gap-2">
                     <div class="min-w-0">

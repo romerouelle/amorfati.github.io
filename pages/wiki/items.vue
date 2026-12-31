@@ -1108,7 +1108,15 @@ const SUBCATEGORY_KEYS: Record<string, string> = {
   armor: 'items.subArmor',
   brews: 'items.subBrews',
   'dnt-key': 'items.subDntKey',
-  'crate-key': 'items.subCrateKey'
+  'crate-key': 'items.subCrateKey',
+  'magic-weapon': 'items.subMagicWeapon',
+  'magic-tool': 'items.subMagicTool',
+  'elite-bronze': 'items.subEliteBronze',
+  'elite-living': 'items.subEliteLiving',
+  'elite-palladium': 'items.subElitePalladium',
+  'elite-corrupted': 'items.subEliteCorrupted',
+  'elite-ultimatium': 'items.subEliteUltimatium',
+  'elite-relic': 'items.subEliteRelic'
 }
 
 const STAT_KEYS: Record<string, string> = {
@@ -1147,7 +1155,13 @@ const STAT_KEYS: Record<string, string> = {
   vanillaEnchants: 'items.statVanillaEnchants',
   vanillaTrialChamberCompatible: 'items.statVanillaTrialChamberCompatible',
   vaultTier: 'items.statVaultTier',
-  voteDropRate: 'items.statVoteDropRate'
+  voteDropRate: 'items.statVoteDropRate',
+  parityTier: 'items.statParityTier',
+  parityDmgMult: 'items.statParityDmgMult',
+  manaCost: 'items.statManaCost',
+  enchantCap: 'items.statEnchantCap',
+  armorBonus: 'items.statArmorBonus',
+  miningBonus: 'items.statMiningBonus'
 }
 
 const MONO_STAT_KEYS = new Set([

@@ -140,7 +140,7 @@
           class="chronicle-panel p-5 mb-anchor"
           @toggle="onToggle(mob.slug, $event)"
         >
-          <summary class="cursor-pointer list-none flex flex-wrap md:flex-nowrap items-start justify-between gap-4">
+          <summary class="cursor-pointer list-none flex flex-wrap md:flex-nowrap items-start md:items-center justify-between gap-5">
             <button
               v-if="mob.previewImage?.src"
               type="button"
@@ -406,14 +406,24 @@ watch(() => route.hash, (nextHash) => {
 }
 .mb-thumb-btn {
   position: relative;
-  width: 168px;
+  width: 320px;
   aspect-ratio: 16 / 9;
-  border-radius: 4px;
+  border-radius: 6px;
   overflow: hidden;
-  border: 1px solid rgba(212, 175, 55, 0.26);
-  background: #050A12;
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  background: #0a1017;
   padding: 0;
   cursor: zoom-in;
+  transition: border-color 180ms var(--ease-tide), box-shadow 180ms var(--ease-tide);
+}
+.mb-thumb-btn:hover {
+  border-color: rgba(212, 175, 55, 0.58);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+@media (max-width: 1023px) {
+  .mb-thumb-btn {
+    width: 240px;
+  }
 }
 @media (max-width: 767px) {
   .mb-thumb-btn {
@@ -422,15 +432,15 @@ watch(() => route.hash, (nextHash) => {
 }
 .mb-zoom-badge {
   position: absolute;
-  right: 6px;
-  bottom: 6px;
+  right: 8px;
+  bottom: 8px;
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.68rem;
   font-weight: 600;
-  padding: 2px 6px;
-  border-radius: 2px;
-  background: rgba(5, 10, 18, 0.84);
+  padding: 3px 8px;
+  border-radius: 3px;
+  background: rgba(5, 10, 18, 0.86);
   color: var(--gold-light);
-  border: 1px solid rgba(212, 175, 55, 0.34);
+  border: 1px solid rgba(212, 175, 55, 0.38);
 }
 </style>

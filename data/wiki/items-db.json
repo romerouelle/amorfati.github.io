@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": "1.0.0",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "counts": {
-      "totalItems": 316,
+      "totalItems": 373,
       "trinkets": 37,
       "customTrinkets": 16,
       "valhallaTrinkets": 21,
@@ -16,7 +16,9 @@
       "stellarity": 129,
       "keys": 26,
       "dntKeys": 21,
-      "crateKeys": 5
+      "crateKeys": 5,
+      "magic": 3,
+      "elitemobs": 54
     },
     "sources": [
       {
@@ -40,6 +42,13 @@
         "note": {
           "id": "129 item player-obtainable (112 sprite items/ + 17 tambahan dari font/icon/ & sprite vanilla); item eksklusif The End berstatus LOCKED_PREVIEW dan 3 sayap Elytra berstatus TEMPORARILY_DISABLED.",
           "en": "129 player-obtainable items (112 items/ sprites + 17 additions from font/icon/ & vanilla sprites); End-exclusive items marked LOCKED_PREVIEW and 3 Elytra wings marked TEMPORARILY_DISABLED."
+        }
+      },
+      {
+        "name": "EliteMobs & FreeMinecraftModels",
+        "note": {
+          "id": "54 gear kustom EliteMobs + 3 artefak/tongkat sihir 3D FMM terintegrasi MagicCombatManaModule & 5-Tier DatapackGearParityModule.",
+          "en": "54 custom EliteMobs gear items + 3 FMM 3D magic/artifact items wired into MagicCombatManaModule & 5-Tier DatapackGearParityModule."
         }
       }
     ],
@@ -150,8 +159,8 @@
         "en": "Incendium (32)"
       },
       "description": {
-        "id": "Item & artefak Nether dari Incendium (Stardust Labs).",
-        "en": "Nether items & artifacts from Incendium (Stardust Labs)."
+        "id": "Item & artefak Nether dari Incendium (Stardust Labs) — diperkuat sistem 5-Tier DatapackGearParityModule (1,12×–1,65× PvE, bonus armor & mining speed).",
+        "en": "Nether items & artifacts from Incendium (Stardust Labs) — buffed via 5-Tier DatapackGearParityModule (1.12x–1.65x PvE, parity armor & mining speed)."
       },
       "count": 32
     },
@@ -162,8 +171,8 @@
         "en": "Stellarity (129)"
       },
       "description": {
-        "id": "Item, senjata, armor, spellbook, ikan & brew Stellarity.",
-        "en": "Stellarity items, weapons, armor, spellbooks, fish & brews."
+        "id": "Item, senjata, armor, spellbook, ikan & brew Stellarity — diperkuat sistem 5-Tier DatapackGearParityModule (1,12×–1,65× PvE, bonus armor & mining speed).",
+        "en": "Stellarity items, weapons, armor, spellbooks, fish & brews — buffed via 5-Tier DatapackGearParityModule (1.12x–1.65x PvE, parity armor & mining speed)."
       },
       "count": 129
     },
@@ -178,6 +187,30 @@
         "en": "21 DnT Dungeon Keys + 5 Gacha Crate Keys."
       },
       "count": 26
+    },
+    {
+      "id": "magic",
+      "label": {
+        "id": "Tongkat Sihir & FMM (3)",
+        "en": "Magic Staves & FMM (3)"
+      },
+      "description": {
+        "id": "Arcane Staff, Arcane Wand, dan Diggs Tommy Shovel — terintegrasi MagicCombatManaModule (/mana, enchantable hingga 4,00×) & DatapackGearParityModule. Lihat juga Stormcaller Staff di Boss Exclusives.",
+        "en": "Arcane Staff, Arcane Wand, and Diggs Tommy Shovel — integrated with MagicCombatManaModule (/mana, enchantable up to 4.00x) & DatapackGearParityModule. Also see Stormcaller Staff under Boss Exclusives."
+      },
+      "count": 3
+    },
+    {
+      "id": "elitemobs",
+      "label": {
+        "id": "Gear EliteMobs (54)",
+        "en": "EliteMobs Gear (54)"
+      },
+      "description": {
+        "id": "Seluruh 54 senjata, busur, armor & relic kustom EliteMobs (Bronze T1 → Ultimatium T5 + 4 relic) dengan render 3D asli & buff 5-Tier DatapackGearParityModule.",
+        "en": "All 54 custom EliteMobs weapons, bows, armor & relics (Bronze T1 → Ultimatium T5 + 4 relics) with crisp 3D renders & 5-Tier DatapackGearParityModule buffs."
+      },
+      "count": 54
     }
   ],
   "rarities": [
@@ -2747,11 +2780,15 @@
         "attackDamage": 13.5,
         "attackSpeed": 1.7,
         "unbreakable": true,
-        "broadcastOnDrop": true
+        "broadcastOnDrop": true,
+        "parityTier": "Tier 5",
+        "manaCost": "35 Mana (Chain Tempest)",
+        "parityDmgMult": "1.40x (Magic) + T5 Parity",
+        "enchantCap": "Up to 4.00x (Full Enchantable)"
       },
       "effects": {
-        "id": "Chain Tempest: Petir berantai hingga 4 musuh (visual aman)",
-        "en": "Chain Tempest: Chain lightning across up to 4 targets (visual-safe)"
+        "id": "Chain Tempest: Petir berantai hingga 4 musuh (visual aman). Terintegrasi penuh MagicCombatManaModule (35 Mana, multiplier 1,40×, enchantable hingga 4,00×) & Tier 5 DatapackGearParityModule.",
+        "en": "Chain Tempest: Chain lightning across up to 4 targets (visual-safe). Fully powered by MagicCombatManaModule (35 Mana, 1.40x mult, enchantable up to 4.00x) & Tier 5 DatapackGearParityModule."
       },
       "cooldown": {
         "id": "11 detik",
@@ -17563,6 +17600,2869 @@
             "en": "Trinkets Catalog"
           },
           "to": "/wiki/items"
+        }
+      ]
+    },
+    {
+      "id": "fmm_default_arcane_staff",
+      "name": {
+        "id": "Arcane Staff (Tongkat Sihir)",
+        "en": "Arcane Staff"
+      },
+      "category": "magic",
+      "subCategory": "magic-weapon",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/magic/fmm_default_arcane_staff.png",
+      "sourcePlugin": "FreeMinecraftModels / AmorfatiCore (MagicCombatManaModule)",
+      "obtainSources": [
+        "in-game-command",
+        "boss-drop"
+      ],
+      "obtain": {
+        "id": "Dapat diperoleh melalui menu /amgive, reward event/boss, atau konten sihir FreeMinecraftModels.",
+        "en": "Obtained via /amgive, event/boss rewards, or FreeMinecraftModels arcane content."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Custom 3D Staff",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.35x (Magic Fireball) / 1.15x (Melee) + T4 Parity",
+        "manaCost": "25 Mana (Fireball) / 8 Mana (Melee)",
+        "enchantCap": "Up to 4.00x (Full Enchantable)",
+        "unbreakable": false
+      },
+      "effects": {
+        "id": "Menembakkan proyektil sihir berdaya hancur tinggi (lebih sakit dari pedang sekelasnya) dengan konsumsi Mana (/mana). Mendukung enchant senjata penuh untuk skala OP hingga 4,00×.",
+        "en": "Fires high-impact arcane fireballs (out-damaging peer swords) powered by your Mana pool (/mana). Fully enchantable up to 4.00x OP scaling."
+      },
+      "cooldown": {
+        "id": "Sesuai regen Mana (8/s luar combat)",
+        "en": "Governed by Mana regen (8/s OOC)"
+      },
+      "usage": {
+        "id": "Klik kanan untuk cast fireball (25 Mana) atau serang melee (8 Mana). Cek pool mana dengan /mana.",
+        "en": "Right-click to cast arcane fireball (25 Mana) or melee strike (8 Mana). Check Mana via /mana."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Stormcaller Staff",
+            "en": "Stormcaller Staff"
+          },
+          "to": "/wiki/items#item-boss_stormcaller_staff"
+        }
+      ]
+    },
+    {
+      "id": "fmm_default_arcane_wand",
+      "name": {
+        "id": "Arcane Wand (Tongkat Kecil)",
+        "en": "Arcane Wand"
+      },
+      "category": "magic",
+      "subCategory": "magic-weapon",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/magic/fmm_default_arcane_wand.png",
+      "sourcePlugin": "FreeMinecraftModels / AmorfatiCore (MagicCombatManaModule)",
+      "obtainSources": [
+        "in-game-command",
+        "boss-drop"
+      ],
+      "obtain": {
+        "id": "Dapat diperoleh melalui menu /amgive, reward event/boss, atau konten sihir FreeMinecraftModels.",
+        "en": "Obtained via /amgive, event/boss rewards, or FreeMinecraftModels arcane content."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Custom 3D Wand",
+        "parityTier": "Tier 3",
+        "parityDmgMult": "1.20x (Magic Missile) + T3 Parity",
+        "manaCost": "12 Mana (Missile)",
+        "enchantCap": "Up to 4.00x (Full Enchantable)",
+        "unbreakable": false
+      },
+      "effects": {
+        "id": "Menembakkan misil sihir cepat berbiaya Mana hemat (12 Mana) dengan penetrasi armor 55%. Mendukung seluruh enchant senjata agar bisa di-push hingga 4,00×.",
+        "en": "Fires swift low-cost arcane missiles (12 Mana) with 55% armor pierce compensation. Fully enchantable up to 4.00x OP scaling."
+      },
+      "cooldown": {
+        "id": "Sesuai regen Mana (8/s luar combat)",
+        "en": "Governed by Mana regen (8/s OOC)"
+      },
+      "usage": {
+        "id": "Klik kanan untuk cast Magic Missile (12 Mana). Cocok untuk kombo jarak jauh & kiting boss.",
+        "en": "Right-click to cast Magic Missile (12 Mana). Ideal for rapid ranged combos and boss kiting."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Arcane Staff",
+            "en": "Arcane Staff"
+          },
+          "to": "/wiki/items#item-fmm_default_arcane_staff"
+        }
+      ]
+    },
+    {
+      "id": "diggs_tommy_shovel",
+      "name": {
+        "id": "Diggs Tommy Shovel",
+        "en": "Diggs Tommy Shovel"
+      },
+      "category": "magic",
+      "subCategory": "magic-tool",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/magic/diggs_tommy_shovel.png",
+      "sourcePlugin": "FreeMinecraftModels / Tommyknockers",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Drop tematik dari mini-boss Diggs Tommy (Tommyknockers) atau menu /amgive.",
+        "en": "Thematic drop from Diggs Tommy (Tommyknockers mini-boss) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "Custom 3D Shovel",
+        "parityTier": "Tier 2",
+        "parityDmgMult": "1.24x (PvE Parity)",
+        "miningBonus": "+28% Mining Speed",
+        "unbreakable": false
+      },
+      "effects": {
+        "id": "Sekop artefak 3D Tommyknocker dengan buff Tier 2 DatapackGearParityModule (+28% kecepatan gali & bonus serangan PvE).",
+        "en": "3D Tommyknocker artifact shovel enhanced by Tier 2 DatapackGearParityModule (+28% mining speed & PvE strike boost)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Gunakan untuk penggalian cepat di gua & tambang bawah tanah Tommyknockers.",
+        "en": "Equip for accelerated excavating across mines and Tommyknocker caverns."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Tommyknockers Boss",
+            "en": "Tommyknockers Boss"
+          },
+          "to": "/wiki/mobs#mob-world-pack-bosses"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_axe",
+      "name": {
+        "id": "Bronze Axe",
+        "en": "Bronze Axe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_axe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "parityDmgMult": "1.12x (PvP max 1.15x)",
+        "miningBonus": "+15% Mining Speed"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: 1.12x (PvP max 1.15x), +15% Mining Speed.",
+        "en": "EliteMobs custom weapon/tool (Tier 1) buffed by DatapackGearParityModule: 1.12x (PvP max 1.15x), +15% Mining Speed."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_boots",
+      "name": {
+        "id": "Bronze Boots",
+        "en": "Bronze Boots"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_boots.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "armorBonus": "+1.5 Armor / +0.75 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 1) buffed by DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_bow",
+      "name": {
+        "id": "Bronze Bow",
+        "en": "Bronze Bow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_bow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "parityDmgMult": "1.12x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: 1.12x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 1) buffed by DatapackGearParityModule: 1.12x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_chestplate",
+      "name": {
+        "id": "Bronze Chestplate",
+        "en": "Bronze Chestplate"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_chestplate.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "armorBonus": "+1.5 Armor / +0.75 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 1) buffed by DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_crossbow",
+      "name": {
+        "id": "Bronze Crossbow",
+        "en": "Bronze Crossbow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_crossbow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "parityDmgMult": "1.12x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: 1.12x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 1) buffed by DatapackGearParityModule: 1.12x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_helmet",
+      "name": {
+        "id": "Bronze Helmet",
+        "en": "Bronze Helmet"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_helmet.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "armorBonus": "+1.5 Armor / +0.75 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 1) buffed by DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_leggings",
+      "name": {
+        "id": "Bronze Leggings",
+        "en": "Bronze Leggings"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_leggings.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "armorBonus": "+1.5 Armor / +0.75 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 1) buffed by DatapackGearParityModule: +1.5 Armor / +0.75 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_scythe",
+      "name": {
+        "id": "Bronze Scythe",
+        "en": "Bronze Scythe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_scythe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "parityDmgMult": "1.12x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: 1.12x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 1) buffed by DatapackGearParityModule: 1.12x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_sword",
+      "name": {
+        "id": "Bronze Sword",
+        "en": "Bronze Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "parityDmgMult": "1.12x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: 1.12x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 1) buffed by DatapackGearParityModule: 1.12x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_bronze_trident",
+      "name": {
+        "id": "Bronze Trident",
+        "en": "Bronze Trident"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-bronze",
+      "rarity": "UNCOMMON",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/bronze_trident.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Bronze)",
+        "parityTier": "Tier 1",
+        "parityDmgMult": "1.12x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 1) dengan buff DatapackGearParityModule: 1.12x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 1) buffed by DatapackGearParityModule: 1.12x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_axe",
+      "name": {
+        "id": "Corrupted Axe",
+        "en": "Corrupted Axe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_axe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)",
+        "miningBonus": "+55% Mining Speed"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x), +55% Mining Speed.",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x), +55% Mining Speed."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_boots",
+      "name": {
+        "id": "Corrupted Boots",
+        "en": "Corrupted Boots"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_boots.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "armorBonus": "+4.5 Armor / +3.0 Toughness / +4 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 4) buffed by DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_bow",
+      "name": {
+        "id": "Corrupted Bow",
+        "en": "Corrupted Bow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_bow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_chestplate",
+      "name": {
+        "id": "Corrupted Chestplate",
+        "en": "Corrupted Chestplate"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_chestplate.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "armorBonus": "+4.5 Armor / +3.0 Toughness / +4 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 4) buffed by DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_crossbow",
+      "name": {
+        "id": "Corrupted Crossbow",
+        "en": "Corrupted Crossbow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_crossbow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_helmet",
+      "name": {
+        "id": "Corrupted Helmet",
+        "en": "Corrupted Helmet"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_helmet.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "armorBonus": "+4.5 Armor / +3.0 Toughness / +4 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 4) buffed by DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_leggings",
+      "name": {
+        "id": "Corrupted Leggings",
+        "en": "Corrupted Leggings"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_leggings.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "armorBonus": "+4.5 Armor / +3.0 Toughness / +4 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 4) buffed by DatapackGearParityModule: +4.5 Armor / +3.0 Toughness / +4 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_scythe",
+      "name": {
+        "id": "Corrupted Scythe",
+        "en": "Corrupted Scythe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_scythe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_sword",
+      "name": {
+        "id": "Corrupted Sword",
+        "en": "Corrupted Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_corrupted_trident",
+      "name": {
+        "id": "Corrupted Trident",
+        "en": "Corrupted Trident"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-corrupted",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/corrupted_trident.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Corrupted)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_frost_palace_fire_sword",
+      "name": {
+        "id": "Frost Palace Fire Sword",
+        "en": "Frost Palace Fire Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-relic",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/frost_palace_fire_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Frost)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_frost_palace_ice_sword",
+      "name": {
+        "id": "Frost Palace Ice Sword",
+        "en": "Frost Palace Ice Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-relic",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/frost_palace_ice_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Frost)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_axe",
+      "name": {
+        "id": "Living Axe",
+        "en": "Living Axe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_axe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "parityDmgMult": "1.24x (PvP max 1.15x)",
+        "miningBonus": "+28% Mining Speed"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: 1.24x (PvP max 1.15x), +28% Mining Speed.",
+        "en": "EliteMobs custom weapon/tool (Tier 2) buffed by DatapackGearParityModule: 1.24x (PvP max 1.15x), +28% Mining Speed."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_boots",
+      "name": {
+        "id": "Living Boots",
+        "en": "Living Boots"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_boots.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "armorBonus": "+2.5 Armor / +1.5 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 2) buffed by DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_bow",
+      "name": {
+        "id": "Living Bow",
+        "en": "Living Bow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_bow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "parityDmgMult": "1.24x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: 1.24x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 2) buffed by DatapackGearParityModule: 1.24x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_chestplate",
+      "name": {
+        "id": "Living Chestplate",
+        "en": "Living Chestplate"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_chestplate.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "armorBonus": "+2.5 Armor / +1.5 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 2) buffed by DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_crossbow",
+      "name": {
+        "id": "Living Crossbow",
+        "en": "Living Crossbow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_crossbow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "parityDmgMult": "1.24x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: 1.24x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 2) buffed by DatapackGearParityModule: 1.24x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_helmet",
+      "name": {
+        "id": "Living Helmet",
+        "en": "Living Helmet"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_helmet.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "armorBonus": "+2.5 Armor / +1.5 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 2) buffed by DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_leggings",
+      "name": {
+        "id": "Living Leggings",
+        "en": "Living Leggings"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_leggings.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "armorBonus": "+2.5 Armor / +1.5 Toughness / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 2) buffed by DatapackGearParityModule: +2.5 Armor / +1.5 Toughness / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_scythe",
+      "name": {
+        "id": "Living Scythe",
+        "en": "Living Scythe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_scythe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "parityDmgMult": "1.24x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: 1.24x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 2) buffed by DatapackGearParityModule: 1.24x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_sword",
+      "name": {
+        "id": "Living Sword",
+        "en": "Living Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "parityDmgMult": "1.24x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: 1.24x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 2) buffed by DatapackGearParityModule: 1.24x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_living_trident",
+      "name": {
+        "id": "Living Trident",
+        "en": "Living Trident"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-living",
+      "rarity": "RARE",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/living_trident.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Living)",
+        "parityTier": "Tier 2",
+        "parityDmgMult": "1.24x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 2) dengan buff DatapackGearParityModule: 1.24x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 2) buffed by DatapackGearParityModule: 1.24x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_magmaguys_toothpick",
+      "name": {
+        "id": "Magmaguys Toothpick",
+        "en": "Magmaguys Toothpick"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-relic",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/magmaguys_toothpick.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Magmaguys)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_axe",
+      "name": {
+        "id": "Palladium Axe",
+        "en": "Palladium Axe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_axe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "parityDmgMult": "1.36x (PvP max 1.15x)",
+        "miningBonus": "+40% Mining Speed"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: 1.36x (PvP max 1.15x), +40% Mining Speed.",
+        "en": "EliteMobs custom weapon/tool (Tier 3) buffed by DatapackGearParityModule: 1.36x (PvP max 1.15x), +40% Mining Speed."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_boots",
+      "name": {
+        "id": "Palladium Boots",
+        "en": "Palladium Boots"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_boots.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "armorBonus": "+3.5 Armor / +2.25 Toughness / +2 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 3) buffed by DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_bow",
+      "name": {
+        "id": "Palladium Bow",
+        "en": "Palladium Bow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_bow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "parityDmgMult": "1.36x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: 1.36x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 3) buffed by DatapackGearParityModule: 1.36x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_chestplate",
+      "name": {
+        "id": "Palladium Chestplate",
+        "en": "Palladium Chestplate"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_chestplate.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "armorBonus": "+3.5 Armor / +2.25 Toughness / +2 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 3) buffed by DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_crossbow",
+      "name": {
+        "id": "Palladium Crossbow",
+        "en": "Palladium Crossbow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_crossbow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "parityDmgMult": "1.36x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: 1.36x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 3) buffed by DatapackGearParityModule: 1.36x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_helmet",
+      "name": {
+        "id": "Palladium Helmet",
+        "en": "Palladium Helmet"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_helmet.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "armorBonus": "+3.5 Armor / +2.25 Toughness / +2 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 3) buffed by DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_leggings",
+      "name": {
+        "id": "Palladium Leggings",
+        "en": "Palladium Leggings"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_leggings.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "armorBonus": "+3.5 Armor / +2.25 Toughness / +2 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 3) buffed by DatapackGearParityModule: +3.5 Armor / +2.25 Toughness / +2 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_scythe",
+      "name": {
+        "id": "Palladium Scythe",
+        "en": "Palladium Scythe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_scythe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "parityDmgMult": "1.36x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: 1.36x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 3) buffed by DatapackGearParityModule: 1.36x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_sword",
+      "name": {
+        "id": "Palladium Sword",
+        "en": "Palladium Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "parityDmgMult": "1.36x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: 1.36x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 3) buffed by DatapackGearParityModule: 1.36x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_palladium_trident",
+      "name": {
+        "id": "Palladium Trident",
+        "en": "Palladium Trident"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-palladium",
+      "rarity": "EPIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/palladium_trident.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Palladium)",
+        "parityTier": "Tier 3",
+        "parityDmgMult": "1.36x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 3) dengan buff DatapackGearParityModule: 1.36x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 3) buffed by DatapackGearParityModule: 1.36x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_primis_gladius_sword",
+      "name": {
+        "id": "Primis Gladius Sword",
+        "en": "Primis Gladius Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-relic",
+      "rarity": "LEGENDARY",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/primis_gladius_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Primis)",
+        "parityTier": "Tier 4",
+        "parityDmgMult": "1.50x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 4) dengan buff DatapackGearParityModule: 1.50x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 4) buffed by DatapackGearParityModule: 1.50x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_axe",
+      "name": {
+        "id": "Ultimatium Axe",
+        "en": "Ultimatium Axe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_axe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)",
+        "miningBonus": "+70% Mining Speed"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x), +70% Mining Speed.",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x), +70% Mining Speed."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_boots",
+      "name": {
+        "id": "Ultimatium Boots",
+        "en": "Ultimatium Boots"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_boots.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "armorBonus": "+5.5 Armor / +4.0 Toughness / +6 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 5) buffed by DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_bow",
+      "name": {
+        "id": "Ultimatium Bow",
+        "en": "Ultimatium Bow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_bow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_chestplate",
+      "name": {
+        "id": "Ultimatium Chestplate",
+        "en": "Ultimatium Chestplate"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_chestplate.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "armorBonus": "+5.5 Armor / +4.0 Toughness / +6 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 5) buffed by DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_crossbow",
+      "name": {
+        "id": "Ultimatium Crossbow",
+        "en": "Ultimatium Crossbow"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_crossbow.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_helmet",
+      "name": {
+        "id": "Ultimatium Helmet",
+        "en": "Ultimatium Helmet"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_helmet.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "armorBonus": "+5.5 Armor / +4.0 Toughness / +6 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 5) buffed by DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_leggings",
+      "name": {
+        "id": "Ultimatium Leggings",
+        "en": "Ultimatium Leggings"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_leggings.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "armorBonus": "+5.5 Armor / +4.0 Toughness / +6 HP / pcs"
+      },
+      "effects": {
+        "id": "Armor kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs agar setara/melampaui armor vanilla & kustom selevelnya.",
+        "en": "EliteMobs custom armor (Tier 5) buffed by DatapackGearParityModule: +5.5 Armor / +4.0 Toughness / +6 HP / pcs to match or surpass peer vanilla/custom gear."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_scythe",
+      "name": {
+        "id": "Ultimatium Scythe",
+        "en": "Ultimatium Scythe"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_scythe.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_sword",
+      "name": {
+        "id": "Ultimatium Sword",
+        "en": "Ultimatium Sword"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_sword.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
+        }
+      ]
+    },
+    {
+      "id": "em_ultimatium_trident",
+      "name": {
+        "id": "Ultimatium Trident",
+        "en": "Ultimatium Trident"
+      },
+      "category": "elitemobs",
+      "subCategory": "elite-ultimatium",
+      "rarity": "MYTHIC",
+      "availabilityStatus": "ACTIVE",
+      "availabilityNote": null,
+      "icon": "/wiki/assets/items/elitemobs/ultimatium_trident.png",
+      "sourcePlugin": "EliteMobs / AmorfatiCore (DatapackGearParityModule)",
+      "obtainSources": [
+        "boss-drop",
+        "in-game-command"
+      ],
+      "obtain": {
+        "id": "Loot & toko gear resmi EliteMobs (Shrine/Event/Boss) atau menu admin /amgive.",
+        "en": "Official EliteMobs loot & gear progression (Shrines/Events/Bosses) or /amgive."
+      },
+      "craftable": false,
+      "recipe": null,
+      "stats": {
+        "baseMaterial": "EliteMobs (Ultimatium)",
+        "parityTier": "Tier 5",
+        "parityDmgMult": "1.65x (PvP max 1.15x)"
+      },
+      "effects": {
+        "id": "Senjata/alat kustom EliteMobs (Tier 5) dengan buff DatapackGearParityModule: 1.65x (PvP max 1.15x).",
+        "en": "EliteMobs custom weapon/tool (Tier 5) buffed by DatapackGearParityModule: 1.65x (PvP max 1.15x)."
+      },
+      "cooldown": {
+        "id": "-",
+        "en": "-"
+      },
+      "usage": {
+        "id": "Perlengkapan progresi EliteMobs yang telah disetel ulang untuk keseimbangan PvE endgame AMORFATI (PvP boost dibatasi maks 1,15×).",
+        "en": "EliteMobs progression gear tuned for AMORFATI endgame PvE parity (PvP boost strictly capped at 1.15x)."
+      },
+      "crossLinks": [
+        {
+          "label": {
+            "id": "Daftar Boss (/wiki/mobs)",
+            "en": "Boss Roster (/wiki/mobs)"
+          },
+          "to": "/wiki/mobs"
         }
       ]
     }

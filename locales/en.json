@@ -1149,7 +1149,21 @@
     "statVanillaEnchants": "Vanilla Enchants",
     "statVanillaTrialChamberCompatible": "Vanilla Trial Chamber Compatible",
     "statVaultTier": "Vault Tier",
-    "statVoteDropRate": "/vote Drop Rate"
+    "statVoteDropRate": "/vote Drop Rate",
+    "subMagicWeapon": "Magic Staves & Wands",
+    "subMagicTool": "FMM Artifact Tool",
+    "subEliteBronze": "Bronze Set (T1)",
+    "subEliteLiving": "Living Set (T2)",
+    "subElitePalladium": "Palladium Set (T3)",
+    "subEliteCorrupted": "Corrupted Set (T4)",
+    "subEliteUltimatium": "Ultimatium Set (T5)",
+    "subEliteRelic": "EliteMobs Relic",
+    "statParityTier": "Parity Tier",
+    "statParityDmgMult": "PvE Multiplier",
+    "statManaCost": "Mana Cost",
+    "statEnchantCap": "OP Enchant Cap",
+    "statArmorBonus": "Parity Armor Bonus",
+    "statMiningBonus": "Mining Speed Bonus"
   },
   "dungeons": {
     "metaTitle": "Dungeons, Vaults & Raid Guide — AMORFATI Wiki",

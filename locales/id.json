@@ -1149,7 +1149,21 @@
     "statVanillaEnchants": "Vanilla Enchants",
     "statVanillaTrialChamberCompatible": "Kompatibel Trial Chamber Vanilla",
     "statVaultTier": "Tier Vault",
-    "statVoteDropRate": "Peluang /vote"
+    "statVoteDropRate": "Peluang /vote",
+    "subMagicWeapon": "Tongkat & Wand Sihir",
+    "subMagicTool": "Alat Artefak FMM",
+    "subEliteBronze": "Set Bronze (T1)",
+    "subEliteLiving": "Set Living (T2)",
+    "subElitePalladium": "Set Palladium (T3)",
+    "subEliteCorrupted": "Set Corrupted (T4)",
+    "subEliteUltimatium": "Set Ultimatium (T5)",
+    "subEliteRelic": "Relic EliteMobs",
+    "statParityTier": "Tier Parity",
+    "statParityDmgMult": "Multiplier PvE",
+    "statManaCost": "Biaya Mana",
+    "statEnchantCap": "Batas Enchant OP",
+    "statArmorBonus": "Bonus Armor/Setara",
+    "statMiningBonus": "Bonus Mining Speed"
   },
   "dungeons": {
     "metaTitle": "Dungeons, Vaults & Raid Guide — AMORFATI Wiki",

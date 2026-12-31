@@ -256,7 +256,7 @@ onBeforeUnmount(() => {
 }
 
 .wlb-shell {
-  width: min(1160px, 100%);
+  width: min(1380px, 100%);
   max-height: calc(100dvh - 40px);
   background: #0d1118;
   border: 1px solid rgba(201, 162, 75, 0.42);
@@ -325,7 +325,7 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 16px 56px;
+  padding: 16px 52px;
   background: #090c11;
   min-height: 220px;
   overflow: hidden;
@@ -333,7 +333,7 @@ onBeforeUnmount(() => {
 
 .wlb-img {
   max-width: 100%;
-  max-height: calc(100dvh - 230px);
+  max-height: calc(100dvh - 180px);
   width: auto;
   height: auto;
   object-fit: contain;
