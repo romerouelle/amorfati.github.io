@@ -162,7 +162,10 @@
           "en": "Solo (1 player)"
         },
         "dmgOut": "-50% (0.50×)",
-        "defMod": "+35% DMG masuk (1.35×)",
+        "defMod": {
+          "id": "+35% DMG masuk (1.35×)",
+          "en": "+35% incoming DMG (1.35×)"
+        },
         "reward": "0.65×"
       },
       {

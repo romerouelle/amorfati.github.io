@@ -495,7 +495,10 @@ onBeforeUnmount(() => {
 <style scoped>
 .tts-wrap {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tts-top-grid {
@@ -503,12 +506,16 @@ onBeforeUnmount(() => {
   grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
   gap: 16px;
   align-items: start;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tts-side-stack {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   min-width: 0;
+  max-width: 100%;
 }
 
 .tts-preview-panel,
@@ -518,8 +525,13 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   padding: 14px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
+  width: 100%;
+  max-width: 100%;
   min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .tts-preview-panel {
@@ -534,6 +546,7 @@ onBeforeUnmount(() => {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-width: 0;
 }
 
 .tts-tool-title-wrap {
@@ -541,6 +554,7 @@ onBeforeUnmount(() => {
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
+  min-width: 0;
 }
 
 .tts-panel-title {
@@ -553,6 +567,7 @@ onBeforeUnmount(() => {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: #d8b460;
+  overflow-wrap: anywhere;
 }
 
 .tts-dim-pill {
@@ -563,11 +578,17 @@ onBeforeUnmount(() => {
   border-radius: 3px;
   background: #090c11;
   border: 1px solid rgba(236, 232, 223, 0.09);
+  max-width: 100%;
 }
 
 .tts-canvas-stage {
   position: relative;
   min-height: 236px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
   border-radius: 4px;
   background-color: #090c11;
   background-image:
@@ -586,8 +607,9 @@ onBeforeUnmount(() => {
 }
 
 .tts-canvas {
-  width: 192px;
-  height: 192px;
+  width: min(192px, 100%);
+  height: auto;
+  aspect-ratio: 1 / 1;
   display: block;
 }
 
@@ -609,6 +631,7 @@ onBeforeUnmount(() => {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+  min-width: 0;
 }
 
 .tts-summary-bar {
@@ -616,6 +639,11 @@ onBeforeUnmount(() => {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
   padding: 8px 10px;
   border-radius: 4px;
   background: #0d1118;
@@ -625,11 +653,12 @@ onBeforeUnmount(() => {
 .tts-summary-text {
   font-family: var(--font-mono);
   font-size: 0.72rem;
+  line-height: 1.35;
   color: #ece8df;
+  flex: 1 1 0%;
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
+  white-space: normal;
 }
 
 .tts-copy-btn {
@@ -681,6 +710,7 @@ onBeforeUnmount(() => {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
+  min-width: 0;
 }
 
 .tts-tpl-btn {
@@ -694,6 +724,7 @@ onBeforeUnmount(() => {
   border: 1px solid rgba(236, 232, 223, 0.1);
   color: #a3acba;
   cursor: pointer;
+  min-width: 0;
   transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
 }
 
@@ -716,20 +747,22 @@ onBeforeUnmount(() => {
 
 .tts-mat-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(106px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
   gap: 7px;
+  min-width: 0;
 }
 
 .tts-mat-btn {
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 7px 8px;
+  gap: 5px;
+  padding: 6px 8px;
   border-radius: 4px;
   background: #0d1118;
   border: 1px solid rgba(236, 232, 223, 0.1);
   color: #a3acba;
   cursor: pointer;
+  min-width: 0;
   transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
 }
 
@@ -756,14 +789,13 @@ onBeforeUnmount(() => {
 .tts-mat-label {
   font-size: 0.74rem;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .tts-tool-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
   gap: 6px;
+  min-width: 0;
 }
 
 .tts-tool-btn {
@@ -796,10 +828,24 @@ onBeforeUnmount(() => {
 
 @media (max-width: 900px) {
   .tts-top-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .tts-tpl-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .tts-mat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tts-preview-panel,
+  .tts-picker-box {
+    padding: 12px;
+  }
+  .tts-canvas-stage {
+    padding: 14px;
+    min-height: 204px;
   }
 }
 

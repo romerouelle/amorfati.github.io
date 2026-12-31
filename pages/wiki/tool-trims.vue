@@ -29,35 +29,35 @@
       </template>
     </PageHeader>
 
-    <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid gap-10">
+    <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid grid-cols-1 gap-10 min-w-0">
       <!-- KPI Strip + Official Creator Credit -->
-      <section class="grid gap-4" :aria-label="t('tt.title')">
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-          <ChronicleFrame ornate padding-class="p-4">
+      <section class="grid grid-cols-1 gap-4 min-w-0" :aria-label="t('tt.title')">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 min-w-0">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="tt-kpi-value">{{ templates.length }}</div>
             <div class="tt-kpi-label">{{ t('tt.kpiTemplates') }}</div>
             <div class="tt-kpi-sub">{{ t('tt.kpiTemplatesSub') }}</div>
           </ChronicleFrame>
-          <ChronicleFrame ornate padding-class="p-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="tt-kpi-value">{{ materials.length }}</div>
             <div class="tt-kpi-label">{{ t('tt.kpiMaterials') }}</div>
             <div class="tt-kpi-sub">{{ t('tt.kpiMaterialsSub') }}</div>
           </ChronicleFrame>
-          <ChronicleFrame ornate padding-class="p-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="tt-kpi-value">{{ tools.length }}</div>
             <div class="tt-kpi-label">{{ t('tt.kpiTools') }}</div>
             <div class="tt-kpi-sub">{{ t('tt.kpiToolsSub') }}</div>
           </ChronicleFrame>
-          <ChronicleFrame ornate padding-class="p-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="tt-kpi-value is-sea">{{ formatNum(meta.combinationCount) }}</div>
             <div class="tt-kpi-label">{{ t('tt.kpiCombinations') }}</div>
             <div class="tt-kpi-sub">{{ t('tt.kpiCombinationsSub') }}</div>
           </ChronicleFrame>
         </div>
 
-        <ChronicleFrame accent-left padding-class="p-4">
-          <div class="flex flex-wrap items-center justify-between gap-4">
-            <div class="grid gap-1 min-w-0">
+        <ChronicleFrame accent-left padding-class="p-3.5 sm:p-4 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-4 min-w-0">
+            <div class="grid grid-cols-1 gap-1 min-w-0">
               <div class="flex flex-wrap items-center gap-2">
                 <strong class="text-[0.9rem] text-ivory">{{ t('tt.creditHeading') }}: {{ credit.project }}</strong>
                 <span class="tt-mono-pill">{{ t('tt.creditBy', { author: credit.author }) }}</span>
@@ -80,14 +80,14 @@
       </section>
 
       <!-- Interactive ToolTrimSimulator + Paired SmithingRecipeCard -->
-      <section id="trim-simulator" class="scroll-anchor grid gap-4">
-        <div class="grid gap-1.5">
+      <section id="trim-simulator" class="scroll-anchor grid grid-cols-1 gap-4 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
           <h2 class="tt-sec-heading">{{ t('tt.simHeading') }}</h2>
           <p class="tt-sec-lead">{{ t('tt.simLead') }}</p>
         </div>
 
-        <ChronicleFrame ornate accent-left padding-class="p-5">
-          <div class="grid gap-4">
+        <ChronicleFrame ornate accent-left padding-class="p-3.5 sm:p-5 min-w-0">
+          <div class="grid grid-cols-1 gap-4 min-w-0">
             <ToolTrimSimulator
               v-model="selection"
               :templates="templates"
@@ -165,13 +165,13 @@
       </section>
 
       <!-- 4 Duplication 3x3 Crafting Recipes -->
-      <section id="duplication-recipes" class="scroll-anchor grid gap-4">
-        <div class="grid gap-1.5">
+      <section id="duplication-recipes" class="scroll-anchor grid grid-cols-1 gap-4 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
           <h2 class="tt-sec-heading">{{ t('tt.dupHeading') }}</h2>
           <p class="tt-sec-lead">{{ t('tt.dupLead') }}</p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 min-w-0">
           <div
             v-for="dup in duplicationCards"
             :key="dup.id"
@@ -207,14 +207,14 @@
       </section>
 
       <!-- Drop Tables: Vanilla vs AMORFATI (Chests, Mobs & Bosses, Fishing) -->
-      <section id="drop-tables" class="scroll-anchor grid gap-5">
-        <div class="grid gap-1.5">
+      <section id="drop-tables" class="scroll-anchor grid grid-cols-1 gap-5 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
           <h2 class="tt-sec-heading">{{ t('tt.dropsHeading') }}</h2>
           <p class="tt-sec-lead">{{ t('tt.dropsLead') }}</p>
         </div>
 
         <!-- 1. Chests -->
-        <ChronicleFrame ornate padding-class="p-5 grid gap-4">
+        <ChronicleFrame ornate padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-4 min-w-0">
           <div class="flex flex-wrap items-center justify-between gap-3">
             <h3 class="tt-sub-heading">{{ t('tt.dropsChestsTitle') }}</h3>
             <div class="flex flex-wrap gap-2">
@@ -287,9 +287,9 @@
         </ChronicleFrame>
 
         <!-- 2. Mobs & Bosses + 3. Fishing -->
-        <div class="grid lg:grid-cols-2 gap-5 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start min-w-0">
           <!-- Mobs & Bosses -->
-          <ChronicleFrame ornate padding-class="p-5 grid gap-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-4 min-w-0">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h3 class="tt-sub-heading">{{ t('tt.dropsMobsTitle') }}</h3>
               <span class="tt-mono-pill">{{ t('tt.dropsMobsMeta', { event: dropTables.amorfatiMobs.event }) }}</span>
@@ -342,7 +342,7 @@
           </ChronicleFrame>
 
           <!-- Fishing -->
-          <ChronicleFrame ornate padding-class="p-5 grid gap-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-4 min-w-0">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h3 class="tt-sub-heading">{{ t('tt.dropsFishTitle') }}</h3>
               <span class="tt-mono-pill">{{ t('tt.dropsFishMeta', { event: dropTables.amorfatiFishing.event }) }}</span>
@@ -369,9 +369,9 @@
             <p class="text-[0.84rem] text-mist leading-relaxed">{{ loc(dropTables.amorfatiFishing.note) }}</p>
 
             <!-- Luck of the Sea Table -->
-            <div class="grid gap-2">
+            <div class="grid grid-cols-1 gap-2 min-w-0">
               <h4 class="text-[0.8rem] font-semibold text-ivory">{{ t('tt.dropsFishLuckTitle') }}</h4>
-              <div class="overflow-x-auto">
+              <div class="overflow-x-auto min-w-0 max-w-full">
                 <table class="tt-table is-compact">
                   <thead>
                     <tr>
@@ -398,7 +398,7 @@
             </div>
 
             <!-- Biome Routing & Fallback Weights -->
-            <div class="grid sm:grid-cols-2 gap-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 min-w-0">
               <div class="tt-sub-box">
                 <h4 class="text-[0.78rem] font-semibold text-ivory mb-2">{{ t('tt.dropsFishBiomeTitle') }}</h4>
                 <div class="grid gap-2">
@@ -460,13 +460,13 @@
       </section>
 
       <!-- Custom Weapon Protection Guard Table -->
-      <section id="weapon-guard" class="scroll-anchor grid gap-4">
-        <div class="grid gap-1.5">
+      <section id="weapon-guard" class="scroll-anchor grid grid-cols-1 gap-4 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
           <h2 class="tt-sec-heading">{{ t('tt.guardHeading') }}</h2>
           <p class="tt-sec-lead">{{ t('tt.guardLead') }}</p>
         </div>
 
-        <ChronicleFrame accent-left padding-class="p-5 grid gap-4">
+        <ChronicleFrame accent-left padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-4 min-w-0">
           <div class="flex flex-wrap items-center justify-between gap-3">
             <p class="text-[0.86rem] text-ivory leading-relaxed max-w-[70ch]">
               {{ loc(protectedWeapons.summary) }}
@@ -527,20 +527,20 @@
       </section>
 
       <!-- Advancements + Java/Bedrock Compatibility Notes -->
-      <section class="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] gap-5 items-start">
+      <section class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] gap-5 items-start min-w-0">
         <!-- 2 Advancements -->
-        <div class="grid gap-4">
-          <div class="grid gap-1.5">
+        <div class="grid grid-cols-1 gap-4 min-w-0">
+          <div class="grid grid-cols-1 gap-1.5 min-w-0">
             <h2 class="tt-sec-heading">{{ t('tt.advHeading') }}</h2>
             <p class="tt-sec-lead">{{ t('tt.advLead') }}</p>
           </div>
 
-          <div class="grid gap-3">
+          <div class="grid grid-cols-1 gap-3 min-w-0">
             <ChronicleFrame
               v-for="adv in advancements"
               :key="adv.id"
               ornate
-              padding-class="p-4"
+              padding-class="p-3.5 sm:p-4 min-w-0"
             >
               <div class="flex items-start gap-3.5">
                 <div class="tt-adv-icon-box shrink-0">
@@ -566,14 +566,14 @@
         </div>
 
         <!-- Java / Bedrock Notes & Module Summary -->
-        <div class="grid gap-4">
-          <div class="grid gap-1.5">
+        <div class="grid grid-cols-1 gap-4 min-w-0">
+          <div class="grid grid-cols-1 gap-1.5 min-w-0">
             <h2 class="tt-sec-heading">{{ t('tt.compatHeading') }}</h2>
             <p class="tt-sec-lead">{{ loc(meta.summary) }}</p>
           </div>
 
-          <ChronicleFrame ornate padding-class="p-5 grid gap-4">
-            <div class="grid sm:grid-cols-2 gap-3">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-4 min-w-0">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 min-w-0">
               <div class="tt-sub-box">
                 <div class="text-[0.72rem] text-muted">{{ t('tt.compatMcLabel') }}</div>
                 <div class="font-mono text-[0.88rem] text-ivory mt-0.5">{{ meta.minecraftSupport }}</div>
@@ -592,7 +592,7 @@
               </div>
             </div>
 
-            <div class="grid sm:grid-cols-2 gap-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 min-w-0">
               <div class="tt-sub-box">
                 <h3 class="text-[0.84rem] font-semibold text-ivory mb-1">{{ t('tt.compatJavaTitle') }}</h3>
                 <p class="text-[0.81rem] text-mist leading-relaxed">{{ t('tt.compatJavaBody') }}</p>
@@ -618,13 +618,13 @@
       </section>
 
       <!-- Official Modrinth Gallery -->
-      <section id="official-gallery" class="scroll-anchor grid gap-4">
-        <div class="grid gap-1.5">
+      <section id="official-gallery" class="scroll-anchor grid grid-cols-1 gap-4 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
           <h2 class="tt-sec-heading">{{ t('tt.galleryHeading') }}</h2>
           <p class="tt-sec-lead">{{ t('tt.galleryLead') }}</p>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 min-w-0">
           <button
             v-for="(img, idx) in gallery"
             :key="img.src"
@@ -658,7 +658,7 @@
       </section>
 
       <!-- Cross-Links -->
-      <section v-if="crossLinks.length" class="grid gap-3 pt-2 border-t border-[rgba(236,232,223,0.09)]">
+      <section v-if="crossLinks.length" class="grid grid-cols-1 gap-3 min-w-0 pt-2 border-t border-[rgba(236,232,223,0.09)]">
         <h2 class="text-[0.88rem] font-semibold text-mist">{{ t('tt.crossLinksHeading') }}</h2>
         <div class="flex flex-wrap gap-2.5">
           <NuxtLink
@@ -893,6 +893,7 @@ onBeforeUnmount(() => {
   background: #090c11;
   border: 1px solid rgba(236, 232, 223, 0.12);
   white-space: nowrap;
+  max-width: 100%;
 }
 
 .tt-mono-pill.is-gold {
@@ -921,6 +922,8 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   background: #0d1118;
   border: 1px solid rgba(236, 232, 223, 0.09);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tt-meta-cell {
@@ -960,11 +963,15 @@ onBeforeUnmount(() => {
   border: 1px solid rgba(236, 232, 223, 0.1);
   border-radius: 3px;
   padding: 1px 6px;
+  overflow-wrap: anywhere;
 }
 
 .tt-dup-wrap {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0;
+  min-width: 0;
+  max-width: 100%;
   background: #111620;
   border: 1px solid rgba(236, 232, 223, 0.09);
   border-radius: 4px;
@@ -985,6 +992,8 @@ onBeforeUnmount(() => {
   padding: 10px 14px;
   background: #111620;
   border-top: 1px solid rgba(236, 232, 223, 0.09);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tt-table {
@@ -1053,6 +1062,8 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   background: #0d1118;
   border: 1px solid rgba(236, 232, 223, 0.09);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tt-bar-track {
@@ -1074,6 +1085,8 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   background: #0d1118;
   border: 1px solid rgba(236, 232, 223, 0.09);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tt-adv-icon-box {
@@ -1097,6 +1110,8 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   background: #090c11;
   border: 1px solid rgba(201, 162, 75, 0.3);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .tt-copy-btn {
@@ -1156,6 +1171,16 @@ onBeforeUnmount(() => {
 .pixelated {
   image-rendering: pixelated;
   image-rendering: crisp-edges;
+}
+
+@media (max-width: 640px) {
+  .tt-mono-pill {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .tt-sim-meta {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

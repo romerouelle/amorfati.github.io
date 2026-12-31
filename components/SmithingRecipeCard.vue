@@ -127,7 +127,11 @@ const resolvedTitle = computed(() =>
   border-radius: 4px;
   padding: 14px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .smith-head {
@@ -160,6 +164,8 @@ const resolvedTitle = computed(() =>
   justify-content: center;
   gap: 12px;
   flex-wrap: nowrap;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .smith-inputs {
@@ -167,6 +173,8 @@ const resolvedTitle = computed(() =>
   align-items: center;
   gap: 6px;
   padding: 7px;
+  min-width: 0;
+  max-width: 100%;
   border-radius: 4px;
   background: #090c11;
   border: 1px solid rgba(201, 162, 75, 0.24);
@@ -319,9 +327,18 @@ const resolvedTitle = computed(() =>
 @media (max-width: 520px) {
   .smith-stage {
     flex-wrap: wrap;
+    gap: 8px;
+  }
+  .smith-inputs {
+    gap: 4px;
+    padding: 6px;
+  }
+  .smith-slot {
+    width: 44px;
+    height: 44px;
   }
   .smith-legend {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 </style>

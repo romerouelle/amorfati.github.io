@@ -23,28 +23,28 @@
       </template>
     </PageHeader>
 
-    <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid gap-10">
+    <div class="w-[min(1280px,calc(100%-32px))] mx-auto py-10 grid grid-cols-1 gap-10 min-w-0">
       <!-- KPI Strip -->
-      <section :aria-label="t('dungeons.title')">
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-          <ChronicleFrame ornate padding-class="p-4">
+      <section class="min-w-0" :aria-label="t('dungeons.title')">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 min-w-0">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="dg-kpi-value">{{ formatNum(meta.totalDungeons) }}</div>
             <div class="dg-kpi-label">{{ t('dungeons.kpiTotal') }}</div>
             <div class="dg-kpi-sub">
               {{ t('dungeons.kpiTotalSub', { active: meta.activeCount, locked: meta.lockedPreviewCount }) }}
             </div>
           </ChronicleFrame>
-          <ChronicleFrame ornate padding-class="p-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="dg-kpi-value is-sea">{{ formatNum(meta.totalDntKeys) }}</div>
             <div class="dg-kpi-label">{{ t('dungeons.kpiKeys') }}</div>
             <div class="dg-kpi-sub">{{ t('dungeons.kpiKeysSub') }}</div>
           </ChronicleFrame>
-          <ChronicleFrame ornate padding-class="p-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="dg-kpi-value">{{ formatNum(meta.mirroredPreviewCount) }}</div>
             <div class="dg-kpi-label">{{ t('dungeons.kpiPreviews') }}</div>
             <div class="dg-kpi-sub">{{ t('dungeons.kpiPreviewsSub') }}</div>
           </ChronicleFrame>
-          <ChronicleFrame ornate padding-class="p-4">
+          <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
             <div class="dg-kpi-value is-sea">1.5M</div>
             <div class="dg-kpi-label">{{ t('dungeons.kpiDragonHp') }}</div>
             <div class="dg-kpi-sub">{{ t('dungeons.kpiDragonHpSub') }}</div>
@@ -55,10 +55,10 @@
       <!-- Featured Ender Dragon 5-Stage Apex Raid Spotlight -->
       <section
         id="dragon-raid"
-        class="scroll-anchor grid gap-4"
+        class="scroll-anchor grid grid-cols-1 gap-4 min-w-0"
         :class="{ 'dg-spotlight-highlight': highlightedSlug === 'ender-dragon-raid' }"
       >
-        <div id="dg-ender-dragon-raid" class="scroll-anchor grid gap-1.5">
+        <div id="dg-ender-dragon-raid" class="scroll-anchor grid grid-cols-1 gap-1.5 min-w-0">
           <div class="flex flex-wrap items-center gap-2">
             <span class="dg-mono-pill is-gold">{{ t('dungeons.dragonEyebrow') }}</span>
             <span class="dg-mono-pill is-locked">{{ t('dungeons.statusLOCKED_PREVIEW') }}</span>
@@ -69,7 +69,7 @@
           <p class="dg-sec-lead">{{ t('dungeons.dragonLead') }}</p>
         </div>
 
-        <ChronicleFrame ornate accent-left padding-class="p-5 grid gap-6 dg-dragon-frame">
+        <ChronicleFrame ornate accent-left padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-6 dg-dragon-frame min-w-0">
           <!-- Lockdown Notice -->
           <div class="dg-lock-banner">
             <span class="dg-mono-pill is-locked shrink-0">{{ t('dungeons.statusLOCKED_PREVIEW') }}</span>
@@ -79,7 +79,7 @@
           </div>
 
           <!-- Key Authoritative Numbers Grid -->
-          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5 sm:gap-3 min-w-0">
             <div class="dg-stat-box">
               <div class="dg-stat-val is-gold">{{ formatNum(dragonRaid.maxHealth) }}</div>
               <div class="dg-stat-lbl">{{ t('dungeons.dragonStatHp') }}</div>
@@ -155,8 +155,8 @@
           </div>
 
           <!-- Stage Table & Abilities / Party Buffs -->
-          <div class="grid lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] gap-5 items-start">
-            <div class="grid gap-3 min-w-0">
+          <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] gap-5 items-start min-w-0">
+            <div class="grid grid-cols-1 gap-3 min-w-0">
               <h3 class="dg-sub-heading">{{ t('dungeons.dragonStagesTitle') }}</h3>
               <div class="overflow-x-auto dg-table-wrap">
                 <table class="dg-table">
@@ -189,8 +189,8 @@
               </div>
             </div>
 
-            <div class="grid gap-5 min-w-0">
-              <div class="grid gap-3">
+            <div class="grid grid-cols-1 gap-5 min-w-0">
+              <div class="grid grid-cols-1 gap-3 min-w-0">
                 <h3 class="dg-sub-heading">{{ t('dungeons.dragonAbilitiesTitle') }}</h3>
                 <div class="overflow-x-auto dg-table-wrap">
                   <table class="dg-table is-compact">
@@ -214,7 +214,7 @@
                 </div>
               </div>
 
-              <div class="grid gap-2.5">
+              <div class="grid grid-cols-1 gap-2.5 min-w-0">
                 <h3 class="dg-sub-heading">{{ t('dungeons.dragonPartyTitle') }}</h3>
                 <p class="text-[0.79rem] text-mist leading-relaxed m-0">
                   {{
@@ -241,7 +241,7 @@
                       <tr v-for="(pb, idx) in dragonRaid.partyBuffs" :key="idx">
                         <td class="font-semibold text-ivory whitespace-nowrap">{{ loc(pb.tier) }}</td>
                         <td class="font-mono whitespace-nowrap tabular-nums">{{ pb.dmgOut }}</td>
-                        <td class="font-mono whitespace-nowrap tabular-nums">{{ pb.defMod }}</td>
+                        <td class="font-mono whitespace-nowrap tabular-nums">{{ loc(pb.defMod) }}</td>
                         <td class="font-mono text-amber-light whitespace-nowrap tabular-nums">{{ pb.reward }}</td>
                       </tr>
                     </tbody>
@@ -252,15 +252,15 @@
           </div>
 
           <!-- Peerless Immunity + Preparation Checklist + Official End Arena Previews -->
-          <div class="grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-5 items-start border-t border-[rgba(236,232,223,0.09)] pt-5">
-            <div class="grid gap-4">
+          <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-5 items-start border-t border-[rgba(236,232,223,0.09)] pt-5 min-w-0">
+            <div class="grid grid-cols-1 gap-4 min-w-0">
               <div class="dg-immunity-box">
                 <h3 class="dg-sub-heading !text-[#fca5a5]">{{ t('dungeons.dragonImmunityTitle') }}</h3>
                 <p class="text-[0.82rem] text-ivory leading-relaxed m-0">{{ t('dungeons.dragonImmunityBody') }}</p>
                 <p class="text-[0.8rem] text-mist leading-relaxed m-0">{{ t('dungeons.dragonModelBody') }}</p>
               </div>
 
-              <div v-if="dragonEntry?.raidGuide" class="grid gap-2">
+              <div v-if="dragonEntry?.raidGuide" class="grid grid-cols-1 gap-2 min-w-0">
                 <h3 class="dg-sub-heading">{{ t('dungeons.dragonPrepTitle') }}</h3>
                 <ol class="dg-step-list">
                   <li v-for="(step, idx) in localizedList(dragonEntry.raidGuide.steps)" :key="idx">
@@ -269,7 +269,7 @@
                 </ol>
               </div>
 
-              <div v-if="dragonEntry?.crossLinks?.length" class="grid gap-2">
+              <div v-if="dragonEntry?.crossLinks?.length" class="grid grid-cols-1 gap-2 min-w-0">
                 <h3 class="dg-sub-heading">{{ t('dungeons.dragonLinksTitle') }}</h3>
                 <div class="flex flex-wrap gap-2">
                   <NuxtLink
@@ -285,7 +285,7 @@
               </div>
             </div>
 
-            <div v-if="dragonEntry?.previewImages?.length" class="grid gap-2.5">
+            <div v-if="dragonEntry?.previewImages?.length" class="grid grid-cols-1 gap-2.5 min-w-0">
               <div class="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 class="dg-sub-heading">{{ t('dungeons.dragonGalleryTitle') }}</h3>
                 <span class="text-[0.73rem] text-muted">{{ t('dungeons.dragonGalleryHint') }}</span>
@@ -316,15 +316,15 @@
       </section>
 
       <!-- Vault & 21 DnT Keys Quick Matrix -->
-      <section id="vault-matrix" class="scroll-anchor grid gap-4">
-        <div class="grid gap-1.5">
+      <section id="vault-matrix" class="scroll-anchor grid grid-cols-1 gap-4 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
           <h2 class="dg-sec-heading">{{ t('dungeons.vaultHeading') }}</h2>
           <p class="dg-sec-lead">{{ t('dungeons.vaultLead') }}</p>
         </div>
 
         <!-- Vanilla vs AMORFATI Dungeon Key Separation Guard -->
-        <ChronicleFrame ornate padding-class="p-5 grid lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-4 items-center border-l-[3px] border-l-[#72b8cc]">
-          <div class="grid gap-1.5">
+        <ChronicleFrame ornate padding-class="p-3.5 sm:p-5 grid grid-cols-1 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-4 items-center border-l-[3px] border-l-[#72b8cc] min-w-0">
+          <div class="grid grid-cols-1 gap-1.5 min-w-0">
             <div class="flex flex-wrap items-center gap-2">
               <span class="dg-mono-pill is-sea">{{ t('dungeons.vaultGuardBadge') }}</span>
             </div>
@@ -336,7 +336,7 @@
             </p>
           </div>
 
-          <div class="grid sm:grid-cols-2 gap-2.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 min-w-0">
             <div class="dg-key-guard-box">
               <div class="flex items-center gap-1.5 shrink-0">
                 <img
@@ -380,7 +380,7 @@
         </ChronicleFrame>
 
         <!-- 21 Keys Matrix Grid -->
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 min-w-0">
           <div
             v-for="entry in vaultKeyMatrix"
             :key="entry.keyId"
@@ -433,9 +433,9 @@
       </section>
 
       <!-- Filter Bar & Dungeon Catalog -->
-      <section id="dungeon-catalog" class="scroll-anchor grid gap-5">
-        <div class="flex flex-wrap items-end justify-between gap-3">
-          <div class="grid gap-1.5">
+      <section id="dungeon-catalog" class="scroll-anchor grid grid-cols-1 gap-5 min-w-0">
+        <div class="flex flex-wrap items-end justify-between gap-3 min-w-0">
+          <div class="grid grid-cols-1 gap-1.5 min-w-0">
             <h2 class="dg-sec-heading">{{ t('dungeons.catalogHeading') }}</h2>
             <p class="dg-sec-lead">{{ t('dungeons.catalogLead') }}</p>
           </div>
@@ -445,8 +445,8 @@
         </div>
 
         <!-- Filter Controls -->
-        <ChronicleFrame ornate padding-class="p-4 grid gap-3.5">
-          <div class="grid md:grid-cols-2 lg:grid-cols-6 gap-3">
+        <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 grid grid-cols-1 gap-3.5 min-w-0">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-3 min-w-0">
             <div class="md:col-span-2 lg:col-span-2">
               <div class="am-search-wrap">
                 <NavIcon name="search" :size="16" class="am-search-icon" />
@@ -564,7 +564,7 @@
         </ChronicleFrame>
 
         <!-- Dungeon Cards Grid -->
-        <div v-else class="grid lg:grid-cols-2 gap-5 items-start">
+        <div v-else class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start min-w-0">
           <article
             v-for="dg in filteredDungeons"
             :id="dg.slug === 'ender-dragon-raid' ? undefined : `dg-${dg.slug}`"
@@ -825,17 +825,17 @@
       </section>
 
       <!-- Mandatory Creator Credits Section -->
-      <section id="creator-credits" class="scroll-anchor grid gap-4">
-        <div class="grid gap-1.5">
+      <section id="creator-credits" class="scroll-anchor grid grid-cols-1 gap-4 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
           <h2 class="dg-sec-heading">{{ t('dungeons.creditsHeading') }}</h2>
           <p class="dg-sec-lead">{{ t('dungeons.creditsLead') }}</p>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 min-w-0">
           <ChronicleFrame
             v-for="credit in creatorCredits"
             :key="credit.name"
-            padding-class="p-4 grid gap-2.5 content-between"
+            padding-class="p-4 grid grid-cols-1 gap-2.5 content-between min-w-0"
           >
             <div class="grid gap-1">
               <strong class="text-[0.94rem] text-ivory">{{ credit.name }}</strong>
@@ -1191,6 +1191,7 @@ onBeforeUnmount(() => {
   background: rgba(9, 12, 17, 0.92);
   border: 1px solid rgba(236, 232, 223, 0.14);
   white-space: nowrap;
+  max-width: 100%;
 }
 
 .dg-mono-pill.is-gold {
@@ -1279,6 +1280,8 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   background: rgba(59, 18, 82, 0.28);
   border: 1px solid rgba(192, 132, 252, 0.42);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .dg-stat-box {
@@ -1287,7 +1290,10 @@ onBeforeUnmount(() => {
   background: #090c11;
   border: 1px solid rgba(236, 232, 223, 0.09);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 3px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .dg-stat-val {
@@ -1317,11 +1323,14 @@ onBeforeUnmount(() => {
 
 .dg-stage-wrap {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   padding: 14px;
   border-radius: 4px;
   background: #0d1118;
   border: 1px solid rgba(236, 232, 223, 0.09);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .dg-stage-rail {
@@ -1339,7 +1348,9 @@ onBeforeUnmount(() => {
   border: 1px solid rgba(236, 232, 223, 0.09);
   border-top: 3px solid #76fbff;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 5px;
+  min-width: 0;
 }
 
 .dg-stage-swatch {
@@ -1350,6 +1361,10 @@ onBeforeUnmount(() => {
 }
 
 .dg-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
   border-radius: 4px;
   border: 1px solid rgba(236, 232, 223, 0.1);
   background: #090c11;
@@ -1393,7 +1408,11 @@ onBeforeUnmount(() => {
   background: rgba(68, 18, 28, 0.22);
   border: 1px solid rgba(248, 113, 113, 0.36);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 7px;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .dg-hero-thumb-btn {
@@ -1437,6 +1456,8 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   background: #090c11;
   border: 1px solid rgba(114, 184, 204, 0.3);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .dg-key-guard-box.is-custom {
@@ -1451,6 +1472,8 @@ onBeforeUnmount(() => {
   border-radius: 4px;
   background: #111620;
   border: 1px solid rgba(236, 232, 223, 0.09);
+  min-width: 0;
+  max-width: 100%;
   transition: border-color 150ms ease, background-color 150ms ease;
 }
 
@@ -1506,6 +1529,9 @@ onBeforeUnmount(() => {
 
 /* Filter Toolbar */
 .dg-select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
   min-height: 40px;
   padding: 6px 10px;
   border-radius: 5px;
@@ -1555,6 +1581,8 @@ onBeforeUnmount(() => {
 .dg-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  max-width: 100%;
   background: #111620;
   border: 1px solid rgba(236, 232, 223, 0.1);
   border-radius: 6px;
@@ -1656,7 +1684,10 @@ onBeforeUnmount(() => {
 .dg-card-body {
   padding: 16px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 13px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .dg-card-title {
@@ -1665,6 +1696,7 @@ onBeforeUnmount(() => {
   color: #ece8df;
   line-height: 1.3;
   margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .dg-card-lock-note {
@@ -1675,13 +1707,17 @@ onBeforeUnmount(() => {
   font-size: 0.77rem;
   color: #e9d5ff;
   line-height: 1.45;
+  overflow-wrap: anywhere;
 }
 
 .dg-info-block {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 6px;
   padding-top: 10px;
   border-top: 1px solid rgba(236, 232, 223, 0.08);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .dg-block-title {
@@ -1694,14 +1730,17 @@ onBeforeUnmount(() => {
 .dg-dl {
   margin: 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 5px;
   font-size: 0.78rem;
+  min-width: 0;
 }
 
 .dg-dl > div {
   display: grid;
   grid-template-columns: 106px minmax(0, 1fr);
   gap: 8px;
+  min-width: 0;
 }
 
 .dg-dl dt {
@@ -1712,6 +1751,8 @@ onBeforeUnmount(() => {
   margin: 0;
   color: #ece8df;
   line-height: 1.45;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .dg-mob-list {
@@ -1719,7 +1760,9 @@ onBeforeUnmount(() => {
   padding: 0;
   list-style: none;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 7px;
+  min-width: 0;
 }
 
 .dg-mob-item {
@@ -1728,7 +1771,10 @@ onBeforeUnmount(() => {
   background: #0d1118;
   border: 1px solid rgba(236, 232, 223, 0.08);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 3px;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .dg-key-pill {
@@ -1805,7 +1851,10 @@ onBeforeUnmount(() => {
   padding: 10px 12px 12px;
   border-top: 1px solid rgba(236, 232, 223, 0.08);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 9px;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .dg-step-list,
@@ -1813,10 +1862,13 @@ onBeforeUnmount(() => {
   margin: 0;
   padding-left: 18px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 5px;
   font-size: 0.78rem;
   color: #a3acba;
   line-height: 1.5;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .dg-hazard-list {
@@ -1852,9 +1904,20 @@ onBeforeUnmount(() => {
   image-rendering: crisp-edges;
 }
 
+@media (max-width: 640px) {
+  .dg-mono-pill {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .dg-stat-val {
+    font-size: 0.92rem;
+    overflow-wrap: anywhere;
+  }
+}
+
 @media (max-width: 520px) {
   .dg-dl > div {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2px;
   }
 }

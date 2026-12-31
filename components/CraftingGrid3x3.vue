@@ -186,7 +186,11 @@ function shortToken(raw: string): string {
   border-radius: 4px;
   padding: 14px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 .craft-head {
   display: flex;
@@ -194,6 +198,7 @@ function shortToken(raw: string): string {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-width: 0;
 }
 .craft-label {
   font-size: 0.78rem;
@@ -206,6 +211,8 @@ function shortToken(raw: string): string {
   padding: 2px 7px;
   border-radius: 3px;
   border: 1px solid;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 .craft-pill.is-overworld {
   color: #72b8cc;
@@ -228,6 +235,8 @@ function shortToken(raw: string): string {
   align-items: center;
   justify-content: center;
   gap: 14px;
+  min-width: 0;
+  max-width: 100%;
 }
 .craft-card.is-compact .craft-stage {
   gap: 8px;
@@ -257,6 +266,16 @@ function shortToken(raw: string): string {
 @media (max-width: 480px) {
   .craft-stage {
     flex-wrap: wrap;
+    gap: 10px;
+  }
+  .craft-grid {
+    grid-template-columns: repeat(3, minmax(0, 50px));
+    grid-template-rows: repeat(3, 50px);
+  }
+  .craft-summary,
+  .craft-chips {
+    min-width: 0;
+    max-width: 100%;
   }
 }
 .craft-grid {
