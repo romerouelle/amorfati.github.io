@@ -10806,7 +10806,7 @@
             "rawId": "NETHER_STAR",
             "label": "Nether Star",
             "amount": 2,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/nether_star.png"
           },
           {
             "id": "minecraft:netherite_ingot",
@@ -14499,7 +14499,7 @@
             "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           }
         ],
         "totalItemCount": 3,
@@ -14700,7 +14700,7 @@
             "rawId": "BLAZE_POWDER",
             "label": "Blaze Powder",
             "amount": 1,
-            "icon": null
+            "icon": "/wiki/assets/items/vanilla/blaze_powder.png"
           }
         ],
         "totalItemCount": 2,

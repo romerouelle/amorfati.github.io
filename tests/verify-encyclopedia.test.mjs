@@ -360,4 +360,77 @@ describe('validateEncyclopedia', () => {
       `Expected no locale errors when tt group is absent, got: ${JSON.stringify(cleanTtErrors)}`
     )
   })
+
+  it('rejects duplicate IDs and slugs across items, dungeons, and tool-trims datasets', () => {
+    const rootDir = makeFixture({
+      'public/wiki/assets/items/incendium/test.png': TINY_PNG,
+      'public/wiki/assets/dungeons/dnt/toxic-lair.webp': TINY_PNG,
+      'data/wiki/items-db.json': {
+        items: [makeValidItem({ id: 'dup_item' }), makeValidItem({ id: 'dup_item' })]
+      },
+      'data/wiki/dungeons-db.json': {
+        dungeons: [makeValidDungeon({ slug: 'dup-dg' }), makeValidDungeon({ slug: 'dup-dg' })]
+      },
+      'data/wiki/tool-trims-db.json': {
+        templates: [{ id: 'dup_tpl' }, { id: 'dup_tpl' }],
+        materials: [{ id: 'dup_mat' }, { id: 'dup_mat' }],
+        tools: [{ id: 'dup_tool' }, { id: 'dup_tool' }],
+        duplicationRecipes: [{ id: 'dup_rec' }, { id: 'dup_rec' }],
+        advancements: [{ id: 'dup_adv' }, { id: 'dup_adv' }]
+      }
+    })
+    const itemErrors = validateEncyclopedia({ rootDir, scope: 'items' })
+    assert.ok(
+      itemErrors.some((e) => /Duplicate id "dup_item"/.test(e)),
+      `Expected duplicate item id error, got: ${JSON.stringify(itemErrors)}`
+    )
+    const dgErrors = validateEncyclopedia({ rootDir, scope: 'dungeons' })
+    assert.ok(
+      dgErrors.some((e) => /Duplicate slug "dup-dg"/.test(e)),
+      `Expected duplicate dungeon slug error, got: ${JSON.stringify(dgErrors)}`
+    )
+    const ttErrors = validateEncyclopedia({ rootDir, scope: 'tool-trims' })
+    for (const dupId of ['dup_tpl', 'dup_mat', 'dup_tool', 'dup_rec', 'dup_adv']) {
+      assert.ok(
+        ttErrors.some((e) => e.includes(`Duplicate id "${dupId}"`)),
+        `Expected duplicate tool-trims id error for ${dupId}, got: ${JSON.stringify(ttErrors)}`
+      )
+    }
+  })
+
+  it('rejects broken same-DB cross-link anchors even in single-DB scopes', () => {
+    const itemDir = makeFixture({
+      'public/wiki/assets/items/incendium/test.png': TINY_PNG,
+      'data/wiki/items-db.json': {
+        items: [
+          makeValidItem({
+            id: 'existing_item',
+            crossLinks: [{ label: 'Missing Self Item', to: '/wiki/items#item-does_not_exist' }]
+          })
+        ]
+      }
+    })
+    const itemErrors = validateEncyclopedia({ rootDir: itemDir, scope: 'items' })
+    assert.ok(
+      itemErrors.some((e) => e.includes('#item-does_not_exist')),
+      `Expected dangling same-DB #item- error, got: ${JSON.stringify(itemErrors)}`
+    )
+
+    const dgDir = makeFixture({
+      'public/wiki/assets/dungeons/dnt/toxic-lair.webp': TINY_PNG,
+      'data/wiki/dungeons-db.json': {
+        dungeons: [
+          makeValidDungeon({
+            slug: 'existing-dg',
+            crossLinks: [{ label: 'Missing Self Dungeon', to: '/wiki/dungeons#dg-does-not-exist' }]
+          })
+        ]
+      }
+    })
+    const dgErrors = validateEncyclopedia({ rootDir: dgDir, scope: 'dungeons' })
+    assert.ok(
+      dgErrors.some((e) => e.includes('#dg-does-not-exist')),
+      `Expected dangling same-DB #dg- error, got: ${JSON.stringify(dgErrors)}`
+    )
+  })
 })

@@ -118,6 +118,9 @@ const resolvedBadgeClass = computed(() => {
 
 const resolvedBadgeLabel = computed(() => {
   if (props.badgeLabel) return props.badgeLabel
+  if (props.badgeTone === 'neutral') {
+    return isEn.value ? 'Custom Recipe' : 'Resep Kustom'
+  }
   return props.recipe.allowNetherite
     ? (isEn.value ? 'Netherite Exception' : 'Pengecualian Netherite')
     : (isEn.value ? 'Zero Netherite' : 'Tanpa Netherite')

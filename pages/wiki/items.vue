@@ -632,6 +632,7 @@
     <Teleport to="body">
       <div
         v-if="selectedItem"
+        ref="modalDialogRef"
         class="it-modal-backdrop"
         role="dialog"
         aria-modal="true"
@@ -1165,6 +1166,7 @@ const currentPage = ref(1)
 const selectedItemId = ref<string | null>(null)
 const highlightedId = ref<string | null>(null)
 const copiedKey = ref('')
+const modalDialogRef = ref<HTMLElement | null>(null)
 const modalCloseBtnRef = ref<HTMLButtonElement | null>(null)
 const modalBodyRef = ref<HTMLElement | null>(null)
 
@@ -1535,11 +1537,44 @@ function copyShareLink(itemId: string) {
   void copyTextWithKey(`${base}#item-${itemId}`, `link-${itemId}`)
 }
 
+function getModalFocusable(container: HTMLElement | null): HTMLElement[] {
+  if (!container) return []
+  const selector = [
+    'a[href]',
+    'button:not([disabled])',
+    'input:not([disabled])',
+    'select:not([disabled])',
+    'textarea:not([disabled])',
+    '[tabindex]:not([tabindex="-1"])'
+  ].join(', ')
+  return Array.from(container.querySelectorAll<HTMLElement>(selector)).filter(
+    (el) => !el.hasAttribute('disabled') && el.getAttribute('aria-hidden') !== 'true' && el.getClientRects().length > 0
+  )
+}
+
 function onKeyDown(e: KeyboardEvent) {
   if (!selectedItem.value) return
   if (e.key === 'Escape') {
     e.preventDefault()
     closeModal()
+  } else if (e.key === 'Tab') {
+    const focusables = getModalFocusable(modalDialogRef.value)
+    if (!focusables.length) {
+      e.preventDefault()
+      return
+    }
+    const first = focusables[0]
+    const last = focusables[focusables.length - 1]
+    const active = document.activeElement as HTMLElement | null
+    if (e.shiftKey) {
+      if (!active || active === first || !modalDialogRef.value?.contains(active)) {
+        e.preventDefault()
+        last.focus()
+      }
+    } else if (!active || active === last || !modalDialogRef.value?.contains(active)) {
+      e.preventDefault()
+      first.focus()
+    }
   }
 }
 
@@ -1829,6 +1864,7 @@ onBeforeUnmount(() => {
   color: #d8b460;
   font-family: var(--font-mono);
   font-size: 0.69rem;
+  white-space: nowrap;
   cursor: pointer;
   transition: background-color 140ms ease, border-color 140ms ease;
 }

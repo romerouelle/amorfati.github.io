@@ -633,26 +633,26 @@
             :aria-label="t('tt.galleryOpenAria', { title: img.title })"
             @click="lightboxIndex = idx"
           >
-            <div class="tt-gallery-thumb">
+            <span class="tt-gallery-thumb">
               <img
                 :src="assetUrl(img.src)"
                 :alt="loc(img.caption) || img.title"
                 loading="lazy"
                 class="w-full h-full object-cover"
               />
-            </div>
-            <div class="tt-gallery-body">
-              <div class="flex items-center justify-between gap-2">
+            </span>
+            <span class="tt-gallery-body">
+              <span class="flex items-center justify-between gap-2">
                 <span class="text-[0.88rem] font-semibold text-ivory">{{ img.title }}</span>
                 <span class="text-[0.72rem] text-tide-mist font-mono">
                   {{ idx + 1 }}/{{ gallery.length }}
                 </span>
-              </div>
-              <p class="text-[0.8rem] text-mist leading-relaxed text-left">{{ loc(img.caption) }}</p>
+              </span>
+              <span class="block text-[0.8rem] text-mist leading-relaxed text-left">{{ loc(img.caption) }}</span>
               <span class="text-[0.72rem] text-muted text-left">
                 {{ t('tt.galleryCreditPrefix', { name: img.creditName }) }}
               </span>
-            </div>
+            </span>
           </button>
         </div>
       </section>
@@ -1138,6 +1138,7 @@ onBeforeUnmount(() => {
 }
 
 .tt-gallery-thumb {
+  display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
   background: #090c11;

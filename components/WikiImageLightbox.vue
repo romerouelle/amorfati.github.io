@@ -2,6 +2,7 @@
   <Teleport to="body">
     <div
       v-if="isOpen && activeImage"
+      ref="dialogRef"
       class="wlb-backdrop"
       role="dialog"
       aria-modal="true"
@@ -84,7 +85,7 @@
               rel="noopener noreferrer"
               class="wlb-link"
             >
-              <span>{{ isEn ? 'Official Source' : 'Sumber Resmi' }}</span>
+              <span>{{ isEn ? 'Original Image' : 'Gambar Asli' }}</span>
               <NavIcon name="external" :size="13" />
             </a>
           </div>
@@ -115,7 +116,9 @@ const emit = defineEmits<{
 
 const { isEn } = useI18n()
 const { assetUrl } = useAssetUrl()
+const dialogRef = ref<HTMLElement | null>(null)
 const closeBtnRef = ref<HTMLButtonElement | null>(null)
+let lastTriggerEl: HTMLElement | null = null
 let prevBodyOverflow: string | null = null
 
 const isOpen = computed(() =>
@@ -148,6 +151,21 @@ function step(delta: number) {
   emit('update:modelValue', next)
 }
 
+function getFocusable(container: HTMLElement | null): HTMLElement[] {
+  if (!container) return []
+  const selector = [
+    'a[href]',
+    'button:not([disabled])',
+    'input:not([disabled])',
+    'select:not([disabled])',
+    'textarea:not([disabled])',
+    '[tabindex]:not([tabindex="-1"])'
+  ].join(', ')
+  return Array.from(container.querySelectorAll<HTMLElement>(selector)).filter(
+    (el) => !el.hasAttribute('disabled') && el.getAttribute('aria-hidden') !== 'true' && el.getClientRects().length > 0
+  )
+}
+
 function onKeyDown(e: KeyboardEvent) {
   if (!isOpen.value) return
   if (e.key === 'Escape') {
@@ -159,6 +177,24 @@ function onKeyDown(e: KeyboardEvent) {
   } else if (e.key === 'ArrowRight' && props.images.length > 1) {
     e.preventDefault()
     step(1)
+  } else if (e.key === 'Tab') {
+    const focusables = getFocusable(dialogRef.value)
+    if (!focusables.length) {
+      e.preventDefault()
+      return
+    }
+    const first = focusables[0]
+    const last = focusables[focusables.length - 1]
+    const active = document.activeElement as HTMLElement | null
+    if (e.shiftKey) {
+      if (!active || active === first || !dialogRef.value?.contains(active)) {
+        e.preventDefault()
+        last.focus()
+      }
+    } else if (!active || active === last || !dialogRef.value?.contains(active)) {
+      e.preventDefault()
+      first.focus()
+    }
   }
 }
 
@@ -177,6 +213,10 @@ function unlockScroll() {
 watch(isOpen, async (open) => {
   if (!import.meta.client) return
   if (open) {
+    const active = document.activeElement
+    if (active instanceof HTMLElement && active !== document.body && !dialogRef.value?.contains(active)) {
+      lastTriggerEl = active
+    }
     lockScroll()
     window.addEventListener('keydown', onKeyDown)
     await nextTick()
@@ -184,6 +224,14 @@ watch(isOpen, async (open) => {
   } else {
     unlockScroll()
     window.removeEventListener('keydown', onKeyDown)
+    const prevEl = lastTriggerEl
+    lastTriggerEl = null
+    if (prevEl) {
+      await nextTick()
+      if (prevEl.isConnected) {
+        prevEl.focus()
+      }
+    }
   }
 }, { immediate: true })
 

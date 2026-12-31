@@ -304,6 +304,20 @@ function validateSync(rootDir, errors) {
   }
 }
 
+function checkUniqueKeys(entries, keyField, label, errors) {
+  if (!Array.isArray(entries)) return
+  const seen = new Set()
+  for (let i = 0; i < entries.length; i++) {
+    const val = entries[i]?.[keyField]
+    if (typeof val !== 'string' || val.trim().length === 0) continue
+    if (seen.has(val)) {
+      errors.push(`Duplicate ${keyField} "${val}" in ${label}`)
+    } else {
+      seen.add(val)
+    }
+  }
+}
+
 function checkCrossLinks(links, label, dgSlugs, itemIds, errors) {
   if (!Array.isArray(links)) return
   for (const link of links) {
@@ -342,6 +356,11 @@ function validateToolTrims(rootDir, errors, dgSlugs, itemIds, requirePage) {
     if (tools.length !== REQUIRED_COUNTS.toolTrims.tools) {
       errors.push(`tool-trims-db.json tools count must be ${REQUIRED_COUNTS.toolTrims.tools}, got ${tools.length}`)
     }
+    checkUniqueKeys(templates, 'id', 'tool-trims-db.json.templates', errors)
+    checkUniqueKeys(materials, 'id', 'tool-trims-db.json.materials', errors)
+    checkUniqueKeys(tools, 'id', 'tool-trims-db.json.tools', errors)
+    checkUniqueKeys(db.duplicationRecipes, 'id', 'tool-trims-db.json.duplicationRecipes', errors)
+    checkUniqueKeys(db.advancements, 'id', 'tool-trims-db.json.advancements', errors)
     checkTechnicalMarkers([...templates, ...materials, ...tools], 'tool-trims-db.json', errors)
     scanAssetFields(rootDir, db, 'tool-trims-db.json', errors)
     checkLocalizedPairs(db, 'tool-trims-db.json', errors)
@@ -350,13 +369,14 @@ function validateToolTrims(rootDir, errors, dgSlugs, itemIds, requirePage) {
   checkVueAssetUrlUsage(rootDir, VUE_FILES_BY_SCOPE['tool-trims'], errors)
 }
 
-function validateItems(rootDir, errors, dgSlugs, requirePage) {
+function validateItems(rootDir, errors, dgSlugs, itemIds, requirePage) {
   const db = readJson(resolve(rootDir, 'data/wiki/items-db.json'), 'data/wiki/items-db.json', errors)
   if (requirePage && !existsSync(resolve(rootDir, 'pages/wiki/items.vue'))) {
     errors.push('Missing required file: pages/wiki/items.vue')
   }
   if (db) {
     const items = Array.isArray(db.items) ? db.items : []
+    checkUniqueKeys(items, 'id', 'items-db.json.items', errors)
     checkTechnicalMarkers(items, 'items-db.json', errors)
     scanAssetFields(rootDir, db, 'items-db.json', errors)
     checkLocalizedPairs(db, 'items-db.json', errors)
@@ -382,7 +402,7 @@ function validateItems(rootDir, errors, dgSlugs, requirePage) {
           errors.push(`Missing icon on ${itemLabel}`)
         }
       }
-      checkCrossLinks(item?.crossLinks, `${itemLabel}.crossLinks`, dgSlugs, null, errors)
+      checkCrossLinks(item?.crossLinks, `${itemLabel}.crossLinks`, dgSlugs, itemIds, errors)
     }
 
     const customTrinkets = items.filter(
@@ -429,13 +449,14 @@ function validateItems(rootDir, errors, dgSlugs, requirePage) {
   checkVueAssetUrlUsage(rootDir, VUE_FILES_BY_SCOPE.items, errors)
 }
 
-function validateDungeons(rootDir, errors, itemIds, requirePage) {
+function validateDungeons(rootDir, errors, dgSlugs, itemIds, requirePage) {
   const db = readJson(resolve(rootDir, 'data/wiki/dungeons-db.json'), 'data/wiki/dungeons-db.json', errors)
   if (requirePage && !existsSync(resolve(rootDir, 'pages/wiki/dungeons.vue'))) {
     errors.push('Missing required file: pages/wiki/dungeons.vue')
   }
   if (db) {
     const dungeons = Array.isArray(db.dungeons) ? db.dungeons : []
+    checkUniqueKeys(dungeons, 'slug', 'dungeons-db.json.dungeons', errors)
     scanAssetFields(rootDir, db, 'dungeons-db.json', errors)
     checkLocalizedPairs(db, 'dungeons-db.json', errors)
 
@@ -454,11 +475,11 @@ function validateDungeons(rootDir, errors, itemIds, requirePage) {
       if (Array.isArray(dg?.vaultAndKeys?.keys)) {
         for (const k of dg.vaultAndKeys.keys) {
           if (k?.itemLink) {
-            checkCrossLinks([k.itemLink], `${dgLabel}.vaultAndKeys.keys(${k.id})`, null, itemIds, errors)
+            checkCrossLinks([k.itemLink], `${dgLabel}.vaultAndKeys.keys(${k.id})`, dgSlugs, itemIds, errors)
           }
         }
       }
-      checkCrossLinks(dg?.crossLinks, `${dgLabel}.crossLinks`, null, itemIds, errors)
+      checkCrossLinks(dg?.crossLinks, `${dgLabel}.crossLinks`, dgSlugs, itemIds, errors)
     }
   }
   checkVueAssetUrlUsage(rootDir, VUE_FILES_BY_SCOPE.dungeons, errors)
@@ -492,10 +513,10 @@ export function validateEncyclopedia({ rootDir = process.cwd(), scope = 'all' } 
     validateToolTrims(rootDir, errors, dgSlugs, itemIds, requireAll)
   }
   if (scope === 'all' || scope === 'items') {
-    validateItems(rootDir, errors, dgSlugs, requireAll)
+    validateItems(rootDir, errors, dgSlugs, itemIds, requireAll)
   }
   if (scope === 'all' || scope === 'dungeons') {
-    validateDungeons(rootDir, errors, itemIds, requireAll)
+    validateDungeons(rootDir, errors, dgSlugs, itemIds, requireAll)
   }
   if (scope === 'all' || scope === 'locales') {
     validateLocales(rootDir, errors, requireAll)

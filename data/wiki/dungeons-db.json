@@ -3552,11 +3552,11 @@
         "steps": {
           "id": [
             "Amankan tiap modul secara bertahap agar mob tidak menumpuk dari lorong samping.",
-            "Gunakan link cepat ke Modular Dungeons (Flesh Egg) bila menemui ruang boss."
+            "Buka entri Modular Dungeons (Flesh Egg) bila menemui ruang boss, dan cek item drop Broodmother Fang Bow di bawah."
           ],
           "en": [
             "Clear modules room by room to avoid side-corridor ambushes.",
-            "See Modular Dungeons (Flesh Egg) when entering a boss arena."
+            "Open the Modular Dungeons (Flesh Egg) entry when entering a boss arena, and check the Broodmother Fang Bow drop link below."
           ]
         }
       },
@@ -3565,6 +3565,13 @@
           "label": {
             "id": "Modular Dungeons (Flesh Egg)",
             "en": "Modular Dungeons (Flesh Egg)"
+          },
+          "to": "/wiki/dungeons#dg-modular-dungeons"
+        },
+        {
+          "label": {
+            "id": "Broodmother Fang Bow (Drop Flesh Egg)",
+            "en": "Broodmother Fang Bow (Flesh Egg drop)"
           },
           "to": "/wiki/items#item-boss_broodmother_fang_bow"
         }
