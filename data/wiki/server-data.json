@@ -5564,7 +5564,7 @@
       "id": "14-valhallammo",
       "num": "14",
       "title": "ValhallaMMO Encyclopedia",
-      "subtitle": "Panduan lengkap sistem RPG ValhallaMMO v1.10.5: 13 Skill, Recipes, Stats, Alchemy/Enchanting/Smithing, Resource Pack, Admin & Developer API.",
+      "subtitle": "Panduan lengkap sistem RPG ValhallaMMO v1.10.5: 14 Skill (termasuk Ascension), Recipes, Stats, Alchemy/Enchanting/Smithing, Resource Pack, Admin & Developer API.",
       "status": "AVAILABLE",
       "icon": "book",
       "toc": [
@@ -5594,6 +5594,12 @@
               "tone": "version"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Ensiklopedia Lengkap ValhallaMMO & Trinkets Sudah Aktif",
+          "body": "Kunjungi /wiki/valhalla untuk melihat seluruh 14 skill LV 1000 v2 (100 node Ascension: 35 Power + 65 Core), Quality Guard (tier Terrible dihapus), bypass cap Bow/Magic, PvP Lv.50 Equalizer, Party Boss Combat, bridge XP Autoreel & Custom Enchant, resep visual 6 senjata kustom, lab Alchemy/Cauldron & Enchanting, serta 53 ikon Trinket lengkap."
         },
         {
           "type": "prose",
@@ -5797,12 +5803,12 @@
           "items": [
             {
               "title": "Java Edition (Auto + Manual ZIP)",
-              "meta": "AMORFATI Resource Pack v3.2.0",
+              "meta": "AMORFATI Resource Pack Java v4.5.8 / Bedrock v4.5.7",
               "body": "Server otomatis mengirim Resource Pack terpadu (termasuk aset ValhallaMMO, MoreSwords, Stellarity, 5 Set Armor Full 3D & 16 ikon Relic Trinkets). Pastikan Server Resource Packs = Enabled atau unduh ZIP manual di tab Downloads."
             },
             {
               "title": "Bedrock Edition (Geyser Pack)",
-              "meta": ".mcpack & .zip v3.2.0",
+              "meta": ".mcpack & .zip Java v4.5.8 / Bedrock v4.5.7",
               "body": "Aset visual dikonversi agar kompatibel dengan HP/Windows Bedrock tanpa lag. Jika ikon atau model lama masih nyangkut, bersihkan cache di Settings → Cached Data → Resource Packs lalu aktifkan ulang versi terbaru."
             },
             {
@@ -5870,7 +5876,7 @@
       "id": "15-valhallatrinkets",
       "num": "15",
       "title": "ValhallaTrinkets Guide",
-      "subtitle": "Katalog visual 37 Trinkets terverifikasi (16 Custom AMORFATI + 21 Default ValhallaTrinkets), panduan pemasangan, kebijakan Gacha-Only, & sistem progres slot 3 default.",
+      "subtitle": "Katalog visual 53 sprite Trinket (16 Custom AMORFATI + 36 Resmi aktif di Crate/Loot/Upgrade + 1 Alt Sprite), panduan pemasangan, & sistem 7 slot aktif.",
       "status": "AVAILABLE",
       "icon": "sparkles",
       "toc": [
@@ -5894,17 +5900,23 @@
               "tone": "custom"
             },
             {
-              "label": "UNDER DEVELOPMENT (SLOT PROGRESSION)",
+              "label": "LIVE • 7 SLOTS ACTIVE",
               "tone": "dev"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Jelajahi 53 Ikon Trinket & 18 Pasangan Upgrade",
+          "body": "Slot 1–3 gratis dan Slot 4–7 sudah LIVE permanen per UUID via /trinketslots unlock <4-7> (termasuk sinkronisasi UUID Floodgate Bedrock). Buka /wiki/valhalla#trinkets untuk melihat 16 Custom AMORFATI + 36 Resmi aktif (5 Gacha Crate, 18 loot table vanilla, & 18 resep upgrade Nether Star aktif) + 1 alternate sprite."
         },
         {
           "type": "prose",
           "heading": "Apa itu ValhallaTrinkets?",
           "paragraphs": [
             "ValhallaTrinkets adalah add-on resmi ValhallaMMO yang menambahkan slot aksesori khusus (Trinkets) terpisah dari slot armor biasa. Saat Trinket terpasang di slot aktif, bonus stat maupun ability uniknya langsung bekerja dan menumpuk bersama Armor, Senjata, Race, serta Class.",
-            "Di AMORFATI, seluruh distribusi Trinkets dibuat 100% eksklusif melalui Gacha Crates (Wave, Amber, Echo, Lumina, Destiny) agar nilainya tetap langka dan bergengsi. Resep crafting dan world drop Trinkets sengaja dinonaktifkan."
+            "Di AMORFATI (audit live 2027-01-01), seluruh 36 Trinket resmi ValhallaTrinkets + 16 Trinket kustom aktif di 5 Gacha Crates (Wave, Amber, Echo, Lumina, Destiny = 52 reward). Selain itu, loot table 'trinkets' juga disuntikkan ke 18 chest/arkeologi vanilla dan 18 resep upgrade Nether Star (Base Trinket + Nether Star) aktif di Crafting Table."
           ]
         },
         {
@@ -6024,7 +6036,7 @@
           "type": "diagram",
           "diagramId": "trinket-slots",
           "heading": "Sistem 3 Slot Default & Progression",
-          "caption": "Rancangan kebijakan slot AMORFATI: pemain non-admin dimulai dengan 3 slot aktif; Slot 4–6+ dibuka melalui progression menantang (PENDING MAINTENANCE untuk migrasi & aktivasi server)."
+          "caption": "Rancangan kebijakan slot AMORFATI: pemain non-admin dimulai dengan 3 slot aktif; Slot 4–6+ dibuka melalui progression menantang (LIVE untuk migrasi & aktivasi server)."
         },
         {
           "type": "callout",

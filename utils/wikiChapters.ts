@@ -70,6 +70,14 @@ export const WIKI_CHAPTERS: WikiChapterDef[] = [
 
 export const SIDEBAR_CATALOG_LINKS: SidebarCatalogLink[] = [
   {
+    id: 'valhalla',
+    code: 'VH',
+    icon: 'shield',
+    labelKey: 'wiki.extraValhallaLabel',
+    to: '/wiki/valhalla',
+    toneClass: 'text-amber-light'
+  },
+  {
     id: 'mobs',
     code: 'MB',
     icon: 'skull',

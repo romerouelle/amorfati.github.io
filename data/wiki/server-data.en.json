@@ -5554,7 +5554,7 @@
       "id": "14-valhallammo",
       "num": "14",
       "title": "ValhallaMMO Encyclopedia",
-      "subtitle": "Complete ValhallaMMO v1.10.5 RPG reference: 13 Skills, Recipes, Stats, Alchemy/Enchanting/Smithing tutorials, Resource Pack, Admin & Developer API.",
+      "subtitle": "Complete ValhallaMMO v1.10.5 RPG reference: 14 Skills (including Ascension), Recipes, Stats, Alchemy/Enchanting/Smithing tutorials, Resource Pack, Admin & Developer API.",
       "status": "AVAILABLE",
       "icon": "book",
       "toc": [
@@ -5584,6 +5584,12 @@
               "tone": "version"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Full Interactive ValhallaMMO & Trinkets Encyclopedia Live",
+          "body": "Visit /wiki/valhalla for all 14 LV 1000 v2 skills (100 Ascension nodes: 35 Power + 65 Core), Quality Guard (Terrible removed), Bow/Magic cap bypass, PvP Lv.50 Equalizer, Party Boss Combat, Autoreel & Custom Enchant XP bridges, 6 custom weapon visual recipes, Alchemy/Cauldron & Enchanting lab, plus all 53 Trinket icons."
         },
         {
           "type": "prose",
@@ -5787,12 +5793,12 @@
           "items": [
             {
               "title": "Java Edition (Auto + Manual ZIP)",
-              "meta": "AMORFATI Resource Pack v3.2.0",
+              "meta": "AMORFATI Resource Pack Java v4.5.8 / Bedrock v4.5.7",
               "body": "The server delivers a unified Resource Pack automatically (ValhallaMMO assets, MoreSwords, Stellarity, 5 Full 3D Armor sets & 16 Relic Trinket icons). Keep Server Resource Packs = Enabled or grab the manual ZIP from Downloads."
             },
             {
               "title": "Bedrock Edition (Geyser Pack)",
-              "meta": ".mcpack & .zip v3.2.0",
+              "meta": ".mcpack & .zip Java v4.5.8 / Bedrock v4.5.7",
               "body": "Visual assets are converted for smooth mobile/Windows Bedrock rendering. If old icons or models linger, clear cache under Settings → Cached Data → Resource Packs and re-enable the latest version."
             },
             {
@@ -5860,7 +5866,7 @@
       "id": "15-valhallatrinkets",
       "num": "15",
       "title": "ValhallaTrinkets Guide",
-      "subtitle": "Visual catalog of 37 verified Trinkets (16 AMORFATI Custom + 21 Default ValhallaTrinkets), equip guide, Gacha-only policy, & 3-slot progression system.",
+      "subtitle": "Visual catalog of 53 Trinket sprites (16 AMORFATI Custom + 36 Live Official across Crates/Loot/Upgrades + 1 Alt Sprite), equip guide, & 7 active slots.",
       "status": "AVAILABLE",
       "icon": "sparkles",
       "toc": [
@@ -5884,17 +5890,23 @@
               "tone": "custom"
             },
             {
-              "label": "UNDER DEVELOPMENT (SLOT PROGRESSION)",
+              "label": "LIVE • 7 SLOTS ACTIVE",
               "tone": "dev"
             }
           ]
+        },
+        {
+          "type": "callout",
+          "tone": "amber",
+          "title": "Browse All 53 Trinket Sprites & Upgrade Pairs",
+          "body": "Slots 1–3 are free and Slots 4–7 are LIVE permanently per UUID via /trinketslots unlock <4-7> (with Bedrock Floodgate UUID sync). Open /wiki/valhalla#trinkets for 16 AMORFATI Custom + 36 Live Official (5 Gacha Crates, 18 vanilla loot tables, & 18 active Nether Star upgrade recipes) + 1 alternate sprite."
         },
         {
           "type": "prose",
           "heading": "What Is ValhallaTrinkets?",
           "paragraphs": [
             "ValhallaTrinkets is an official ValhallaMMO add-on that adds dedicated accessory slots (Trinkets) separate from regular armor. When worn in an active slot, their stats and unique abilities stack alongside your Armor, Weapons, Race, and Class.",
-            "On AMORFATI, all Trinket distribution is strictly Gacha-exclusive (Wave, Amber, Echo, Lumina, Destiny Crates) to preserve rarity and prestige. Crafting recipes and world loot drops for Trinkets are intentionally disabled."
+            "On AMORFATI (live audit 2027-01-01), all 36 official ValhallaTrinkets + 16 custom trinkets are live across 5 Gacha Crates (Wave, Amber, Echo, Lumina, Destiny = 52 reward files). Additionally, the 'trinkets' loot table is injected into 18 vanilla chest/archaeology loot tables and all 18 Nether Star upgrade recipes (Base Trinket + Nether Star) are enabled in Crafting Tables."
           ]
         },
         {
@@ -6014,7 +6026,7 @@
           "type": "diagram",
           "diagramId": "trinket-slots",
           "heading": "3-Slot Default & Progression System",
-          "caption": "Planned AMORFATI slot policy: non-admin players start with 3 active slots; Slots 4–6+ unlock through challenging progression (PENDING MAINTENANCE for server migration & rollout)."
+          "caption": "Planned AMORFATI slot policy: non-admin players start with 3 active slots; Slots 4–6+ unlock through challenging progression (LIVE for server migration & rollout)."
         },
         {
           "type": "callout",

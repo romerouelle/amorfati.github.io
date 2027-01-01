@@ -722,7 +722,35 @@
           },
           "to": "/wiki/mobs#mob-ender-dragon-apex"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "APEX",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$350,000–$400,000",
+        "vanillaExp": "+40–45 Lv",
+        "valhallaExp": "+50,000–60,000",
+        "mmr": "+150,000–180,000",
+        "crateKey": {
+          "id": "Lumina Key (100%) • Destiny Key (100%)",
+          "en": "Lumina Key (100%) • Destiny Key (100%)"
+        },
+        "bonusItems": {
+          "id": "Voidrend Greatsword (25%) + Loot Dragon",
+          "en": "Voidrend Greatsword (25%) + Dragon Loot"
+        },
+        "cooldown": {
+          "id": "60 menit",
+          "en": "60 min"
+        },
+        "stackNote": {
+          "id": "Menumpuk di atas loot Boss Kill & drop eksklusif 25%.",
+          "en": "Stacks on top of Boss Kill loot & 25% exclusive drop."
+        }
+      }
     },
     {
       "slug": "cave-chamber",
@@ -818,7 +846,35 @@
           },
           "to": "/wiki/items#item-cave_chamber_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$22,000–$32,000",
+        "vanillaExp": "+6–9 Lv",
+        "valhallaExp": "+3,800–5,500",
+        "mmr": "+5,000–9,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (20%)",
+          "en": "Wave Key (40%) • Amber Key (20%)"
+        },
+        "bonusItems": {
+          "id": "Loot Vault Cave Chamber",
+          "en": "Cave Chamber Vault loot"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "creeping-crypt",
@@ -914,7 +970,35 @@
           },
           "to": "/wiki/items#item-creeper_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$24,000–$34,000",
+        "vanillaExp": "+7–10 Lv",
+        "valhallaExp": "+4,000–5,800",
+        "mmr": "+5,500–9,500",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Gear & enchant Vault Crypt",
+          "en": "Crypt Vault gear & enchants"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "lone-citadel",
@@ -1027,7 +1111,35 @@
           },
           "to": "/wiki/items#item-citadel_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$65,000–$90,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+11,000–15,500",
+        "mmr": "+20,000–33,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Citadel Boss Key & gear es",
+          "en": "Citadel Boss Key & Frost gear"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "ocean-monument-overhaul",
@@ -1155,7 +1267,35 @@
           },
           "to": "/wiki/items#item-st_poseidons_nectar"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$60,000–$88,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+10,000–14,500",
+        "mmr": "+18,000–30,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Abyssal Prism Trident (25%)",
+          "en": "Abyssal Prism Trident (25%)"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "shrine",
@@ -1268,7 +1408,35 @@
           },
           "to": "/wiki/items#item-shrine_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$20,000–$30,000",
+        "vanillaExp": "+6–9 Lv",
+        "valhallaExp": "+3,500–5,200",
+        "mmr": "+4,500–8,500",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Vault Shrine / Ominous Shrine",
+          "en": "Shrine / Ominous Shrine Vault"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "toxic-lair",
@@ -1398,7 +1566,35 @@
           },
           "to": "/wiki/items#item-toxic_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$62,000–$90,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+10,500–15,000",
+        "mmr": "+19,000–32,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Toxic Boss Key & gear racun",
+          "en": "Toxic Boss Key & Poison gear"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "nether-keep",
@@ -1502,7 +1698,35 @@
           },
           "to": "/wiki/items#item-nether_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$58,000–$85,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+9,500–14,000",
+        "mmr": "+17,000–28,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Loot Vault Nether & scraps",
+          "en": "Nether Vault loot & scraps"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "nether-port",
@@ -1606,7 +1830,35 @@
           },
           "to": "/wiki/items#item-nether_port_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$55,000–$82,000",
+        "vanillaExp": "+12–16 Lv",
+        "valhallaExp": "+9,000–13,500",
+        "mmr": "+16,000–27,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Harta Vault Nether Port",
+          "en": "Nether Port Vault treasures"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "piglin-donjon",
@@ -1710,7 +1962,35 @@
           },
           "to": "/wiki/items#item-donjon_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$56,000–$84,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+9,200–13,800",
+        "mmr": "+16,500–28,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Vault Donjon & loot emas",
+          "en": "Donjon Vault & gilded loot"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "piglin-hamlet",
@@ -1814,7 +2094,35 @@
           },
           "to": "/wiki/items#item-hamlet_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$52,000–$78,000",
+        "vanillaExp": "+12–16 Lv",
+        "valhallaExp": "+8,800–13,000",
+        "mmr": "+15,000–25,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Vault Hamlet & material bastion",
+          "en": "Hamlet Vault & bastion mats"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "piglin-outstation",
@@ -1918,7 +2226,35 @@
           },
           "to": "/wiki/items#item-outstation_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$24,000–$35,000",
+        "vanillaExp": "+7–10 Lv",
+        "valhallaExp": "+4,200–6,000",
+        "mmr": "+5,500–10,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Vault Outstation & gear emas",
+          "en": "Outstation Vault & gold gear"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "sealing-halls",
@@ -2056,7 +2392,35 @@
           },
           "to": "/wiki/items#item-sealing_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$140,000–$200,000",
+        "vanillaExp": "+22–28 Lv",
+        "valhallaExp": "+22,000–30,000",
+        "mmr": "+55,000–90,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Sealing Boss Key & bahan mythic",
+          "en": "Sealing Boss Key & mythic mats"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "end-castle",
@@ -2156,7 +2520,35 @@
           },
           "to": "/wiki/items#item-end_castle_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$135,000–$195,000",
+        "vanillaExp": "+22–28 Lv",
+        "valhallaExp": "+21,000–29,000",
+        "mmr": "+50,000–85,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Vault End Castle & shulker",
+          "en": "End Castle Vault & shulkers"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "end-ship",
@@ -2263,7 +2655,35 @@
           },
           "to": "/wiki/items#item-st_winged_key"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$60,000–$88,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+10,000–14,500",
+        "mmr": "+18,000–30,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Vault End Ship (tanpa Elytra)",
+          "en": "End Ship Vault (no Elytra)"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "dnt-key-free-structures",
@@ -2435,7 +2855,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$18,000–$26,000",
+        "vanillaExp": "+6–8 Lv",
+        "valhallaExp": "+3,500–4,800",
+        "mmr": "+4,000–7,000",
+        "crateKey": {
+          "id": "Wave Key (35%)",
+          "en": "Wave Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Peti dungeon Vanilla+",
+          "en": "Vanilla+ dungeon chests"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "vanilla-trial-chambers",
@@ -2539,7 +2987,35 @@
           },
           "to": "/wiki/items"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "VAULT",
+        "trigger": {
+          "id": "Buka Vault Dungeon",
+          "en": "Unlock Dungeon Vault"
+        },
+        "balance": "$22,000–$34,000",
+        "vanillaExp": "+7–10 Lv",
+        "valhallaExp": "+4,000–5,800",
+        "mmr": "+5,000–9,500",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Heavy Core, Breeze Rod, Trim",
+          "en": "Heavy Core, Breeze Rod, Trim"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "ancient-city-overhaul",
@@ -2672,7 +3148,35 @@
           },
           "to": "/wiki/mobs#mob-warden-apex"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "APEX",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$250,000–$320,000",
+        "vanillaExp": "+30–38 Lv",
+        "valhallaExp": "+35,000–45,000",
+        "mmr": "+90,000–130,000",
+        "crateKey": {
+          "id": "Lumina Key (60%) • Destiny Key (35%)",
+          "en": "Lumina Key (60%) • Destiny Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Sculk Resonance Hammer (25%)",
+          "en": "Sculk Resonance Hammer (25%)"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Menumpuk di atas loot Boss Kill & drop eksklusif 25%.",
+          "en": "Stacks on top of Boss Kill loot & 25% exclusive drop."
+        }
+      }
     },
     {
       "slug": "woodland-mansion-overhaul",
@@ -2797,7 +3301,35 @@
           },
           "to": "/wiki/tool-trims"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$50,000–$76,000",
+        "vanillaExp": "+12–16 Lv",
+        "valhallaExp": "+8,500–12,500",
+        "mmr": "+14,000–24,000",
+        "crateKey": {
+          "id": "Amber Key (40%) • Echo Key (25%)",
+          "en": "Amber Key (40%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Totem & enchant mansion",
+          "en": "Totems & mansion enchants"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "decubed-dungeons",
@@ -2922,7 +3454,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$18,000–$28,000",
+        "vanillaExp": "+6–8 Lv",
+        "valhallaExp": "+3,500–5,000",
+        "mmr": "+4,200–7,500",
+        "crateKey": {
+          "id": "Wave Key (35%) • Amber Key (15%)",
+          "en": "Wave Key (35%) • Amber Key (15%)"
+        },
+        "bonusItems": {
+          "id": "Peti ruang spawner",
+          "en": "Spawner chamber chests"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elite-shrines",
@@ -3022,7 +3582,35 @@
           },
           "to": "/wiki/mobs#mob-shrine-flagship-boss"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "APEX",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$270,000–$340,000",
+        "vanillaExp": "+32–40 Lv",
+        "valhallaExp": "+38,000–48,000",
+        "mmr": "+100,000–145,000",
+        "crateKey": {
+          "id": "Lumina Key (60%) • Destiny Key (40%)",
+          "en": "Lumina Key (60%) • Destiny Key (40%)"
+        },
+        "bonusItems": {
+          "id": "Mortician's Soul Lantern (25%)",
+          "en": "Mortician's Soul Lantern (25%)"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Menumpuk di atas loot Boss Kill & drop eksklusif 25%.",
+          "en": "Stacks on top of Boss Kill loot & 25% exclusive drop."
+        }
+      }
     },
     {
       "slug": "elite-shrines-miniboss-pack",
@@ -3115,7 +3703,35 @@
           },
           "to": "/wiki/mobs#mob-shrine-50-minibosses"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$125,000–$185,000",
+        "vanillaExp": "+20–26 Lv",
+        "valhallaExp": "+20,000–28,000",
+        "mmr": "+48,000–80,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Shrinekeeper's Relic Blade (25%)",
+          "en": "Shrinekeeper's Relic Blade (25%)"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "modular-dungeons",
@@ -3224,7 +3840,35 @@
           },
           "to": "/wiki/mobs#mob-modular-flesh-egg"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$150,000–$215,000",
+        "vanillaExp": "+24–30 Lv",
+        "valhallaExp": "+24,000–32,000",
+        "mmr": "+60,000–95,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Broodmother Fang Bow (25%)",
+          "en": "Broodmother Fang Bow (25%)"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "betterstructures-103-default",
@@ -3314,7 +3958,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$18,000–$28,000",
+        "vanillaExp": "+6–8 Lv",
+        "valhallaExp": "+3,500–5,000",
+        "mmr": "+4,200–7,500",
+        "crateKey": {
+          "id": "Wave Key (35%) • Amber Key (15%)",
+          "en": "Wave Key (35%) • Amber Key (15%)"
+        },
+        "bonusItems": {
+          "id": "Peti struktur Overworld",
+          "en": "Overworld structure chests"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "betterstructures-caves-lost-civilizations",
@@ -3397,7 +4069,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$20,000–$30,000",
+        "vanillaExp": "+6–9 Lv",
+        "valhallaExp": "+3,800–5,200",
+        "mmr": "+4,500–8,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (20%)",
+          "en": "Wave Key (40%) • Amber Key (20%)"
+        },
+        "bonusItems": {
+          "id": "Peti bawah tanah kuno",
+          "en": "Ancient underground chests"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "betterstructures-exploration-pack",
@@ -3480,7 +4180,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$19,000–$29,000",
+        "vanillaExp": "+6–9 Lv",
+        "valhallaExp": "+3,600–5,000",
+        "mmr": "+4,200–7,800",
+        "crateKey": {
+          "id": "Wave Key (35%) • Amber Key (20%)",
+          "en": "Wave Key (35%) • Amber Key (20%)"
+        },
+        "bonusItems": {
+          "id": "Loot eksplorasi landmark",
+          "en": "Landmark exploration loot"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "betterstructures-dungeoneering",
@@ -3570,7 +4298,35 @@
           },
           "to": "/wiki/items#item-boss_broodmother_fang_bow"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$52,000–$78,000",
+        "vanillaExp": "+12–16 Lv",
+        "valhallaExp": "+8,800–13,000",
+        "mmr": "+15,000–25,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Cache loot multi-ruangan",
+          "en": "Multi-room loot caches"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "betterstructures-tommyknockers",
@@ -3661,7 +4417,35 @@
           },
           "to": "/wiki/mobs#mob-world-pack-bosses"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$65,000–$92,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+11,000–15,500",
+        "mmr": "+20,000–34,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Gravecrown Executioner (25%)",
+          "en": "Gravecrown Executioner (25%)"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "deadly-deadly-dungeon",
@@ -3784,7 +4568,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$130,000–$190,000",
+        "vanillaExp": "+21–27 Lv",
+        "valhallaExp": "+20,500–28,500",
+        "mmr": "+50,000–85,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Artefak boss lantai DDD",
+          "en": "DDD floor boss artifacts"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "grim-kingdoms",
@@ -3907,7 +4719,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$62,000–$90,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+10,500–15,000",
+        "mmr": "+19,000–32,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Relik boss benteng",
+          "en": "Fortress boss relics"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "explorify",
@@ -4030,7 +4870,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EARLY",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$8,000–$12,000",
+        "vanillaExp": "+3–4 Lv",
+        "valhallaExp": "+1,500–2,000",
+        "mmr": "+1,500–2,500",
+        "crateKey": {
+          "id": "Wave Key (25%)",
+          "en": "Wave Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Gear pemula & loot suplai",
+          "en": "Starter gear, supply loot"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "forbidden-castle",
@@ -4158,7 +5026,35 @@
           },
           "to": "/wiki/items#item-inc_powder"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$135,000–$195,000",
+        "vanillaExp": "+22–28 Lv",
+        "valhallaExp": "+21,000–29,000",
+        "mmr": "+52,000–86,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Senjata Forbidden & Netherite",
+          "en": "Forbidden weapons & Netherite"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "sanctum",
@@ -4279,7 +5175,35 @@
           },
           "to": "/wiki/items#item-inc_scroll_of_returning"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$145,000–$205,000",
+        "vanillaExp": "+23–29 Lv",
+        "valhallaExp": "+23,000–31,000",
+        "mmr": "+58,000–92,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Sanctum Guard & relik suci",
+          "en": "Sanctum Guard & holy relics"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "infernal-altar",
@@ -4415,7 +5339,35 @@
           },
           "to": "/wiki/items#item-inc_trailblazer"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "APEX",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$290,000–$360,000",
+        "vanillaExp": "+34–42 Lv",
+        "valhallaExp": "+42,000–52,000",
+        "mmr": "+115,000–160,000",
+        "crateKey": {
+          "id": "Lumina Key (65%) • Destiny Key (50%)",
+          "en": "Lumina Key (65%) • Destiny Key (50%)"
+        },
+        "bonusItems": {
+          "id": "Drop Mythic Hovering Inferno",
+          "en": "Hovering Inferno Mythic drops"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Menumpuk di atas loot Boss Kill & drop eksklusif 25%.",
+          "en": "Stacks on top of Boss Kill loot & 25% exclusive drop."
+        }
+      }
     },
     {
       "slug": "pipeline",
@@ -4506,7 +5458,35 @@
           },
           "to": "/wiki/items#item-inc_lunacy"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$52,000–$78,000",
+        "vanillaExp": "+12–16 Lv",
+        "valhallaExp": "+8,800–13,000",
+        "mmr": "+15,000–25,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Teknologi Blaze & loot Netherite",
+          "en": "Blaze tech & Netherite loot"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "ruined-lab",
@@ -4597,7 +5577,35 @@
           },
           "to": "/wiki/items#item-inc_piglin_slayer"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$54,000–$80,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+9,000–13,500",
+        "mmr": "+16,000–26,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Labu alchemy & senjata lab",
+          "en": "Alchemy flasks & lab weapons"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "nether-reactor",
@@ -4716,7 +5724,35 @@
           },
           "to": "/wiki/items#item-inc_radiation_shield"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$120,000–$175,000",
+        "vanillaExp": "+20–26 Lv",
+        "valhallaExp": "+19,000–27,000",
+        "mmr": "+45,000–78,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Inti reaktor & peti toksik",
+          "en": "Reactor core & toxic chests"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "quartz-kitchen",
@@ -4805,7 +5841,35 @@
           },
           "to": "/wiki/items#item-inc_cake_batter"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$22,000–$32,000",
+        "vanillaExp": "+7–10 Lv",
+        "valhallaExp": "+4,000–5,600",
+        "mmr": "+5,000–8,500",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Makanan & loot quartz Incendium",
+          "en": "Incendium food & quartz loot"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "voltaic-pylon",
@@ -4894,7 +5958,35 @@
           },
           "to": "/wiki/items#item-inc_voltaic"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$58,000–$84,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+9,500–14,000",
+        "mmr": "+17,000–28,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Voltaic Triforge & gear badai",
+          "en": "Voltaic Triforge & storm gear"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "withered-forest",
@@ -4992,7 +6084,35 @@
           },
           "to": "/wiki/items#item-inc_warping_witherblade"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$56,000–$82,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+9,200–13,800",
+        "mmr": "+16,500–27,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (25%)",
+          "en": "Amber Key (45%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Witherbone & drop arwah",
+          "en": "Witherbone & restless drops"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "abandoned-tower",
@@ -5083,7 +6203,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$20,000–$30,000",
+        "vanillaExp": "+6–9 Lv",
+        "valhallaExp": "+3,800–5,400",
+        "mmr": "+4,800–8,500",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Peti menara Blaze & Nether",
+          "en": "Blaze & Nether tower chests"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "piglin-village",
@@ -5181,7 +6329,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$50,000–$74,000",
+        "vanillaExp": "+12–15 Lv",
+        "valhallaExp": "+8,500–12,500",
+        "mmr": "+14,000–24,000",
+        "crateKey": {
+          "id": "Amber Key (40%) • Echo Key (25%)",
+          "en": "Amber Key (40%) • Echo Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Peti barter & senjata emas",
+          "en": "Barter chests & gilded arms"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "altar-of-the-accursed",
@@ -5303,7 +6479,35 @@
           },
           "to": "/wiki/items#item-st_champion_helmet"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$140,000–$200,000",
+        "vanillaExp": "+22–28 Lv",
+        "valhallaExp": "+22,000–30,000",
+        "mmr": "+55,000–88,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (35%)",
+          "en": "Echo Key (50%) • Lumina Key (35%)"
+        },
+        "bonusItems": {
+          "id": "Crafting ritual & loot Void",
+          "en": "Ritual crafting & Void loot"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "chapel-of-light",
@@ -5425,7 +6629,35 @@
           },
           "to": "/wiki/items#item-st_hallowed_ingot"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EXTREME",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$165,000–$220,000",
+        "vanillaExp": "+25–30 Lv",
+        "valhallaExp": "+26,000–32,000",
+        "mmr": "+70,000–95,000",
+        "crateKey": {
+          "id": "Echo Key (50%) • Lumina Key (40%)",
+          "en": "Echo Key (50%) • Lumina Key (40%)"
+        },
+        "bonusItems": {
+          "id": "Bonus Empress Radiant/Night",
+          "en": "Empress Radiant/Night bonuses"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "end-city",
@@ -5547,7 +6779,35 @@
           },
           "to": "/wiki/items#item-st_duskberry"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$60,000–$88,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+10,200–14,800",
+        "mmr": "+18,500–31,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Harta Stellarity End City",
+          "en": "Stellarity End City treasures"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "end-dungeon",
@@ -5677,7 +6937,35 @@
           },
           "to": "/wiki/items#item-st_copper_elektra_shield"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$58,000–$86,000",
+        "vanillaExp": "+13–17 Lv",
+        "valhallaExp": "+10,000–14,500",
+        "mmr": "+18,000–30,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Artefak Stronghold & End",
+          "en": "Stronghold & End artifacts"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "end-village",
@@ -5799,7 +7087,35 @@
           },
           "to": "/wiki/items#item-st_stellar_striker"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$24,000–$35,000",
+        "vanillaExp": "+7–10 Lv",
+        "valhallaExp": "+4,200–6,000",
+        "mmr": "+5,500–10,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Relik desa Stellarity",
+          "en": "Stellarity village relics"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "betterstructures-winter-holidays",
@@ -5892,7 +7208,35 @@
           },
           "to": "/wiki/dungeons#dg-elite-shrines"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EARLY",
+        "triggerKind": "CHEST",
+        "trigger": {
+          "id": "Peti Loot Dungeon",
+          "en": "Dungeon Loot Chest"
+        },
+        "balance": "$10,000–$15,000",
+        "vanillaExp": "+3–5 Lv",
+        "valhallaExp": "+1,800–2,500",
+        "mmr": "+1,800–3,000",
+        "crateKey": {
+          "id": "Wave Key (25%)",
+          "en": "Wave Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Peti musiman & loot spesial",
+          "en": "Seasonal crates & festive loot"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-adventurers-guild-hub",
@@ -5936,8 +7280,8 @@
           "name": "NPC Quest, Trainer & Wood League Arena (50 Wave)",
           "tier": "HUB • TRAINING & ARENA",
           "notes": {
-            "id": "Menampung seluruh NPC utama EliteMobs, penjual gear, pelatih skill, papan quest, dan portal menuju 15 instanced dungeon.",
-            "en": "Houses all core EliteMobs NPCs, gear vendors, skill trainers, quest boards, and portals to 15 instanced dungeons."
+            "id": "Arena & mob Wood League ikut terlindungi Anti-One-Shot v2 (12k–90k HP trash, 95k–260k HP boss mid). NPC & Training Dummy tetap aman.",
+            "en": "Arena & Wood League mobs use v2 Anti-One-Shot scaling (12k–90k HP trash, 95k–260k HP mid bosses). NPCs & Training Dummies stay untouched."
           },
           "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
         }
@@ -5985,7 +7329,35 @@
           },
           "to": "/wiki/dungeons#dg-elitemobs-binder-of-worlds"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "EARLY",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$12,000–$15,000",
+        "vanillaExp": "+4–5 Lv",
+        "valhallaExp": "+2,000–2,500",
+        "mmr": "+2,000–3,000",
+        "crateKey": {
+          "id": "Wave Key (25%)",
+          "en": "Wave Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Guild Coins & drop pemula",
+          "en": "Guild Coins & starter drops"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-story-mode-chapter-1",
@@ -6029,8 +7401,8 @@
           "name": "10 Rangkaian Boss Story Mode (Lv 10 – 55)",
           "tier": "MEDIUM • STORY PROGRESSION",
           "notes": {
-            "id": "Dilengkapi model 3D khusus, audio/resource pack tematik (em_id_the_cave_rsp & em_id_the_nether_bell_rsp), dan mekanik fase bertingkat.",
-            "en": "Features custom 3D models, themed audio/resource packs (em_id_the_cave_rsp & em_id_the_nether_bell_rsp), and phased mechanics."
+            "id": "Di-buff parah (v2 Anti-One-Shot): mob trash 12k–90k HP (cap 18%/hit, 4.0× DMG) & boss Story Mode 95k–260k HP (cap 4.0%/hit, 4.5× DMG, 22 Armor, anti-heal 45%). Tidak bisa lagi 1-hit!",
+            "en": "Heavily buffed (v2 Anti-One-Shot): trash mobs 12k–90k HP (18%/hit cap, 4.0× DMG) & Story Mode bosses 95k–260k HP (4.0%/hit cap, 4.5× DMG, 22 Armor, 45% anti-heal). No more 1-shotting!"
           },
           "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
         }
@@ -6078,7 +7450,35 @@
           },
           "to": "/wiki/dungeons#dg-elitemobs-the-steamworks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$28,000–$35,000",
+        "vanillaExp": "+8–10 Lv",
+        "valhallaExp": "+4,800–6,000",
+        "mmr": "+7,000–10,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Gear & koin boss Story Mode",
+          "en": "Story Mode boss gear & coins"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-goblin-events",
@@ -6171,7 +7571,35 @@
           },
           "to": "/wiki/datapacks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$25,000–$35,000",
+        "vanillaExp": "+7–10 Lv",
+        "valhallaExp": "+4,500–6,000",
+        "mmr": "+6,000–10,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Koin event & drop langka",
+          "en": "Event coins & rare drops"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-the-steamworks",
@@ -6215,8 +7643,8 @@
           "name": "Gnasuran Inventors & CLK-WRx702",
           "tier": "HARD • DYNAMIC MULTI-PHASE",
           "notes": {
-            "id": "Boss automaton multi-fase dengan penskalaan level otomatis (Normal/Hard/Mythic).",
-            "en": "Multi-phase automaton boss with dynamic level scaling across Normal/Hard/Mythic."
+            "id": "Boss multi-fase Lv 51–99 di-buff ke 280k–550k HP (cap 2.2%/hit, 5.0× DMG, 26 Armor, anti-heal 60%, piercing floor 55%–72%).",
+            "en": "Multi-phase Lv 51–99 bosses buffed to 280k–550k HP (2.2%/hit cap, 5.0× DMG, 26 Armor, 60% anti-heal, 55%–72% piercing floor)."
           },
           "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
         }
@@ -6264,7 +7692,35 @@
           },
           "to": "/wiki/dungeons#dg-elitemobs-binder-of-worlds"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$70,000–$95,000",
+        "vanillaExp": "+15–18 Lv",
+        "valhallaExp": "+12,000–16,000",
+        "mmr": "+24,000–35,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "CLK-WRx702 & roll gear Epic",
+          "en": "CLK-WRx702 & Epic gear roll"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-knights-castle",
@@ -6308,8 +7764,8 @@
           "name": "Brave/Arcane/Cowardly Knights & Charlemagne",
           "tier": "HARD • DYNAMIC LAIR",
           "notes": {
-            "id": "Raid kastil cepat yang berakhir di duel melawan bos Charlemagne dengan scaling dinamis.",
-            "en": "Fast-paced castle gauntlet culminating in a dynamic showdown against Charlemagne."
+            "id": "Charlemagne & seluruh Knight Lv 51–99 di-buff ke 280k–550k HP (cap 2.2%/hit, 5.0× DMG, 26 Armor, anti-heal 60%).",
+            "en": "Charlemagne & Lv 51–99 Knights buffed to 280k–550k HP (2.2%/hit cap, 5.0× DMG, 26 Armor, 60% anti-heal)."
           },
           "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
         }
@@ -6357,7 +7813,35 @@
           },
           "to": "/wiki/dungeons#dg-elitemobs-the-steamworks"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$72,000–$95,000",
+        "vanillaExp": "+15–18 Lv",
+        "valhallaExp": "+12,500–16,000",
+        "mmr": "+25,000–35,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Drop Charlemagne & Knight",
+          "en": "Charlemagne & Knight drops"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-the-sewers",
@@ -6401,8 +7885,8 @@
           "name": "12 Mini-Boss & The Drowned King",
           "tier": "HARD • 12 MINI-BOSSES",
           "notes": {
-            "id": "Jaringan terowongan berair dengan 12 mini-boss menuju arena bos utama Drowned King.",
-            "en": "Waterlogged tunnel network holding 12 mini-bosses leading to the Drowned King."
+            "id": "12 mini-boss & The Drowned King di-buff ke tier High (280k–550k HP, cap 2.2%/hit, 5.0× DMG, anti-heal 60%).",
+            "en": "12 mini-bosses & The Drowned King buffed to High tier (280k–550k HP, 2.2%/hit cap, 5.0× DMG, 60% anti-heal)."
           },
           "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
         }
@@ -6450,7 +7934,35 @@
           },
           "to": "/wiki/dungeons#dg-elitemobs-knights-castle"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$68,000–$92,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+11,500–15,500",
+        "mmr": "+22,000–34,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Loot The Drowned King",
+          "en": "The Drowned King loot"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-the-fireworks",
@@ -6494,8 +8006,8 @@
           "name": "Sparky (Fireworks Boss)",
           "tier": "HARD • EXPLOSION LAIR",
           "notes": {
-            "id": "Arena penuh ledakan kembang api dengan scaling Normal/Hard/Mythic.",
-            "en": "Explosive arena encounter featuring Sparky scaled across Normal/Hard/Mythic."
+            "id": "Sparky & arena ledakan di-buff ke tier High (280k–550k HP, cap 2.2%/hit, 5.0× DMG, piercing floor 55%–72%).",
+            "en": "Sparky & explosive arena buffed to High tier (280k–550k HP, 2.2%/hit cap, 5.0× DMG, 55%–72% piercing floor)."
           },
           "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
         }
@@ -6543,7 +8055,35 @@
           },
           "to": "/wiki/dungeons#dg-elitemobs-the-sewers"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$66,000–$90,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+11,000–15,000",
+        "mmr": "+21,000–33,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Hadiah eksplosif Sparky",
+          "en": "Sparky explosive rewards"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      }
     },
     {
       "slug": "elitemobs-binder-of-worlds",
@@ -6587,8 +8127,8 @@
           "name": "Binder of Worlds (Lv 100 Multi-Phase)",
           "tier": "APEX • ENDGAME SANCTUM",
           "notes": {
-            "id": "Tantangan endgame utama EliteMobs dengan mekanik lintas-dimensi multi-fase dan peluang drop Unbind Scroll pada tingkat Mythic.",
-            "en": "EliteMobs’ premier multi-phase endgame boss, dropping rare items including the Unbind Scroll on Mythic."
+            "id": "Boss Endgame Lv 100+ di-buff ke 600k–850k HP (cap 1.2%/hit, 5.5× DMG, 30 Armor, 20 Toughness, anti-heal 70%, piercing floor 68%–85%).",
+            "en": "Endgame Lv 100+ boss buffed to 600k–850k HP (1.2%/hit cap, 5.5× DMG, 30 Armor, 20 Toughness, 70% anti-heal, 68%–85% piercing floor)."
           },
           "mobsLink": "/wiki/mobs#mob-natural-elite-mobs"
         }
@@ -6636,7 +8176,231 @@
           },
           "to": "/wiki/dungeons#dg-elitemobs-story-mode-chapter-1"
         }
-      ]
+      ],
+      "rewards": {
+        "tier": "APEX",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$320,000–$400,000",
+        "vanillaExp": "+38–45 Lv",
+        "valhallaExp": "+48,000–60,000",
+        "mmr": "+135,000–180,000",
+        "crateKey": {
+          "id": "Lumina Key (70%) • Destiny Key (60%)",
+          "en": "Lumina Key (70%) • Destiny Key (60%)"
+        },
+        "bonusItems": {
+          "id": "Clear endgame AG + roll Epic/Leg",
+          "en": "Endgame AG clear + Epic/Leg rolls"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Menumpuk di atas loot Boss Kill & drop eksklusif 25%.",
+          "en": "Stacks on top of Boss Kill loot & 25% exclusive drop."
+        }
+      }
+    }
+  ],
+  "rewardTiers": [
+    {
+      "tier": "EARLY",
+      "count": 3,
+      "balance": "$8,000–$15,000",
+      "vanillaExp": "+3–5 Lv",
+      "valhallaExp": "+1,500–2,500",
+      "mmr": "+1,500–3,000",
+      "crateKeys": {
+        "id": "Wave Key (25%)",
+        "en": "Wave Key (25%)"
+      },
+      "cooldown": {
+        "id": "15 menit / dungeon",
+        "en": "15 min / dungeon"
+      },
+      "notes": {
+        "id": "Cocok untuk pemain baru & pemanasan sebelum masuk ke dungeon Vault/Boss.",
+        "en": "Ideal for new adventurers gearing up before Vault and Boss dungeons."
+      }
+    },
+    {
+      "tier": "MEDIUM",
+      "count": 15,
+      "balance": "$18,000–$35,000",
+      "vanillaExp": "+6–10 Lv",
+      "valhallaExp": "+3,500–6,000",
+      "mmr": "+4,000–10,000",
+      "crateKeys": {
+        "id": "Wave Key (35–40%) • Amber Key (15–25%)",
+        "en": "Wave Key (35–40%) • Amber Key (15–25%)"
+      },
+      "cooldown": {
+        "id": "15 menit / dungeon",
+        "en": "15 min / dungeon"
+      },
+      "notes": {
+        "id": "Termasuk Story Mode Ch.1, Trial Chambers, dan mayoritas dungeon struktur Overworld.",
+        "en": "Includes Story Mode Ch.1, Trial Chambers, and most Overworld structural dungeons."
+      }
+    },
+    {
+      "tier": "HARD",
+      "count": 23,
+      "balance": "$45,000–$95,000",
+      "vanillaExp": "+12–18 Lv",
+      "valhallaExp": "+8,000–16,000",
+      "mmr": "+12,000–35,000",
+      "crateKeys": {
+        "id": "Amber Key (40–45%) • Echo Key (25–30%)",
+        "en": "Amber Key (40–45%) • Echo Key (25–30%)"
+      },
+      "cooldown": {
+        "id": "20 menit / dungeon",
+        "en": "20 min / dungeon"
+      },
+      "notes": {
+        "id": "Meliputi Lone Citadel, Sewers, Steamworks, Knight’s Castle, Fireworks, dan dungeon Nether 3×.",
+        "en": "Covers Lone Citadel, Sewers, Steamworks, Knight’s Castle, Fireworks, and 3× Nether dungeons."
+      }
+    },
+    {
+      "tier": "EXTREME",
+      "count": 10,
+      "balance": "$110,000–$220,000",
+      "vanillaExp": "+20–30 Lv",
+      "valhallaExp": "+18,000–32,000",
+      "mmr": "+40,000–95,000",
+      "crateKeys": {
+        "id": "Echo Key (50%) • Lumina Key (35–40%)",
+        "en": "Echo Key (50%) • Lumina Key (35–40%)"
+      },
+      "cooldown": {
+        "id": "30 menit / dungeon",
+        "en": "30 min / dungeon"
+      },
+      "notes": {
+        "id": "Raid tim dengan drop eksklusif, armor kuat, serta materi crafting endgame.",
+        "en": "Team-tier raids featuring exclusive drops, high-tier armor, and endgame crafting materials."
+      }
+    },
+    {
+      "tier": "APEX",
+      "count": 5,
+      "balance": "$250,000–$400,000*",
+      "vanillaExp": "+30–45 Lv",
+      "valhallaExp": "+35,000–60,000",
+      "mmr": "+80,000–180,000",
+      "crateKeys": {
+        "id": "Lumina Key (60–100%) • Destiny Key (35–100%)",
+        "en": "Lumina Key (60–100%) • Destiny Key (35–100%)"
+      },
+      "cooldown": {
+        "id": "30–60 menit / dungeon",
+        "en": "30–60 min / dungeon"
+      },
+      "notes": {
+        "id": "*Bonus Clear menumpuk bersih di atas loot Boss Kill (Ender Dragon, Binder of Worlds, Infernal Altar, Warden, Flagship Shrine).",
+        "en": "*Clear bonus stacks cleanly on top of Boss Kill loot (Ender Dragon, Binder of Worlds, Infernal Altar, Warden, Flagship Shrine)."
+      }
+    }
+  ],
+  "agDungeonBuffV2": [
+    {
+      "id": "DUNGEON_TRASH",
+      "label": {
+        "id": "Mob Dungeon Biasa (Trash)",
+        "en": "Dungeon Trash Mobs"
+      },
+      "hp": "12,000–90,000 HP (8.0×)",
+      "armor": "14 Armor / 6 Toughness",
+      "damageMult": "4.0× DMG",
+      "piercingFloor": "26%–38% Max HP",
+      "antiOneShotCap": {
+        "id": "Maks 18% HP/hit (min 600)",
+        "en": "Max 18% HP/hit (min 600)"
+      },
+      "balance": "$2,000–$9,000",
+      "expLevels": "+0 Lv (EXP Orb)",
+      "valhallaExp": "4.0× (maks 8,000)",
+      "mmr": "800–5,000",
+      "cooldown": {
+        "id": "Tanpa CD",
+        "en": "No CD"
+      }
+    },
+    {
+      "id": "DUNGEON_BOSS_MID",
+      "label": {
+        "id": "Boss Mid / Story Mode (Lv 1–50)",
+        "en": "Mid / Story Mode Boss (Lv 1–50)"
+      },
+      "hp": "95,000–260,000 HP",
+      "armor": "22 Armor / 12 Toughness",
+      "damageMult": "4.5× DMG",
+      "piercingFloor": "42%–58% Max HP (Anti-Heal 45%)",
+      "antiOneShotCap": {
+        "id": "Maks 4.0% HP/hit (min 1,200)",
+        "en": "Max 4.0% HP/hit (min 1,200)"
+      },
+      "balance": "$65,000–$180,000",
+      "expLevels": "+10–20 Lv",
+      "valhallaExp": "+10,000–22,000",
+      "mmr": "18,000–65,000",
+      "cooldown": {
+        "id": "15 menit",
+        "en": "15 min"
+      }
+    },
+    {
+      "id": "DUNGEON_BOSS_HIGH",
+      "label": {
+        "id": "Boss High Dungeon (Lv 51–99)",
+        "en": "High Dungeon Boss (Lv 51–99)"
+      },
+      "hp": "280,000–550,000 HP",
+      "armor": "26 Armor / 16 Toughness",
+      "damageMult": "5.0× DMG",
+      "piercingFloor": "55%–72% Max HP (Anti-Heal 60%)",
+      "antiOneShotCap": {
+        "id": "Maks 2.2% HP/hit (min 1,500)",
+        "en": "Max 2.2% HP/hit (min 1,500)"
+      },
+      "balance": "$180,000–$380,000",
+      "expLevels": "+22–35 Lv",
+      "valhallaExp": "+24,000–42,000",
+      "mmr": "70,000–160,000",
+      "cooldown": {
+        "id": "30 menit",
+        "en": "30 min"
+      }
+    },
+    {
+      "id": "DUNGEON_BOSS_ENDGAME",
+      "label": {
+        "id": "Boss Endgame / Binder (Lv 100+)",
+        "en": "Endgame / Binder Boss (Lv 100+)"
+      },
+      "hp": "600,000–850,000 HP",
+      "armor": "30 Armor / 20 Toughness",
+      "damageMult": "5.5× DMG",
+      "piercingFloor": "68%–85% Max HP (Anti-Heal 70%)",
+      "antiOneShotCap": {
+        "id": "Maks 1.2% HP/hit (min 1,800)",
+        "en": "Max 1.2% HP/hit (min 1,800)"
+      },
+      "balance": "$400,000–$650,000",
+      "expLevels": "+35–50 Lv",
+      "valhallaExp": "+45,000–70,000",
+      "mmr": "160,000–280,000",
+      "cooldown": {
+        "id": "30 menit",
+        "en": "30 min"
+      }
     }
   ]
 }

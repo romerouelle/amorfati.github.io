@@ -383,6 +383,32 @@
               </p>
             </ChronicleFrame>
 
+            <!-- Dedicated Full Encyclopedia CTA for ValhallaMMO / ValhallaTrinkets -->
+            <ChronicleFrame
+              v-if="activeSection.id === '14-valhallammo' || activeSection.id === '15-valhallatrinkets'"
+              ornate
+              padding-class="p-5 flex flex-wrap items-center justify-between gap-4"
+            >
+              <div class="min-w-0 flex-1">
+                <div class="font-mono text-[0.72rem] text-amber-light uppercase tracking-[0.14em]">
+                  {{ activeSection.id === '15-valhallatrinkets' ? t('wiki.trinketsBannerEyebrow') : t('wiki.valhallaBannerEyebrow') }}
+                </div>
+                <div class="text-[1.02rem] font-semibold text-ivory mt-1">
+                  {{ activeSection.id === '15-valhallatrinkets' ? t('wiki.trinketsBannerTitle') : t('wiki.valhallaBannerTitle') }}
+                </div>
+                <p class="text-[0.86rem] text-mist mt-1 leading-relaxed">
+                  {{ activeSection.id === '15-valhallatrinkets' ? t('wiki.trinketsBannerBody') : t('wiki.valhallaBannerBody') }}
+                </p>
+              </div>
+              <NuxtLink
+                :to="activeSection.id === '15-valhallatrinkets' ? '/wiki/valhalla#trinkets' : '/wiki/valhalla'"
+                class="btn-amber font-semibold shrink-0"
+              >
+                <span>{{ activeSection.id === '15-valhallatrinkets' ? t('wiki.trinketsBannerCta') : t('wiki.valhallaBannerCta') }}</span>
+                <NavIcon name="arrow-right" :size="15" />
+              </NuxtLink>
+            </ChronicleFrame>
+
             <!-- Dynamic Block Renderers (adminDetails hidden in UI without modifying synced JSON) -->
             <template v-for="(block, bIdx) in visibleBlocks" :key="`${activeSection.id}-${bIdx}`">
               <!-- 1. Prose -->

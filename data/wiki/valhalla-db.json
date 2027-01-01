@@ -1,0 +1,5861 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "updatedAt": "2027-01-01",
+    "valhallaVersion": "v1.10.5",
+    "trinketsVersion": "v2.9.1",
+    "resourcePackLabel": "Java v4.5.8 / Bedrock v4.5.7"
+  },
+  "kpis": [
+    {
+      "value": "14",
+      "label": {
+        "id": "Skill Aktif",
+        "en": "Active Skills"
+      },
+      "sub": {
+        "id": "1 Power + 13 Core (Cap LV 1000)",
+        "en": "1 Power + 13 Core (LV 1000 Cap)"
+      }
+    },
+    {
+      "value": "100",
+      "label": {
+        "id": "Node Ascension",
+        "en": "Ascension Nodes"
+      },
+      "sub": {
+        "id": "35 Power + 65 Core (LV 150–1000)",
+        "en": "35 Power + 65 Core (LV 150–1000)"
+      }
+    },
+    {
+      "value": "53",
+      "label": {
+        "id": "Katalog Trinket",
+        "en": "Trinket Catalog"
+      },
+      "sub": {
+        "id": "16 Custom + 37 Resmi ValhallaTrinkets",
+        "en": "16 Custom + 37 Official ValhallaTrinkets"
+      }
+    },
+    {
+      "value": "7",
+      "label": {
+        "id": "Slot Aksesori",
+        "en": "Accessory Slots"
+      },
+      "sub": {
+        "id": "Slot 1–3 Gratis • 4–7 Unlock Permanen",
+        "en": "Slots 1–3 Free • 4–7 Permanent Unlock"
+      }
+    }
+  ],
+  "serverVsOfficial": {
+    "expFormulas": {
+      "core": "375 + 25 × L + 2.0 × L² + 0.008 × L³",
+      "power": "700 + 1.2 × L",
+      "note": {
+        "id": "Kurva dijaga konsisten agar seluruh pemain di atas Lv.100 mempertahankan level, XP, dan perk secara utuh.",
+        "en": "Curves remain strictly consistent so players above Lv.100 keep exact levels, XP, and perks."
+      }
+    },
+    "excludedGuards": [
+      "Parry",
+      "Immunity Reduction",
+      "Attack Reach",
+      "Stun Chance",
+      "Adrenaline / Rage",
+      "One-Shot Protection",
+      "Knockback Multiplier",
+      "Drilling / Treecapitator / TNT Blast",
+      "Field Harvest Radius",
+      "PvP Res > LV 80",
+      "EnchantingSkill > 650"
+    ],
+    "rows": [
+      {
+        "feature": {
+          "id": "Batas Level (Cap)",
+          "en": "Max Level Cap"
+        },
+        "official": {
+          "id": "Lv.100 (default)",
+          "en": "Lv.100 (default)"
+        },
+        "server": {
+          "id": "Lv.1000 v2 (semua 14 skill aktif)",
+          "en": "Lv.1000 v2 (all 14 active skills)"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "Endgame Ascension Tree",
+          "en": "Endgame Ascension Tree"
+        },
+        "official": {
+          "id": "Tidak ada node di atas Lv.100",
+          "en": "No nodes above Lv.100"
+        },
+        "server": {
+          "id": "100 node baru: 35 Power (LV 150–1000) + 65 Core (LV 200–1000)",
+          "en": "100 new nodes: 35 Power (LV 150–1000) + 65 Core (LV 200–1000)"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "Kualitas Item (Smithing)",
+          "en": "Item Quality (Smithing)"
+        },
+        "official": {
+          "id": "Tier Terrible bisa memangkas stat & durability di bawah vanilla",
+          "en": "Terrible tier can nerf stats & durability below vanilla"
+        },
+        "server": {
+          "id": "Quality Guard: tier Terrible dihapus, batas bawah dikunci >= 1.0× vanilla, upgrade Netherite menjaga kualitas tinggi",
+          "en": "Quality Guard: Terrible tier removed, lower bounds clamped >= 1.0× vanilla, Netherite upgrades preserve higher quality"
+        },
+        "status": "FIX"
+      },
+      {
+        "feature": {
+          "id": "Skill Bow & Tongkat Sihir",
+          "en": "Bow & Magic Staff Combat"
+        },
+        "official": {
+          "id": "Terkena soft-cap standar mob",
+          "en": "Subject to standard mob soft-caps"
+        },
+        "server": {
+          "id": "Weapon-Style Cap Bypass: Magic 75%/100% (T1–2) & ×1.65 boss; Full-Draw Bow 55%/75% & ×1.35 boss",
+          "en": "Weapon-Style Cap Bypass: Magic 75%/100% (T1–2) & ×1.65 boss; Full-Draw Bow 55%/75% & ×1.35 boss"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "PvP Arena Equalizer",
+          "en": "PvP Arena Equalizer"
+        },
+        "official": {
+          "id": "Tidak ada equalizer bawaan",
+          "en": "No built-in equalizer"
+        },
+        "server": {
+          "id": "Lv.50 sementara di memori (24.0 HP), Trinket/Race/Class dimatikan & XP diblok tanpa menyentuh SQLite",
+          "en": "Transient in-memory Lv.50 baseline (24.0 HP), Trinkets/Races/Classes suppressed & XP blocked without touching SQLite"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "Party & Company Bonus",
+          "en": "Party & Company Bonus"
+        },
+        "official": {
+          "id": "/party hanya berbagi XP dasar",
+          "en": "/party shares basic XP only"
+        },
+        "server": {
+          "id": "parties.yml aktif: Lv.0–5 (cap 5→90), XP share Lv.1, item share Lv.3, radius infinite & +3% DMG/+3% HP di Lv.5. Boss raid: radius 48 blok / 120 blok Ender Dragon",
+          "en": "parties.yml active: Lv.0–5 (cap 5→90), XP share Lv.1, item share Lv.3, infinite radius & +3% DMG/+3% HP at Lv.5. Boss raid: 48-block / 120-block Dragon radius"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "Integrasi Custom Enchant & EliteMobs",
+          "en": "Custom Enchant & EliteMobs Bridges"
+        },
+        "official": {
+          "id": "Autoreel & proc enchant melewati XP ValhallaMMO",
+          "en": "Autoreel & enchant procs bypass ValhallaMMO XP"
+        },
+        "server": {
+          "id": "Autoreel memicu CAUGHT_FISH asli; ArrowStorm/Missile/proc/Tiller & EliteMobs memberi XP ValhallaMMO",
+          "en": "Autoreel fires real CAUGHT_FISH; ArrowStorm/Missile/procs/Tiller & EliteMobs award ValhallaMMO XP"
+        },
+        "status": "FIX"
+      },
+      {
+        "feature": {
+          "id": "Slot & Sumber ValhallaTrinkets",
+          "en": "ValhallaTrinkets Slots & Source"
+        },
+        "official": {
+          "id": "Crafting / chest dungeon / Nether Star upgrade",
+          "en": "Crafting / dungeon chests / Nether Star upgrade"
+        },
+        "server": {
+          "id": "7 slot (1–3 gratis, 4–7 unlock via /trinketslots; drop on death: ON). Semua 36 trinket resmi + 16 custom AKTIF di 5 Gacha Crate, 18 loot table chest/arkeologi vanilla, & 18 resep upgrade Nether Star AKTIF",
+          "en": "7 slots (1–3 free, 4–7 via /trinketslots; drop on death: ON). All 36 official + 16 custom trinkets LIVE across 5 Gacha Crates, 18 vanilla chest/archaeology loot tables, & 18 ENABLED Nether Star upgrade recipes"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "Resep Live Server & Database",
+          "en": "Live Recipes & Database"
+        },
+        "official": {
+          "id": "Default lengkap (termasuk cauldron/cooking)",
+          "en": "Full defaults (incl. cauldron/cooking)"
+        },
+        "server": {
+          "id": "SQLite aktif • 382 grid recipe (86 salvage, 18 trinket upgrade), 15 smithing (incl. Elytra), 49 brewing, 141 kunci vanilla dinonaktifkan. File cauldron/cooking/immersive kosong (2 B)",
+          "en": "SQLite active • 382 grid recipes (86 salvage, 18 trinket upgrades), 15 smithing (incl. Elytra), 49 brewing, 141 vanilla keys disabled. Cauldron/cooking/immersive JSONs empty (2 B)"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "Skill Martial Arts & Trading",
+          "en": "Martial Arts & Trading Skills"
+        },
+        "official": {
+          "id": "Opsional / tambahan",
+          "en": "Optional / addon skills"
+        },
+        "server": {
+          "id": "Dinonaktifkan di AMORFATI (fokus pada 14 skill inti)",
+          "en": "Disabled on AMORFATI (focused on the 14 core skills)"
+        },
+        "status": "OFF"
+      },
+      {
+        "feature": {
+          "id": "VIP EXP Bonus",
+          "en": "VIP EXP Bonus"
+        },
+        "official": {
+          "id": "Tidak ada bawaan",
+          "en": "None built-in"
+        },
+        "server": {
+          "id": "VIP +20% semua skill EXP (valhalla.exp.all.20)",
+          "en": "VIP +20% all skill XP (valhalla.exp.all.20)"
+        },
+        "status": "CUSTOM"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "id": "power",
+      "name": {
+        "id": "Power",
+        "en": "Power"
+      },
+      "category": "core",
+      "icon": "/wiki/assets/valhalla/icons/skill_exp_gain.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Mulai dengan 3 Skill Point, +50% Crit DMG dasar & akses 7 cabang Ascension.",
+        "en": "Starts with 3 Skill Points, +50% base Crit DMG & access to 7 Ascension branches."
+      },
+      "overview": {
+        "id": "Level utama yang naik otomatis dari akumulasi EXP seluruh 13 skill inti. Setiap naik level memberi Skill Point untuk membuka perk di pohon skill mana pun.",
+        "en": "Master progression skill leveled automatically by earning XP in all 13 core skills. Each level grants Skill Points usable across any skill tree."
+      },
+      "xpSources": {
+        "id": [
+          "Akumulasi EXP dari seluruh 13 skill inti",
+          "Bonus Party EXP berbagi di sekitar anggota /party",
+          "Bonus VIP +20% (valhalla.exp.all.20)"
+        ],
+        "en": [
+          "Cumulative XP from all 13 core skills",
+          "Shared Party XP around nearby /party members",
+          "VIP +20% XP bonus (valhalla.exp.all.20)"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Skill Points & Global Stats",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "+1 SP/Lv, +0.2 HP, +0.06 Armor, +0.15% DMG/Lv (LV 1000 v2).",
+            "en": "+1 SP/Lv, +0.2 HP, +0.06 Armor, +0.15% DMG/Lv (LV 1000 v2)."
+          }
+        },
+        {
+          "name": "One-Shot Protection / Rage / Adrenaline",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Tidak di-scale di atas baseline oleh Anti-Broken Guard demi keseimbangan.",
+            "en": "Excluded from Ascension scaling by Anti-Broken Guard for balance."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+1 SP • +0.2 Max HP • +0.06 Armor • +0.15% Global DMG",
+        "en": "+1 SP • +0.2 Max HP • +0.06 Armor • +0.15% Global DMG"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +1.5 HP, +0.4 Armor, +0.15 Tough • Tiap 50 Lv: +0.1 Regen, +0.15 Luck, +2.5% DMG, +0.15% Lifesteal • Tiap 100 Lv: +5 HP, +2 Armor, +1 Tough, +5% DMG, +5% Crit DMG, +1% CDR",
+        "en": "Every 10 Lv: +1.5 HP, +0.4 Armor, +0.15 Tough • Every 50 Lv: +0.1 Regen, +0.15 Luck, +2.5% DMG, +0.15% Lifesteal • Every 100 Lv: +5 HP, +2 Armor, +1 Tough, +5% DMG, +5% Crit DMG, +1% CDR"
+      },
+      "ascensionNodes": [
+        {
+          "id": "power_asc_vitality_1",
+          "branch": "Vitality",
+          "name": {
+            "id": "Vitality Ascension I",
+            "en": "Vitality Ascension I"
+          },
+          "requiredLv": 150,
+          "cost": 5,
+          "reward": {
+            "id": "+10 Max Health",
+            "en": "+10 Max Health"
+          }
+        },
+        {
+          "id": "power_asc_vitality_2",
+          "branch": "Vitality",
+          "name": {
+            "id": "Vitality Ascension II",
+            "en": "Vitality Ascension II"
+          },
+          "requiredLv": 300,
+          "cost": 10,
+          "reward": {
+            "id": "+15 Max Health",
+            "en": "+15 Max Health"
+          }
+        },
+        {
+          "id": "power_asc_vitality_3",
+          "branch": "Vitality",
+          "name": {
+            "id": "Vitality Ascension III",
+            "en": "Vitality Ascension III"
+          },
+          "requiredLv": 500,
+          "cost": 15,
+          "reward": {
+            "id": "+20 Max Health",
+            "en": "+20 Max Health"
+          }
+        },
+        {
+          "id": "power_asc_vitality_4",
+          "branch": "Vitality",
+          "name": {
+            "id": "Vitality Ascension IV",
+            "en": "Vitality Ascension IV"
+          },
+          "requiredLv": 750,
+          "cost": 20,
+          "reward": {
+            "id": "+25 Max Health",
+            "en": "+25 Max Health"
+          }
+        },
+        {
+          "id": "power_asc_vitality_5",
+          "branch": "Vitality",
+          "name": {
+            "id": "Vitality Ascension V",
+            "en": "Vitality Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 25,
+          "reward": {
+            "id": "+30 Max Health",
+            "en": "+30 Max Health"
+          }
+        },
+        {
+          "id": "power_asc_bulwark_1",
+          "branch": "Bulwark",
+          "name": {
+            "id": "Bulwark Ascension I",
+            "en": "Bulwark Ascension I"
+          },
+          "requiredLv": 150,
+          "cost": 5,
+          "reward": {
+            "id": "+4 Armor & +1 Toughness",
+            "en": "+4 Armor & +1 Toughness"
+          }
+        },
+        {
+          "id": "power_asc_bulwark_2",
+          "branch": "Bulwark",
+          "name": {
+            "id": "Bulwark Ascension II",
+            "en": "Bulwark Ascension II"
+          },
+          "requiredLv": 300,
+          "cost": 10,
+          "reward": {
+            "id": "+6 Armor & +2 Toughness",
+            "en": "+6 Armor & +2 Toughness"
+          }
+        },
+        {
+          "id": "power_asc_bulwark_3",
+          "branch": "Bulwark",
+          "name": {
+            "id": "Bulwark Ascension III",
+            "en": "Bulwark Ascension III"
+          },
+          "requiredLv": 500,
+          "cost": 15,
+          "reward": {
+            "id": "+8 Armor & +2 Toughness",
+            "en": "+8 Armor & +2 Toughness"
+          }
+        },
+        {
+          "id": "power_asc_bulwark_4",
+          "branch": "Bulwark",
+          "name": {
+            "id": "Bulwark Ascension IV",
+            "en": "Bulwark Ascension IV"
+          },
+          "requiredLv": 750,
+          "cost": 20,
+          "reward": {
+            "id": "+10 Armor & +3 Toughness",
+            "en": "+10 Armor & +3 Toughness"
+          }
+        },
+        {
+          "id": "power_asc_bulwark_5",
+          "branch": "Bulwark",
+          "name": {
+            "id": "Bulwark Ascension V",
+            "en": "Bulwark Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 25,
+          "reward": {
+            "id": "+12 Armor & +4 Toughness",
+            "en": "+12 Armor & +4 Toughness"
+          }
+        },
+        {
+          "id": "power_asc_fortune_1",
+          "branch": "Fortune",
+          "name": {
+            "id": "Fortune Ascension I",
+            "en": "Fortune Ascension I"
+          },
+          "requiredLv": 150,
+          "cost": 5,
+          "reward": {
+            "id": "+0.3 Luck",
+            "en": "+0.3 Luck"
+          }
+        },
+        {
+          "id": "power_asc_fortune_2",
+          "branch": "Fortune",
+          "name": {
+            "id": "Fortune Ascension II",
+            "en": "Fortune Ascension II"
+          },
+          "requiredLv": 300,
+          "cost": 10,
+          "reward": {
+            "id": "+0.4 Luck",
+            "en": "+0.4 Luck"
+          }
+        },
+        {
+          "id": "power_asc_fortune_3",
+          "branch": "Fortune",
+          "name": {
+            "id": "Fortune Ascension III",
+            "en": "Fortune Ascension III"
+          },
+          "requiredLv": 500,
+          "cost": 15,
+          "reward": {
+            "id": "+0.5 Luck",
+            "en": "+0.5 Luck"
+          }
+        },
+        {
+          "id": "power_asc_fortune_4",
+          "branch": "Fortune",
+          "name": {
+            "id": "Fortune Ascension IV",
+            "en": "Fortune Ascension IV"
+          },
+          "requiredLv": 750,
+          "cost": 20,
+          "reward": {
+            "id": "+0.6 Luck",
+            "en": "+0.6 Luck"
+          }
+        },
+        {
+          "id": "power_asc_fortune_5",
+          "branch": "Fortune",
+          "name": {
+            "id": "Fortune Ascension V",
+            "en": "Fortune Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 25,
+          "reward": {
+            "id": "+0.7 Luck",
+            "en": "+0.7 Luck"
+          }
+        },
+        {
+          "id": "power_asc_recovery_1",
+          "branch": "Recovery",
+          "name": {
+            "id": "Recovery Ascension I",
+            "en": "Recovery Ascension I"
+          },
+          "requiredLv": 150,
+          "cost": 5,
+          "reward": {
+            "id": "+0.15 Health Regen",
+            "en": "+0.15 Health Regen"
+          }
+        },
+        {
+          "id": "power_asc_recovery_2",
+          "branch": "Recovery",
+          "name": {
+            "id": "Recovery Ascension II",
+            "en": "Recovery Ascension II"
+          },
+          "requiredLv": 300,
+          "cost": 10,
+          "reward": {
+            "id": "+0.2 Health Regen",
+            "en": "+0.2 Health Regen"
+          }
+        },
+        {
+          "id": "power_asc_recovery_3",
+          "branch": "Recovery",
+          "name": {
+            "id": "Recovery Ascension III",
+            "en": "Recovery Ascension III"
+          },
+          "requiredLv": 500,
+          "cost": 15,
+          "reward": {
+            "id": "+0.25 Health Regen",
+            "en": "+0.25 Health Regen"
+          }
+        },
+        {
+          "id": "power_asc_recovery_4",
+          "branch": "Recovery",
+          "name": {
+            "id": "Recovery Ascension IV",
+            "en": "Recovery Ascension IV"
+          },
+          "requiredLv": 750,
+          "cost": 20,
+          "reward": {
+            "id": "+0.3 Health Regen",
+            "en": "+0.3 Health Regen"
+          }
+        },
+        {
+          "id": "power_asc_recovery_5",
+          "branch": "Recovery",
+          "name": {
+            "id": "Recovery Ascension V",
+            "en": "Recovery Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 25,
+          "reward": {
+            "id": "+0.35 Health Regen",
+            "en": "+0.35 Health Regen"
+          }
+        },
+        {
+          "id": "power_asc_might_1",
+          "branch": "Might",
+          "name": {
+            "id": "Might Ascension I",
+            "en": "Might Ascension I"
+          },
+          "requiredLv": 150,
+          "cost": 5,
+          "reward": {
+            "id": "+8% Global Damage",
+            "en": "+8% Global Damage"
+          }
+        },
+        {
+          "id": "power_asc_might_2",
+          "branch": "Might",
+          "name": {
+            "id": "Might Ascension II",
+            "en": "Might Ascension II"
+          },
+          "requiredLv": 300,
+          "cost": 10,
+          "reward": {
+            "id": "+10% Global Damage",
+            "en": "+10% Global Damage"
+          }
+        },
+        {
+          "id": "power_asc_might_3",
+          "branch": "Might",
+          "name": {
+            "id": "Might Ascension III",
+            "en": "Might Ascension III"
+          },
+          "requiredLv": 500,
+          "cost": 15,
+          "reward": {
+            "id": "+12% Global Damage",
+            "en": "+12% Global Damage"
+          }
+        },
+        {
+          "id": "power_asc_might_4",
+          "branch": "Might",
+          "name": {
+            "id": "Might Ascension IV",
+            "en": "Might Ascension IV"
+          },
+          "requiredLv": 750,
+          "cost": 20,
+          "reward": {
+            "id": "+15% Global Damage",
+            "en": "+15% Global Damage"
+          }
+        },
+        {
+          "id": "power_asc_might_5",
+          "branch": "Might",
+          "name": {
+            "id": "Might Ascension V",
+            "en": "Might Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 25,
+          "reward": {
+            "id": "+20% Global Damage",
+            "en": "+20% Global Damage"
+          }
+        },
+        {
+          "id": "power_asc_plunder_1",
+          "branch": "Plunder",
+          "name": {
+            "id": "Plunder Ascension I",
+            "en": "Plunder Ascension I"
+          },
+          "requiredLv": 150,
+          "cost": 5,
+          "reward": {
+            "id": "+15% Mob Drops",
+            "en": "+15% Mob Drops"
+          }
+        },
+        {
+          "id": "power_asc_plunder_2",
+          "branch": "Plunder",
+          "name": {
+            "id": "Plunder Ascension II",
+            "en": "Plunder Ascension II"
+          },
+          "requiredLv": 300,
+          "cost": 10,
+          "reward": {
+            "id": "+20% Mob Drops",
+            "en": "+20% Mob Drops"
+          }
+        },
+        {
+          "id": "power_asc_plunder_3",
+          "branch": "Plunder",
+          "name": {
+            "id": "Plunder Ascension III",
+            "en": "Plunder Ascension III"
+          },
+          "requiredLv": 500,
+          "cost": 15,
+          "reward": {
+            "id": "+25% Mob Drops",
+            "en": "+25% Mob Drops"
+          }
+        },
+        {
+          "id": "power_asc_plunder_4",
+          "branch": "Plunder",
+          "name": {
+            "id": "Plunder Ascension IV",
+            "en": "Plunder Ascension IV"
+          },
+          "requiredLv": 750,
+          "cost": 20,
+          "reward": {
+            "id": "+30% Mob Drops",
+            "en": "+30% Mob Drops"
+          }
+        },
+        {
+          "id": "power_asc_plunder_5",
+          "branch": "Plunder",
+          "name": {
+            "id": "Plunder Ascension V",
+            "en": "Plunder Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 25,
+          "reward": {
+            "id": "+35% Mob Drops",
+            "en": "+35% Mob Drops"
+          }
+        },
+        {
+          "id": "power_asc_aegis_mastery_1",
+          "branch": "Aegis Mastery",
+          "name": {
+            "id": "Aegis Mastery Ascension I",
+            "en": "Aegis Mastery Ascension I"
+          },
+          "requiredLv": 150,
+          "cost": 5,
+          "reward": {
+            "id": "+1.5% Damage Resist & +5% Crit DMG",
+            "en": "+1.5% Damage Resist & +5% Crit DMG"
+          }
+        },
+        {
+          "id": "power_asc_aegis_mastery_2",
+          "branch": "Aegis Mastery",
+          "name": {
+            "id": "Aegis Mastery Ascension II",
+            "en": "Aegis Mastery Ascension II"
+          },
+          "requiredLv": 300,
+          "cost": 10,
+          "reward": {
+            "id": "+2% Damage Resist & +5% Crit DMG",
+            "en": "+2% Damage Resist & +5% Crit DMG"
+          }
+        },
+        {
+          "id": "power_asc_aegis_mastery_3",
+          "branch": "Aegis Mastery",
+          "name": {
+            "id": "Aegis Mastery Ascension III",
+            "en": "Aegis Mastery Ascension III"
+          },
+          "requiredLv": 500,
+          "cost": 15,
+          "reward": {
+            "id": "+2.5% Damage Resist & +5% Crit DMG",
+            "en": "+2.5% Damage Resist & +5% Crit DMG"
+          }
+        },
+        {
+          "id": "power_asc_aegis_mastery_4",
+          "branch": "Aegis Mastery",
+          "name": {
+            "id": "Aegis Mastery Ascension IV",
+            "en": "Aegis Mastery Ascension IV"
+          },
+          "requiredLv": 750,
+          "cost": 20,
+          "reward": {
+            "id": "+3% Damage Resist & +5% Crit DMG",
+            "en": "+3% Damage Resist & +5% Crit DMG"
+          }
+        },
+        {
+          "id": "power_asc_aegis_mastery_5",
+          "branch": "Aegis Mastery",
+          "name": {
+            "id": "Aegis Mastery Ascension V",
+            "en": "Aegis Mastery Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 25,
+          "reward": {
+            "id": "+3.5% Damage Resist & +5% Crit DMG",
+            "en": "+3.5% Damage Resist & +5% Crit DMG"
+          }
+        }
+      ]
+    },
+    {
+      "id": "light_weapons",
+      "name": {
+        "id": "Light Weapons",
+        "en": "Light Weapons"
+      },
+      "category": "combat",
+      "icon": "/wiki/assets/valhalla/icons/weapon_rapier.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Penalti awal -30% DMG di Lv.0; melampaui vanilla setelah Lv.60–100.",
+        "en": "Starts at -30% DMG at Lv.0; surpasses vanilla past Lv.60–100."
+      },
+      "overview": {
+        "id": "Mengatur pedang, dagger, rapier, dan senjata ringan lain dengan fokus attack speed, crit, bleed, penetrasi armor, dan mobilitas.",
+        "en": "Governs swords, daggers, rapiers, and agile weapons focused on attack speed, crits, bleed, armor penetration, and mobility."
+      },
+      "xpSources": {
+        "id": [
+          "Menyerang & mengalahkan mob memakai senjata ringan",
+          "Proc enchant tempur (SuperEnchants bridge)",
+          "Membunuh EliteMobs, Dungeon & Boss"
+        ],
+        "en": [
+          "Attacking & slaying mobs with light weapons",
+          "Combat enchant procs (SuperEnchants bridge)",
+          "Slaying EliteMobs, Dungeon & Boss targets"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Bleed & Crit Mastery",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Pukulan cepat memicu bleed & bonus crit damage.",
+            "en": "Fast strikes trigger bleed and bonus crit damage."
+          }
+        },
+        {
+          "name": "Parry / Immunity Reduction / Stun",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Dibatasi agar tidak merusak pertarungan boss & PvP.",
+            "en": "Capped/excluded from LV 1000 scaling to preserve boss & PvP balance."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.3% Damage • +0.08% Attack Speed",
+        "en": "+0.3% Damage • +0.08% Attack Speed"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2% DMG, +0.2 Pen, +0.1 Bleed • Tiap 50 Lv: +2% AtkSpd, +5% Crit DMG • Tiap 100 Lv: +2.5% Crit, +1.2% Pen%, +0.2% Lifesteal",
+        "en": "Every 10 Lv: +2% DMG, +0.2 Pen, +0.1 Bleed • Every 50 Lv: +2% AtkSpd, +5% Crit DMG • Every 100 Lv: +2.5% Crit, +1.2% Pen%, +0.2% Lifesteal"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_light_weapons_1",
+          "branch": "Light Weapons",
+          "name": {
+            "id": "Light Weapons Ascension I",
+            "en": "Light Weapons Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+12% DMG, +8% Crit DMG, +1 Pen",
+            "en": "+12% DMG, +8% Crit DMG, +1 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_weapons_2",
+          "branch": "Light Weapons",
+          "name": {
+            "id": "Light Weapons Ascension II",
+            "en": "Light Weapons Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+15% DMG, +10% Crit DMG, +1.5 Pen",
+            "en": "+15% DMG, +10% Crit DMG, +1.5 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_weapons_3",
+          "branch": "Light Weapons",
+          "name": {
+            "id": "Light Weapons Ascension III",
+            "en": "Light Weapons Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+18% DMG, +12% Crit DMG, +2 Pen",
+            "en": "+18% DMG, +12% Crit DMG, +2 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_weapons_4",
+          "branch": "Light Weapons",
+          "name": {
+            "id": "Light Weapons Ascension IV",
+            "en": "Light Weapons Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+22% DMG, +14% Crit DMG, +2.5 Pen",
+            "en": "+22% DMG, +14% Crit DMG, +2.5 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_weapons_5",
+          "branch": "Light Weapons",
+          "name": {
+            "id": "Light Weapons Ascension V",
+            "en": "Light Weapons Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+28% DMG, +16% Crit DMG, +3 Pen",
+            "en": "+28% DMG, +16% Crit DMG, +3 Pen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "heavy_weapons",
+      "name": {
+        "id": "Heavy Weapons",
+        "en": "Heavy Weapons"
+      },
+      "category": "combat",
+      "icon": "/wiki/assets/valhalla/icons/weapon_greataxe.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Penalti awal -30% DMG & -30% AtkSpd di Lv.0; melampaui vanilla setelah Lv.60–100.",
+        "en": "Starts at -30% DMG & -30% AtkSpd at Lv.0; surpasses vanilla past Lv.60–100."
+      },
+      "overview": {
+        "id": "Mengatur axe, warhammer, greatsword, dan mace dengan hantaman berat, armor crush, dan power attack.",
+        "en": "Governs axes, warhammers, greatswords, and maces built for crushing blows, armor shred, and power attacks."
+      },
+      "xpSources": {
+        "id": [
+          "Menyerang & membunuh dengan axe, mace, atau senjata berat",
+          "Proc enchant senjata berat (CustomEnchant bridge)",
+          "Bonus kill EliteMobs & Boss Dungeon"
+        ],
+        "en": [
+          "Striking & slaying with axes, maces, or heavy weapons",
+          "Heavy weapon enchant procs (CustomEnchant bridge)",
+          "EliteMobs & Dungeon Boss bonus kills"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Power Attack & Armor Crush",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Meningkatkan penetrasi armor flat & fraksi terhadap musuh berat.",
+            "en": "Boosts flat and fractional armor penetration against armored foes."
+          }
+        },
+        {
+          "name": "Sweep / Knockback Multiplier",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Multiplier knockback dikunci dari scaling LV 1000.",
+            "en": "Knockback multiplier excluded from LV 1000 scaling."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.3% Damage • +0.06% Attack Speed",
+        "en": "+0.3% Damage • +0.06% Attack Speed"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2% DMG, +0.3 Pen, +1.5% Power Atk • Tiap 50 Lv: +1.5% AtkSpd, +5.5% Crit DMG • Tiap 100 Lv: +2.5% Crit, +1.8% Pen%",
+        "en": "Every 10 Lv: +2% DMG, +0.3 Pen, +1.5% Power Atk • Every 50 Lv: +1.5% AtkSpd, +5.5% Crit DMG • Every 100 Lv: +2.5% Crit, +1.8% Pen%"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_heavy_weapons_1",
+          "branch": "Heavy Weapons",
+          "name": {
+            "id": "Heavy Weapons Ascension I",
+            "en": "Heavy Weapons Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+12% DMG, +8% Crit DMG, +1.5 Pen",
+            "en": "+12% DMG, +8% Crit DMG, +1.5 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_weapons_2",
+          "branch": "Heavy Weapons",
+          "name": {
+            "id": "Heavy Weapons Ascension II",
+            "en": "Heavy Weapons Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+15% DMG, +10% Crit DMG, +2 Pen",
+            "en": "+15% DMG, +10% Crit DMG, +2 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_weapons_3",
+          "branch": "Heavy Weapons",
+          "name": {
+            "id": "Heavy Weapons Ascension III",
+            "en": "Heavy Weapons Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+18% DMG, +12% Crit DMG, +2.5 Pen",
+            "en": "+18% DMG, +12% Crit DMG, +2.5 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_weapons_4",
+          "branch": "Heavy Weapons",
+          "name": {
+            "id": "Heavy Weapons Ascension IV",
+            "en": "Heavy Weapons Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+22% DMG, +14% Crit DMG, +3 Pen",
+            "en": "+22% DMG, +14% Crit DMG, +3 Pen"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_weapons_5",
+          "branch": "Heavy Weapons",
+          "name": {
+            "id": "Heavy Weapons Ascension V",
+            "en": "Heavy Weapons Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+28% DMG, +16% Crit DMG, +4 Pen",
+            "en": "+28% DMG, +16% Crit DMG, +4 Pen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "archery",
+      "name": {
+        "id": "Archery",
+        "en": "Archery"
+      },
+      "category": "combat",
+      "icon": "/wiki/assets/valhalla/icons/arrow_damage.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Penalti awal -20% Bow DMG di Lv.0; di AMORFATI busur full-draw mendapat bypass cap khusus!",
+        "en": "Starts at -20% Bow DMG at Lv.0; on AMORFATI full-draw bows receive weapon-style cap bypass!"
+      },
+      "overview": {
+        "id": "Meningkatkan damage busur & crossbow, akurasi, kecepatan proyektil, peluang hemat panah, dan damage jarak jauh.",
+        "en": "Enhances bow & crossbow damage, accuracy, arrow velocity, ammo saving, and distance damage."
+      },
+      "xpSources": {
+        "id": [
+          "Menembak mob dengan Bow atau Crossbow",
+          "Proc ArrowStorm (4-wave fix) & Missile bridge",
+          "Bonus Trinket Magic Quiver (ARROW_VELOCITY fix)"
+        ],
+        "en": [
+          "Landing Bow or Crossbow shots",
+          "ArrowStorm (4-wave fix) & Missile XP bridge",
+          "Synergy with Magic Quiver (ARROW_VELOCITY fix)"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Charged Shot & Distance Bonus",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Tembakan tarik penuh menembus batas soft-cap mob biasa hingga 55%/75% HP & ×1.35 boss.",
+            "en": "Full-draw shots bypass basic caps up to 55%/75% HP & ×1.35 on bosses."
+          }
+        },
+        {
+          "name": "Stun / Reach Scaling",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Stun chance dikunci agar boss tidak stun-locked.",
+            "en": "Stun chance excluded so bosses cannot be stun-locked."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.3% Bow DMG • +0.3% Crossbow DMG",
+        "en": "+0.3% Bow DMG • +0.3% Crossbow DMG"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2% Bow/Xbow DMG, +0.3% Distance DMG • Tiap 50 Lv: +1.5% Ammo Save, +5% Crit DMG • Tiap 100 Lv: +2% Crit, +4% Charged Shot",
+        "en": "Every 10 Lv: +2% Bow/Xbow DMG, +0.3% Distance DMG • Every 50 Lv: +1.5% Ammo Save, +5% Crit DMG • Every 100 Lv: +2% Crit, +4% Charged Shot"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_archery_1",
+          "branch": "Archery",
+          "name": {
+            "id": "Archery Ascension I",
+            "en": "Archery Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+12% Bow/Xbow DMG, +8% Crit DMG",
+            "en": "+12% Bow/Xbow DMG, +8% Crit DMG"
+          }
+        },
+        {
+          "id": "amorfati_asc_archery_2",
+          "branch": "Archery",
+          "name": {
+            "id": "Archery Ascension II",
+            "en": "Archery Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+15% Bow/Xbow DMG, +10% Crit DMG",
+            "en": "+15% Bow/Xbow DMG, +10% Crit DMG"
+          }
+        },
+        {
+          "id": "amorfati_asc_archery_3",
+          "branch": "Archery",
+          "name": {
+            "id": "Archery Ascension III",
+            "en": "Archery Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+18% Bow/Xbow DMG, +12% Crit DMG",
+            "en": "+18% Bow/Xbow DMG, +12% Crit DMG"
+          }
+        },
+        {
+          "id": "amorfati_asc_archery_4",
+          "branch": "Archery",
+          "name": {
+            "id": "Archery Ascension IV",
+            "en": "Archery Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+22% Bow/Xbow DMG, +14% Crit DMG",
+            "en": "+22% Bow/Xbow DMG, +14% Crit DMG"
+          }
+        },
+        {
+          "id": "amorfati_asc_archery_5",
+          "branch": "Archery",
+          "name": {
+            "id": "Archery Ascension V",
+            "en": "Archery Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+28% Bow/Xbow DMG, +16% Crit DMG",
+            "en": "+28% Bow/Xbow DMG, +16% Crit DMG"
+          }
+        }
+      ]
+    },
+    {
+      "id": "light_armor",
+      "name": {
+        "id": "Light Armor",
+        "en": "Light Armor"
+      },
+      "category": "combat",
+      "icon": "/wiki/assets/valhalla/icons/light_armor.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Penalti awal -30% multiplier di Lv.0; berfokus pada Dodge, Speed, dan Magic Resistance.",
+        "en": "Starts at -30% multiplier at Lv.0; focuses on Dodge, Speed, and Magic Resistance."
+      },
+      "overview": {
+        "id": "Melindungi pengguna Leather, Chainmail, dan Gold (atau armor Weight Class Light) dengan fokus kelincahan, dodge, dan resistansi sihir.",
+        "en": "Supports Leather, Chainmail, Gold, and Light-weight armor with dodge chance, mobility, and magic resistance."
+      },
+      "xpSources": {
+        "id": [
+          "Menerima damage saat memakai armor ringan",
+          "Bertarung di dungeon/overworld malam"
+        ],
+        "en": [
+          "Taking damage while wearing light armor",
+          "Combat in dungeons and night Overworld"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Dodge & Mobility Set Bonus",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Bonus kecepatan gerak & peluang menghindar saat full set ringan.",
+            "en": "Movement speed and dodge chance per piece when wearing light sets."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.2% Light Armor Multiplier",
+        "en": "+0.2% Light Armor Multiplier"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +1% Armor Mult, +0.1% Heal/pc • Tiap 50 Lv: +0.75% Magic Res • Tiap 100 Lv: +1.5% Dodge, +0.625% Speed/pc",
+        "en": "Every 10 Lv: +1% Armor Mult, +0.1% Heal/pc • Every 50 Lv: +0.75% Magic Res • Every 100 Lv: +1.5% Dodge, +0.625% Speed/pc"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_light_armor_1",
+          "branch": "Light Armor",
+          "name": {
+            "id": "Light Armor Ascension I",
+            "en": "Light Armor Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+12% Armor Mult, +0.5% Heal/pc",
+            "en": "+12% Armor Mult, +0.5% Heal/pc"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_armor_2",
+          "branch": "Light Armor",
+          "name": {
+            "id": "Light Armor Ascension II",
+            "en": "Light Armor Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+15% Armor Mult, +0.6% Heal/pc",
+            "en": "+15% Armor Mult, +0.6% Heal/pc"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_armor_3",
+          "branch": "Light Armor",
+          "name": {
+            "id": "Light Armor Ascension III",
+            "en": "Light Armor Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+18% Armor Mult, +0.7% Heal/pc",
+            "en": "+18% Armor Mult, +0.7% Heal/pc"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_armor_4",
+          "branch": "Light Armor",
+          "name": {
+            "id": "Light Armor Ascension IV",
+            "en": "Light Armor Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+22% Armor Mult, +0.8% Heal/pc",
+            "en": "+22% Armor Mult, +0.8% Heal/pc"
+          }
+        },
+        {
+          "id": "amorfati_asc_light_armor_5",
+          "branch": "Light Armor",
+          "name": {
+            "id": "Light Armor Ascension V",
+            "en": "Light Armor Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+28% Armor Mult, +1% Heal/pc",
+            "en": "+28% Armor Mult, +1% Heal/pc"
+          }
+        }
+      ]
+    },
+    {
+      "id": "heavy_armor",
+      "name": {
+        "id": "Heavy Armor",
+        "en": "Heavy Armor"
+      },
+      "category": "combat",
+      "icon": "/wiki/assets/valhalla/icons/heavy_armor.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Penalti awal -30% multiplier di Lv.0; cocok untuk tank Netherite & 3D Armor.",
+        "en": "Starts at -30% multiplier at Lv.0; ideal for Netherite & 3D Armor tanks."
+      },
+      "overview": {
+        "id": "Melindungi pengguna Iron, Diamond, dan Netherite (Weight Class Heavy) dengan durability, refleksi damage, KB resistance, dan immunity frames.",
+        "en": "Supports Iron, Diamond, Netherite, and Heavy-weight armor with reflect damage, KB resistance, and immunity frames."
+      },
+      "xpSources": {
+        "id": [
+          "Menerima serangan memakai Iron/Diamond/Netherite",
+          "Menjadi frontliner dalam Party Boss Raid"
+        ],
+        "en": [
+          "Taking hits in Iron/Diamond/Netherite armor",
+          "Frontlining Party Boss Raids"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Bulwark Reflect & Immunity",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Set bonus menambah pantulan serangan & ketahanan knockback.",
+            "en": "Set bonuses grant damage reflection and knockback resistance."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.2% Heavy Armor Multiplier",
+        "en": "+0.2% Heavy Armor Multiplier"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +1.2% Armor Mult, +0.12% Heal/pc • Tiap 50 Lv: +1.5% KB Res • Tiap 100 Lv: +1% Reflect, +1% Immunity",
+        "en": "Every 10 Lv: +1.2% Armor Mult, +0.12% Heal/pc • Every 50 Lv: +1.5% KB Res • Every 100 Lv: +1% Reflect, +1% Immunity"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_heavy_armor_1",
+          "branch": "Heavy Armor",
+          "name": {
+            "id": "Heavy Armor Ascension I",
+            "en": "Heavy Armor Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+12% Armor Mult, +4% Set Heal",
+            "en": "+12% Armor Mult, +4% Set Heal"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_armor_2",
+          "branch": "Heavy Armor",
+          "name": {
+            "id": "Heavy Armor Ascension II",
+            "en": "Heavy Armor Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+15% Armor Mult, +5% Set Heal",
+            "en": "+15% Armor Mult, +5% Set Heal"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_armor_3",
+          "branch": "Heavy Armor",
+          "name": {
+            "id": "Heavy Armor Ascension III",
+            "en": "Heavy Armor Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+18% Armor Mult, +6% Set Heal",
+            "en": "+18% Armor Mult, +6% Set Heal"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_armor_4",
+          "branch": "Heavy Armor",
+          "name": {
+            "id": "Heavy Armor Ascension IV",
+            "en": "Heavy Armor Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+22% Armor Mult, +7% Set Heal",
+            "en": "+22% Armor Mult, +7% Set Heal"
+          }
+        },
+        {
+          "id": "amorfati_asc_heavy_armor_5",
+          "branch": "Heavy Armor",
+          "name": {
+            "id": "Heavy Armor Ascension V",
+            "en": "Heavy Armor Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+28% Armor Mult, +8% Set Heal",
+            "en": "+28% Armor Mult, +8% Set Heal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smithing",
+      "name": {
+        "id": "Smithing",
+        "en": "Smithing"
+      },
+      "category": "crafting",
+      "icon": "/wiki/assets/valhalla/icons/smithing_quality.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Dilindungi Quality Guard: tier Terrible dihapus & upgrade Netherite tidak lagi menurunkan kualitas!",
+        "en": "Protected by Quality Guard: Terrible tier removed & Netherite upgrades never downgrade quality!"
+      },
+      "overview": {
+        "id": "Keahlian menempa armor, senjata, dan perkakas berkualitas tinggi (hingga Peerless/Masterpiece), memperbaiki item, tempering, honing, dan tinkering.",
+        "en": "Craft superior weapons, armor, and tools (up to Peerless/Masterpiece), repair gear, temper, hone, and tinker modifiers."
+      },
+      "xpSources": {
+        "id": [
+          "Crafting senjata/armor di Crafting & Smithing Table",
+          "Upgrade Diamond ke Netherite & repair gear",
+          "Memproses bahan (iron/gold/diamond)"
+        ],
+        "en": [
+          "Crafting weapons/armor on Crafting & Smithing Tables",
+          "Upgrading Diamond to Netherite & repairing gear",
+          "Processing materials (iron/gold/diamond)"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Material Processing & Tempering",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Kualitas skill meningkatkan stat dasar dan durability item.",
+            "en": "Crafting skill raises base stats and durability on forged gear."
+          }
+        },
+        {
+          "name": "Quality Guard (Anti-Terrible)",
+          "tag": "AMORFATI_FIX",
+          "desc": {
+            "id": "Otomatis mencegah nerf di bawah 1.0× vanilla dan menyelamatkan kualitas tinggi saat upgrade.",
+            "en": "Prevents sub-vanilla nerfs below 1.0× and preserves high quality on upgrades."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.75 Generic Crafting Skill",
+        "en": "+0.75 Generic Crafting Skill"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +7.5 Craft • Tiap 50 Lv: +10 Iron/Gold/Dia/Neth • Tiap 100 Lv: +20 Craft, +20 Prismarine/Enderic/Bow/Xbow",
+        "en": "Every 10 Lv: +7.5 Craft • Every 50 Lv: +10 Iron/Gold/Dia/Neth • Every 100 Lv: +20 Craft, +20 Prismarine/Enderic/Bow/Xbow"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_smithing_1",
+          "branch": "Smithing",
+          "name": {
+            "id": "Smithing Ascension I",
+            "en": "Smithing Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+30 Craft Skill, +15 Netherite Skill",
+            "en": "+30 Craft Skill, +15 Netherite Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_smithing_2",
+          "branch": "Smithing",
+          "name": {
+            "id": "Smithing Ascension II",
+            "en": "Smithing Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+40 Craft Skill, +20 Netherite Skill",
+            "en": "+40 Craft Skill, +20 Netherite Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_smithing_3",
+          "branch": "Smithing",
+          "name": {
+            "id": "Smithing Ascension III",
+            "en": "Smithing Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+50 Craft Skill, +25 Netherite Skill",
+            "en": "+50 Craft Skill, +25 Netherite Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_smithing_4",
+          "branch": "Smithing",
+          "name": {
+            "id": "Smithing Ascension IV",
+            "en": "Smithing Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+60 Craft Skill, +30 Netherite Skill",
+            "en": "+60 Craft Skill, +30 Netherite Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_smithing_5",
+          "branch": "Smithing",
+          "name": {
+            "id": "Smithing Ascension V",
+            "en": "Smithing Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+80 Craft Skill, +40 Netherite Skill",
+            "en": "+80 Craft Skill, +40 Netherite Skill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alchemy",
+      "name": {
+        "id": "Alchemy",
+        "en": "Alchemy"
+      },
+      "category": "crafting",
+      "icon": "/wiki/assets/valhalla/icons/alchemy_quality.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Ambil hasil potion langsung dari Brewing Stand (hindari hopper otomatis agar XP & kualitas masuk!).",
+        "en": "Pick potions manually from Brewing Stands (avoid hoppers so XP & quality register!)."
+      },
+      "overview": {
+        "id": "Meramu potion buff & debuff lebih kuat, mempercepat waktu brewing, memperpanjang durasi lingering, serta resep cauldron.",
+        "en": "Brew stronger buff & debuff potions, speed up brewing, extend lingering durations, and perform cauldron reactions."
+      },
+      "xpSources": {
+        "id": [
+          "Mengambil potion yang selesai dari Brewing Stand",
+          "Meracik potion atau resep Cauldron kustom"
+        ],
+        "en": [
+          "Manually collecting brewed potions from Brewing Stands",
+          "Brewing custom potions and Cauldron reactions"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Cauldron Boiling & Potion Merging",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Kombinasikan efek & bahan di kuali mendidih untuk ramuan khusus.",
+            "en": "Combine effects and ingredients in heated cauldrons for specialty brews."
+          }
+        },
+        {
+          "name": "Alchemist Vial Synergy",
+          "tag": "AMORFATI_FIX",
+          "desc": {
+            "id": "Trinket Alchemist’s Vial memulihkan +2 HP instan saat minum potion.",
+            "en": "Alchemist's Vial trinket heals +2 HP instantly on drinking potions."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.75 Generic Brewing Skill",
+        "en": "+0.75 Generic Brewing Skill"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +7.5 Brew • Tiap 50 Lv: -2% Brew Time, +4% Lingering Dur • Tiap 100 Lv: +20 Generic/Buff/Debuff Brew",
+        "en": "Every 10 Lv: +7.5 Brew • Every 50 Lv: -2% Brew Time, +4% Lingering Dur • Every 100 Lv: +20 Generic/Buff/Debuff Brew"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_alchemy_1",
+          "branch": "Alchemy",
+          "name": {
+            "id": "Alchemy Ascension I",
+            "en": "Alchemy Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+30 Brew Skill, +15 Buff Brew Skill",
+            "en": "+30 Brew Skill, +15 Buff Brew Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_alchemy_2",
+          "branch": "Alchemy",
+          "name": {
+            "id": "Alchemy Ascension II",
+            "en": "Alchemy Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+40 Brew Skill, +20 Buff Brew Skill",
+            "en": "+40 Brew Skill, +20 Buff Brew Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_alchemy_3",
+          "branch": "Alchemy",
+          "name": {
+            "id": "Alchemy Ascension III",
+            "en": "Alchemy Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+50 Brew Skill, +25 Buff Brew Skill",
+            "en": "+50 Brew Skill, +25 Buff Brew Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_alchemy_4",
+          "branch": "Alchemy",
+          "name": {
+            "id": "Alchemy Ascension IV",
+            "en": "Alchemy Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+60 Brew Skill, +30 Buff Brew Skill",
+            "en": "+60 Brew Skill, +30 Buff Brew Skill"
+          }
+        },
+        {
+          "id": "amorfati_asc_alchemy_5",
+          "branch": "Alchemy",
+          "name": {
+            "id": "Alchemy Ascension V",
+            "en": "Alchemy Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+80 Brew Skill, +40 Buff Brew Skill",
+            "en": "+80 Brew Skill, +40 Buff Brew Skill"
+          }
+        }
+      ]
+    },
+    {
+      "id": "enchanting",
+      "name": {
+        "id": "Enchanting",
+        "en": "Enchanting"
+      },
+      "category": "crafting",
+      "icon": "/wiki/assets/valhalla/icons/enchanting_quality.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "EnchantingSkill dibatasi aman di 650 (Anti-Broken Guard), sementara AnvilSkill tetap naik penuh hingga Lv.1000!",
+        "en": "EnchantingSkill safely capped at 650 (Anti-Broken Guard), while AnvilSkill scales cleanly to Lv.1000!"
+      },
+      "overview": {
+        "id": "Memperkuat Enchanting Table, refund lapis/EXP, dan membuka penggabungan level enchantment melampaui batas vanilla di Anvil.",
+        "en": "Strengthens Enchanting Table output, refunds essence/XP, and enables over-vanilla enchantment combining on Anvils."
+      },
+      "xpSources": {
+        "id": [
+          "Men-enchant item/buku di Enchanting Table",
+          "Menggabungkan buku via Anvil / Drag-and-Drop",
+          "Menggunakan /alchemist & /enchanter"
+        ],
+        "en": [
+          "Enchanting gear/books at Enchanting Tables",
+          "Combining books via Anvil / Drag-and-Drop",
+          "Using /alchemist & /enchanter"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Over-Limit Anvil Combining",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Gabungkan Sharpness VI+, Protection V+, atau Efficiency VI+ sesuai AnvilSkill.",
+            "en": "Combine Sharpness VI+, Protection V+, or Efficiency VI+ via AnvilSkill."
+          }
+        },
+        {
+          "name": "EnchantingSkill Cap 650",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Mencegah amplifikasi enchant merusak keseimbangan server.",
+            "en": "Prevents runaway enchant amplification from breaking server balance."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.25 Enchanting Skill • +0.4 Anvil Skill",
+        "en": "+0.25 Enchanting Skill • +0.4 Anvil Skill"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2 Enchant, +4 Anvil • Tiap 50 Lv: +4% Essence • Tiap 100 Lv: +5 Enchant, +10 Anvil, +2.5% Refund",
+        "en": "Every 10 Lv: +2 Enchant, +4 Anvil • Every 50 Lv: +4% Essence • Every 100 Lv: +5 Enchant, +10 Anvil, +2.5% Refund"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_enchanting_1",
+          "branch": "Enchanting",
+          "name": {
+            "id": "Enchanting Ascension I",
+            "en": "Enchanting Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+30 Anvil Skill, +8% Essence, +2% All XP",
+            "en": "+30 Anvil Skill, +8% Essence, +2% All XP"
+          }
+        },
+        {
+          "id": "amorfati_asc_enchanting_2",
+          "branch": "Enchanting",
+          "name": {
+            "id": "Enchanting Ascension II",
+            "en": "Enchanting Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+40 Anvil Skill, +10% Essence, +2% All XP",
+            "en": "+40 Anvil Skill, +10% Essence, +2% All XP"
+          }
+        },
+        {
+          "id": "amorfati_asc_enchanting_3",
+          "branch": "Enchanting",
+          "name": {
+            "id": "Enchanting Ascension III",
+            "en": "Enchanting Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+50 Anvil Skill, +12% Essence, +3% All XP",
+            "en": "+50 Anvil Skill, +12% Essence, +3% All XP"
+          }
+        },
+        {
+          "id": "amorfati_asc_enchanting_4",
+          "branch": "Enchanting",
+          "name": {
+            "id": "Enchanting Ascension IV",
+            "en": "Enchanting Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+60 Anvil Skill, +15% Essence, +3% All XP",
+            "en": "+60 Anvil Skill, +15% Essence, +3% All XP"
+          }
+        },
+        {
+          "id": "amorfati_asc_enchanting_5",
+          "branch": "Enchanting",
+          "name": {
+            "id": "Enchanting Ascension V",
+            "en": "Enchanting Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+80 Anvil Skill, +20% Essence, +5% All XP",
+            "en": "+80 Anvil Skill, +20% Essence, +5% All XP"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mining",
+      "name": {
+        "id": "Mining",
+        "en": "Mining"
+      },
+      "category": "gathering",
+      "icon": "/wiki/assets/valhalla/icons/mining_drops.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Penalti awal -15% Mining Drops di Lv.0; kembali normal di Lv.15 dan makin deras!",
+        "en": "Starts at -15% Mining Drops at Lv.0; breaks even around Lv.15 and climbs fast!"
+      },
+      "overview": {
+        "id": "Meningkatkan kecepatan tambang, hasil ore & blast mining, serta Mining Luck untuk mineral langka.",
+        "en": "Increases mining speed, ore & blast mining yields, and Mining Luck for rare minerals."
+      },
+      "xpSources": {
+        "id": [
+          "Menambang ore & batu alam (bukan block taruhan pemain)",
+          "Blast mining dengan TNT terukur"
+        ],
+        "en": [
+          "Mining natural ores & stone (non-player-placed)",
+          "Controlled TNT blast mining"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Vein Miner & Rare Drops",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Bonus drop ore berlipat ganda seiring Mining Luck.",
+            "en": "Multiplied ore drops scaling with Mining Luck."
+          }
+        },
+        {
+          "name": "Drilling / TNT Blast Radius",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Area blast tidak di-scale oleh LV 1000 untuk menjaga TPS.",
+            "en": "Blast radius excluded from LV 1000 scaling to protect TPS."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.4% Mining Drops • +0.4% Blasting Drops",
+        "en": "+0.4% Mining Drops • +0.4% Blasting Drops"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2% Drops/Blast, +0.8% Speed • Tiap 50 Lv: +5% Block XP • Tiap 100 Lv: +1.0 Mining Luck",
+        "en": "Every 10 Lv: +2% Drops/Blast, +0.8% Speed • Every 50 Lv: +5% Block XP • Every 100 Lv: +1.0 Mining Luck"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_mining_1",
+          "branch": "Mining",
+          "name": {
+            "id": "Mining Ascension I",
+            "en": "Mining Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+20% Drops/Blast, +0.4 Luck",
+            "en": "+20% Drops/Blast, +0.4 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_mining_2",
+          "branch": "Mining",
+          "name": {
+            "id": "Mining Ascension II",
+            "en": "Mining Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+25% Drops/Blast, +0.5 Luck",
+            "en": "+25% Drops/Blast, +0.5 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_mining_3",
+          "branch": "Mining",
+          "name": {
+            "id": "Mining Ascension III",
+            "en": "Mining Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+30% Drops/Blast, +0.6 Luck",
+            "en": "+30% Drops/Blast, +0.6 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_mining_4",
+          "branch": "Mining",
+          "name": {
+            "id": "Mining Ascension IV",
+            "en": "Mining Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+35% Drops/Blast, +0.7 Luck",
+            "en": "+35% Drops/Blast, +0.7 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_mining_5",
+          "branch": "Mining",
+          "name": {
+            "id": "Mining Ascension V",
+            "en": "Mining Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+45% Drops/Blast, +0.8 Luck",
+            "en": "+45% Drops/Blast, +0.8 Luck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "farming",
+      "name": {
+        "id": "Farming",
+        "en": "Farming"
+      },
+      "category": "gathering",
+      "icon": "/wiki/assets/valhalla/icons/farming_drops.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Tanpa penalti awal; diperkuat sinergi Tiller enchant bridge & Harvester’s Charm!",
+        "en": "No starting penalty; boosted by Tiller enchant bridge & Harvester’s Charm!"
+      },
+      "overview": {
+        "id": "Meningkatkan hasil panen tanaman, butchery drops & damage ternak, serta Farming Luck.",
+        "en": "Increases crop harvest yields, butchery drops & livestock damage, and Farming Luck."
+      },
+      "xpSources": {
+        "id": [
+          "Memanen tanaman matang & memelihara ternak",
+          "Enchant Tiller (CustomEnchant XP bridge)"
+        ],
+        "en": [
+          "Harvesting mature crops & tending livestock",
+          "Tiller enchant (CustomEnchant XP bridge)"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Butchery & Extra Harvest",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Hasil panen & daging ternak berlipat di level tinggi.",
+            "en": "Multiplied harvests and livestock drops at high levels."
+          }
+        },
+        {
+          "name": "Field Harvest Area Scaling",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Radius panen massal dikunci demi performa server.",
+            "en": "Mass-harvest radius capped for server performance."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.4% Farming Drops",
+        "en": "+0.4% Farming Drops"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2% Drops, +1.2% Butchery • Tiap 50 Lv: +5% Farm XP • Tiap 100 Lv: +1.0 Luck, +20% Butchery DMG",
+        "en": "Every 10 Lv: +2% Drops, +1.2% Butchery • Every 50 Lv: +5% Farm XP • Every 100 Lv: +1.0 Luck, +20% Butchery DMG"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_farming_1",
+          "branch": "Farming",
+          "name": {
+            "id": "Farming Ascension I",
+            "en": "Farming Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+20% Drops, +10% Butchery, +0.4 Luck",
+            "en": "+20% Drops, +10% Butchery, +0.4 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_farming_2",
+          "branch": "Farming",
+          "name": {
+            "id": "Farming Ascension II",
+            "en": "Farming Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+25% Drops, +12% Butchery, +0.5 Luck",
+            "en": "+25% Drops, +12% Butchery, +0.5 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_farming_3",
+          "branch": "Farming",
+          "name": {
+            "id": "Farming Ascension III",
+            "en": "Farming Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+30% Drops, +15% Butchery, +0.6 Luck",
+            "en": "+30% Drops, +15% Butchery, +0.6 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_farming_4",
+          "branch": "Farming",
+          "name": {
+            "id": "Farming Ascension IV",
+            "en": "Farming Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+35% Drops, +18% Butchery, +0.7 Luck",
+            "en": "+35% Drops, +18% Butchery, +0.7 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_farming_5",
+          "branch": "Farming",
+          "name": {
+            "id": "Farming Ascension V",
+            "en": "Farming Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+45% Drops, +20% Butchery, +0.8 Luck",
+            "en": "+45% Drops, +20% Butchery, +0.8 Luck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "woodcutting",
+      "name": {
+        "id": "Woodcutting",
+        "en": "Woodcutting"
+      },
+      "category": "gathering",
+      "icon": "/wiki/assets/valhalla/icons/woodcutting_drops.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Tanpa penalti awal; sangat cepat jika dipadukan dengan Class Terraformer (+50% Drops).",
+        "en": "No starting penalty; pairs fast with Terraformer Class (+50% Drops)."
+      },
+      "overview": {
+        "id": "Meningkatkan kecepatan tebang, ekstra log kayu, pertumbuhan instan bibit, dan Woodcutting Luck.",
+        "en": "Improves chopping speed, extra log yields, instant sapling growth chance, and Woodcutting Luck."
+      },
+      "xpSources": {
+        "id": [
+          "Menebang log pohon alami di hutan"
+        ],
+        "en": [
+          "Chopping natural tree logs"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Instant Growth & Log Drops",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Ekstra log dan peluang tunas tumbuh instan setiap 100 Lv.",
+            "en": "Extra logs and instant sapling growth rate every 100 levels."
+          }
+        },
+        {
+          "name": "Treecapitator Scaling",
+          "tag": "EXCLUDED_BY_GUARD",
+          "desc": {
+            "id": "Ukuran tebang massal tidak diperluas liar oleh LV 1000.",
+            "en": "Mass tree-felling scale excluded from LV 1000 compounding."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.4% Woodcutting Drops • +0.08% Speed",
+        "en": "+0.4% Woodcutting Drops • +0.08% Speed"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2% Drops, +0.5% Speed • Tiap 50 Lv: +5% Block XP • Tiap 100 Lv: +1.0 Luck, +10% Instant Growth",
+        "en": "Every 10 Lv: +2% Drops, +0.5% Speed • Every 50 Lv: +5% Block XP • Every 100 Lv: +1.0 Luck, +10% Instant Growth"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_woodcutting_1",
+          "branch": "Woodcutting",
+          "name": {
+            "id": "Woodcutting Ascension I",
+            "en": "Woodcutting Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+20% Drops, +0.4 Luck",
+            "en": "+20% Drops, +0.4 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_woodcutting_2",
+          "branch": "Woodcutting",
+          "name": {
+            "id": "Woodcutting Ascension II",
+            "en": "Woodcutting Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+25% Drops, +0.5 Luck",
+            "en": "+25% Drops, +0.5 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_woodcutting_3",
+          "branch": "Woodcutting",
+          "name": {
+            "id": "Woodcutting Ascension III",
+            "en": "Woodcutting Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+30% Drops, +0.6 Luck",
+            "en": "+30% Drops, +0.6 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_woodcutting_4",
+          "branch": "Woodcutting",
+          "name": {
+            "id": "Woodcutting Ascension IV",
+            "en": "Woodcutting Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+35% Drops, +0.7 Luck",
+            "en": "+35% Drops, +0.7 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_woodcutting_5",
+          "branch": "Woodcutting",
+          "name": {
+            "id": "Woodcutting Ascension V",
+            "en": "Woodcutting Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+45% Drops, +0.8 Luck",
+            "en": "+45% Drops, +0.8 Luck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "digging",
+      "name": {
+        "id": "Digging",
+        "en": "Digging"
+      },
+      "category": "gathering",
+      "icon": "/wiki/assets/valhalla/icons/digging_drops.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Tanpa penalti awal; membuka bonus Archaeology Luck tiap 100 level.",
+        "en": "No starting penalty; grants Archaeology Luck bonuses every 100 levels."
+      },
+      "overview": {
+        "id": "Meningkatkan kecepatan menggali tanah, pasir, gravel, serta peluang harta arkeologi tersembunyi.",
+        "en": "Speeds up digging dirt, sand, and gravel while boosting rare archaeology finds."
+      },
+      "xpSources": {
+        "id": [
+          "Menggali tanah, pasir, gravel, & suspicious sand/gravel"
+        ],
+        "en": [
+          "Digging dirt, sand, gravel & suspicious blocks"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Archaeology Luck & Rare Finds",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Bonus +0.5 Archaeology Luck setiap kelipatan 100 level.",
+            "en": "Grants +0.5 Archaeology Luck every 100 levels."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.4% Digging Drops • +0.08% Speed",
+        "en": "+0.4% Digging Drops • +0.08% Speed"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2% Drops, +0.5% Speed • Tiap 50 Lv: +5% Block XP • Tiap 100 Lv: +1.0 Luck, +0.5 Arch Luck",
+        "en": "Every 10 Lv: +2% Drops, +0.5% Speed • Every 50 Lv: +5% Block XP • Every 100 Lv: +1.0 Luck, +0.5 Arch Luck"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_digging_1",
+          "branch": "Digging",
+          "name": {
+            "id": "Digging Ascension I",
+            "en": "Digging Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+20% Drops, +0.4 Luck",
+            "en": "+20% Drops, +0.4 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_digging_2",
+          "branch": "Digging",
+          "name": {
+            "id": "Digging Ascension II",
+            "en": "Digging Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+25% Drops, +0.5 Luck",
+            "en": "+25% Drops, +0.5 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_digging_3",
+          "branch": "Digging",
+          "name": {
+            "id": "Digging Ascension III",
+            "en": "Digging Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+30% Drops, +0.6 Luck",
+            "en": "+30% Drops, +0.6 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_digging_4",
+          "branch": "Digging",
+          "name": {
+            "id": "Digging Ascension IV",
+            "en": "Digging Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+35% Drops, +0.7 Luck",
+            "en": "+35% Drops, +0.7 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_digging_5",
+          "branch": "Digging",
+          "name": {
+            "id": "Digging Ascension V",
+            "en": "Digging Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+45% Drops, +0.8 Luck",
+            "en": "+45% Drops, +0.8 Luck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fishing",
+      "name": {
+        "id": "Fishing",
+        "en": "Fishing"
+      },
+      "category": "gathering",
+      "icon": "/wiki/assets/valhalla/icons/fishing_luck.png",
+      "maxLevel": 1000,
+      "startingNote": {
+        "id": "Autoreel FIX AKTIF: enchant Autoreel kini memicu event CAUGHT_FISH asli sehingga XP & Fishing Luck selalu masuk!",
+        "en": "Autoreel FIX ACTIVE: Autoreel now fires genuine CAUGHT_FISH events so XP & Fishing Luck always register!"
+      },
+      "overview": {
+        "id": "Mempercepat tarikan pancing, melipatgandakan hasil ikan, serta menaikkan peluang harta langka (kompatibel penuh Java & Bedrock).",
+        "en": "Speeds up fishing bites, multiplies catches, and raises treasure luck (full Java & Bedrock parity)."
+      },
+      "xpSources": {
+        "id": [
+          "Memancing di air (termasuk Autoreel fix & BedrockFishingFix)",
+          "Bonus Class Farmer-Fisherman (+3 Luck, +20% Speed)"
+        ],
+        "en": [
+          "Fishing in open water (includes Autoreel fix & BedrockFishingFix)",
+          "Farmer-Fisherman Class bonus (+3 Luck, +20% Speed)"
+        ]
+      },
+      "officialPerks": [
+        {
+          "name": "Treasure Luck & Speed",
+          "tag": "ACTIVE",
+          "desc": {
+            "id": "Meningkatkan hasil tangkapan dan essence multiplier.",
+            "en": "Boosts catch yields and fishing essence multiplier."
+          }
+        },
+        {
+          "name": "Autoreel Skill Point Fix",
+          "tag": "AMORFATI_FIX",
+          "desc": {
+            "id": "Memperbaiki bug SuperEnchants yang sebelumnya melewati XP ValhallaMMO.",
+            "en": "Fixes SuperEnchants bug that previously bypassed ValhallaMMO Fishing XP."
+          }
+        }
+      ],
+      "perLevel": {
+        "id": "+0.4% Fishing Speed • +0.4% Fishing Drops",
+        "en": "+0.4% Fishing Speed • +0.4% Fishing Drops"
+      },
+      "milestones": {
+        "id": "Tiap 10 Lv: +2.5% Speed/Drops • Tiap 50 Lv: +7.5% Essence Mult • Tiap 100 Lv: +1.0 Fishing Luck",
+        "en": "Every 10 Lv: +2.5% Speed/Drops • Every 50 Lv: +7.5% Essence Mult • Every 100 Lv: +1.0 Fishing Luck"
+      },
+      "ascensionNodes": [
+        {
+          "id": "amorfati_asc_fishing_1",
+          "branch": "Fishing",
+          "name": {
+            "id": "Fishing Ascension I",
+            "en": "Fishing Ascension I"
+          },
+          "requiredLv": 200,
+          "cost": 4,
+          "reward": {
+            "id": "+20% Drops & Speed, +0.4 Luck",
+            "en": "+20% Drops & Speed, +0.4 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_fishing_2",
+          "branch": "Fishing",
+          "name": {
+            "id": "Fishing Ascension II",
+            "en": "Fishing Ascension II"
+          },
+          "requiredLv": 400,
+          "cost": 6,
+          "reward": {
+            "id": "+25% Drops & Speed, +0.5 Luck",
+            "en": "+25% Drops & Speed, +0.5 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_fishing_3",
+          "branch": "Fishing",
+          "name": {
+            "id": "Fishing Ascension III",
+            "en": "Fishing Ascension III"
+          },
+          "requiredLv": 600,
+          "cost": 8,
+          "reward": {
+            "id": "+30% Drops & Speed, +0.6 Luck",
+            "en": "+30% Drops & Speed, +0.6 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_fishing_4",
+          "branch": "Fishing",
+          "name": {
+            "id": "Fishing Ascension IV",
+            "en": "Fishing Ascension IV"
+          },
+          "requiredLv": 800,
+          "cost": 10,
+          "reward": {
+            "id": "+35% Drops & Speed, +0.7 Luck",
+            "en": "+35% Drops & Speed, +0.7 Luck"
+          }
+        },
+        {
+          "id": "amorfati_asc_fishing_5",
+          "branch": "Fishing",
+          "name": {
+            "id": "Fishing Ascension V",
+            "en": "Fishing Ascension V"
+          },
+          "requiredLv": 1000,
+          "cost": 12,
+          "reward": {
+            "id": "+45% Drops & Speed, +0.8 Luck",
+            "en": "+45% Drops & Speed, +0.8 Luck"
+          }
+        }
+      ]
+    }
+  ],
+  "craftingSystems": {
+    "qualityTiers": [
+      {
+        "tier": "Shoddy",
+        "range": "-500 s.d. -31",
+        "mult": {
+          "id": "1.00× (lantai vanilla)",
+          "en": "1.00× (vanilla floor)"
+        },
+        "status": "CLAMPED",
+        "note": {
+          "id": "Batas bawah live smithing.yml (-500); Quality Guard mencegah stat/durability di bawah vanilla.",
+          "en": "Live smithing.yml floor (-500); Quality Guard prevents stats/durability below vanilla."
+        }
+      },
+      {
+        "tier": "Decent",
+        "range": "-30 s.d. -1",
+        "mult": {
+          "id": "1.00× – 1.05×",
+          "en": "1.00× – 1.05×"
+        },
+        "status": "ACTIVE",
+        "note": {
+          "id": "Ambang live smithing.yml (-30); kualitas awal netral.",
+          "en": "Live smithing.yml threshold (-30); neutral starter quality."
+        }
+      },
+      {
+        "tier": "Good",
+        "range": "0 s.d. 29",
+        "mult": {
+          "id": "1.05× – 1.12×",
+          "en": "1.05× – 1.12×"
+        },
+        "status": "ACTIVE",
+        "note": {
+          "id": "Ambang live smithing.yml (0); mulai melampaui vanilla.",
+          "en": "Live smithing.yml threshold (0); begins exceeding vanilla."
+        }
+      },
+      {
+        "tier": "Great",
+        "range": "30 s.d. 59",
+        "mult": {
+          "id": "1.13× – 1.20×",
+          "en": "1.13× – 1.20×"
+        },
+        "status": "ACTIVE",
+        "note": {
+          "id": "Ambang live smithing.yml (30); target mid-game.",
+          "en": "Live smithing.yml threshold (30); mid-game target."
+        }
+      },
+      {
+        "tier": "Flawless",
+        "range": "60 s.d. 89",
+        "mult": {
+          "id": "1.21× – 1.32×",
+          "en": "1.21× – 1.32×"
+        },
+        "status": "ACTIVE",
+        "note": {
+          "id": "Ambang live smithing.yml (60); daya tahan & damage kuat.",
+          "en": "Live smithing.yml threshold (60); strong durability & damage."
+        }
+      },
+      {
+        "tier": "Masterful",
+        "range": "90 s.d. 119",
+        "mult": {
+          "id": "1.33× – 1.44×",
+          "en": "1.33× – 1.44×"
+        },
+        "status": "ACTIVE",
+        "note": {
+          "id": "Ambang live smithing.yml (90); smithing tinggi + Blacksmith.",
+          "en": "Live smithing.yml threshold (90); high smithing + Blacksmith."
+        }
+      },
+      {
+        "tier": "Fabled",
+        "range": "120 s.d. 149",
+        "mult": {
+          "id": "1.45× – 1.56×",
+          "en": "1.45× – 1.56×"
+        },
+        "status": "ACTIVE",
+        "note": {
+          "id": "Ambang live smithing.yml (120); kualitas langka untuk dungeon Hard/Extreme.",
+          "en": "Live smithing.yml threshold (120); rare tier for Hard/Extreme dungeons."
+        }
+      },
+      {
+        "tier": "Peerless",
+        "range": "150+",
+        "mult": {
+          "id": "1.56×+ (Endgame)",
+          "en": "1.56×+ (Endgame)"
+        },
+        "status": "ACTIVE",
+        "note": {
+          "id": "Ambang live smithing.yml (150, pembulatan 10); aman saat upgrade Diamond → Netherite.",
+          "en": "Live smithing.yml threshold (150, rounding 10); preserved on Diamond → Netherite upgrades."
+        }
+      }
+    ],
+    "weightClasses": [
+      {
+        "cls": "Light",
+        "items": {
+          "id": "Leather, Chainmail, Gold, Dagger, Rapier, Pedang",
+          "en": "Leather, Chainmail, Gold, Dagger, Rapier, Swords"
+        },
+        "skill": {
+          "id": "Light Armor / Light Weapons",
+          "en": "Light Armor / Light Weapons"
+        }
+      },
+      {
+        "cls": "Heavy",
+        "items": {
+          "id": "Iron, Diamond, Netherite, Axe, Warhammer, Mace, Greataxe",
+          "en": "Iron, Diamond, Netherite, Axe, Warhammer, Mace, Greataxe"
+        },
+        "skill": {
+          "id": "Heavy Armor / Heavy Weapons",
+          "en": "Heavy Armor / Heavy Weapons"
+        }
+      },
+      {
+        "cls": "Weightless",
+        "items": {
+          "id": "Elytra (upgrade smithing live), Trinkets, Aksesori khusus",
+          "en": "Elytra (live smithing upgrade), Trinkets, Special Accessories"
+        },
+        "skill": {
+          "id": "Tidak memicu penalti berat",
+          "en": "Triggers no weight penalty"
+        }
+      }
+    ],
+    "smithingWorkflow": [
+      {
+        "step": {
+          "id": "1. Material Processing",
+          "en": "1. Material Processing"
+        },
+        "body": {
+          "id": "Di paket Classic resmi, ingot keras (Iron/Gold/Diamond) dapat dipanaskan/diproses sebelum ditempa. Di AMORFATI, proses ini disederhanakan agar pemain Java & Bedrock mudah menempa tanpa terhambat.",
+          "en": "In the official Classic package, hard materials (Iron/Gold/Diamond) can be heated/processed before forging. AMORFATI streamlines friction while preserving full Smithing XP & quality."
+        }
+      },
+      {
+        "step": {
+          "id": "2. Forging & Crafting",
+          "en": "2. Forging & Crafting"
+        },
+        "body": {
+          "id": "Buat senjata atau armor di Crafting Table. Skill Smithing + Class Blacksmith (+25 Quality) menentukan rating akhir item.",
+          "en": "Forge weapons or armor at Crafting Tables. Smithing skill + Blacksmith Class (+25 Quality) determines the resulting rating."
+        }
+      },
+      {
+        "step": {
+          "id": "3. Tempering & Honing",
+          "en": "3. Tempering & Honing"
+        },
+        "body": {
+          "id": "Tempering memperkuat durability/ketahanan armor; Honing mengasah sisi tajam senjata untuk menaikkan multiplier serangan.",
+          "en": "Tempering reinforces durability and armor integrity; Honing sharpens edges to elevate weapon damage scaling."
+        }
+      },
+      {
+        "step": {
+          "id": "4. Tinkering & Quality-Safe Upgrade",
+          "en": "4. Tinkering & Quality-Safe Upgrade"
+        },
+        "body": {
+          "id": "Gunakan Smithing Table untuk upgrade Diamond → Netherite. ValhallaQualityGuardModule menjamin rating tinggi (mis. Peerless) tidak pernah turun!",
+          "en": "Use Smithing Tables for Diamond → Netherite upgrades. ValhallaQualityGuardModule ensures high ratings (e.g. Peerless) never drop!"
+        }
+      }
+    ],
+    "customWeapons": [
+      {
+        "id": "dagger",
+        "name": {
+          "id": "Dagger",
+          "en": "Dagger"
+        },
+        "weightClass": "Light",
+        "skill": "Light Weapons",
+        "icon": "/wiki/assets/valhalla/icons/weapon_dagger.png",
+        "status": "LIVE_RECIPE",
+        "role": {
+          "id": "CMD 1981820 • Serangan cepat, ideal untuk burst crit & mobilitas tinggi.",
+          "en": "CMD 1981820 • Ultra-fast strikes ideal for crit bursts and high mobility."
+        },
+        "recipe": {
+          "id": "vh_dagger",
+          "resultId": "VALHALLA_DAGGER",
+          "allowNetherite": false,
+          "grid": [
+            null,
+            null,
+            null,
+            null,
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            null,
+            null
+          ],
+          "totals": [
+            {
+              "id": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "id": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 2
+        }
+      },
+      {
+        "id": "rapier",
+        "name": {
+          "id": "Rapier",
+          "en": "Rapier"
+        },
+        "weightClass": "Light",
+        "skill": "Light Weapons",
+        "icon": "/wiki/assets/valhalla/icons/weapon_rapier.png",
+        "status": "LIVE_RECIPE",
+        "role": {
+          "id": "CMD 1981822 • Presisi tinggi, tusukan cepat dengan bonus penetrasi armor.",
+          "en": "CMD 1981822 • High precision rapid thrusts with bonus armor penetration."
+        },
+        "recipe": {
+          "id": "vh_rapier",
+          "resultId": "VALHALLA_RAPIER",
+          "allowNetherite": false,
+          "grid": [
+            null,
+            null,
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            null,
+            null
+          ],
+          "totals": [
+            {
+              "id": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 2,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "id": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 3
+        }
+      },
+      {
+        "id": "mace",
+        "name": {
+          "id": "Mace",
+          "en": "Mace"
+        },
+        "weightClass": "Heavy",
+        "skill": "Heavy Weapons",
+        "icon": "/wiki/assets/valhalla/icons/weapon_morningstar.png",
+        "status": "LIVE_RECIPE",
+        "role": {
+          "id": "CMD 1981821 • Live craft_iron_mace & smithing upgrade_diamond_mace untuk menembus armor berat.",
+          "en": "CMD 1981821 • Live craft_iron_mace & smithing upgrade_diamond_mace to crush heavy armor."
+        },
+        "recipe": {
+          "id": "vh_mace",
+          "resultId": "VALHALLA_MACE",
+          "allowNetherite": false,
+          "grid": [
+            null,
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            null,
+            null
+          ],
+          "totals": [
+            {
+              "id": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 3,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "id": "STICK",
+              "label": "Stick",
+              "amount": 2,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 5
+        }
+      },
+      {
+        "id": "warhammer",
+        "name": {
+          "id": "Warhammer",
+          "en": "Warhammer"
+        },
+        "weightClass": "Heavy",
+        "skill": "Heavy Weapons",
+        "icon": "/wiki/assets/valhalla/icons/weapon_warhammer.png",
+        "status": "LIVE_RECIPE",
+        "role": {
+          "id": "CMD 1981825 • Hantaman dua tangan masif dengan impact tinggi terhadap boss & mob berat.",
+          "en": "CMD 1981825 • Massive two-handed hammer dealing crushing impact vs bosses & armored mobs."
+        },
+        "recipe": {
+          "id": "vh_warhammer",
+          "resultId": "VALHALLA_WARHAMMER",
+          "allowNetherite": false,
+          "grid": [
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            null,
+            null
+          ],
+          "totals": [
+            {
+              "id": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 4,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "id": "STICK",
+              "label": "Stick",
+              "amount": 2,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 6
+        }
+      },
+      {
+        "id": "greataxe",
+        "name": {
+          "id": "Greataxe",
+          "en": "Greataxe"
+        },
+        "weightClass": "Heavy",
+        "skill": "Heavy Weapons",
+        "icon": "/wiki/assets/valhalla/icons/weapon_greataxe.png",
+        "status": "LIVE_RECIPE",
+        "role": {
+          "id": "CMD 1981827 • Kapak ganda berayunan lebar untuk crowd control & heavy damage.",
+          "en": "CMD 1981827 • Broad double-bladed axe built for sweeping crowd control & heavy damage."
+        },
+        "recipe": {
+          "id": "vh_greataxe",
+          "resultId": "VALHALLA_GREATAXE",
+          "allowNetherite": false,
+          "grid": [
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            null
+          ],
+          "totals": [
+            {
+              "id": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 4,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "id": "STICK",
+              "label": "Stick",
+              "amount": 2,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 6
+        }
+      },
+      {
+        "id": "spear",
+        "name": {
+          "id": "Spear",
+          "en": "Spear"
+        },
+        "weightClass": "Light / Heavy",
+        "skill": "Light Weapons",
+        "icon": "/wiki/assets/valhalla/icons/weapon_spear.png",
+        "status": "LIVE_RECIPE",
+        "role": {
+          "id": "CMD 1981826 • Jangkauan serang panjang untuk menjaga jarak aman dari mob berbahaya.",
+          "en": "CMD 1981826 • Extended thrust reach to keep dangerous enemies at bay."
+        },
+        "recipe": {
+          "id": "vh_spear",
+          "resultId": "VALHALLA_SPEAR",
+          "allowNetherite": false,
+          "grid": [
+            null,
+            null,
+            {
+              "rawId": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "STICK",
+              "label": "Stick",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            },
+            null,
+            null
+          ],
+          "totals": [
+            {
+              "id": "IRON_INGOT",
+              "label": "Iron Ingot",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/iron_ingot.png",
+              "isCustom": false
+            },
+            {
+              "id": "STICK",
+              "label": "Stick",
+              "amount": 2,
+              "icon": "/wiki/assets/valhalla/icons/stick.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 3
+        }
+      }
+    ],
+    "smithingCards": [
+      {
+        "id": "netherite_upgrade_safe",
+        "title": {
+          "id": "Upgrade Diamond → Netherite (Quality Guard)",
+          "en": "Diamond → Netherite Upgrade (Quality Guard)"
+        },
+        "badge": {
+          "id": "Aktif • Anti-Downgrade",
+          "en": "Active • Quality-Safe"
+        },
+        "templateIcon": "/wiki/assets/valhalla/icons/smithing_template.png",
+        "templateLabel": "Netherite Upgrade",
+        "baseIcon": "/wiki/assets/armors/vanilla/diamond_chestplate.png",
+        "baseLabel": "Diamond Chestplate (Peerless)",
+        "materialIcon": "/wiki/assets/items/vanilla/netherite_ingot.png",
+        "materialLabel": "Netherite Ingot",
+        "resultIcon": "/wiki/assets/armors/vanilla/netherite_chestplate.png",
+        "resultLabel": "Netherite Chestplate (Peerless+)"
+      },
+      {
+        "id": "gear_temper_pattern",
+        "title": {
+          "id": "Tempering / Honing Pola Smithing",
+          "en": "Smithing Tempering / Honing Pattern"
+        },
+        "badge": {
+          "id": "Pola Resmi ValhallaMMO",
+          "en": "Official ValhallaMMO Pattern"
+        },
+        "templateIcon": null,
+        "templateLabel": null,
+        "baseIcon": "/wiki/assets/items/vanilla/diamond_sword.png",
+        "baseLabel": "Diamond / Netherite Weapon",
+        "materialIcon": "/wiki/assets/items/vanilla/diamond.png",
+        "materialLabel": "Material Tempa / Ingot",
+        "resultIcon": "/wiki/assets/items/vanilla/netherite_sword.png",
+        "resultLabel": "Tempered / Honed Gear"
+      }
+    ],
+    "alchemySteps": [
+      {
+        "id": "1. Kualitas live alchemy.yml: Rancid (0) → Tainted (30) → Dirty (60) → Cloudy (90) → Clear (120) → Refined (150) → Pure (200) → Shimmering (300).",
+        "en": "1. Live alchemy.yml tiers: Rancid (0) → Tainted (30) → Dirty (60) → Cloudy (90) → Clear (120) → Refined (150) → Pure (200) → Shimmering (300)."
+      },
+      {
+        "id": "2. 49 resep aktif di brewing_recipes.json (brewTime 400 / 100 tick), termasuk empower/extend & brew milk/chocolate milk/transmutation.",
+        "en": "2. 49 active recipes in brewing_recipes.json (400 / 100 tick brewTime), incl. empower/extend & milk/chocolate milk/transmutation."
+      },
+      {
+        "id": "3. 7 treatment potion aktif: concentrated, diluted, filtered, empowered, imbued, enchanted, & polluted.",
+        "en": "3. 7 active potion treatments: concentrated, diluted, filtered, empowered, imbued, enchanted, & polluted."
+      },
+      {
+        "id": "4. Cauldron live (maks. kapasitas 3, durasi 20 tick) aktif secara mekanik, namun file cauldron_recipes.json saat ini kosong (2 B).",
+        "en": "4. Cauldron config (max capacity 3, duration 20 ticks) is loaded, though cauldron_recipes.json is currently empty (2 B)."
+      },
+      {
+        "id": "5. Di Brewing Stand: selalu ambil potion secara MANUAL (hindari hopper cepat agar XP Alchemy & kualitas tersimpan!).",
+        "en": "5. On Brewing Stands: always collect potions MANUALLY (avoid fast hoppers so Alchemy XP & quality register!)."
+      }
+    ],
+    "alchemyRecipes": [
+      {
+        "title": {
+          "id": "Contoh Pola Brewing Stand / Alchemy Boost",
+          "en": "Sample Brewing / Alchemy Boost Pattern"
+        },
+        "badge": {
+          "id": "Pola Resmi",
+          "en": "Official Pattern"
+        },
+        "resultIcon": "/wiki/assets/valhalla/icons/potion_amber.png",
+        "resultLabel": "Enhanced Potion",
+        "recipe": {
+          "id": "vh_alc_boost",
+          "resultId": "ENHANCED_POTION",
+          "allowNetherite": false,
+          "grid": [
+            null,
+            {
+              "rawId": "NETHER_WART",
+              "label": "Nether Wart",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/nether_wart.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "BLAZE_POWDER",
+              "label": "Blaze Powder",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/blaze_powder.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "POTION_TEAL",
+              "label": "Base Potion",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/potion_teal.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "GLOWSTONE_DUST",
+              "label": "Glowstone Dust",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/glowstone_dust.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "GUNPOWDER",
+              "label": "Gunpowder",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/gunpowder.png",
+              "isCustom": false
+            },
+            null
+          ],
+          "totals": [
+            {
+              "id": "NETHER_WART",
+              "label": "Nether Wart",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/nether_wart.png",
+              "isCustom": false
+            },
+            {
+              "id": "BLAZE_POWDER",
+              "label": "Blaze Powder",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/blaze_powder.png",
+              "isCustom": false
+            },
+            {
+              "id": "POTION_TEAL",
+              "label": "Base Potion",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/potion_teal.png",
+              "isCustom": false
+            },
+            {
+              "id": "GLOWSTONE_DUST",
+              "label": "Glowstone Dust",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/glowstone_dust.png",
+              "isCustom": false
+            },
+            {
+              "id": "GUNPOWDER",
+              "label": "Gunpowder",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/gunpowder.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 5
+        }
+      },
+      {
+        "title": {
+          "id": "Contoh Pola Ramuan Pemulihan / Honey Tonic",
+          "en": "Sample Restorative Honey Tonic Pattern"
+        },
+        "badge": {
+          "id": "Pola Resmi",
+          "en": "Official Pattern"
+        },
+        "resultIcon": "/wiki/assets/valhalla/icons/potion_teal.png",
+        "resultLabel": "Restorative Tonic",
+        "recipe": {
+          "id": "vh_alc_tonic",
+          "resultId": "RESTORATIVE_TONIC",
+          "allowNetherite": false,
+          "grid": [
+            null,
+            {
+              "rawId": "GOLDEN_APPLE",
+              "label": "Golden Apple",
+              "amount": 1,
+              "icon": "/wiki/assets/armors/vanilla/golden_apple.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "HONEY_BOTTLE",
+              "label": "Honey Bottle",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/honey_bottle.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "GLASS_BOTTLE",
+              "label": "Glass Bottle",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/glass_bottle.png",
+              "isCustom": false
+            },
+            {
+              "rawId": "MAGMA_CREAM",
+              "label": "Magma Cream",
+              "amount": 1,
+              "icon": "/wiki/assets/armors/vanilla/magma_cream.png",
+              "isCustom": false
+            },
+            null,
+            {
+              "rawId": "REDSTONE",
+              "label": "Redstone Dust",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/redstone.png",
+              "isCustom": false
+            },
+            null
+          ],
+          "totals": [
+            {
+              "id": "GOLDEN_APPLE",
+              "label": "Golden Apple",
+              "amount": 1,
+              "icon": "/wiki/assets/armors/vanilla/golden_apple.png",
+              "isCustom": false
+            },
+            {
+              "id": "HONEY_BOTTLE",
+              "label": "Honey Bottle",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/honey_bottle.png",
+              "isCustom": false
+            },
+            {
+              "id": "GLASS_BOTTLE",
+              "label": "Glass Bottle",
+              "amount": 1,
+              "icon": "/wiki/assets/valhalla/icons/glass_bottle.png",
+              "isCustom": false
+            },
+            {
+              "id": "MAGMA_CREAM",
+              "label": "Magma Cream",
+              "amount": 1,
+              "icon": "/wiki/assets/armors/vanilla/magma_cream.png",
+              "isCustom": false
+            },
+            {
+              "id": "REDSTONE",
+              "label": "Redstone Dust",
+              "amount": 1,
+              "icon": "/wiki/assets/items/vanilla/redstone.png",
+              "isCustom": false
+            }
+          ],
+          "totalItemCount": 5
+        }
+      }
+    ],
+    "enchantingGuide": {
+      "summary": {
+        "id": "Skill Enchanting meningkatkan kekuatan roll di Enchanting Table (dibatasi aman di EnchantingSkill 650 oleh Anti-Broken Guard) serta AnvilSkill penuh hingga Lv.1000 agar kamu bisa menggabungkan buku melampaui batas vanilla (Sharpness VI+, Protection V+, Efficiency VI+).",
+        "en": "Enchanting boosts Enchanting Table quality (safely capped at EnchantingSkill 650 by Anti-Broken Guard) and full AnvilSkill up to Lv.1000 so you can combine books beyond vanilla caps (Sharpness VI+, Protection V+, Efficiency VI+)."
+      },
+      "tips": {
+        "id": [
+          "Gunakan /enchanter, /tinkerer, dan /alchemist untuk GUI enchant lanjutan.",
+          "Kombinasikan buku dengan Drag-and-Drop atau Anvil (termasuk BedrockAnvilGuiModule).",
+          "Synergy tinggi dengan SuperEnchants & Enchants Squared; proc senjata ikut memberi XP ValhallaMMO."
+        ],
+        "en": [
+          "Use /enchanter, /tinkerer, and /alchemist for advanced enchant GUIs.",
+          "Merge books via Drag-and-Drop or Anvil (with BedrockAnvilGuiModule support).",
+          "Deep synergy with SuperEnchants & Enchants Squared; weapon procs grant ValhallaMMO XP."
+        ]
+      },
+      "recipe": {
+        "id": "vh_ench_book",
+        "resultId": "OVERLIMIT_BOOK",
+        "allowNetherite": false,
+        "grid": [
+          null,
+          {
+            "rawId": "LAPIS_LAZULI",
+            "label": "Lapis Lazuli",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/lapis_lazuli.png",
+            "isCustom": false
+          },
+          null,
+          {
+            "rawId": "AMETHYST_SHARD",
+            "label": "Amethyst Shard",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/amethyst_shard.png",
+            "isCustom": false
+          },
+          {
+            "rawId": "BOOK",
+            "label": "Book",
+            "amount": 1,
+            "icon": "/wiki/assets/valhalla/icons/book.png",
+            "isCustom": false
+          },
+          {
+            "rawId": "AMETHYST_SHARD",
+            "label": "Amethyst Shard",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/amethyst_shard.png",
+            "isCustom": false
+          },
+          null,
+          {
+            "rawId": "REDSTONE",
+            "label": "Redstone Dust",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/redstone.png",
+            "isCustom": false
+          },
+          null
+        ],
+        "totals": [
+          {
+            "id": "LAPIS_LAZULI",
+            "label": "Lapis Lazuli",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/lapis_lazuli.png",
+            "isCustom": false
+          },
+          {
+            "id": "AMETHYST_SHARD",
+            "label": "Amethyst Shard",
+            "amount": 2,
+            "icon": "/wiki/assets/items/vanilla/amethyst_shard.png",
+            "isCustom": false
+          },
+          {
+            "id": "BOOK",
+            "label": "Book",
+            "amount": 1,
+            "icon": "/wiki/assets/valhalla/icons/book.png",
+            "isCustom": false
+          },
+          {
+            "id": "REDSTONE",
+            "label": "Redstone Dust",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/redstone.png",
+            "isCustom": false
+          }
+        ],
+        "totalItemCount": 5
+      }
+    },
+    "cookingNote": {
+      "id": "Audit live server menunjukkan cauldron_recipes.json, cooking_recipes.json, dan immersive_recipes.json saat ini kosong (2 B). Seluruh progres crafting aktif memakai 382 resep grid_recipes.json, 15 resep smithing_recipes.json, dan 49 resep brewing_recipes.json (141 resep vanilla dasar dinonaktifkan).",
+      "en": "Live server audit confirms cauldron_recipes.json, cooking_recipes.json, and immersive_recipes.json are currently empty (2 B). Active crafting runs on 382 grid_recipes.json, 15 smithing_recipes.json, and 49 brewing_recipes.json recipes (141 base vanilla keys disabled)."
+    }
+  },
+  "racesAndClasses": {
+    "changeCost": {
+      "id": "$50,000 (Normal) • $45,000 (VIP) di Lobby",
+      "en": "$50,000 (Normal) • $45,000 (VIP) at Lobby"
+    },
+    "races": [
+      {
+        "name": "Human",
+        "icon": "/wiki/assets/gui-icons/race_totem.png",
+        "focus": {
+          "id": "Seimbang & Cepat Berkembang",
+          "en": "Balanced & Fast Leveling"
+        },
+        "buffs": {
+          "id": "+10% Semua Skill EXP, +10% Damage Resistance, +20% CDR",
+          "en": "+10% All Skill XP, +10% Damage Resistance, +20% CDR"
+        },
+        "drawback": {
+          "id": "Tanpa kelemahan",
+          "en": "No drawbacks"
+        }
+      },
+      {
+        "name": "Dwarf",
+        "icon": "/wiki/assets/valhalla/icons/mining_drops.png",
+        "focus": {
+          "id": "Tank, Mining & Smithing",
+          "en": "Tank, Mining & Smithing"
+        },
+        "buffs": {
+          "id": "+20% Mining/Smithing/Heavy Weapons EXP, +40% Explosion Res, +15% Melee Res, +4 Max HP",
+          "en": "+20% Mining/Smithing/Heavy Weapons XP, +40% Explosion Res, +15% Melee Res, +4 Max HP"
+        },
+        "drawback": {
+          "id": "-15% Movement Speed",
+          "en": "-15% Movement Speed"
+        }
+      },
+      {
+        "name": "Elf",
+        "icon": "/wiki/assets/valhalla/icons/arrow_velocity.png",
+        "focus": {
+          "id": "Lincah, Archery & Enchanting",
+          "en": "Agile, Archery & Enchanting"
+        },
+        "buffs": {
+          "id": "+20% Enchanting/Archery/Light Weapons EXP, +25% Magic Res, +50% Fall Res, +10% Speed",
+          "en": "+20% Enchanting/Archery/Light Weapons XP, +25% Magic Res, +50% Fall Res, +10% Speed"
+        },
+        "drawback": {
+          "id": "-4 Max HP (aman dikunci TrinketAbilityFix)",
+          "en": "-4 Max HP (safely clamped by TrinketAbilityFix)"
+        }
+      }
+    ],
+    "classes": [
+      {
+        "group": "1 — Combat",
+        "name": "Warrior",
+        "bonus": {
+          "id": "+5% Melee DMG, +10% Armor Effectiveness",
+          "en": "+5% Melee DMG, +10% Armor Effectiveness"
+        }
+      },
+      {
+        "group": "1 — Combat",
+        "name": "Barbarian",
+        "bonus": {
+          "id": "+10% Melee DMG, +20% KB Resistance",
+          "en": "+10% Melee DMG, +20% KB Resistance"
+        }
+      },
+      {
+        "group": "1 — Combat",
+        "name": "Ranger",
+        "bonus": {
+          "id": "+10% Ranged DMG, -2 Inaccuracy",
+          "en": "+10% Ranged DMG, -2 Inaccuracy"
+        }
+      },
+      {
+        "group": "2 — Crafting & Magic",
+        "name": "Alchemist",
+        "bonus": {
+          "id": "+25 Alchemy Quality, +50% Brewing Speed",
+          "en": "+25 Alchemy Quality, +50% Brewing Speed"
+        }
+      },
+      {
+        "group": "2 — Crafting & Magic",
+        "name": "Enchanter",
+        "bonus": {
+          "id": "+25 Enchanting Quality, +20% Vanilla EXP Enchant",
+          "en": "+25 Enchanting Quality, +20% Vanilla Enchant XP"
+        }
+      },
+      {
+        "group": "2 — Crafting & Magic",
+        "name": "Blacksmith",
+        "bonus": {
+          "id": "+25 Smithing Quality, -20% Durability Loss",
+          "en": "+25 Smithing Quality, -20% Durability Loss"
+        }
+      },
+      {
+        "group": "3 — Gathering",
+        "name": "Miner",
+        "bonus": {
+          "id": "+10% Mining Drops, +30% Mining Speed",
+          "en": "+10% Mining Drops, +30% Mining Speed"
+        }
+      },
+      {
+        "group": "3 — Gathering",
+        "name": "Farmer-Fisherman",
+        "bonus": {
+          "id": "+3 Fishing Luck, +20% Fishing Speed, +30% Farming Drops",
+          "en": "+3 Fishing Luck, +20% Fishing Speed, +30% Farming Drops"
+        }
+      },
+      {
+        "group": "3 — Gathering",
+        "name": "Terraformer",
+        "bonus": {
+          "id": "+50% Woodcutting Drops, +30% Wood/Dig Speed",
+          "en": "+50% Woodcutting Drops, +30% Wood/Dig Speed"
+        }
+      }
+    ],
+    "builds": [
+      {
+        "title": {
+          "id": "Abyssal Tank (Party Frontliner)",
+          "en": "Abyssal Tank (Party Frontliner)"
+        },
+        "combo": "Dwarf + Barbarian / Blacksmith",
+        "skills": "Heavy Armor • Heavy Weapons • Smithing",
+        "trinkets": "Juggernaut • Erinle • Maelstrom Aegis • Leviathan Crown"
+      },
+      {
+        "title": {
+          "id": "Gale Ranger (Long-Range DPS)",
+          "en": "Gale Ranger (Long-Range DPS)"
+        },
+        "combo": "Elf + Ranger / Enchanter",
+        "skills": "Archery • Light Armor • Enchanting",
+        "trinkets": "Magic Quiver • Amulet of Adrenaline • Kratos • Zephyr Anklet"
+      },
+      {
+        "title": {
+          "id": "Crimson Duelist (Solo/Burst)",
+          "en": "Crimson Duelist (Solo/Burst)"
+        },
+        "combo": "Human + Warrior / Blacksmith",
+        "skills": "Light Weapons • Alchemy • Smithing",
+        "trinkets": "Tidebreaker Crest • Abyssal Fang • Paladin's Bane • Phoenix Ember"
+      },
+      {
+        "title": {
+          "id": "Guild Artificer (Economy & Crafting)",
+          "en": "Guild Artificer (Economy & Crafting)"
+        },
+        "combo": "Dwarf / Human + Blacksmith / Farmer-Fisherman",
+        "skills": "Smithing • Mining • Fishing • Farming",
+        "trinkets": "Deepvein Core • Harvester's Charm • Merchant's Compass • Vault Hunter's Sigil"
+      }
+    ]
+  },
+  "trinkets": {
+    "catalog": [
+      {
+        "id": "trinket_abyssal_fang",
+        "name": {
+          "id": "Abyssal Fang",
+          "en": "Abyssal Fang"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": 7781560,
+        "icon": "/wiki/assets/items/trinkets/trinket_abyssal_fang.png",
+        "pairedId": null,
+        "effect": {
+          "id": "+15% Melee Damage ke musuh basah atau HP <50%",
+          "en": "+15% Melee Damage vs wet foes or targets under 50% HP"
+        },
+        "trigger": {
+          "id": "Saat Menyerang",
+          "en": "On Attack"
+        },
+        "cooldown": {
+          "id": "Cooldown 6 detik",
+          "en": "Cooldown 6s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Echo Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Echo Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_tidebreaker_crest",
+        "name": {
+          "id": "Tidebreaker Crest",
+          "en": "Tidebreaker Crest"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "LEGENDARY",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": 7781561,
+        "icon": "/wiki/assets/items/trinkets/trinket_tidebreaker_crest.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Serangan ke-4 memberi +25% Damage & Slowness I (2s)",
+          "en": "Every 4th melee hit deals +25% Damage & Slowness I (2s)"
+        },
+        "trigger": {
+          "id": "Combo Melee 4x",
+          "en": "4× Melee Combo"
+        },
+        "cooldown": {
+          "id": "Cooldown 5 detik",
+          "en": "Cooldown 5s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Destiny Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Destiny Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_barnacle_shell",
+        "name": {
+          "id": "Barnacle Shell",
+          "en": "Barnacle Shell"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "UNCOMMON",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": 7781562,
+        "icon": "/wiki/assets/items/trinkets/trinket_barnacle_shell.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Mengurangi Explosion & Fall Damage sebesar -20%",
+          "en": "Reduces Explosion & Fall Damage by -20%"
+        },
+        "trigger": {
+          "id": "Pasif (Terkena Hit)",
+          "en": "Passive (On Hit)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Wave Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Wave Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_maelstrom_aegis",
+        "name": {
+          "id": "Maelstrom Aegis",
+          "en": "Maelstrom Aegis"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": 7781563,
+        "icon": "/wiki/assets/items/trinkets/trinket_maelstrom_aegis.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Saat HP <35%, beri Resistance II (4s) & dorong mob sekitar",
+          "en": "At <35% HP, grants Resistance II (4s) & knocks nearby mobs back"
+        },
+        "trigger": {
+          "id": "Saat HP Kritis",
+          "en": "At Critical HP"
+        },
+        "cooldown": {
+          "id": "Cooldown 35 detik",
+          "en": "Cooldown 35s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Lumina Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Lumina Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_merchants_compass",
+        "name": {
+          "id": "Merchant's Compass",
+          "en": "Merchant's Compass"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Utility",
+          "en": "Utility"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": 7781564,
+        "icon": "/wiki/assets/items/trinkets/trinket_merchants_compass.png",
+        "pairedId": null,
+        "effect": {
+          "id": "+20% XP diperoleh & pulihkan sedikit durability item utama",
+          "en": "+20% XP gained & restores slight main-hand durability"
+        },
+        "trigger": {
+          "id": "Saat Mendapat XP",
+          "en": "On XP Gain"
+        },
+        "cooldown": {
+          "id": "Cooldown 4 detik",
+          "en": "Cooldown 4s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Amber Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Amber Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_alchemists_vial",
+        "name": {
+          "id": "Alchemist's Vial",
+          "en": "Alchemist's Vial"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Utility",
+          "en": "Utility"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": 7781565,
+        "icon": "/wiki/assets/items/trinkets/trinket_alchemists_vial.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Pulihkan +2.0 HP instan setiap kali meminum Potion",
+          "en": "Restores +2.0 HP instantly whenever drinking a potion"
+        },
+        "trigger": {
+          "id": "Saat Minum Potion",
+          "en": "On Potion Drink"
+        },
+        "cooldown": {
+          "id": "Cooldown 10 detik",
+          "en": "Cooldown 10s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Echo Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Echo Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_dolphins_fin",
+        "name": {
+          "id": "Dolphin's Fin",
+          "en": "Dolphin's Fin"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Mobility",
+          "en": "Mobility"
+        },
+        "rarity": "UNCOMMON",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": 7781566,
+        "icon": "/wiki/assets/items/trinkets/trinket_dolphins_fin.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Memberi Dolphin's Grace I & Water Breathing I saat di air",
+          "en": "Grants Dolphin's Grace I & Water Breathing I in water"
+        },
+        "trigger": {
+          "id": "Pasif di Air",
+          "en": "Passive in Water"
+        },
+        "cooldown": {
+          "id": "Refresh setiap 2 detik",
+          "en": "Refreshes every 2s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Wave Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Wave Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_zephyr_anklet",
+        "name": {
+          "id": "Zephyr Anklet",
+          "en": "Zephyr Anklet"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Mobility",
+          "en": "Mobility"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": 7781567,
+        "icon": "/wiki/assets/items/trinkets/trinket_zephyr_anklet.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Membunuh musuh memberi Speed II selama 4 detik",
+          "en": "Slaying a target grants Speed II for 4 seconds"
+        },
+        "trigger": {
+          "id": "Saat Kill Target",
+          "en": "On Kill"
+        },
+        "cooldown": {
+          "id": "Cooldown 6 detik",
+          "en": "Cooldown 6s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Echo Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Echo Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_harvesters_charm",
+        "name": {
+          "id": "Harvester's Charm",
+          "en": "Harvester's Charm"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Farming & Gathering",
+          "en": "Farming & Gathering"
+        },
+        "rarity": "UNCOMMON",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": 7781568,
+        "icon": "/wiki/assets/items/trinkets/trinket_harvesters_charm.png",
+        "pairedId": null,
+        "effect": {
+          "id": "+1 Crop ekstra saat panen matang & 20% peluang +1 Hunger",
+          "en": "+1 extra crop on mature harvest & 20% chance for +1 Hunger"
+        },
+        "trigger": {
+          "id": "Panen Tanaman Matang",
+          "en": "Mature Crop Harvest"
+        },
+        "cooldown": {
+          "id": "Cooldown 2 detik",
+          "en": "Cooldown 2s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Amber Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Amber Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_deepvein_core",
+        "name": {
+          "id": "Deepvein Core",
+          "en": "Deepvein Core"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Farming & Gathering",
+          "en": "Farming & Gathering"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": 7781569,
+        "icon": "/wiki/assets/items/trinkets/trinket_deepvein_core.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Menambang Ore di Y <= 16 memberi Haste I (5s) & +2 XP",
+          "en": "Mining ore at Y <= 16 grants Haste I (5s) & +2 XP"
+        },
+        "trigger": {
+          "id": "Menambang Ore Dalam",
+          "en": "Deep Ore Mining"
+        },
+        "cooldown": {
+          "id": "Cooldown 8 detik",
+          "en": "Cooldown 8s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Lumina Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Lumina Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_abyss_lantern",
+        "name": {
+          "id": "Abyss Lantern",
+          "en": "Abyss Lantern"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Exploration",
+          "en": "Exploration"
+        },
+        "rarity": "UNCOMMON",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": 7781570,
+        "icon": "/wiki/assets/items/trinkets/trinket_abyss_lantern.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Memberi Night Vision otomatis di bawah tanah gelap (Y < 55)",
+          "en": "Automatic Night Vision in dark caves (Y < 55)"
+        },
+        "trigger": {
+          "id": "Pasif di Gua Gelap",
+          "en": "Passive in Dark Caves"
+        },
+        "cooldown": {
+          "id": "Refresh setiap 2 detik",
+          "en": "Refreshes every 2s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Amber Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Amber Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_cartographers_astrolabe",
+        "name": {
+          "id": "Cartographer's Astrolabe",
+          "en": "Cartographer's Astrolabe"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Exploration",
+          "en": "Exploration"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": 7781571,
+        "icon": "/wiki/assets/items/trinkets/trinket_cartographers_astrolabe.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Mengurangi 20% kehilangan hunger saat menjelajah & di kapal",
+          "en": "Reduces hunger drain by 20% while exploring or boating"
+        },
+        "trigger": {
+          "id": "Saat Bergerak",
+          "en": "While Moving"
+        },
+        "cooldown": {
+          "id": "Cooldown 3 detik",
+          "en": "Cooldown 3s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Echo Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Echo Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_heart_of_amber",
+        "name": {
+          "id": "Heart of Amber",
+          "en": "Heart of Amber"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Survival",
+          "en": "Survival"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": 7781572,
+        "icon": "/wiki/assets/items/trinkets/trinket_heart_of_amber.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Regenerasi pasif +1.5 HP setiap 10 detik saat aman",
+          "en": "Passive regeneration of +1.5 HP every 10 seconds when safe"
+        },
+        "trigger": {
+          "id": "Pasif Periodik",
+          "en": "Periodic Passive"
+        },
+        "cooldown": {
+          "id": "Setiap 10 detik",
+          "en": "Every 10s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Lumina Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Lumina Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_phoenix_ember",
+        "name": {
+          "id": "Phoenix Ember",
+          "en": "Phoenix Ember"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Survival",
+          "en": "Survival"
+        },
+        "rarity": "LEGENDARY",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": 7781573,
+        "icon": "/wiki/assets/items/trinkets/trinket_phoenix_ember.png",
+        "pairedId": null,
+        "effect": {
+          "id": "Selamatkan nyawa dari serangan fatal (ke 6 HP + Regen II & Fire Res)",
+          "en": "Saves you from fatal damage (set to 6 HP + Regen II & Fire Res)"
+        },
+        "trigger": {
+          "id": "Saat Damage Fatal",
+          "en": "On Fatal Damage"
+        },
+        "cooldown": {
+          "id": "Cooldown 300 detik",
+          "en": "Cooldown 300s"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Destiny Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Destiny Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_vault_hunters_sigil",
+        "name": {
+          "id": "Vault Hunter's Sigil",
+          "en": "Vault Hunter's Sigil"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Dungeon & Boss",
+          "en": "Dungeon & Boss"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": 7781574,
+        "icon": "/wiki/assets/items/trinkets/trinket_vault_hunters_sigil.png",
+        "pairedId": null,
+        "effect": {
+          "id": "+15% Damage ke mob Dungeon & -10% Damage proyektil mereka",
+          "en": "+15% Damage vs dungeon mobs & -10% damage from their projectiles"
+        },
+        "trigger": {
+          "id": "Lawan Mob Dungeon",
+          "en": "Vs Dungeon Mobs"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Amber Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Amber Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_leviathan_crown",
+        "name": {
+          "id": "Leviathan Crown",
+          "en": "Leviathan Crown"
+        },
+        "group": "amorfati_custom",
+        "jewelryType": "relic",
+        "category": {
+          "id": "Dungeon & Boss",
+          "en": "Dungeon & Boss"
+        },
+        "rarity": "LEGENDARY",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": 7781575,
+        "icon": "/wiki/assets/items/trinkets/trinket_leviathan_crown.png",
+        "pairedId": null,
+        "effect": {
+          "id": "+18% Damage ke Boss (Dragon/Wither/Warden/Named) & -12% hit Boss",
+          "en": "+18% Damage vs bosses & -12% incoming boss damage"
+        },
+        "trigger": {
+          "id": "Lawan Boss",
+          "en": "Vs Bosses"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "AMORFATI Custom Trinket (Destiny Crate). Eksklusif Gacha & drop boss tertentu.",
+          "en": "AMORFATI Custom Trinket (Destiny Crate). Exclusive to Gacha & select boss drops."
+        }
+      },
+      {
+        "id": "trinket_amulet_of_vitality",
+        "name": {
+          "id": "Amulet of Vitality",
+          "en": "Amulet of Vitality"
+        },
+        "group": "official_base",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_vigor.png",
+        "pairedId": "trinket_necklace_erinle",
+        "effect": {
+          "id": "+4.0 Max HP (2 Hati)",
+          "en": "+4.0 Max HP (2 Hearts)"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Amber Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Amber Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_erinle",
+        "name": {
+          "id": "Erinle",
+          "en": "Erinle"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_erinle.png",
+        "pairedId": "trinket_necklace_vigor",
+        "effect": {
+          "id": "+12.0 Max HP (6 Hati)",
+          "en": "+12.0 Max HP (6 Hearts)"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Destiny Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_amulet_of_the_avenger",
+        "name": {
+          "id": "Amulet of the Avenger",
+          "en": "Amulet of the Avenger"
+        },
+        "group": "official_base",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_avenger.png",
+        "pairedId": "trinket_necklace_kratos",
+        "effect": {
+          "id": "+10% Melee Damage",
+          "en": "+10% Melee Damage"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Echo Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Echo Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_kratos",
+        "name": {
+          "id": "Kratos",
+          "en": "Kratos"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_kratos.png",
+        "pairedId": "trinket_necklace_avenger",
+        "effect": {
+          "id": "+30% Melee Damage",
+          "en": "+30% Melee Damage"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Destiny Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_amulet_of_mania",
+        "name": {
+          "id": "Amulet of Mania",
+          "en": "Amulet of Mania"
+        },
+        "group": "official_base",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Necklace",
+          "en": "Necklace"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_mania.png",
+        "pairedId": "trinket_necklace_furyforged",
+        "effect": {
+          "id": "+20% All Damage, +35% Damage Diterima (risiko tinggi)",
+          "en": "+20% All Damage, +35% Damage Taken (high risk)"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Echo Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Echo Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_fury",
+        "name": {
+          "id": "Fury (Furyforged)",
+          "en": "Fury (Furyforged)"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "LEGENDARY",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_furyforged.png",
+        "pairedId": "trinket_necklace_mania",
+        "effect": {
+          "id": "+60% All Damage, +100% Damage Diterima",
+          "en": "+60% All Damage, +100% Damage Taken"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Destiny Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_fury_alt",
+        "name": {
+          "id": "Necklace of Fury (Alt Sprite)",
+          "en": "Necklace of Fury (Alt Sprite)"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Necklace",
+          "en": "Necklace"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "OFFICIAL_CATALOG_UNLISTED",
+        "crate": "—",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_fury.png",
+        "pairedId": "trinket_necklace_mania",
+        "effect": {
+          "id": "Varian ikon alternatif resmi ValhallaTrinkets (item aktif: Fury / Furyforged)",
+          "en": "Alternate official ValhallaTrinkets sprite (active item: Fury / Furyforged)"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Ikon alternatif resmi di resource pack; item aktif di server menggunakan sprite Fury (Furyforged).",
+          "en": "Alternate official sprite in resource pack; the live server item uses the Fury (Furyforged) sprite."
+        }
+      },
+      {
+        "id": "trinket_cross_necklace",
+        "name": {
+          "id": "Cross Necklace",
+          "en": "Cross Necklace"
+        },
+        "group": "official_base",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_cross.png",
+        "pairedId": "trinket_necklace_divine_blessing",
+        "effect": {
+          "id": "+4.0 Flat Immunity Frames Bonus",
+          "en": "+4.0 Flat Immunity Frames Bonus"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Wave Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Wave Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_divine_necklace",
+        "name": {
+          "id": "Divine Necklace",
+          "en": "Divine Necklace"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_divine_blessing.png",
+        "pairedId": "trinket_necklace_cross",
+        "effect": {
+          "id": "+12.0 Flat Immunity Frames Bonus",
+          "en": "+12.0 Flat Immunity Frames Bonus"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Destiny Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_amulet_of_adrenaline",
+        "name": {
+          "id": "Amulet of Adrenaline",
+          "en": "Amulet of Adrenaline"
+        },
+        "group": "official_base",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Mobility",
+          "en": "Mobility"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_adrenaline.png",
+        "pairedId": "trinket_necklace_hermes",
+        "effect": {
+          "id": "+10% Movement Speed, +1 Extra Jump, +0.35 Jump Height",
+          "en": "+10% Movement Speed, +1 Extra Jump, +0.35 Jump Height"
+        },
+        "trigger": {
+          "id": "Pasif & Multi-Jump",
+          "en": "Passive & Multi-Jump"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Echo Crate & 18 loot table vanilla + bisa di-upgrade dgn Nether Star. Bedrock memakai Multi-Jump fallback aman.",
+          "en": "Active in Echo Crate & 18 vanilla loot tables + Nether Star upgrade recipe. Bedrock receives safe Multi-Jump fallback."
+        }
+      },
+      {
+        "id": "trinket_hermes",
+        "name": {
+          "id": "Hermes",
+          "en": "Hermes"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Necklace",
+          "en": "Necklace"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_hermes.png",
+        "pairedId": "trinket_necklace_adrenaline",
+        "effect": {
+          "id": "+30% Movement Speed, +3 Extra Jumps, +1.0 Jump Height",
+          "en": "+30% Movement Speed, +3 Extra Jumps, +1.0 Jump Height"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Destiny Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_magic_quiver",
+        "name": {
+          "id": "Magic Quiver",
+          "en": "Magic Quiver"
+        },
+        "group": "official_base",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_magic_quiver.png",
+        "pairedId": "trinket_necklace_artemis",
+        "effect": {
+          "id": "+10% Arrow Velocity, -10% Ammo, +2 Accuracy (fix TrinketAbilityFix)",
+          "en": "+10% Arrow Velocity, -10% Ammo, +2 Accuracy (TrinketAbilityFix)"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Echo Crate & 18 loot table vanilla + bisa di-upgrade dgn Nether Star. ARROW_VELOCITY disinkronkan oleh TrinketAbilityFixModule.",
+          "en": "Active in Echo Crate & 18 vanilla loot tables + Nether Star upgrade recipe. ARROW_VELOCITY bridged by TrinketAbilityFixModule."
+        }
+      },
+      {
+        "id": "trinket_artemis",
+        "name": {
+          "id": "Artemis Quiver",
+          "en": "Artemis Quiver"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "necklace",
+        "category": {
+          "id": "Necklace",
+          "en": "Necklace"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_necklace_artemis.png",
+        "pairedId": "trinket_necklace_magic_quiver",
+        "effect": {
+          "id": "+30% Arrow Velocity, -30% Ammo, +5 Accuracy",
+          "en": "+30% Arrow Velocity, -30% Ammo, +5 Accuracy"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_armored_bracer",
+        "name": {
+          "id": "Armored Bracer",
+          "en": "Armored Bracer"
+        },
+        "group": "official_base",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_armored_bracer.png",
+        "pairedId": "trinket_armband_juggernaut",
+        "effect": {
+          "id": "+5.0 Armor, +10% Knockback Resistance",
+          "en": "+5.0 Armor, +10% Knockback Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Amber Crate & 18 loot table vanilla. Knockback Resistance disinkronkan ke atribut vanilla oleh AmorfatiCore.",
+          "en": "Active in Amber Crate & 18 vanilla loot tables. Knockback Resistance synced to vanilla attributes by AmorfatiCore."
+        }
+      },
+      {
+        "id": "trinket_juggernaut",
+        "name": {
+          "id": "Juggernaut",
+          "en": "Juggernaut"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_juggernaut.png",
+        "pairedId": "trinket_armband_armored_bracer",
+        "effect": {
+          "id": "+15.0 Armor, +40% Knockback Resistance",
+          "en": "+15.0 Armor, +40% Knockback Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate & 18 loot table vanilla. Knockback Resistance disinkronkan ke atribut vanilla oleh AmorfatiCore.",
+          "en": "Active in Destiny Crate & 18 vanilla loot tables. Knockback Resistance synced to vanilla attributes by AmorfatiCore."
+        }
+      },
+      {
+        "id": "trinket_band_of_precision",
+        "name": {
+          "id": "Band of Precision",
+          "en": "Band of Precision"
+        },
+        "group": "official_base",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_precision.png",
+        "pairedId": "trinket_armband_deathbringer",
+        "effect": {
+          "id": "+7% Crit Chance, +15% Crit Damage",
+          "en": "+7% Crit Chance, +15% Crit Damage"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Amber Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Amber Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_deathbringer",
+        "name": {
+          "id": "Deathbringer",
+          "en": "Deathbringer"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_deathbringer.png",
+        "pairedId": "trinket_armband_precision",
+        "effect": {
+          "id": "+15% Crit Chance, +40% Crit Damage",
+          "en": "+15% Crit Chance, +40% Crit Damage"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Destiny Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_band_of_regeneration",
+        "name": {
+          "id": "Band of Regeneration",
+          "en": "Band of Regeneration"
+        },
+        "group": "official_base",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_regeneration.png",
+        "pairedId": "trinket_armband_rebirth",
+        "effect": {
+          "id": "+25% Healing Bonus alami",
+          "en": "+25% natural Healing Bonus"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Wave Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Wave Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_rebirth",
+        "name": {
+          "id": "Rebirth",
+          "en": "Rebirth"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Survival",
+          "en": "Survival"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_rebirth.png",
+        "pairedId": "trinket_armband_regeneration",
+        "effect": {
+          "id": "+75% Healing Bonus",
+          "en": "+75% Healing Bonus"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_adhesive_bandage",
+        "name": {
+          "id": "Adhesive Bandage",
+          "en": "Adhesive Bandage"
+        },
+        "group": "official_base",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "UNCOMMON",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_bandaid.png",
+        "pairedId": "trinket_armband_transfusion",
+        "effect": {
+          "id": "+25% Bleed Resistance",
+          "en": "+25% Bleed Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Wave Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Wave Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_transfusion",
+        "name": {
+          "id": "Transfusion",
+          "en": "Transfusion"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_transfusion.png",
+        "pairedId": "trinket_armband_bandaid",
+        "effect": {
+          "id": "+75% Bleed Resistance",
+          "en": "+75% Bleed Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Echo Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Echo Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_bezoar",
+        "name": {
+          "id": "Bezoar",
+          "en": "Bezoar"
+        },
+        "group": "official_base",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "UNCOMMON",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_bezoar.png",
+        "pairedId": "trinket_armband_purity",
+        "effect": {
+          "id": "+30% Poison Resistance",
+          "en": "+30% Poison Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Wave Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Wave Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_purity",
+        "name": {
+          "id": "Purity",
+          "en": "Purity"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_purity.png",
+        "pairedId": "trinket_armband_bezoar",
+        "effect": {
+          "id": "+90% Poison Resistance",
+          "en": "+90% Poison Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_band_of_force",
+        "name": {
+          "id": "Band of Force",
+          "en": "Band of Force"
+        },
+        "group": "official_base",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_force.png",
+        "pairedId": "trinket_armband_titans_glove",
+        "effect": {
+          "id": "+0.35 Knockback Force",
+          "en": "+0.35 Knockback Force"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Amber Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Amber Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_titans_glove",
+        "name": {
+          "id": "Titan's Glove",
+          "en": "Titan's Glove"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "armband",
+        "category": {
+          "id": "Armband",
+          "en": "Armband"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_armband_titans_glove.png",
+        "pairedId": "trinket_armband_force",
+        "effect": {
+          "id": "+1.0 Knockback Force",
+          "en": "+1.0 Knockback Force"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Echo Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Echo Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_ring_of_reach",
+        "name": {
+          "id": "Ring of Reach",
+          "en": "Ring of Reach"
+        },
+        "group": "official_base",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_reach.png",
+        "pairedId": "trinket_ring_gungnir",
+        "effect": {
+          "id": "+0.5 Attack Reach",
+          "en": "+0.5 Attack Reach"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Amber Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Amber Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_gungnirs_might",
+        "name": {
+          "id": "Gungnir's Might",
+          "en": "Gungnir's Might"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Destiny",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_gungnir.png",
+        "pairedId": "trinket_ring_reach",
+        "effect": {
+          "id": "+1.5 Attack Reach",
+          "en": "+1.5 Attack Reach"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Destiny Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Destiny Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_ring_of_obsidian",
+        "name": {
+          "id": "Ring of Obsidian",
+          "en": "Ring of Obsidian"
+        },
+        "group": "official_base",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_obsidian.png",
+        "pairedId": "trinket_ring_narya",
+        "effect": {
+          "id": "+25% Fire Resistance",
+          "en": "+25% Fire Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Wave Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Wave Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_narya",
+        "name": {
+          "id": "Narya",
+          "en": "Narya"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_narya.png",
+        "pairedId": "trinket_ring_obsidian",
+        "effect": {
+          "id": "+75% Fire Resistance",
+          "en": "+75% Fire Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_ring_of_shattering",
+        "name": {
+          "id": "Ring of Shattering",
+          "en": "Ring of Shattering"
+        },
+        "group": "official_base",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Echo",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_shattering.png",
+        "pairedId": "trinket_ring_paladins_bane",
+        "effect": {
+          "id": "+10% Armor Penetration Fraction",
+          "en": "+10% Armor Penetration Fraction"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Echo Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Echo Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_paladins_bane",
+        "name": {
+          "id": "Paladin's Bane",
+          "en": "Paladin's Bane"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Offensive",
+          "en": "Offensive"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_paladins_bane.png",
+        "pairedId": "trinket_ring_shattering",
+        "effect": {
+          "id": "+30% Armor Penetration Fraction",
+          "en": "+30% Armor Penetration Fraction"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_ring_of_warding",
+        "name": {
+          "id": "Ring of Warding",
+          "en": "Ring of Warding"
+        },
+        "group": "official_base",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Ring",
+          "en": "Ring"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Wave",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_warding.png",
+        "pairedId": "trinket_ring_magnus",
+        "effect": {
+          "id": "+25% Magic Resistance",
+          "en": "+25% Magic Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Wave Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Wave Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_ring_of_magnus",
+        "name": {
+          "id": "Ring of Magnus",
+          "en": "Ring of Magnus"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_magnus.png",
+        "pairedId": "trinket_ring_warding",
+        "effect": {
+          "id": "+75% Magic Resistance",
+          "en": "+75% Magic Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_ring_of_deflection",
+        "name": {
+          "id": "Ring of Deflection",
+          "en": "Ring of Deflection"
+        },
+        "group": "official_base",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Defensive",
+          "en": "Defensive"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_deflection.png",
+        "pairedId": "trinket_ring_athena",
+        "effect": {
+          "id": "+15% Projectile Resistance",
+          "en": "+15% Projectile Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Amber Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Amber Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_athena",
+        "name": {
+          "id": "Ring of Athena",
+          "en": "Ring of Athena"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Ring",
+          "en": "Ring"
+        },
+        "rarity": "EPIC",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_athena.png",
+        "pairedId": "trinket_ring_deflection",
+        "effect": {
+          "id": "+50% Projectile Resistance",
+          "en": "+50% Projectile Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_ring_of_protection",
+        "name": {
+          "id": "Ring of Protection",
+          "en": "Ring of Protection"
+        },
+        "group": "official_base",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Ring",
+          "en": "Ring"
+        },
+        "rarity": "RARE",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Amber",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_protection.png",
+        "pairedId": "trinket_ring_primordial",
+        "effect": {
+          "id": "+7% All Damage Resistance",
+          "en": "+7% All Damage Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Amber Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Amber Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      },
+      {
+        "id": "trinket_primordial_ring",
+        "name": {
+          "id": "Primordial Ring",
+          "en": "Primordial Ring"
+        },
+        "group": "official_upgraded",
+        "jewelryType": "ring",
+        "category": {
+          "id": "Ring",
+          "en": "Ring"
+        },
+        "rarity": "LEGENDARY",
+        "serverStatus": "LIVE_GACHA",
+        "crate": "Lumina",
+        "cmd": null,
+        "icon": "/wiki/assets/items/trinkets/trinket_ring_primordial.png",
+        "pairedId": "trinket_ring_protection",
+        "effect": {
+          "id": "+25% All Damage Resistance",
+          "en": "+25% All Damage Resistance"
+        },
+        "trigger": {
+          "id": "Pasif (Slot Trinket)",
+          "en": "Passive (Trinket Slot)"
+        },
+        "cooldown": {
+          "id": "Selalu Aktif",
+          "en": "Always Active"
+        },
+        "notes": {
+          "id": "Aktif di Lumina Crate, 18 loot table chest/arkeologi vanilla, & mendukung resep upgrade Nether Star (grid_recipes.json).",
+          "en": "Active in Lumina Crate, 18 vanilla chest/archaeology loot tables, & live Nether Star upgrade recipes (grid_recipes.json)."
+        }
+      }
+    ],
+    "upgradePairs": [
+      {
+        "baseName": "Amulet of Vitality",
+        "upgraded": "Erinle",
+        "scaling": "+4 Max HP → +12 Max HP",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Amulet of the Avenger",
+        "upgraded": "Kratos",
+        "scaling": "+10% Melee → +30% Melee DMG",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Amulet of Mania",
+        "upgraded": "Fury (Furyforged)",
+        "scaling": "+20%/+35% → +60%/+100%",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Cross Necklace",
+        "upgraded": "Divine Necklace",
+        "scaling": "+4 Immunity → +12 Immunity",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Amulet of Adrenaline",
+        "upgraded": "Hermes",
+        "scaling": "+10% Spd/+1 Jump → +30%/+3 Jumps",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Magic Quiver",
+        "upgraded": "Artemis Quiver",
+        "scaling": "+10% Vel/-10% Ammo → +30%/-30%",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Armored Bracer",
+        "upgraded": "Juggernaut",
+        "scaling": "+5 Arm/+10% KB → +15 Arm/+40% KB",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Band of Precision",
+        "upgraded": "Deathbringer",
+        "scaling": "+7% Crit/+15% CD → +15%/+40%",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Band of Regeneration",
+        "upgraded": "Rebirth",
+        "scaling": "+25% Heal → +75% Heal Bonus",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Adhesive Bandage",
+        "upgraded": "Transfusion",
+        "scaling": "+25% Bleed Res → +75% Bleed Res",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Bezoar",
+        "upgraded": "Purity",
+        "scaling": "+30% Poison Res → +90% Poison Res",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Band of Force",
+        "upgraded": "Titan's Glove",
+        "scaling": "+0.35 Knockback → +1.0 Knockback",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Ring of Reach",
+        "upgraded": "Gungnir's Might",
+        "scaling": "+0.5 Reach → +1.5 Reach",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Ring of Obsidian",
+        "upgraded": "Narya",
+        "scaling": "+25% Fire Res → +75% Fire Res",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Ring of Shattering",
+        "upgraded": "Paladin's Bane",
+        "scaling": "+10% Pen → +30% Armor Pen",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Ring of Warding",
+        "upgraded": "Ring of Magnus",
+        "scaling": "+25% Magic Res → +75% Magic Res",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Ring of Deflection",
+        "upgraded": "Ring of Athena",
+        "scaling": "+15% Proj Res → +50% Proj Res",
+        "status": "LIVE_GACHA"
+      },
+      {
+        "baseName": "Ring of Protection",
+        "upgraded": "Primordial Ring",
+        "scaling": "+7% All DR → +25% All DR",
+        "status": "LIVE_GACHA"
+      }
+    ],
+    "netherStarRecipe": {
+      "title": {
+        "id": "Resep Upgrade Nether Star (18 Pasang Aktif)",
+        "en": "Nether Star Upgrade Recipe (18 Active Pairs)"
+      },
+      "badge": {
+        "id": "AKTIF LIVE (grid_recipes.json)",
+        "en": "LIVE & ENABLED (grid_recipes.json)"
+      },
+      "note": {
+        "id": "Audit live server memastikan seluruh 18 resep upgrade Nether Star AKTIF (shapeless: true, unlockedForEveryone: true, hiddenFromBook: false): gabungkan 1 Base Trinket + 1 Nether Star di Crafting Table untuk melipatgandakan stat (~3×). Semua 36 trinket resmi + 16 custom juga tersedia di 5 Gacha Crate & 18 loot table vanilla.",
+        "en": "Live server audit confirms all 18 Nether Star upgrade recipes are ENABLED (shapeless: true, unlockedForEveryone: true, hiddenFromBook: false): combine 1 Base Trinket + 1 Nether Star in a Crafting Table to triple stats (~3×). All 36 official + 16 custom trinkets also drop from 5 Gacha Crates & 18 vanilla loot tables."
+      },
+      "resultIcon": "/wiki/assets/items/trinkets/trinket_necklace_kratos.png",
+      "resultLabel": "Kratos (Upgraded)",
+      "recipe": {
+        "id": "vh_trinket_upgrade",
+        "resultId": "TRINKET_UPGRADE",
+        "allowNetherite": false,
+        "grid": [
+          null,
+          null,
+          null,
+          null,
+          {
+            "rawId": "BASE_TRINKET",
+            "label": "Amulet of the Avenger",
+            "amount": 1,
+            "icon": "/wiki/assets/items/trinkets/trinket_necklace_avenger.png",
+            "isCustom": true
+          },
+          {
+            "rawId": "NETHER_STAR",
+            "label": "Nether Star",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/nether_star.png",
+            "isCustom": false
+          },
+          null,
+          null,
+          null
+        ],
+        "totals": [
+          {
+            "id": "BASE_TRINKET",
+            "label": "Amulet of the Avenger",
+            "amount": 1,
+            "icon": "/wiki/assets/items/trinkets/trinket_necklace_avenger.png",
+            "isCustom": true
+          },
+          {
+            "id": "NETHER_STAR",
+            "label": "Nether Star",
+            "amount": 1,
+            "icon": "/wiki/assets/items/vanilla/nether_star.png",
+            "isCustom": false
+          }
+        ],
+        "totalItemCount": 2
+      }
+    },
+    "slotProgression": [
+      {
+        "slot": 4,
+        "permission": "trinkets.slot.4",
+        "cost": "$250,000",
+        "rank": "Archmage I (30,000 pts)",
+        "powerLv": 60,
+        "material": "4× Netherite Ingot",
+        "icon": "/wiki/assets/items/vanilla/netherite_ingot.png",
+        "command": "/trinketslots unlock 4"
+      },
+      {
+        "slot": 5,
+        "permission": "trinkets.slot.5",
+        "cost": "$750,000",
+        "rank": "Master I (100,000 pts)",
+        "powerLv": 120,
+        "material": "8× Echo Shard",
+        "icon": "/wiki/assets/items/vanilla/echo_shard.png",
+        "command": "/trinketslots unlock 5"
+      },
+      {
+        "slot": 6,
+        "permission": "trinkets.slot.6",
+        "cost": "$1,500,000",
+        "rank": "Knight I (275,000 pts)",
+        "powerLv": 200,
+        "material": "2× Heart of the Sea",
+        "icon": "/wiki/assets/items/vanilla/heart_of_the_sea.png",
+        "command": "/trinketslots unlock 6"
+      },
+      {
+        "slot": 7,
+        "permission": "trinkets.slot.7",
+        "cost": "$3,000,000",
+        "rank": "Chief I (650,000 pts)",
+        "powerLv": 300,
+        "material": "2× Nether Star",
+        "icon": "/wiki/assets/items/vanilla/nether_star.png",
+        "command": "/trinketslots unlock 7"
+      }
+    ],
+    "abilityFixes": [
+      {
+        "id": "ARROW_VELOCITY → RANGED_VELOCITY_BONUS bridge sehingga Magic Quiver aktif penuh.",
+        "en": "ARROW_VELOCITY → RANGED_VELOCITY_BONUS bridge so Magic Quiver works fully."
+      },
+      {
+        "id": "GENERIC_KNOCKBACK_RESISTANCE disinkronkan ke atribut vanilla (Armored Bracer / Juggernaut).",
+        "en": "GENERIC_KNOCKBACK_RESISTANCE synced onto vanilla attribute (Armored Bracer / Juggernaut)."
+      },
+      {
+        "id": "Multi-Jump Bedrock fallback (temporary allowFlight) untuk Amulet of Adrenaline tanpa perlu PlayerInputEvent.",
+        "en": "Bedrock Multi-Jump fallback (temporary allowFlight) for Amulet of Adrenaline without PlayerInputEvent."
+      },
+      {
+        "id": "Clamp Max Health aman agar Ras Elf (-4 HP) tidak error saat melepas trinket HP.",
+        "en": "Safe Max Health clamp so Elf (-4 HP) never glitches when unequipping HP trinkets."
+      },
+      {
+        "id": "Floodgate UUID LuckPerms auto-backfill menjaga Slot 4–7 pemain Bedrock tetap aktif.",
+        "en": "Floodgate UUID LuckPerms auto-backfill keeps Bedrock Slots 4–7 permanently unlocked."
+      },
+      {
+        "id": "Anti-dupe click lock + zero-data-loss migrasi (/trinketclaim) & suppress penuh di Arena PvP.",
+        "en": "Anti-dupe click lock + zero-data-loss migration (/trinketclaim) & full suppression inside PvP Arena."
+      }
+    ]
+  },
+  "commands": [
+    {
+      "cmd": "/skills",
+      "role": "Player",
+      "desc": {
+        "id": "Membuka GUI 14 skill tree ValhallaMMO & Ascension nodes.",
+        "en": "Opens the 14 ValhallaMMO skill trees & Ascension nodes GUI."
+      }
+    },
+    {
+      "cmd": "/recipes",
+      "role": "Player",
+      "desc": {
+        "id": "Membuka buku resep crafting, smithing & alchemy ValhallaMMO.",
+        "en": "Opens the ValhallaMMO crafting, smithing & alchemy recipe book."
+      }
+    },
+    {
+      "cmd": "/party",
+      "role": "Player",
+      "desc": {
+        "id": "Membuat/mengelola party untuk berbagi EXP & Party Boss Buff.",
+        "en": "Create/manage a party for shared XP & Party Boss Buffs."
+      }
+    },
+    {
+      "cmd": "/classdisplay",
+      "role": "Player",
+      "desc": {
+        "id": "Memilih grup Class (Combat / Crafting / Gathering) yang tampil di Chat & TAB.",
+        "en": "Select which Class group displays in Chat & TAB."
+      }
+    },
+    {
+      "cmd": "/trinkets",
+      "role": "Player",
+      "desc": {
+        "id": "Membuka menu 7 slot aksesori Trinkets.",
+        "en": "Opens the 7-slot Trinkets accessory menu."
+      }
+    },
+    {
+      "cmd": "/trinketslots",
+      "role": "Player",
+      "desc": {
+        "id": "Melihat status & syarat membuka Slot 4–7.",
+        "en": "Checks status and unlock requirements for Slots 4–7."
+      }
+    },
+    {
+      "cmd": "/trinketslots unlock <4-7>",
+      "role": "Player",
+      "desc": {
+        "id": "Membuka permanen slot trinket tambahan per UUID.",
+        "en": "Permanently unlocks an additional trinket slot per UUID."
+      }
+    },
+    {
+      "cmd": "/trinketclaim",
+      "role": "Player",
+      "desc": {
+        "id": "Mengklaim trinket aman hasil migrasi jika inventory penuh.",
+        "en": "Claims safely migrated trinkets if inventory was full."
+      }
+    },
+    {
+      "cmd": "/trinketcheck [player]",
+      "role": "Admin/Debug",
+      "desc": {
+        "id": "Memeriksa stat trinket aktif, Arrow Velocity, KB Res & Multi-Jump.",
+        "en": "Inspects active trinket stats, Arrow Velocity, KB Res & Multi-Jump."
+      }
+    },
+    {
+      "cmd": "/givetrinket <player> <id>",
+      "role": "Admin",
+      "desc": {
+        "id": "Memberikan trinket uji (izin admin/op saja).",
+        "en": "Gives a trinket item (admin/op only)."
+      }
+    },
+    {
+      "cmd": "/val",
+      "role": "Admin",
+      "desc": {
+        "id": "Perintah utama admin ValhallaMMO (inspect/setup).",
+        "en": "Main ValhallaMMO admin command (inspect/setup)."
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "id": "Mengapa damage & drop terasa kecil di awal permainan?",
+        "en": "Why do damage and drops feel lower early on?"
+      },
+      "a": {
+        "id": "Beberapa skill ValhallaMMO memang dimulai dengan penalti ringan (-15% s.d. -30%) di Lv.0 agar progres terasa bermakna. Setelah Lv.15–60 karaktermu melampaui vanilla dan terus naik sampai Lv.1000.",
+        "en": "Several ValhallaMMO skills intentionally start with mild penalties (-15% to -30%) at Lv.0 so progression matters. Past Lv.15–60 you surpass vanilla and keep scaling to Lv.1000."
+      }
+    },
+    {
+      "q": {
+        "id": "Mengapa Trinket di inventory tidak memberi efek?",
+        "en": "Why does a Trinket in my inventory do nothing?"
+      },
+      "a": {
+        "id": "Trinket wajib dipasang di menu /trinkets (Slot aktif 1–3, atau 4–7 yang sudah di-unlock). Tutup GUI agar cache stat langsung diperbarui.",
+        "en": "Trinkets must be equipped inside /trinkets (active Slots 1–3, or unlocked 4–7). Close the GUI to sync stats immediately."
+      }
+    },
+    {
+      "q": {
+        "id": "Apakah item \"Terrible\" masih bisa muncul?",
+        "en": "Can \"Terrible\" quality items still drop or craft?"
+      },
+      "a": {
+        "id": "Tidak. ValhallaQualityGuardModule menghapus tier Terrible, mengunci floor stat/durability >= 1.0× vanilla, serta menjaga kualitas tinggi saat upgrade ke Netherite.",
+        "en": "No. ValhallaQualityGuardModule removes Terrible tier, clamps stats/durability >= 1.0× vanilla, and preserves high quality on Netherite upgrades."
+      }
+    },
+    {
+      "q": {
+        "id": "Apakah fitur Multi-Jump & Slot 4–7 bekerja di Bedrock?",
+        "en": "Do Multi-Jump and Slots 4–7 work on Bedrock?"
+      },
+      "a": {
+        "id": "Ya! AmorfatiCore menyediakan fallback Multi-Jump khusus Bedrock dan auto-backfill permission LuckPerms via UUID Floodgate.",
+        "en": "Yes! AmorfatiCore provides a Bedrock-specific Multi-Jump fallback and UUID Floodgate LuckPerms auto-backfill."
+      }
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/wiki/assets/valhalla/guides/valhalla-overview-ascension.webp",
+      "title": {
+        "id": "ValhallaMMO LV 1000 Ascension",
+        "en": "ValhallaMMO LV 1000 Ascension"
+      },
+      "caption": {
+        "id": "14 skill aktif & 100 node Ascension terhubung dalam satu pohon progres RPG.",
+        "en": "14 active skills & 100 Ascension nodes linked in one RPG progression tree."
+      }
+    },
+    {
+      "src": "/wiki/assets/valhalla/guides/valhalla-smithing-forging.webp",
+      "title": {
+        "id": "Smithing & Quality Guard",
+        "en": "Smithing & Quality Guard"
+      },
+      "caption": {
+        "id": "Tempa gear Peerless tanpa risiko tier Terrible atau downgrade saat upgrade Netherite.",
+        "en": "Forge Peerless gear without Terrible rolls or downgrades on Netherite upgrades."
+      }
+    },
+    {
+      "src": "/wiki/assets/valhalla/guides/valhalla-custom-weapons.webp",
+      "title": {
+        "id": "6 Kelas Senjata ValhallaMMO",
+        "en": "6 ValhallaMMO Weapon Classes"
+      },
+      "caption": {
+        "id": "Dagger, Rapier, Mace, Warhammer, Greataxe & Spear (Light vs Heavy — resep live).",
+        "en": "Dagger, Rapier, Mace, Warhammer, Greataxe & Spear (Light vs Heavy — live recipes)."
+      }
+    },
+    {
+      "src": "/wiki/assets/valhalla/guides/valhalla-alchemy-cauldron.webp",
+      "title": {
+        "id": "Alchemy & Cauldron Brewing",
+        "en": "Alchemy & Cauldron Brewing"
+      },
+      "caption": {
+        "id": "Kuali mendidih, potion merging & pengambilan manual dari Brewing Stand.",
+        "en": "Boiling cauldrons, potion merging & manual Brewing Stand pickup rule."
+      }
+    },
+    {
+      "src": "/wiki/assets/valhalla/guides/valhalla-enchanting-anvil.webp",
+      "title": {
+        "id": "Enchanting & Over-Limit Anvil",
+        "en": "Enchanting & Over-Limit Anvil"
+      },
+      "caption": {
+        "id": "EnchantingSkill aman di cap 650, AnvilSkill tembus batas vanilla hingga Lv.1000.",
+        "en": "EnchantingSkill safely capped at 650, AnvilSkill pushes beyond vanilla to Lv.1000."
+      }
+    },
+    {
+      "src": "/wiki/assets/valhalla/guides/valhalla-trinkets-7slots.webp",
+      "title": {
+        "id": "ValhallaTrinkets Reliquary (7 Slot)",
+        "en": "ValhallaTrinkets Reliquary (7 Slots)"
+      },
+      "caption": {
+        "id": "53 koleksi aksesori: 16 Custom AMORFATI + 37 Resmi ValhallaTrinkets.",
+        "en": "53 cataloged accessories: 16 AMORFATI Custom + 37 Official ValhallaTrinkets."
+      }
+    }
+  ]
+}

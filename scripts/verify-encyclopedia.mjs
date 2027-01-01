@@ -2,7 +2,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs'
 import { resolve, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
-const VALID_SCOPES = new Set(['all', 'tool-trims', 'items', 'dungeons', 'locales', 'sync'])
+const VALID_SCOPES = new Set(['all', 'tool-trims', 'items', 'dungeons', 'valhalla', 'locales', 'sync'])
 const VALID_AVAILABILITY = new Set(['ACTIVE', 'LOCKED_PREVIEW', 'TEMPORARILY_DISABLED', 'ADMIN_ONLY'])
 const VALID_RECIPE_KINDS = new Set(['crafting_3x3', 'smithing', 'stonecutter', 'altar'])
 const TECHNICAL_MARKER_RE = /(dummy|debug|marker|creative_menu_)/i
@@ -42,6 +42,12 @@ const VUE_FILES_BY_SCOPE = {
   ],
   dungeons: [
     'pages/wiki/dungeons.vue',
+    'components/WikiImageLightbox.vue'
+  ],
+  valhalla: [
+    'pages/wiki/valhalla.vue',
+    'components/CraftingGrid3x3.vue',
+    'components/SmithingRecipeCard.vue',
     'components/WikiImageLightbox.vue'
   ]
 }
@@ -227,7 +233,7 @@ function pickLocaleSubset(flatMap, group) {
   return out
 }
 
-function validateLocales(rootDir, errors, requireAllGroups, groups = ['tt', 'items', 'dungeons', 'wiki.extra']) {
+function validateLocales(rootDir, errors, requireAllGroups, groups = ['tt', 'items', 'dungeons', 'valhalla', 'wiki.extra']) {
   const idPath = resolve(rootDir, 'locales/id.json')
   const enPath = resolve(rootDir, 'locales/en.json')
   const hasId = existsSync(idPath)
@@ -253,7 +259,7 @@ function validateLocales(rootDir, errors, requireAllGroups, groups = ['tt', 'ite
     const idSub = pickLocaleSubset(idFlat, group)
     const enSub = pickLocaleSubset(enFlat, group)
     if (idSub.size === 0 && enSub.size === 0) {
-      if (requireAllGroups && group !== 'wiki.extra') {
+      if (requireAllGroups && group !== 'wiki.extra' && group !== 'valhalla') {
         errors.push(`Missing required locale group "${group}.*" in locales/id.json & locales/en.json`)
       }
       continue
@@ -491,9 +497,72 @@ function validateDungeons(rootDir, errors, dgSlugs, itemIds, requirePage) {
         }
       }
       checkCrossLinks(dg?.crossLinks, `${dgLabel}.crossLinks`, dgSlugs, itemIds, errors)
+      if (dungeons.length >= 56) {
+        if (!dg?.rewards || typeof dg.rewards !== 'object') {
+          errors.push(`Missing rewards object at ${dgLabel}`)
+        } else {
+          for (const reqField of ['tier', 'balance', 'vanillaExp', 'valhallaExp', 'mmr']) {
+            if (!String(dg.rewards[reqField] || '').trim()) {
+              errors.push(`Missing rewards.${reqField} at ${dgLabel}`)
+            }
+          }
+        }
+      }
     }
   }
   checkVueAssetUrlUsage(rootDir, VUE_FILES_BY_SCOPE.dungeons, errors)
+}
+
+function validateValhalla(rootDir, errors, requirePage) {
+  const dbPath = resolve(rootDir, 'data/wiki/valhalla-db.json')
+  if (!existsSync(dbPath)) {
+    if (requirePage && !existsSync(resolve(rootDir, 'pages/wiki/valhalla.vue'))) {
+      return
+    }
+    errors.push('Missing required file: data/wiki/valhalla-db.json')
+    return
+  }
+  const db = readJson(dbPath, 'data/wiki/valhalla-db.json', errors)
+  if (requirePage && !existsSync(resolve(rootDir, 'pages/wiki/valhalla.vue'))) {
+    errors.push('Missing required file: pages/wiki/valhalla.vue')
+  }
+  if (db) {
+    const skills = Array.isArray(db.skills) ? db.skills : []
+    if (skills.length !== 14) {
+      errors.push(`valhalla-db.json skills count must be 14, got ${skills.length}`)
+    }
+    checkUniqueKeys(skills, 'id', 'valhalla-db.json.skills', errors)
+    const powerAsc = skills.find((s) => s.id === 'power')?.ascensionNodes?.length || 0
+    const coreAsc = skills.filter((s) => s.id !== 'power').reduce((sum, s) => sum + (s.ascensionNodes?.length || 0), 0)
+    if (powerAsc !== 35 || coreAsc !== 65) {
+      errors.push(`valhalla-db.json ascension nodes must be 35 Power + 65 Core, got ${powerAsc} + ${coreAsc}`)
+    }
+    const trinkets = Array.isArray(db.trinkets?.catalog) ? db.trinkets.catalog : []
+    if (trinkets.length !== 53) {
+      errors.push(`valhalla-db.json trinkets catalog count must be 53, got ${trinkets.length}`)
+    }
+    checkUniqueKeys(trinkets, 'id', 'valhalla-db.json.trinkets.catalog', errors)
+    const customCount = trinkets.filter((t) => t.group === 'amorfati_custom').length
+    const officialCount = trinkets.filter((t) => t.group !== 'amorfati_custom').length
+    if (customCount !== 16 || officialCount !== 37) {
+      errors.push(`valhalla-db.json trinkets split must be 16 custom + 37 official, got ${customCount} + ${officialCount}`)
+    }
+    const weapons = Array.isArray(db.craftingSystems?.customWeapons) ? db.craftingSystems.customWeapons : []
+    if (weapons.length !== 6) {
+      errors.push(`valhalla-db.json customWeapons count must be 6, got ${weapons.length}`)
+    }
+    const slots = Array.isArray(db.trinkets?.slotProgression) ? db.trinkets.slotProgression : []
+    if (slots.length !== 4) {
+      errors.push(`valhalla-db.json slotProgression count must be 4 (slots 4..7), got ${slots.length}`)
+    }
+    const gallery = Array.isArray(db.gallery) ? db.gallery : []
+    if (gallery.length !== 6) {
+      errors.push(`valhalla-db.json gallery count must be 6, got ${gallery.length}`)
+    }
+    scanAssetFields(rootDir, db, 'valhalla-db.json', errors)
+    checkLocalizedPairs(db, 'valhalla-db.json', errors)
+  }
+  checkVueAssetUrlUsage(rootDir, VUE_FILES_BY_SCOPE.valhalla, errors)
 }
 
 /**
@@ -529,6 +598,9 @@ export function validateEncyclopedia({ rootDir = process.cwd(), scope = 'all' } 
   if (scope === 'all' || scope === 'dungeons') {
     validateDungeons(rootDir, errors, dgSlugs, itemIds, requireAll)
   }
+  if (scope === 'all' || scope === 'valhalla') {
+    validateValhalla(rootDir, errors, requireAll)
+  }
   if (scope === 'all' || scope === 'locales') {
     validateLocales(rootDir, errors, requireAll)
   } else if (scope === 'tool-trims') {
@@ -537,6 +609,8 @@ export function validateEncyclopedia({ rootDir = process.cwd(), scope = 'all' } 
     validateLocales(rootDir, errors, false, ['items'])
   } else if (scope === 'dungeons') {
     validateLocales(rootDir, errors, false, ['dungeons'])
+  } else if (scope === 'valhalla') {
+    validateLocales(rootDir, errors, false, ['valhalla'])
   }
   if (scope === 'all' || scope === 'sync') {
     validateSync(rootDir, errors)

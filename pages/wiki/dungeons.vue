@@ -16,6 +16,7 @@
         <a href="#dungeon-finder" class="btn-slate font-semibold">{{ t('dungeons.jumpFinder') }}</a>
         <a href="#dragon-raid" class="btn-slate font-semibold">{{ t('dungeons.jumpDragon') }}</a>
         <a href="#vault-matrix" class="btn-slate font-semibold">{{ t('dungeons.jumpVaults') }}</a>
+        <a href="#dungeon-rewards" class="btn-slate font-semibold">{{ t('dungeons.jumpRewards') }}</a>
         <a href="#creator-credits" class="btn-slate font-semibold">{{ t('dungeons.jumpCredits') }}</a>
         <a href="#dungeon-catalog" class="btn-amber font-semibold">
           <span>{{ t('dungeons.jumpCatalog') }}</span>
@@ -57,6 +58,163 @@
 
       <!-- Spoiler-Safe Dungeon Finder -->
       <DungeonFinderPanel :dungeons="dungeons" @jump-dungeon="jumpToDungeon" />
+
+      <!-- Complete Dungeon Clear & AG v2 Reward Tables -->
+      <section id="dungeon-rewards" class="scroll-anchor grid grid-cols-1 gap-6 min-w-0">
+        <div class="grid grid-cols-1 gap-1.5 min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="dg-mono-pill is-gold">{{ t('dungeons.rewardEyebrow') }}</span>
+            <span class="dg-mono-pill is-sea">{{ t('dungeons.rewardCountBadge', { count: dungeons.length }) }}</span>
+          </div>
+          <h2 class="dg-sec-heading">{{ t('dungeons.rewardHeading') }}</h2>
+          <p class="dg-sec-lead">{{ t('dungeons.rewardLead') }}</p>
+        </div>
+
+        <!-- Table 1: 5-Tier Dungeon Clear Rewards Summary -->
+        <ChronicleFrame ornate accent-left padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-3 min-w-0">
+          <div class="grid gap-1">
+            <h3 class="dg-sub-heading">{{ t('dungeons.rewardTierTitle') }}</h3>
+            <p class="text-[0.8rem] text-mist m-0">{{ t('dungeons.rewardTierSub') }}</p>
+          </div>
+          <div class="overflow-x-auto dg-table-wrap">
+            <table class="dg-table">
+              <thead>
+                <tr>
+                  <th>{{ t('dungeons.rewardColTier') }}</th>
+                  <th>{{ t('dungeons.rewardColCount') }}</th>
+                  <th>{{ t('dungeons.rewardColBalance') }}</th>
+                  <th>{{ t('dungeons.rewardColVanillaExp') }}</th>
+                  <th>{{ t('dungeons.rewardColValhallaExp') }}</th>
+                  <th>{{ t('dungeons.rewardColMmr') }}</th>
+                  <th>{{ t('dungeons.rewardColKeys') }}</th>
+                  <th>{{ t('dungeons.rewardColCooldown') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="tr in rewardTiers" :key="tr.tier">
+                  <td class="whitespace-nowrap">
+                    <span class="dg-mono-pill" :class="difficultyClass(tr.tier)">{{ difficultyLabel(tr.tier) }}</span>
+                  </td>
+                  <td class="font-mono tabular-nums text-ivory whitespace-nowrap">{{ tr.count }}</td>
+                  <td class="font-mono tabular-nums text-amber-light whitespace-nowrap">{{ tr.balance }}</td>
+                  <td class="font-mono tabular-nums text-tide-mist whitespace-nowrap">{{ tr.vanillaExp }}</td>
+                  <td class="font-mono tabular-nums text-ivory whitespace-nowrap">{{ tr.valhallaExp }}</td>
+                  <td class="font-mono tabular-nums text-mist whitespace-nowrap">{{ tr.mmr }}</td>
+                  <td class="text-[0.78rem] text-ivory min-w-[200px]">{{ loc(tr.crateKeys) }}</td>
+                  <td class="font-mono text-[0.76rem] text-muted whitespace-nowrap">{{ loc(tr.cooldown) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </ChronicleFrame>
+
+        <!-- Table 2: Story Mode & Adventure Guild Buff v2 (Anti-One-Shot) -->
+        <ChronicleFrame ornate padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-3 min-w-0 border-l-[3px] border-l-[#72b8cc]">
+          <div class="grid gap-1">
+            <h3 class="dg-sub-heading">{{ t('dungeons.rewardAgTitle') }}</h3>
+            <p class="text-[0.8rem] text-mist m-0">{{ t('dungeons.rewardAgSub') }}</p>
+          </div>
+          <div class="overflow-x-auto dg-table-wrap">
+            <table class="dg-table is-compact">
+              <thead>
+                <tr>
+                  <th>{{ t('dungeons.rewardAgColTier') }}</th>
+                  <th>{{ t('dungeons.rewardAgColHp') }}</th>
+                  <th>{{ t('dungeons.rewardAgColArmor') }}</th>
+                  <th>{{ t('dungeons.rewardAgColDmg') }}</th>
+                  <th>{{ t('dungeons.rewardAgColCap') }}</th>
+                  <th>{{ t('dungeons.rewardColBalance') }}</th>
+                  <th>{{ t('dungeons.rewardColVanillaExp') }}</th>
+                  <th>{{ t('dungeons.rewardColValhallaExp') }}</th>
+                  <th>{{ t('dungeons.rewardColMmr') }}</th>
+                  <th>{{ t('dungeons.rewardColCooldown') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="ag in agDungeonBuffV2" :key="ag.id">
+                  <td class="font-semibold text-ivory whitespace-nowrap">{{ loc(ag.label) }}</td>
+                  <td class="font-mono tabular-nums text-amber-light whitespace-nowrap">{{ ag.hp }}</td>
+                  <td class="font-mono tabular-nums text-mist whitespace-nowrap">{{ ag.armor }}</td>
+                  <td class="font-mono tabular-nums text-[#fca5a5] whitespace-nowrap">{{ ag.damageMult }}</td>
+                  <td class="font-mono tabular-nums text-tide-mist whitespace-nowrap">{{ loc(ag.antiOneShotCap) }}</td>
+                  <td class="font-mono tabular-nums text-amber-light whitespace-nowrap">{{ ag.balance }}</td>
+                  <td class="font-mono tabular-nums text-ivory whitespace-nowrap">{{ ag.expLevels }}</td>
+                  <td class="font-mono tabular-nums text-ivory whitespace-nowrap">{{ ag.valhallaExp }}</td>
+                  <td class="font-mono tabular-nums text-mist whitespace-nowrap">{{ ag.mmr }}</td>
+                  <td class="font-mono text-muted whitespace-nowrap">{{ loc(ag.cooldown) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </ChronicleFrame>
+
+        <!-- Table 3: Full 56-Dungeon Per-Dungeon Reward Table -->
+        <ChronicleFrame ornate padding-class="p-3.5 sm:p-5 grid grid-cols-1 gap-3 min-w-0">
+          <div class="flex flex-wrap items-end justify-between gap-3">
+            <div class="grid gap-1">
+              <h3 class="dg-sub-heading">{{ t('dungeons.rewardFullTitle', { count: filteredRewardRows.length }) }}</h3>
+              <p class="text-[0.8rem] text-mist m-0">{{ t('dungeons.rewardFullSub') }}</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5" role="group" :aria-label="t('dungeons.rewardFilterAria')">
+              <button
+                v-for="tierKey in ['ALL', 'EARLY', 'MEDIUM', 'HARD', 'EXTREME', 'APEX']"
+                :key="`rw-tier-${tierKey}`"
+                type="button"
+                class="dg-jump-chip"
+                :class="{ 'is-active-tier': selectedRewardTier === tierKey }"
+                @click="selectedRewardTier = tierKey"
+              >
+                {{ tierKey === 'ALL' ? t('dungeons.diffAll') : difficultyLabel(tierKey) }}
+              </button>
+            </div>
+          </div>
+
+          <div class="overflow-x-auto dg-table-wrap max-h-[520px] overflow-y-auto">
+            <table class="dg-table is-compact">
+              <thead class="sticky top-0 z-10 bg-[#0d1118]">
+                <tr>
+                  <th>{{ t('dungeons.rewardColDungeon') }}</th>
+                  <th>{{ t('dungeons.rewardColTier') }}</th>
+                  <th>{{ t('dungeons.rewardColTrigger') }}</th>
+                  <th>{{ t('dungeons.rewardColBalance') }}</th>
+                  <th>{{ t('dungeons.rewardColVanillaExp') }}</th>
+                  <th>{{ t('dungeons.rewardColValhallaExp') }}</th>
+                  <th>{{ t('dungeons.rewardColMmr') }}</th>
+                  <th>{{ t('dungeons.rewardColKeys') }}</th>
+                  <th>{{ t('dungeons.rewardColBonus') }}</th>
+                  <th>{{ t('dungeons.rewardColCooldown') }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr
+                  v-for="dg in filteredRewardRows"
+                  :key="`rw-${dg.slug}`"
+                  class="cursor-pointer hover:bg-[rgba(201,162,75,0.08)]"
+                  @click="jumpToDungeon(dg.slug)"
+                >
+                  <td class="min-w-[180px]">
+                    <div class="font-semibold text-ivory text-[0.78rem]">{{ loc(dg.name) }}</div>
+                    <div class="text-[0.68rem] text-muted">{{ dg.sourcePack }}</div>
+                  </td>
+                  <td class="whitespace-nowrap">
+                    <span class="dg-mono-pill !text-[0.62rem]" :class="difficultyClass(dg.rewards?.tier || dg.difficulty)">
+                      {{ difficultyLabel(dg.rewards?.tier || dg.difficulty) }}
+                    </span>
+                  </td>
+                  <td class="text-[0.74rem] text-mist whitespace-nowrap">{{ loc(dg.rewards?.trigger) }}</td>
+                  <td class="font-mono tabular-nums text-amber-light whitespace-nowrap">{{ dg.rewards?.balance }}</td>
+                  <td class="font-mono tabular-nums text-tide-mist whitespace-nowrap">{{ dg.rewards?.vanillaExp }}</td>
+                  <td class="font-mono tabular-nums text-ivory whitespace-nowrap">{{ dg.rewards?.valhallaExp }}</td>
+                  <td class="font-mono tabular-nums text-mist whitespace-nowrap">{{ dg.rewards?.mmr }}</td>
+                  <td class="text-[0.73rem] text-ivory min-w-[185px]">{{ loc(dg.rewards?.crateKey) }}</td>
+                  <td class="text-[0.73rem] text-mist min-w-[165px]">{{ loc(dg.rewards?.bonusItems) }}</td>
+                  <td class="font-mono text-[0.72rem] text-muted whitespace-nowrap">{{ loc(dg.rewards?.cooldown) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </ChronicleFrame>
+      </section>
 
       <!-- Featured Ender Dragon 5-Stage Apex Raid Spotlight -->
       <section
@@ -758,6 +916,39 @@
                 <p v-else class="text-[0.77rem] text-muted m-0">{{ t('dungeons.cardNoVault') }}</p>
               </div>
 
+              <!-- Per-Dungeon Clear Rewards Grid -->
+              <div v-if="dg.rewards" class="dg-reward-box">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 class="dg-block-title !m-0">{{ t('dungeons.cardRewardsTitle') }}</h4>
+                  <span class="dg-mono-pill !text-[0.62rem]" :class="difficultyClass(dg.rewards.tier)">
+                    {{ difficultyLabel(dg.rewards.tier) }} · {{ loc(dg.rewards.cooldown) }}
+                  </span>
+                </div>
+                <div class="dg-reward-grid">
+                  <div>
+                    <span class="dg-reward-k">{{ t('dungeons.rewardColBalance') }}</span>
+                    <span class="dg-reward-v text-amber-light">{{ dg.rewards.balance }}</span>
+                  </div>
+                  <div>
+                    <span class="dg-reward-k">{{ t('dungeons.rewardColVanillaExp') }}</span>
+                    <span class="dg-reward-v text-tide-mist">{{ dg.rewards.vanillaExp }}</span>
+                  </div>
+                  <div>
+                    <span class="dg-reward-k">{{ t('dungeons.rewardColValhallaExp') }}</span>
+                    <span class="dg-reward-v text-ivory">{{ dg.rewards.valhallaExp }}</span>
+                  </div>
+                  <div>
+                    <span class="dg-reward-k">{{ t('dungeons.rewardColMmr') }}</span>
+                    <span class="dg-reward-v text-mist">{{ dg.rewards.mmr }}</span>
+                  </div>
+                </div>
+                <div class="text-[0.74rem] text-mist leading-relaxed">
+                  <strong class="text-ivory">{{ t('dungeons.rewardColKeys') }}:</strong> {{ loc(dg.rewards.crateKey) }}
+                  <span class="text-muted mx-1.5">·</span>
+                  <strong class="text-ivory">{{ t('dungeons.rewardColTrigger') }}:</strong> {{ loc(dg.rewards.trigger) }}
+                </div>
+              </div>
+
               <!-- Loot Highlights & Cross-Links -->
               <div v-if="dg.vaultAndKeys?.lootHighlights || dg.crossLinks?.length" class="dg-info-block">
                 <h4 class="dg-block-title">{{ t('dungeons.cardLootTitle') }}</h4>
@@ -907,7 +1098,15 @@ const meta = dungeonsDb.meta
 const dragonRaid = dungeonsDb.dragonRaid
 const creatorCredits = dungeonsDb.creatorCredits
 const vaultKeyMatrix = dungeonsDb.vaultKeyMatrix
-const dungeons = dungeonsDb.dungeons as unknown as DungeonEntry[]
+const rewardTiers = (dungeonsDb as any).rewardTiers || []
+const agDungeonBuffV2 = (dungeonsDb as any).agDungeonBuffV2 || []
+const dungeons = dungeonsDb.dungeons as unknown as Array<DungeonEntry & { rewards?: any }>
+
+const selectedRewardTier = ref('ALL')
+const filteredRewardRows = computed(() => {
+  if (selectedRewardTier.value === 'ALL') return dungeons
+  return dungeons.filter((d) => (d.rewards?.tier || d.difficulty) === selectedRewardTier.value)
+})
 
 const dragonEntry = computed(() =>
   dungeons.find((d) => d.slug === 'ender-dragon-raid') || null
@@ -1906,6 +2105,47 @@ onBeforeUnmount(() => {
 .dg-credit-link.is-primary {
   color: #d8b460;
   border-color: rgba(201, 162, 75, 0.45);
+}
+
+.dg-reward-box {
+  background: rgba(9, 12, 17, 0.72);
+  border: 1px solid rgba(201, 162, 75, 0.22);
+  border-radius: 4px;
+  padding: 10px 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.dg-reward-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 10px;
+}
+
+@media (min-width: 640px) {
+  .dg-reward-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.dg-reward-k {
+  display: block;
+  font-size: 0.65rem;
+  color: #a3acba;
+}
+
+.dg-reward-v {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.dg-jump-chip.is-active-tier {
+  border-color: #c9a24b;
+  color: #d8b460;
+  background: rgba(201, 162, 75, 0.14);
 }
 
 .pixelated {

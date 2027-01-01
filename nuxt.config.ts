@@ -69,6 +69,7 @@ export default defineNuxtConfig({
         '/gallery',
         '/admin',
         '/wiki',
+        '/wiki/valhalla',
         '/wiki/datapacks',
         '/wiki/enchantments',
         '/wiki/mobs',
