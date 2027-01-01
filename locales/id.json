@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 37: Ultra Hard, Party Raid Buff, World Border 47k/20k, Custom Armor 3D, Smart AH Broadcast & Cross-Play v4.5.3."
+      "description": "Catatan pembaruan resmi AMORFATI Chronicles // 11 hingga Chronicles // 38: Economy v4, Final Boss 3.000.000 HP, Warden CD 60m, Prioritas Story Mode (/em), Nerf OW/Nether, Party Raid Buff & Border 47k/20k."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -38,7 +38,7 @@
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
-      "description": "Panduan lengkap Custom Mobs (109 spec), Final Boss 1.500.000 HP (The End terkunci), Swarm Zelvadia/Stormrake 1–3 ekor (tiap 1–2 jam), Blue Dragon 350k HP, MMR Chief+ -80%, dan Spawn Rules resmi AMORFATI."
+      "description": "Panduan lengkap Custom Mobs (109 spec), Final Boss 3.000.000 HP (The End terkunci), Swarm Zelvadia/Stormrake 1–3 ekor (600–750 MMR), Blue Dragon 300k HP (150k MMR), Story Mode /em 100%, dan Spawn Rules resmi AMORFATI."
     }
   },
   "nav": {
@@ -116,7 +116,7 @@
     "pillar4DescHtml": "Main bersama antara PC, Android, dan iOS lengkap dengan Voice Chat jarak dekat, ikon Rank 9px kompak, serta asisten AI <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Key • Ender Dragon",
-    "pillar5Desc": "Jelajahi Dungeons & Taverns, hadapi swarm Zelvadia/Stormrake (1–3 ekor), mob Nether 3×, dan Final Boss Ender Dragon 1.500.000 HP (The End masih terkunci).",
+    "pillar5Desc": "Jelajahi Dungeons & Taverns, hadapi swarm Zelvadia/Stormrake (1–3 ekor), mob Nether (1,80× HP / 3,0× DMG), Story Mode /em, dan Final Boss Ender Dragon 3.000.000 HP (The End masih terkunci).",
     "learnMore": "Pelajari",
     "showcaseAria": "Ringkasan Pembaruan dan Fitur",
     "featAlt": "Pemandangan hutan pinus dan menara fantasi AMORFATI di bawah awan senja",
@@ -349,7 +349,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 37 dengan status deploy aktual server.",
+    "lead": "Riwayat pembaruan Chronicles // 11 hingga Chronicles // 38 dengan status deploy aktual server.",
     "filterAria": "Filter kategori pembaruan",
     "catAll": "Semua",
     "catEconomy": "Economy",
@@ -737,7 +737,7 @@
     "eyebrow": "Paper 26.3 · Audit Live Config Terverifikasi · 2027-01-01",
     "titleAccent": "Custom Mobs",
     "titleRest": "Spawn Rules",
-    "heroSub": "Panduan resmi 109 spec mob kustom & boss (Final Boss 1.500.000 HP, The End terkunci), swarm Wyvern 1–3 ekor (CD 1–2 jam), Blue Dragon 350k HP, MMR Chief+ (-80%), dan spawn rules live.",
+    "heroSub": "Panduan resmi 109 spec mob kustom & boss (Final Boss 3.000.000 HP, The End terkunci), swarm Wyvern 1–3 ekor (600–750 MMR), Blue Dragon 300k HP (150k MMR), Story Mode /em 100%, dan spawn rules live.",
     "backWiki": "Kembali ke Wiki",
     "openDp": "Datapack Encyclopedia",
     "expandAll": "Buka Semua",
@@ -1187,7 +1187,7 @@
     "crumbCurrent": "Dungeons & Raids",
     "eyebrow": "Ensiklopedia Struktur & Raid",
     "title": "Dungeons, Vaults & Raids",
-    "heroSub": "Jelajahi 56 struktur dungeon lintas Overworld (Border 47.000), The Nether (Border 20.000, 3×), Hub /ag & 15 Dungeon Instanced EliteMobs, serta pratinjau terkunci The End — lengkap dengan Dungeon Finder mode spoiler, matriks 21 kunci DnT, 99 galeri resmi unik lokal, dan panduan penuh 5-Stage Apex Ender Dragon Raid.",
+    "heroSub": "Jelajahi 56 struktur dungeon lintas Overworld (Border 47.000), The Nether (Border 20.000, 1,80× HP / 3,0× DMG), Hub /ag & 15 Dungeon Instanced EliteMobs, serta pratinjau terkunci The End — lengkap dengan Dungeon Finder mode spoiler, matriks 21 kunci DnT, 99 galeri resmi unik lokal, dan panduan penuh 5-Stage Apex Ender Dragon Raid.",
     "backWiki": "Kembali ke Wiki",
     "jumpFinder": "Dungeon Finder",
     "jumpDragon": "Ender Dragon Raid",
@@ -1201,7 +1201,7 @@
     "kpiPreviews": "Pratinjau Resmi WebP",
     "kpiPreviewsSub": "Tersimpan lokal (tanpa hotlink eksternal)",
     "kpiDragonHp": "Apex Ender Dragon HP",
-    "kpiDragonHpSub": "5 stage berurutan (300K HP/stage)",
+    "kpiDragonHpSub": "5 stage berurutan (600K HP/stage)",
     "statusACTIVE": "AKTIF",
     "statusLOCKED_PREVIEW": "PRATINJAU TERKUNCI",
     "statusTEMPORARILY_DISABLED": "NONAKTIF SEMENTARA",
@@ -1224,14 +1224,14 @@
     "dragonHeading": "The End — Ender Dragon 5-Stage Apex Raid",
     "dragonLead": "Konfigurasi otoritatif langsung dari AmorfatiCore (config.yml, EnderDragonModule, UnifiedBossBarModule, dan PartyBossCombatModule). Dimensi The End masih dikunci sementara via EndDimensionGuardModule.",
     "dragonLockedBanner": "Akses publik The End saat ini TERKUNCI (end-dimension-guard.locked: true). Seluruh angka di bawah adalah pratinjau resmi saat dimensi dibuka.",
-    "dragonStageBarHeading": "Progresi Boss Bar 5-Stage (1.500.000 HP Total)",
+    "dragonStageBarHeading": "Progresi Boss Bar 5-Stage (3.000.000 HP Total)",
     "dragonStageBarSub": "Warna asli transisi bright cyan → azure → indigo → void plum sesuai UnifiedBossBarModule.",
     "dragonStageLabel": "Stage {roman}",
     "dragonStageHp": "{hp}",
     "dragonStageMult": "Pengali: {mult}",
     "dragonStageDmg": "DMG Dasar: {dmg}",
     "dragonStatHp": "Total HP",
-    "dragonStatHpSub": "5 × 300.000 HP/stage",
+    "dragonStatHpSub": "5 × 600.000 HP/stage",
     "dragonStatMinPlayers": "Min. Pemain Raid",
     "dragonStatMinPlayersSub": "Batas penuh party aktif",
     "dragonStatMaxHit": "Cap Hit Masuk (10+)",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "serverVersion": "Paper 26.3",
     "activeDatapacks": 18,
     "contentPacks": 8,
@@ -101,7 +101,7 @@
       "id": {
         "summary": "Perombakan besar-besaran Ancient City bawah tanah dengan tata letak kota kuno lebih luas, jalur rahasia, dan chest loot lebih kaya.",
         "officialFeatures": "Memperluas struktur Ancient City, menambah koridor bertingkat, menara pengawas Deep Dark, dan variasi ruang harta.",
-        "amorfatiChanges": "Warden di dalamnya mengikuti rebalancing AmorfatiCore (10.000–250.000 HP, serangan besar ≤ 84,0, anti double-scaling) serta memberikan MMR AlonsoLeagues.",
+        "amorfatiChanges": "Warden di dalamnya mengikuti rebalance Chronicles // 38 (85.000–120.000 HP, reward $85.000–$110.000, 85.000–105.000 MMR, cooldown 60 menit; clear bonus $20.000–$30.000, +10–15 Lv, +12K–18K Val, +15K–25K MMR, Lumina Key v2 40% / Destiny Key v2 20%).",
         "disabledOrUntested": "Tidak ada fitur datapack yang dinonaktifkan. Kompatibilitas penuh pada setiap ruangan baru belum diuji langsung satu per satu.",
         "sections": {
           "overview": "Bagian dari seri Dungeons and Taverns oleh NovaWostra yang mempermegah Ancient City tanpa mengubah nuansa Deep Dark.",
@@ -121,7 +121,7 @@
       "en": {
         "summary": "Major overhaul of underground Ancient Cities featuring expanded architecture, hidden passages, and richer Deep Dark treasure rooms.",
         "officialFeatures": "Enlarges Ancient City footprints with multi-tiered corridors, Deep Dark towers, and expanded vault-style loot rooms.",
-        "amorfatiChanges": "Wardens spawned here obey AmorfatiCore's WardenWitherBossModule (10,000–250,000 HP, capped heavy damage <= 84.0, no double-scaling) and grant AlonsoLeagues MMR.",
+        "amorfatiChanges": "Wardens spawned here obey Chronicles // 38 rebalancing (85,000–120,000 HP, $85,000–$110,000 balance, 85,000–105,000 MMR, 60m cooldown; clear bonus $20,000–$30,000, +10–15 Lv, +12K–18K Val, +15K–25K MMR, Lumina Key v2 40% / Destiny Key v2 20%).",
         "disabledOrUntested": "No pack features disabled. Individual walkthrough testing of every new room remains pending.",
         "sections": {
           "overview": "Part of NovaWostra's Dungeons and Taverns suite, transforming Ancient Cities while keeping the ominous Deep Dark mood.",
@@ -1011,7 +1011,7 @@
       "id": {
         "summary": "Paket konten resmi EliteMobs + BetterStructures versi 12 yang telah terunduh dan aktif: menambahkan 49 shrine boss dan 56 boss EliteMobs.",
         "officialFeatures": "Menambahkan 49 shrine arena tematik untuk bertarung melawan 56 mini-boss dan boss EliteMobs dengan hadiah khusus.",
-        "amorfatiChanges": "Diaktifkan bersama 6 content pack gratis BetterStructures lain (total 7 pack gratis terpasang fisik & aktif, ~284 skematik / 568 file termasuk Winter Holidays Free; 7 stub premium version: 0 belum diunduh). Sejak Complete Mob Rework Chronicles // 33, boss dikendalikan oleh EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350.000 HP (paritas Blue Dragon, max incoming 1.925), 50 Shrine Miniboss 90.000–135.000 HP (max incoming 500–745, cage-only break), adaptive dmg + cheese immunity. Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b).",
+        "amorfatiChanges": "Diaktifkan bersama 6 content pack gratis BetterStructures lain (total 7 pack gratis terpasang fisik & aktif, ~284 skematik / 568 file termasuk Winter Holidays Free; 7 stub premium version: 0 belum diunduh). Sejak Complete Mob Rework Chronicles // 33, boss dikendalikan oleh EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 300.000 HP (paritas Blue Dragon, max incoming 1.925), 50 Shrine Miniboss 75.000–115.000 HP (max incoming 500–745, cage-only break), adaptive dmg + cheese immunity. Penempatan otomatis memakai EliteShrinePlacementModule (chunk lama ter-generate, >250b dari spawn, buffer exact AABB GriefPrevention 80b, jarak antar-shrine ≥500b). Chronicles // 38: Flagship Shrine 300.000 HP ($360K, 150K MMR), 50 Miniboss 75K–115K HP (95K–135K MMR), serta non-Story clear bonus 0,45×.",
         "disabledOrUntested": "4/4 shrine awal + 60/60 struktur permukaan multi-pack sudah ditempatkan aman di chunk Overworld lama (total 64/64 eligible, 0 overlap terhadap 113 klaim pemain, buffer 80b, >250b dari spawn, 0 jeda TPS). Generasi alami di chunk baru aktif hingga border 47.000.",
         "sections": {
           "overview": "Free Elite Shrines (v12) adalah content pack resmi MagmaGuy (di luar /world/datapacks/) yang menggabungkan BetterStructures dan EliteMobs.",
@@ -1031,7 +1031,7 @@
       "en": {
         "summary": "Official EliteMobs + BetterStructures content pack (v12), now downloaded and active: adds 49 outdoor boss shrine arenas and 56 EliteMobs bosses.",
         "officialFeatures": "Adds 49 handcrafted shrine arenas built for 56 EliteMobs mini-boss and boss fights with exclusive loot.",
-        "amorfatiChanges": "Enabled alongside 6 additional physically installed BetterStructures free content packs (7 free packs active total, ~284 schematics / 568 files including Winter Holidays Free; 7 premium version: 0 stubs not downloaded). Since Chronicles // 33 Complete Mob Rework, bosses are governed by EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 350,000 HP (Ancient Blue Dragon parity, max incoming 1,925), 50 Shrine Minibosses 90,000–135,000 HP (max incoming 500–745, cage-only break), adaptive damage + cheese immunity. Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing).",
+        "amorfatiChanges": "Enabled alongside 6 additional physically installed BetterStructures free content packs (7 free packs active total, ~284 schematics / 568 files including Winter Holidays Free; 7 premium version: 0 stubs not downloaded). Since Chronicles // 33 Complete Mob Rework, bosses are governed by EliteShrineBossModule & MobReworkRegistryModule: Flagship Shrine Boss 300,000 HP (Ancient Blue Dragon parity, max incoming 1,925), 50 Shrine Minibosses 75,000–115,000 HP (max incoming 500–745, cage-only break), adaptive damage + cheese immunity. Automated placement uses EliteShrinePlacementModule (existing generated chunks, >250b from spawn, exact 80b GriefPrevention AABB claim buffer, >=500b shrine spacing). Chronicles // 38: Flagship Shrine 300,000 HP ($360K, 150K MMR), 50 Minibosses 75K–115K HP (95K–135K MMR), plus 0.45x non-Story clear bonus.",
         "disabledOrUntested": "4/4 initial shrines + 60/60 multi-pack surface structures are safely placed in existing Overworld chunks (64/64 eligible total, 0 overlap across 113 claims, 80b buffer, >250b from spawn, zero TPS pauses). Natural generation on new chunks is live up to the 47,000 border.",
         "sections": {
           "overview": "Free Elite Shrines (v12) is an official MagmaGuy content pack (separate from /world/datapacks/) bridging BetterStructures and EliteMobs.",

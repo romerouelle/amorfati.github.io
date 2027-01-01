@@ -38,7 +38,7 @@
           <div class="text-[0.8rem] text-mist">{{ isEn ? 'Verified Boss & Mob Systems' : 'Sistem Boss & Mob Terverifikasi' }}</div>
         </ChronicleFrame>
         <ChronicleFrame ornate padding-class="p-4">
-          <div class="font-display text-[1.45rem] font-semibold text-amber-light">{{ isEn ? '1,500,000' : '1.500.000' }}</div>
+          <div class="font-display text-[1.45rem] font-semibold text-amber-light">{{ isEn ? '3,000,000' : '3.000.000' }}</div>
           <div class="text-[0.8rem] text-mist">{{ isEn ? 'Max Boss HP (Ender Dragon)' : 'HP Boss Tertinggi (Ender Dragon)' }}</div>
         </ChronicleFrame>
         <ChronicleFrame ornate padding-class="p-4">

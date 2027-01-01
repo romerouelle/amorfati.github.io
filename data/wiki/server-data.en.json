@@ -4,9 +4,9 @@
     "subtitle": "The Complete Adventurer's Encyclopedia",
     "brand": "AMORFATI — A Song of Tide and Amber",
     "season": "Season 2",
-    "version": "2.11.0",
-    "chronicle": "Chronicles // 37 Live",
-    "lastUpdated": "2027-01-01",
+    "version": "2.12.0",
+    "chronicle": "Chronicles // 38 Live",
+    "lastUpdated": "2027-01-02",
     "language": "en-US",
     "server": {
       "ip": "amorfati.raznar.net",
@@ -29,12 +29,12 @@
         {
           "id": "minecraft:the_nether",
           "label": "The Nether",
-          "desc": "Realm of fire and Netherite (Incendium Legacy) with naturally spawned mobs buffed to 3x."
+          "desc": "Realm of fire and Netherite (Incendium Legacy) with Chronicles // 38 Nether tuning: 1.80× Base HP (min 36 HP), 3.0× Damage/Ability, 1.20× Speed + Adaptive Target Scaling."
         },
         {
           "id": "minecraft:the_end",
           "label": "The End",
-          "desc": "Final Boss Ender Dragon 1,500,000 HP arena (Dragon Fight State restored + Anti-Vanish Watchdog; access remains STRICTLY LOCKED via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
+          "desc": "Final Boss Ender Dragon 3,000,000 HP (5 stages × 600,000 HP) arena (Dragon Fight State restored + Anti-Vanish Watchdog; access remains STRICTLY LOCKED via EndGuard/DimensionalLock), Stellarity, & Tru.e-Ending."
         }
       ]
     },
@@ -3375,8 +3375,8 @@
       },
       {
         "tag": "Combat & Boss",
-        "title": "Adaptive Mob Difficulty, Nether 3× & Spawner Limit",
-        "body": "Overworld mobs enforce a 20 HP floor and scale smoothly across 5 tiers (Beginner to Top Player capped at 1.50×) based on the active target player (7 indicators, 20s anti-cheese lock). Nether enforces mandatory 3× Base HP/Damage/Ability + 1.2× Speed; End Endermen 40–180 HP; Ender Dragon 1,000,000 HP (never weakened). Spawner Limits stay intact (max 3 ACTIVE per 50-block radius, 20–30m RESTRICTED; replaced spawners 1.0× XP & 0 bonus loot)."
+        "title": "Adaptive Difficulty, OW/Nether Nerf & Story Mode Priority",
+        "body": "Overworld mobs cap at 20–220 HP (Zombie 48, Ravager 220), Nether uses 1.80× base HP (min 36, Brute 210) with 3.0× Damage/Ability & 1.20× speed, End Endermen 40–75 HP, and Ender Dragon stands at 3,000,000 HP (5 × 600K stages, The End locked). Inside /em (Story Mode), hostile grinding is unlimited (100% MMR & XP); outside /em is limited to 15 kills / 15m (25% MMR, 25% Combat XP, 35% Vanilla XP). Spawner radius cap is disabled (relocated spawners remain 1.0× XP & 0 MMR/loot)."
       },
       {
         "tag": "Survival & Risk",
@@ -4015,8 +4015,8 @@
         {
           "type": "callout",
           "tone": "info",
-          "title": "MMR Rate Limit, Chief+ -80% Scaling & ValhallaMMO Lv.1000 Cap",
-          "body": "• AlonsoLeagues MMR Rate Limit: Max 25 hostile/levelled/infernal/normal-elite kills before a 10-minute cooldown (persisted per UUID; Bosses & passives exempt).\n• Chief V+ Reduction: From Chief V (330,000+ pts) through Conqueror, mob-kill MMR is reduced by 80% (× 0.20).\n• Persistent World Borders: Overworld 35,000 & Nether 15,000 (SQLite-backed).\n• Spawners: Unlimited (no radius cap).\n• ValhallaMMO: All 14 skills cap at Lv.1000 with milestone bonuses every 10 levels."
+          "title": "Story Mode (/em) Grind Priority, 15/15m MMR Cap, Chief+ -80% & Lv.1000 Cap",
+          "body": "• Push-to-Story-Mode (/em): Hostile grinding inside /em is UNLIMITED (100% MMR, 100% Valhalla Combat XP, 100% Vanilla XP & 1.0× clear bonuses). Outside /em, non-boss hostiles are capped at 15 kills / 15-minute (900s) cooldown with 25% MMR, 25% Combat Skill XP, and 35% Vanilla XP (non-combat skills stay 100%).\n• Chief V+ Reduction: Starting at Chief V (330,000+ pts) through Conqueror, mob-kill MMR is reduced 80% (× 0.20).\n• Permanent World Border: Overworld 47,000 & Nether 20,000 (SQLite-persisted).\n• Spawners: Unlimited radius (relocated spawners remain 0 MMR / 1.0× XP).\n• ValhallaMMO: All 14 skills cap at LV 1000 with milestones every 10 levels."
         },
         {
           "type": "prose",
@@ -4305,15 +4305,15 @@
         {
           "type": "callout",
           "tone": "info",
-          "title": "40% Sell Ratio & 7× Ores Rebalance (Live MT 15:30 WIB)",
-          "body": "Global /sell base ratio is tuned from 70% down to 40% (migrated cleanly from the 100% baseline with zero compounding). All ores/minerals retain the 7× multiplier with shop ore buying disabled (buy: -1 anti-exploit). /marketinfo, /checksell, /sell, /sellhand, /sellall, /sellgui, and /ah sell Suggested Price are 100% synchronized. /ah sell now offers 3 choices: Suggested Price, Market Price (anti-manipulation sold median), and Custom Price."
+          "title": "Economy v4 Parity Buff (Farming 3.5×, Mob Drops 4.5×, Fishing 6.0×, Ores 40%×7×)",
+          "body": "Economy v4 rebalances /sell income to match mining parity: general base stays 40%, while Farming is buffed 3.5× (1.40 factor), Mob Drops 4.5× (1.80 factor), Fishing 6.0× (2.40 factor), and Ores keep 40% × 7× (buy: -1 disabled). Anti-exploit floor guarantees buy >= 2.50 × sell everywhere. EconomyShopGUI, Essentials worth.yml, /marketinfo, /checksell, /sell, and /ah suggested prices stay 100% synchronized."
         },
         {
           "type": "prose",
           "heading": "Balanced, Player-Driven Economy",
           "paragraphs": [
             "Every newcomer starts with $10,000. Starting Chronicles // 20, the Smart Auction House (/ah) is the primary player marketplace (One Seller, One Stall — merging identical items & unit prices into a single stall with partial buying 1x/8x/16x/32x/64x/All).",
-            "All /sell prices across the server are scaled to 40% of the clean 100% baseline (EconomyShopGUI & Essentials worth.yml; Pasar Relik/AdminShop removed) with 7× ore payouts (buy: -1 anti-exploit). Track 3-in-game-day market shifts via Mas Willy Bersabda (/marketinfo) — hard cap stays 100% — and use /checksell [item] to compare 100% normal, Market Info, and 40% /sell payouts with [▲ UP], [▼ DOWN], or [● STABLE] badges."
+            "Sell pricing follows Economy v4 parity across EconomyShopGUI and Essentials worth.yml (general 40%, Farming 3.5×, Mob Drops 4.5×, Fishing 6.0×, Ores 40% × 7× with buy: -1, anti-exploit buy >= 2.50 × sell). Track 3-day market cycles via /marketinfo (hard cap 100%) and compare payouts cleanly using /checksell [item]."
           ]
         },
         {
@@ -4344,7 +4344,7 @@
         },
         {
           "type": "table",
-          "heading": "Smart Auction House (/ah) & /sell 40% Rebalance",
+          "heading": "Smart Auction House (/ah) & Economy v4 Parity",
           "headers": [
             "Economy Feature",
             "Active Rule",
@@ -4353,8 +4353,8 @@
           "rows": [
             [
               "/sell Payouts",
-              "40% × Normal Price (7× Ores)",
-              "Applies server-wide (EconomyShopGUI, worth.yml; buy: -1 for ores). /essentials:sell & /esell redirect to /sell."
+              "40% Base • Farm 3.5× • Mob 4.5× • Fish 6.0× • Ore 7×",
+              "Synced across EconomyShopGUI & worth.yml (buy: -1 for ores; anti-exploit buy >= 2.50 × sell)."
             ],
             [
               "One Seller, One Stall (/ah)",
@@ -4530,14 +4530,14 @@
       "id": "07-dungeon-boss",
       "num": "07",
       "title": "Dungeon & Boss",
-      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether 3× & 1.5M HP Ender Dragon",
+      "subtitle": "Dungeons and Taverns 21 Custom Keys, Adaptive Mob Difficulty, Nether (1.80× HP / 3.0× DMG) & 3.0M HP Ender Dragon",
       "status": "AVAILABLE",
       "icon": "skull",
       "toc": [
         "16 Boss Exclusive Drops (25% Flat Equal Chance)",
         "Trial Chambers & 21 Custom Vault Keys",
         "Adaptive Mob Difficulty & Nether 3×",
-        "1,500,000 HP Ender Dragon & Endermen",
+        "3,000,000 HP Ender Dragon & Endermen",
         "5-Tier Adaptive Difficulty Table",
         "Boss Preparation Checklist"
       ],
@@ -4545,8 +4545,8 @@
         {
           "type": "callout",
           "tone": "warning",
-          "title": "Chronicles // 35 — Complete Mob Rework, 2-Hour Global Boss CD & 1.5M HP Final Boss",
-          "body": "• Ender Dragon (Final Boss): 1,500,000 HP 5-Stage HP bar (Max In 1,275 | Solo/<10p 640, min-players: 10, max Void Regen 1,750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1.40×/1.70×/2.00×, Magex's Better Ender Dragon RP / custom-model.enabled: false), 500,000 MMR, peerless-immunity: true (exempt-sword-of-godness: false). The End remains STRICTLY LOCKED!\n• Anti-Grind Global World Boss CD: Max 1 natural World Boss spawn every 2 hours (SQLite-persisted across restarts, 30s check interval, 2%–3% roll, max-global: 1 per boss across Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, and Abyssal Warden).\n• Zelvadia (4,500–6,500 HP, 15% roll, 1–3 pack, max 3 global, 1–2h / 90m min CD, 1,000 MMR each, 60s idle despawn) & Stormrake Wyvern (6,000–9,000 HP, 1–3 storm pack, max 3 global, 1–2h / 90m min CD, 1,500 MMR each, 45s post-storm despawn).\n• All-Boss Anti-Despawn & ClearLag Immunity: prevent-boss-despawn: true across all 6 World Bosses, Wither/Warden Apex (setRemoveWhenFarAway(false) + persistent), and all 17 Datapack Bosses (800,000 HP cap, SQLite BossPersistence backup).\n• Special Mob Cooldown & Anti-Stacking (special-spawn-cooldown): InfernalMobs (1.5%, 6% windstep, max 1/80 blocks, 3m cooldown), Natural EliteMobs (3.5%, max 1/72 blocks, 3m cooldown), Mythic RandomSpawns (0 active live), and /ag Training Dummy strictly 1 MMR.\n• Wither Apex Reward Cooldown: 2 hours (120 minutes) per player.\n• Party Boss MMR Share (65% killer / 35% party within 48 blocks) & Custom GUI v4.1.0.\n• Wither Skeleton Skull Drop Rate: 5% flat (Looting 0–5), 7%/9%/11%/13% (Looting 6–9), 15% (Looting 10+)."
+          "title": "Chronicles // 38 — 3.0M HP Dragon, Warden 60m CD, OW/Nether Nerf & Story Mode Priority",
+          "body": "• Ender Dragon (Final Boss): 3,000,000 HP 5-Stage HP bar (5 × 600,000 HP; Max In 1,275 | Solo/<10p 640, min-players: 10, max Void Regen 1,750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1.40×/1.70×/2.00×, Enrage <=40% / 1,200,000 HP, Desperation <=15% / 450,000 HP, Magex's Better Ender Dragon RP / custom-model.enabled: false), $1.5M, +100 Lv, 120K Val, 500,000 MMR, 2× Leg + 2× Destiny Key v2, peerless-immunity: true (exempt-sword-of-godness: false). The End remains STRICTLY LOCKED!\n• Warden 60m CD & 100k-Band Rebalance: Normal/Apex Warden 85K–120K HP ($85K–$110K, 85K–105K MMR, +18 Lv, 60m CD), AbyssalWardenBoss 65K HP ($115K, 115K MMR, 60m CD), ancient-city-overhaul clear $20K–$30K (+10–15 Lv, +12K–18K Val, +15K–25K MMR, Lumina v2 40% / Destiny v2 20%, 60m CD).\n• Overworld/Nether Nerf & Mild Boss Trim: OW max HP 220 (Zombie 48, Ravager 220), Nether 1.80× base HP (min 36, 3.0× DMG/Ability & 1.20× speed; Brute 210), Infernal 1K–10K HP, Natural Elite 150–3.2K HP. Mild -14% to -16% boss HP trim; ALL non-Dragon boss rewards stay strictly below Story Mode Endgame ($400K / <= 155K MMR) and 46 non-Story dungeons apply 0.45× clear bonuses.\n• Strict v2 Gacha Keys & /em Auto-Cleanup: All boss, dungeon clear, and vote keys use *_v2 IDs; /em Quest BossBars & Scoreboards auto-clear upon leaving /em."
         },
         {
           "type": "table",
@@ -4668,29 +4668,29 @@
         {
           "type": "callout",
           "tone": "amber",
-          "title": "Adaptive Mob Difficulty & Nether 3× Threat System",
-          "body": "Mobs now track the actual targeted player instead of static server-wide stats. Minimum mob HP floor is 20 HP, scaling smoothly across 7 indicators: Top Balance (12%), Top Skill (18%), Top Rank (18%), Equipment (18%), Active Combat Enchants (14%, utility = 0), Working Trinkets (10%), and Combat Progression (10%) into 5 tiers capped at Top Player 1.50×. Includes a 3s stability cooldown and 20s / 32-block anti-cheese lock. Inside The Nether, all hostiles enforce mandatory 3× Base HP, 3× Base Damage, 3× Base Ability, and 1.2× Speed plus target-player scaling through one unified pipeline."
+          "title": "Adaptive Mob Difficulty, OW/Nether HP Nerf & Nether 3× DMG",
+          "body": "Mobs follow the targeted player across 7 indicators (Top Balance 12%, Top Skill 18%, Top Rank 18%, Equipment 18%, Active Combat Enchants 14%, Working Trinkets 10%, Combat Progression 10%) up to Top Player 1.50×. In Chronicles // 38, Overworld normal mobs cap at 20–220 HP (Zombie 48, Ravager 220, 1.00× speed), Nether enforces 1.80× base HP (min 36, Brute 210) while preserving 3.0× Damage/Ability & 1.20× speed, InfernalMobsPlus runs at 1K–10K HP, and Natural EliteMobs at 150–3.2K HP so Story Mode (/em) stays the core progression hub."
         },
         {
           "type": "callout",
           "tone": "amber",
-          "title": "The End: 1,500,000 HP Ender Dragon & Per-Target Endermen",
-          "body": "Endermen scoped strictly to The End scale per target (40–180 HP, speed locked at 1.00×, 0.90–1.50× damage) so raiders focus on the 1,500,000 HP Ender Dragon 5-Stage HP bar (Max In 1,275 | Solo/<10p 640, min-players: 10, max Void Regen 1,750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1.40×/1.70×/2.00×, <= 40% HP / 600,000 HP Enrage, peerless-immunity: true, exempt-sword-of-godness: false, custom-model.enabled: false Magex's Better Ender Dragon RP, Anti-Vanish Persistence Watchdog)."
+          "title": "The End: 3,000,000 HP Ender Dragon & Per-Target Endermen",
+          "body": "Endermen scoped strictly to The End scale per target (40–75 HP, speed locked at 1.00×) so raiders focus on the 3,000,000 HP Ender Dragon 5-Stage HP bar (5 × 600,000 HP; Max In 1,275 | Solo/<10p 640, min-players: 10, max Void Regen 1,750 HP/s, Stage 1/2: 120/165, Stage 3/4/5: 1.40×/1.70×/2.00×, <= 40% HP / 1,200,000 HP Enrage, <= 15% HP / 450,000 HP Desperation, peerless-immunity: true, exempt-sword-of-godness: false, custom-model.enabled: false). Public access stays STRICTLY LOCKED!"
         },
         {
           "type": "callout",
           "tone": "info",
           "title": "Complete Custom Mobs & Spawn Rules Reference",
-          "body": "Browse the dedicated Custom Mobs & Spawn Rules Encyclopedia at /wiki/mobs for 37 entries covering 109 mob specs: Ancient Blue Dragon (350k), Zelvadia & Stormrake Wyvern (1–3 pack, max 3 global, 1–2h / 90m min CD; Stormrake Mountain Thunderstorm only), 5 MythicMobs World Bosses (30s check, 2%–3%, max 1, 2h CD), 17 Datapack Bosses (800,000 HP cap, ClearLag-immune), 50+ Free Elite Shrines Bosses (Flagship 350k / 50 Minibosses 90k–135k), InfernalMobsPlus (1.5%, max 1/80 blocks, 3m CD), Natural EliteMobs (3.5%, max 1/72 blocks, 3m CD, Training Dummy 1 MMR), LevelledMobs Lv 1–100, persistent anti-despawn Warden (100k–140k) & Wither (250k–320k), and spawner/chunk rules."
+          "body": "Browse /wiki/mobs for 37 verified entries covering 109 mob specs: Ancient Blue Dragon (300k HP, $360K, 150K MMR), Zelvadia (3.8k–5.5k, 600 MMR) & Stormrake Wyvern (5k–7.5k, 750 MMR, 1–3 pack), 5 MythicMobs World Bosses (Tidebreaker 275k, Tempest 205k, Nether Sovereign 170k, Amber Colossus 90k, Abyssal Warden 65k/60m CD), 17 Datapack Bosses (ClearLag-immune, non-Dragon <= 155K MMR), 50+ Free Elite Shrines Bosses (Flagship 300k / 50 Minibosses 75k–115k), and Ender Dragon Apex (3,000,000 HP, 500K MMR, The End locked)."
         },
         {
           "type": "table",
-          "heading": "5-Tier Adaptive Mob Difficulty (Overworld & Nether)",
+          "heading": "5-Tier Adaptive Mob Difficulty (Chronicles // 38 OW/Nether Nerf)",
           "headers": [
             "Player Tier",
             "Profile Score",
-            "Overworld Zombie (Base 20)",
-            "Nether 3× (Base 20)",
+            "OW Zombie (Cap 220)",
+            "Nether 1.80× HP / 3× DMG",
             "Cap & Behavior"
           ],
           "rows": [
@@ -4698,36 +4698,36 @@
               "Beginner",
               "0 – 19.9",
               "20 – 25 HP • 0.85–1.00× Dmg",
-              "60 HP • 3.00× Dmg/Ability",
+              "36 HP • 3.00× Dmg/Ability",
               "Newcomer-friendly; 0 unarmored penalty"
             ],
             [
               "Intermediate",
               "20 – 39.9",
-              "25 – 35 HP • 1.00–1.30× Dmg",
-              "60 – 75 HP • 3.00–3.36×",
+              "25 – 32 HP • 1.00–1.30× Dmg",
+              "36 – 48 HP • 3.00–3.36×",
               "Balanced mid-tier challenge"
             ],
             [
               "Advanced",
               "40 – 64.9",
-              "35 – 50 HP • 1.30–1.70× Dmg",
-              "75 – 99 HP • 3.36–3.75×",
-              "Stronger adaptive threat"
+              "32 – 40 HP • 1.30–1.70× Dmg",
+              "48 – 64 HP • 3.36–3.84×",
+              "1.20× speed in Nether; Story Mode priority"
             ],
             [
               "Elite",
               "65 – 84.9",
-              "50 – 70 HP • 1.70–2.15× Dmg",
-              "99 – 132 HP • 3.75–4.14×",
-              "Infernal traits & stronger mob gear"
+              "40 – 45 HP • 1.70–2.05× Dmg",
+              "64 – 80 HP • 3.84–4.20×",
+              "Non-Story: 25% MMR & 15 kills/15m CD"
             ],
             [
               "Top Player",
               "85 – 100",
-              "70 – 105 HP • 2.15–3.23× (1.50×)",
-              "132 – 198 HP • 4.14–4.50×",
-              "1.50× boost over Elite; Nether > OW always"
+              "48 HP (OW Max 220) • 1.50× cap",
+              "Up to 210 Brute • 90.0 hit cap",
+              "Hard capped; grind /em for 100% unlimited"
             ]
           ],
           "note": "Movement speeds stay locked to true vanilla species bases: Overworld 1.00× (normal), Nether 1.20×, The End Endermen 1.00× (zero ValhallaMMO double-scaling). Normal spawner limits are disabled, while relocated spawners remain excluded (1.0× XP, 0 bonus loot, and 0 MMR)."
@@ -5266,6 +5266,12 @@
         {
           "type": "callout",
           "tone": "success",
+          "title": "Chronicles // 38 — LIVE (Jan 2, 2027)",
+          "body": "• Economy v4 Parity Buff: General /sell remains 40%, while Farming is buffed 3.5× (1.40), Mob Drops 4.5× (1.80), Fishing 6.0× (2.40), and Ores remain 40% × 7× (buy: -1) with anti-exploit buy >= 2.50 × sell synced across EconomyShopGUI & worth.yml.\n• Warden 60m CD & 100k-Band Rebalance: Normal/Apex Warden 85K–120K HP ($85K–$110K, 85K–105K MMR, +18 Lv, 60m CD), AbyssalWardenBoss 65K HP ($115K, 115K MMR, 60m CD), ancient-city-overhaul clear $20K–$30K (Lumina v2 40% / Destiny v2 20%, 60m CD).\n• Final Boss Ender Dragon 3,000,000 HP: Restored to 3.0M HP (5 stages × 600,000 HP; Enrage <=40% / 1.2M, Desperation <=15% / 450K, incoming caps 1,275 / Solo 640 preserved, $1.5M / +100 Lv / 120K Val / 500K MMR / 2× Leg + 2× Destiny Key v2; The End remains LOCKED).\n• Push-to-Story-Mode (/em) Priority: Unlimited hostile grinding inside /em (100% MMR & XP, 1.0× clear bonuses). Outside /em: 15 kills / 15m (900s) CD, 25% MMR, 25% Valhalla Combat XP, 35% Vanilla XP (non-combat 100%), auto-cleanup /em BossBar & Scoreboard, Death-Lock (BUG Mati) fix, and strict *_v2 Gacha Keys.\n• Overworld/Nether Nerf & Mild Boss Trim: OW max HP 220 (Zombie 48, Ravager 220), Nether 1.80× HP (min 36, 3.0× DMG/Ability, 1.20× speed, Brute 210), End Endermen 40–75 HP, Infernal 1K–10K, Natural Elite 150–3.2K. Mild -14% to -16% boss HP trim; ALL non-Dragon boss rewards < Story Mode Endgame ($400K / <= 155K MMR) and 46 non-Story dungeons set to 0.45× clear bonus."
+        },
+        {
+          "type": "callout",
+          "tone": "success",
           "title": "Chronicles // 37 — LIVE (Dec 31, 2026)",
           "body": "• Permanent World Border (+12K / +5K): Overworld expanded 35,000 → 47,000 blocks and Nether 15,000 → 20,000 blocks permanently across restarts.\n• Ultra Hard Difficulty & 4-Hit Normal Mobs: Raised to Ultra Hard mode (1.35× normal damage) with 100% Villager → Zombie Villager conversion for trading halls. Normal mobs calibrate to 4-hit adaptive target scaling while Elite & Infernal mobs remain formidable.\n• All-Boss Party Raid Buff & MMR Share: Every boss grants an active party buff: +15% DMG & +15% Defense (1 party companion) or +30% DMG & +30% Defense (2+ party companions) for all party members, plus shared raid MMR.\n• Custom 3D Armor (AmorfatiArmor v4.4.0) & Bugfix: 9 full armor sets (36 pieces) + 2 standalone relics (Abyss Lantern Goggles & Zephyr Strider Greaves), 6 animated 3-segment capes, /wiki/armors 3D preview & 3×3 recipes, Zephyr Strider Greaves & Trio Dragon Armor design fixes, and Biome.getKeyOrNull NoSuchMethodError fix on InventoryCloseEvent.\n• Smart AH Broadcast & Small Caps: New listings and merged restocks on /ah broadcast globally (5s cooldown, seller omitted), and all server broadcasts/MT notices are unified in Small Caps.\n• Cross-Play & RP (Java v4.5.3 / Bedrock v4.5.2): Geyser 2.13.0-b1359, ViaVersion/ViaBackwards 5.13.3-SNAPSHOT, ResourcePackManager 2.5.0, post-AuthMe /login /pack & /packs delivery fix (Java Yes/Accept & Bedrock auto-delivery), 4 Incendium & .png.mcmeta fixes (46 Lite / 48 Full), and font atlas <= 256 px fix eliminating white [ ] boxes."
         },
@@ -5498,7 +5504,7 @@
             ],
             [
               "The End — Ender Dragon",
-              "1,500,000 HP (5×300k)",
+              "3,000,000 HP (5×600k)",
               "Boss Phase",
               "Max In 1,275 | <10p 640 — never weakened vs Beginner (5-stage HP bar; The End remains LOCKED)."
             ],
@@ -6432,7 +6438,7 @@
       "§6§l12. VOICE CHAT\n§8─────────────\n§1Java PC:\n§0Install the §3Simple Voice Chat §0mod.\nPress §3V §0in-game.\n\n§1Bedrock Mobile/PC:\n§0Use the §3Bedrock Voice Chat §0app.\nAddr: §338.46.204.212:9040\n§8Info: /bvc <subcmd>",
       "§6§l13. HOME & BACK\n§8─────────────\n§1Set Home: §3/sethome <nm>\n§0(Max 5, VIP 15)\n\n§1Teleport Fees:\n§3/home §0: §6$750 §8(VIP $712.5)\n§3/back §0: §6$500 §8(VIP $475)\n§3/spawn §0& §3/warp lobby §0are free!",
       "§6§l14. FARM & FISH\n§8─────────────\n§1Farming:\n§0Overworld crops follow §3SeasonFlow§0 seasons.\n\n§1Fishing & Mining:\n§0Use §2Farmer §0/ §7Miner §0for extra drops!\nRare bait uses Valhalla items.",
-      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Explore §3Dungeons & Taverns §0with 21 unique Vault Keys.\n\n§1End Boss:\n§0The §5Ender Dragon §0has §61,000,000 HP§0 — bring a Party & top gear!",
+      "§6§l15. DUNGEON BOSS\n§8─────────────\n§0Explore §3Dungeons & Taverns §0with 21 unique Vault Keys.\n\n§1End Boss:\n§0The §5Ender Dragon §0has §63,000,000 HP§0 — bring a Party & top gear!",
       "§6§l16. COMMANDS\n§8─────────────\n§3/bal §8- §0Balance\n§3/skills §8- §0Skill Tree\n§3/swords §8- §064 Swords\n§3/codex §8- §0World Journal\n§3/keepinv §8- §0KeepInv\n§3/guide §8- §0Guidebook\n§3@sophy §8- §0Ask Sophy AI",
       "§6§l17. RULES\n§8─────────────\n§41. §0No cheats / X-Ray.\n§42. §0No duping / exploits.\n§43. §0No grief / scamming.\n§44. §0Respect Java & Bedrock players.\n\nReclaim this book anytime: §3/guide",
       "§6§l18. WIKI & LINKS\n§8─────────────\n§0Full encyclopedia & manual Resource Pack ZIPs live on §3AMORFATI Wiki§0.\n\n§1Official Linktree:\n§3linktr.ee/amorfatimc\n\n§1Daily Vote:\n§3minecraft-mp.com/server-s368381"

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.4.0",
-    "updatedAt": "2027-01-01",
+    "version": "1.5.0",
+    "updatedAt": "2027-01-02",
     "serverVersion": "Paper 26.3",
     "totalEntries": 37,
     "categoriesCount": 6,
@@ -19,12 +19,12 @@
       "id": {
         "title": "Whitelist Dimensi & Zona Aman",
         "summary": "Seluruh boss (termasuk Ancient Blue Dragon & 5 MythicMobs World Boss) spawn alami di dunia survival aktif; Lobby & PvP bebas mob.",
-        "details": "ValidWorlds EliteMobs mengaktifkan world (Overworld), world_nether, dan world_the_end (saat ini The End masih dikunci sementara oleh DimensionalLock), sedangkan pvp_arenas dan fishing (Lobby Pelabuhan) disetel nonaktif. Seluruh 6 World Boss (Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden) berbagi Global World Boss Cooldown 2 jam (max-global: 1 per boss) dengan proteksi penuh: jarak >= 250 blok dari spawn world, bebas klaim GriefPrevention, bebas region Spawn/Gacha/Arena, skip pemain AFK, serta prevent-boss-despawn: true (seluruh 6 World Boss, Wither/Warden Apex, dan 17 Boss Datapack kebal despawn tengah pertarungan & ClearLag). Sementara kawanan non-boss Zelvadia & Stormrake Wyvern tetap despawn bersih saat idle 60 detik / 45 detik pasca-badai."
+        "details": "ValidWorlds EliteMobs mengaktifkan world (Overworld), world_nether, dan world_the_end (saat ini The End masih dikunci sementara oleh DimensionalLock), sedangkan pvp_arenas dan fishing (Lobby Pelabuhan) disetel nonaktif. Seluruh 6 World Boss (Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden) berbagi Global World Boss Cooldown 2 jam (max-global: 1 per boss) dengan proteksi penuh: jarak >= 250 blok dari spawn world, bebas klaim GriefPrevention, bebas region Spawn/Gacha/Arena, skip pemain AFK, serta prevent-boss-despawn: true (seluruh 6 World Boss, Wither/Warden Apex (CD reward 60m Warden / 120m Wither), dan 17 Boss Datapack kebal despawn tengah pertarungan & ClearLag). Sementara kawanan non-boss Zelvadia & Stormrake Wyvern tetap despawn bersih saat idle 60 detik / 45 detik pasca-badai."
       },
       "en": {
         "title": "Dimension Whitelist & Safe Zones",
         "summary": "All world bosses (including Ancient Blue Dragon and 5 MythicMobs bosses) spawn naturally in survival worlds; Lobby Harbor and PvP arenas stay mob-free.",
-        "details": "EliteMobs ValidWorlds enables world (Overworld), world_nether, and world_the_end (The End remains temporarily gated behind DimensionalLock), while pvp_arenas and fishing (Harbor Lobby) are disabled. All 6 World Bosses (Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden) share a 2-hour Global World Boss cooldown (max-global: 1 per boss) with strict safeguards: >= 250 blocks from world spawn, outside GriefPrevention claims, outside Spawn/Gacha/Arena regions, AFK players excluded, and prevent-boss-despawn: true (all 6 World Bosses, Wither/Warden Apex, and all 17 Datapack Bosses stay immune to mid-fight despawn & ClearLag). Non-boss Zelvadia & Stormrake Wyvern packs still cleanly despawn 60s idle / 45s post-storm."
+        "details": "EliteMobs ValidWorlds enables world (Overworld), world_nether, and world_the_end (The End remains temporarily gated behind DimensionalLock), while pvp_arenas and fishing (Harbor Lobby) are disabled. All 6 World Bosses (Ancient Blue Dragon, Tidebreaker Leviathan, Tempest Archon, Nether Sovereign, Amber Colossus, Abyssal Warden) share a 2-hour Global World Boss cooldown (max-global: 1 per boss) with strict safeguards: >= 250 blocks from world spawn, outside GriefPrevention claims, outside Spawn/Gacha/Arena regions, AFK players excluded, and prevent-boss-despawn: true (all 6 World Bosses, Wither/Warden Apex (60m Warden / 120m Wither reward CD), and all 17 Datapack Bosses stay immune to mid-fight despawn & ClearLag). Non-boss Zelvadia & Stormrake Wyvern packs still cleanly despawn 60s idle / 45s post-storm."
       }
     },
     {
@@ -56,13 +56,13 @@
       },
       "id": {
         "title": "Batas Kill Per Chunk (MMR & Farm Limiter)",
-        "summary": "Batas 25 hostile mob / cooldown 10 menit per UUID, penalti Chief+ -80% MMR, plus batas chunk anti-grinder.",
-        "details": "AlonsoLeagues menerapkan batas per-player (UUID) maksimal 25 hostile/levelled/infernal/normal-elite mob sebelum cooldown MMR 10 menit (tersimpan persisten; Boss & mob pasif bebas limit, EXP/loot tetap berjalan). Mulai rank Chief V (330.000+ poin) hingga Conqueror, MMR dari kill mob berkurang 80% (× 0,20). Selain itu, batas chunk anti-grinder tetap aktif (soft-cap 20 / hard-cap 40; pasif 8/15; LevelledMobs limiter 15 kematian/5 chunk)."
+        "summary": "Push-to-Story-Mode (/em): luar /em dibatasi 15 hostile mob / CD 15 menit (900d), MMR 25%, Combat XP 25%, Vanilla XP 35%; di dalam /em unlimited 100%.",
+        "details": "AlonsoLeagues menerapkan batas per-player (UUID) maksimal 15 hostile/levelled/infernal/normal-elite mob di luar /em (Story Mode) sebelum cooldown MMR 15 menit (900 detik, tersimpan persisten; Boss & passive bebas limit, loot tetap berjalan). Reward non-Story untuk mob non-boss dikunci 25% MMR, 25% Valhalla Combat Skill XP, dan 35% Vanilla XP (skill non-combat tetap 100%), sementara di dalam dunia /em (Story Mode) grind hostile UNLIMITED dengan 100% MMR & EXP! Mulai rank Chief V (330.000+ poin) hingga Conqueror, MMR dari kill mob berkurang 80% (× 0,20). Batas chunk anti-grinder tetap aktif (soft-cap 20 / hard-cap 40; pasif 8/15; LevelledMobs limiter 15 kematian/5 chunk)."
       },
       "en": {
         "title": "Per-Chunk Kill Limits (MMR & Farm Limiter)",
-        "summary": "Per-UUID 25 hostile-mob / 10-minute MMR cooldown, Chief+ -80% MMR scaling, plus per-chunk farm limits.",
-        "details": "AlonsoLeagues enforces a persistent per-UUID limit of 25 hostile/levelled/infernal/normal-elite kills before a 10-minute MMR cooldown (Bosses and passive mobs are exempt; XP/loot stay active). Starting at Chief V (330,000+ points) through Conqueror, mob-kill MMR is reduced by 80% (× 0.20). Chunk anti-farm limits remain active (soft-cap 20 / hard-cap 40; passive 8/15; LevelledMobs 15-kill limiter)."
+        "summary": "Push-to-Story-Mode (/em): outside /em capped at 15 hostile kills / 15-minute (900s) CD, 25% MMR, 25% Combat XP, 35% Vanilla XP; inside /em unlimited 100%.",
+        "details": "AlonsoLeagues enforces a persistent per-UUID limit of 15 hostile/levelled/infernal/normal-elite kills outside /em (Story Mode) before a 15-minute (900s) MMR cooldown (Bosses and passive mobs are exempt; loot remains active). Non-Story non-boss mobs award 25% MMR, 25% Valhalla Combat Skill XP, and 35% Vanilla XP (non-combat skills stay 100%), whereas inside /em (Story Mode) hostile grinding is UNLIMITED at 100% MMR & XP! Starting at Chief V (330,000+ points) through Conqueror, mob-kill MMR is reduced by 80% (× 0.20). Chunk anti-farm limits remain active (soft-cap 20 / hard-cap 40; passive 8/15; LevelledMobs 15-kill limiter)."
       }
     },
     {
@@ -74,14 +74,14 @@
         "en": "ADAPTIVE ECOSYSTEM"
       },
       "id": {
-        "title": "Skala Target Adaptif & Ancaman Nether 3×",
-        "summary": "Statistik mob menyesuaikan skor pemain yang ditarget (radius 48 blok) tanpa double-scaling antar plugin.",
-        "details": "MobEcosystem membaca skor target (batas puncak Top Player 1,50×, cooldown switch 3 detik, anti-cheese lock 20 detik). Di Overworld mob berskala 20–10.000 HP, kecepatan terkunci 1,00× vanilla, max hit 44,0. Di Nether wajib 3,0× base HP/Damage/Ability (min 60 HP, kecepatan 1,20×, max hit 65,0, dengan cap spesies eksplisit hingga Piglin Brute 5.500 HP). Enderman khusus The End dibatasi 40–180 HP dan kecepatan 1,00×. Pengaman Anti-Numpuk & Jeda Mob Spesial (special-spawn-cooldown) aktif live: InfernalMobs maksimal 1 aktif dalam radius 80 blok dengan jeda 3 menit (180 detik) pasca-spawn & kalah; Natural EliteMobs maksimal 1 aktif dalam radius 72 blok dengan jeda 3 menit (180 detik) pasca-spawn & kalah (mengecualikan boss, shrine, dungeon instanced, dan summon/command)."
+        "title": "Skala Target Adaptif, Nerf OW/Nether & Ancaman 3× DMG",
+        "summary": "HP Overworld & Nether di-nerf -50% s/d -60% agar Story Mode jadi pusat grind, sementara ancaman Nether (3× DMG/Ability, 1,20× speed) tetap terasa.",
+        "details": "MobEcosystem membaca skor target (batas puncak Top Player 1,50×, cooldown switch 3 detik, anti-cheese lock 20 detik). Di Overworld mob normal dibatasi 20–220 HP (Zombie 48, Ravager 220), kecepatan terkunci 1,00× vanilla, max hit 62,0. Di Nether diterapkan 1,80× base HP (min 36 HP) dengan 3,0× Damage/Ability & 1,20× speed (max hit 90,0; cap spesies Piglin Brute 210, Wither Skeleton 175, Hoglin 185, Blaze 120, Piglin 130, Zombified Piglin 150, Magma Cube 105, Ghast 100). Enderman khusus The End dibatasi 40–75 HP dan kecepatan 1,00×. Pengaman Anti-Numpuk & Jeda Mob Spesial (special-spawn-cooldown) aktif live: InfernalMobs maksimal 1 aktif dalam radius 80 blok (CD 3 menit / 180s), Natural EliteMobs maksimal 1 aktif dalam radius 72 blok (CD 3 menit / 180s)."
       },
       "en": {
-        "title": "Adaptive Target Scaling & Nether 3x Threat",
-        "summary": "Mob stats follow the engaged player's progression score (48-block scan) through one unified pipeline without double scaling.",
-        "details": "MobEcosystem evaluates target profiles (Top Player cap 1.50x, 3s retarget cooldown, 20s anti-cheese lock). Overworld mobs span 20–10,000 HP at locked 1.00x vanilla speed (single-hit cap 44.0). Nether enforces 3.0x base HP/Damage/Ability (min 60 HP, 1.20x speed, single-hit cap 65.0, plus explicit species caps up to 5,500 HP Piglin Brute). Endermen inside The End are scoped to 40–180 HP at 1.00x speed. Live Special Mob Anti-Stacking & Cooldown Guard (special-spawn-cooldown) is enabled: InfernalMobs cap at 1 alive within 80 blocks plus a 3-minute (180s) post-spawn and defeat cooldown; Natural EliteMobs cap at 1 alive within 72 blocks plus a 3-minute (180s) post-spawn and defeat cooldown (strictly exempting bosses, shrines, instanced dungeons, and custom/command spawns)."
+        "title": "Adaptive Target Scaling, OW/Nether Nerf & 3x DMG Threat",
+        "summary": "Overworld & Nether HP trimmed -50% to -60% so Story Mode anchors grinding, while Nether keeps 3x DMG/Ability & 1.20x speed.",
+        "details": "MobEcosystem evaluates target profiles (Top Player cap 1.50x, 3s retarget cooldown, 20s anti-cheese lock). Overworld normal mobs cap at 20–220 HP (Zombie 48, Ravager 220) at locked 1.00x vanilla speed (single-hit cap 62.0). Nether uses 1.80x base HP (min 36 HP) while keeping 3.0x Damage/Ability & 1.20x speed (single-hit cap 90.0; explicit caps: Piglin Brute 210, Wither Skeleton 175, Hoglin 185, Blaze 120, Piglin 130, Zombified Piglin 150, Magma Cube 105, Ghast 100). Endermen inside The End are scoped to 40–75 HP at 1.00x speed. Special Mob Anti-Stacking & Cooldown Guard stays active: InfernalMobs max 1 within 80 blocks (180s CD); Natural EliteMobs max 1 within 72 blocks (180s CD)."
       }
     },
     {
@@ -138,26 +138,26 @@
         "id": "Overworld (Es & Laut Dalam)",
         "en": "Overworld (Ice & Deep Ocean)"
       },
-      "hpRange": "350.000 HP",
-      "mmr": "500.000 MMR",
+      "hpRange": "300.000 HP",
+      "mmr": "150.000 MMR",
       "verifiedSource": "AmorfatiCore (LegendaryCreaturesModule) + FMM",
       "id": {
-        "summary": "Boss naga samudra berkaliber penuh (Tier VI Legendary) dengan 350.000 HP (Complete Mob Rework Chronicles // 33) dan model 3D FreeMinecraftModels.",
-        "stats": "Max HP 350.000 • Armor 28 • Toughness 18 • Resistance 44% • Hit masuk cap 1.925 • Melee cap 240 • Ice Breath cap 125 • Leash Arena 45 blok • Anti-Cage 12 blok.",
+        "summary": "Boss naga samudra berkaliber penuh (Tier VI Legendary) dengan 300.000 HP (mild trim Chronicles // 38, sebelumnya 350.000 HP) dan model 3D FreeMinecraftModels.",
+        "stats": "Max HP 300.000 • Armor 28 • Toughness 18 • Resistance 44% • Hit masuk cap 1.925 • Melee cap 240 • Ice Breath cap 125 • Leash Arena 45 blok • Anti-Cage 12 blok.",
         "spawnRules": "Spawn alami SANGAT LANGKA (peluang 2% / blue-dragon-spawn-chance: 0.02 per cek) di 7 bioma asal: Deep Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Frozen Peaks, dan Jagged Peaks (langit terbuka). Dikunci tetap di bioma asalnya (tidak pindah bioma saat mengejar pemain). Cap global 1 ekor (max-global: 1), radius area 200 blok, berbagi cooldown global & per-boss 2 jam (7.200 detik) untuk spawn maupun kekalahan, >= 250 blok dari spawn world, bebas klaim GriefPrevention & region Spawn/Gacha/Arena, serta prevent-boss-despawn: true (kebal despawn & ClearLag saat bertarung).",
         "abilities": "Frostbite, Thunderstrike, Shield Breaker, serta Ice Breath berbentuk cone setiap 12 detik (Slowness II & Freeze ticks) dengan Anti-Cage 12 blok aman klaim.",
-        "dropsAndMmr": "BOSS_OVER_500K: $850.000 + 50 Lv EXP + Legendary Item & Trinket + 500.000 MMR AlonsoLeagues (Party Boss MMR Share 65%/35% radius 48 blok).",
+        "dropsAndMmr": "BOSS_OVER_500K: $360.000 + 28 Lv EXP + 32K Valhalla EXP + Legendary Item & Trinket + 150.000 MMR AlonsoLeagues (Party Boss MMR Share 65%/35% radius 48 blok).",
         "strategy": "Pertahankan pertarungan tetap di dalam bioma asal dan radius 45 blok agar naga tidak kembali ke titik asal. Siapkan perlindungan dingin/potions, Totem, dan formasi /party.",
-        "knownNotes": "Menjadi acuan paritas kekuatan bagi Flagship Shrine Boss (350.000 HP) dan Tidebreaker Leviathan (320.000 HP). Tetap terkunci di bioma asalnya dan dilindungi prevent-boss-despawn: true."
+        "knownNotes": "Menjadi acuan paritas kekuatan bagi Flagship Shrine Boss (300.000 HP) dan Tidebreaker Leviathan (275.000 HP). Tetap terkunci di bioma asalnya dan dilindungi prevent-boss-despawn: true."
       },
       "en": {
-        "summary": "Premier oceanic dragon boss (Tier VI Legendary) at 350,000 HP (Chronicles // 33 Complete Mob Rework) rendered with a custom FreeMinecraftModels 3D model.",
-        "stats": "Max HP 350,000 • Armor 28 • Toughness 18 • Resistance 44% • Incoming hit cap 1,925 • Melee cap 240 • Ice Breath cap 125 • Arena leash 45 blocks • 12-block cage breach.",
+        "summary": "Premier oceanic dragon boss (Tier VI Legendary) at 300,000 HP (Chronicles // 38 mild trim, down from 350,000 HP) rendered with a custom FreeMinecraftModels 3D model.",
+        "stats": "Max HP 300,000 • Armor 28 • Toughness 18 • Resistance 44% • Incoming hit cap 1,925 • Melee cap 240 • Ice Breath cap 125 • Arena leash 45 blocks • 12-block cage breach.",
         "spawnRules": "Rare natural spawn (2% roll / blue-dragon-spawn-chance: 0.02 per check) across 7 native cold/ocean biomes: Deep Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean, Frozen Peaks, and Jagged Peaks under open skies. Strictly tethered to its native biome (will not chase players into other biomes). Global cap 1 (max-global: 1), 200-block area cap, shared global & per-boss 2-hour cooldown (7,200s) on both spawn and defeat, >= 250 blocks from world spawn, outside GriefPrevention claims and protected Spawn/Gacha/Arena regions, and prevent-boss-despawn: true (immune to mid-fight despawn & ClearLag).",
         "abilities": "Frostbite, Thunderstrike, Shield Breaker, plus telegraphed Ice Breath cone on a 12s cooldown (Slowness II & Freeze ticks) and claim-safe 12-block cage breach.",
-        "dropsAndMmr": "BOSS_OVER_500K: $850,000 + 50 Lv XP + Legendary Item & Trinket + 500,000 AlonsoLeagues MMR (65%/35% Party Boss MMR Share within 48 blocks).",
+        "dropsAndMmr": "BOSS_OVER_500K: $360,000 + 28 Lv XP + 32K Valhalla XP + Legendary Item & Trinket + 150,000 AlonsoLeagues MMR (65%/35% Party Boss MMR Share within 48 blocks).",
         "strategy": "Keep the fight inside the native biome and within the 45-block tether radius so the boss stays engaged. Bring healing, Totems, and a coordinated /party.",
-        "knownNotes": "Sets the parity benchmark for Flagship Shrine Boss (350k HP) and Tidebreaker Leviathan (320k HP). Stays tethered inside its native biome and protected by prevent-boss-despawn: true."
+        "knownNotes": "Sets the parity benchmark for Flagship Shrine Boss (300k HP) and Tidebreaker Leviathan (275k HP). Stays tethered inside its native biome and protected by prevent-boss-despawn: true."
       },
       "previewImage": {
         "src": "/wiki/assets/mobs/blue-dragon.webp",
@@ -182,24 +182,24 @@
         "id": "Pegunungan (Badai Petir)",
         "en": "Mountains (Thunderstorm)"
       },
-      "hpRange": "6.000 – 9.000 HP (Swarm 1–3)",
-      "mmr": "1.500 MMR / ekor",
+      "hpRange": "5.000 – 7.500 HP (Swarm 1–3)",
+      "mmr": "750 MMR / ekor",
       "verifiedSource": "AmorfatiCore (LegendaryCreaturesModule) + FMM",
       "id": {
-        "summary": "Wyvern badai petir yang turun dalam kawanan kecil (swarm) 1–3 ekor di pegunungan saat badai guntur aktif (dibatasi live agar nyaman untuk pemain Java & Bedrock).",
-        "stats": "Max HP 6.000–9.000 per ekor (dikunci sebelum CreatureSpawnEvent) • Armor 20 • Toughness 12 • Hitbox size 5 • Leash 54 blok • Non-emissive Ghast carrier.",
+        "summary": "Wyvern badai petir yang turun dalam kawanan kecil (swarm) 1–3 ekor di pegunungan saat badai guntur aktif (dibatasi live agar nyaman untuk Java & Bedrock).",
+        "stats": "Max HP 5.000–7.500 per ekor (dikunci sebelum CreatureSpawnEvent) • Armor 16 • Toughness 10 • Hitbox size 5 • Leash 54 blok • Non-emissive Ghast carrier.",
         "spawnRules": "Spawn alami berbentuk kawanan 1–3 ekor HANYA di 9 bioma pegunungan SAAT BADAI PETIR (Thunderstorm) aktif melewati debounce 15 detik. Cap global 3 ekor (max-stormrake-global: 3), radius area 120 blok, cooldown spawn & kalah 1–2 jam (jeda minimum global & area 5.400 detik / 90 menit). Dikecualikan dari prevent-boss-despawn boss utama: tetap despawn bersih 45 detik setelah badai reda atau 60 detik tanpa pemain.",
         "abilities": "Lightning Strike / Thunderstrike jarak hingga 20 blok (telah dikalibrasi dengan telegraph jelas, nol api/kerusakan claim) dan Electric Shock / Frostbite pada serangan cakar.",
-        "dropsAndMmr": "Memberikan tepat 1.500 MMR AlonsoLeagues per ekor (Priority 0). Mendukung Party Boss MMR Share (65% killer / 35% party dalam 48 blok). Rank Chief V+ menerima penyesuaian -80% MMR.",
+        "dropsAndMmr": "Memberikan tepat 750 MMR AlonsoLeagues per ekor (Priority 0; di bawah grind Story Mode). Mendukung Party Boss MMR Share (65%/35% radius 48 blok). Rank Chief V+ -80% MMR.",
         "strategy": "Perhatikan lingkaran peringatan petir biru muda (1,2 detik) dan atur jarak saat menghadapi kawanan 1–3 ekor di tebing sempit.",
         "knownNotes": "Aman terhadap base pemain (tanpa api/hancur blok). Carrier diganti ke Ghast non-emissive agar bebas siluet Phantom."
       },
       "en": {
-        "summary": "Tempest wyvern descending in tuned packs of 1–3 over mountain biomes during active thunderstorms (balanced live for smooth Java & Bedrock play).",
-        "stats": "Max HP 6,000–9,000 each (stamped before CreatureSpawnEvent) • Armor 20 • Toughness 12 • Hitbox size 5 • Leash 54 blocks • Non-emissive Ghast carrier.",
+        "summary": "Tempest wyvern descending in tuned packs of 1–3 over mountain biomes during active thunderstorms (live-throttled for smooth Java & Bedrock play).",
+        "stats": "Max HP 5,000–7,500 each (stamped before CreatureSpawnEvent) • Armor 16 • Toughness 10 • Hitbox size 5 • Leash 54 blocks • Non-emissive Ghast carrier.",
         "spawnRules": "Natural pack spawn (1–3 per wave) ONLY in the 9 mountain biomes DURING ACTIVE THUNDERSTORMS past a 15s debounce. Global cap 3 (max-stormrake-global: 3), 120-block area cap, 1–2 hour spawn & defeat cooldown (5,400s / 90m global & area floor). Exempt from major-boss prevent-boss-despawn: still cleanly despawns 45s after storms clear or 60s idle.",
         "abilities": "Targeted Thunderstrike up to 20 blocks (telegraphed, zero block/fire/claim damage) plus Electric Shock / Frostbite melee proc.",
-        "dropsAndMmr": "Awards exactly 1,500 AlonsoLeagues MMR per kill (Priority 0). Supports Party Boss MMR Share (65% killer / 35% party within 48 blocks). Chief V+ players receive -80% MMR scaling.",
+        "dropsAndMmr": "Awards exactly 750 AlonsoLeagues MMR per kill (Priority 0; below Story Mode grind). Supports Party Boss MMR Share (65%/35% within 48 blocks). Chief V+ receives -80% MMR scaling.",
         "strategy": "Dodge the 1.2s cyan telegraph ring and keep space when engaging a 1–3 storm pack.",
         "knownNotes": "Base-safe by design. Switched to non-emissive Ghast carrier to eliminate phantom silhouettes."
       },
@@ -226,24 +226,24 @@
         "id": "Pegunungan (Overworld)",
         "en": "Mountains (Overworld)"
       },
-      "hpRange": "4.500 – 6.500 HP (Swarm 1–3)",
-      "mmr": "1.000 MMR / ekor",
+      "hpRange": "3.800 – 5.500 HP (Swarm 1–3)",
+      "mmr": "600 MMR / ekor",
       "verifiedSource": "AmorfatiCore (LegendaryCreaturesModule) + FMM",
       "id": {
-        "summary": "Naga penjaga pegunungan yang menyerang dalam kawanan kecil (swarm) 1–3 ekor di puncak Overworld (dibatasi live agar tidak overspawn).",
-        "stats": "Max HP 4.500–6.500 per ekor (dikunci sebelum CreatureSpawnEvent agar kebal override, fix BUG-006) • Armor 18 • Toughness 10 • Hitbox size 4 • Leash 48 blok • Non-emissive Ghast carrier.",
+        "summary": "Naga penjaga pegunungan yang menyerang dalam kawanan kecil (swarm) 1–3 ekor di puncak Overworld (mild trim Chronicles // 38 & dibatasi live).",
+        "stats": "Max HP 3.800–5.500 per ekor (dikunci sebelum CreatureSpawnEvent, fix BUG-006) • Armor 14 • Toughness 8 • Hitbox size 4 • Leash 48 blok • Non-emissive Ghast carrier.",
         "spawnRules": "Spawn alami berbentuk kawanan (1–3 ekor/pack) dengan peluang 15% (zelvadia-spawn-chance: 0.15) di 9 bioma pegunungan Overworld (Windswept Hills/Gravelly Hills/Forest, Stony/Jagged/Frozen Peaks, Snowy Slopes, Grove, Meadow). Cap global 3 ekor (max-zelvadia-global: 3), radius cap area 120 blok, cooldown spawn & kalah 1–2 jam (jeda minimum global & area 5.400 detik / 90 menit). Dikecualikan dari prevent-boss-despawn boss utama: tetap despawn bersih 60 detik tanpa pemain atau 90 detik AFK.",
         "abilities": "Ambusher & Piercing Strike — serangan cakar udara agresif secara berkelompok di lereng gunung.",
-        "dropsAndMmr": "Memberikan tepat 1.000 MMR AlonsoLeagues per ekor (Priority 0). Mendukung Party Boss MMR Share (65% killer / 35% party dalam 48 blok). Bagi rank Chief V+ berlaku penyesuaian -80% MMR.",
+        "dropsAndMmr": "Memberikan tepat 600 MMR AlonsoLeagues per ekor (Priority 0; di bawah grind Story Mode). Mendukung Party Boss MMR Share (65%/35% radius 48 blok). Rank Chief V+ -80% MMR.",
         "strategy": "Hadapi kawanan 1–3 ekor dengan senjata AoE/Sweeping, Totem, dan formasi /party di medan terbuka.",
         "knownNotes": "BUG-006 (HP & MMR Zelvadia) diperbaiki penuh pada MT 15:30 WIB (27 Des 2026). Carrier Phantom telah diganti Ghast non-emissive agar bebas siluet hijau."
       },
       "en": {
-        "summary": "Mountain guardian wyvern attacking in tuned natural packs of 1–3 across Overworld highlands (live-throttled to prevent overspawning).",
-        "stats": "Max HP 4,500–6,500 each (stamped before CreatureSpawnEvent, BUG-006 fix) • Armor 18 • Toughness 10 • Hitbox size 4 • Leash 48 blocks • Non-emissive Ghast carrier.",
+        "summary": "Mountain guardian wyvern attacking in tuned natural packs of 1–3 across Overworld highlands (Chronicles // 38 mild trim & live-throttled).",
+        "stats": "Max HP 3,800–5,500 each (stamped before CreatureSpawnEvent, BUG-006 fix) • Armor 14 • Toughness 8 • Hitbox size 4 • Leash 48 blocks • Non-emissive Ghast carrier.",
         "spawnRules": "Natural pack spawn (1–3 per pack, 15% roll / zelvadia-spawn-chance: 0.15) inside the 9 Overworld mountain biomes. Global cap 3 (max-zelvadia-global: 3), 120-block area cap, 1–2 hour spawn & defeat cooldown (5,400s / 90m global & area floor). Exempt from major-boss prevent-boss-despawn: still cleanly despawns 60s idle or 90s AFK.",
         "abilities": "Ambusher & Piercing Strike — coordinated aerial claw attacks across steep ridge terrain.",
-        "dropsAndMmr": "Awards exactly 1,000 AlonsoLeagues MMR per kill (Priority 0 override). Supports Party Boss MMR Share (65% killer / 35% party within 48 blocks). Chief V+ players receive the -80% high-rank MMR multiplier.",
+        "dropsAndMmr": "Awards exactly 600 AlonsoLeagues MMR per kill (Priority 0; below Story Mode grind). Supports Party Boss MMR Share (65%/35% within 48 blocks). Chief V+ receives -80% MMR scaling.",
         "strategy": "Bring AoE/Sweeping weapons, Totems, and /party backup when facing a 1–3 mountain pack.",
         "knownNotes": "BUG-006 (Zelvadia HP & MMR mismatch) fixed in MT 15:30 WIB (Dec 27, 2026). Phantom carrier replaced with non-emissive Ghast."
       },
@@ -270,26 +270,26 @@
         "id": "Overworld (Laut Dalam)",
         "en": "Overworld (Deep Ocean)"
       },
-      "hpRange": "320.000 HP",
-      "mmr": "500.000 MMR",
+      "hpRange": "275.000 HP",
+      "mmr": "150.000 MMR",
       "verifiedSource": "MythicMobs (amorfati_bosses.yml) + MythicBossModelBridgeModule",
       "id": {
-        "summary": "Boss MythicMobs samudra dalam (Tier VI Legendary) dengan 320.000 HP dan model 3D amorfati_deepcoil_leviathan.",
-        "stats": "Max HP 320.000 • Base Damage 145 • Armor 28 • Toughness 18 • Resistance 42% • Hit masuk cap 1.760 • Outgoing cap 240 • Hit final 50%–70% HP (Enrage <= 40%: 60%–80%).",
+        "summary": "Boss MythicMobs samudra dalam (Tier VI Legendary) dengan 275.000 HP (mild trim Chronicles // 38) dan model 3D amorfati_deepcoil_leviathan.",
+        "stats": "Max HP 275.000 • Base Damage 145 • Armor 28 • Toughness 18 • Resistance 42% • Hit masuk cap 1.760 • Outgoing cap 240 • Hit final 50%–70% HP (Enrage <= 40%: 60%–80%).",
         "spawnRules": "Spawn alami terkontrol (peluang 2% per cek 30 detik) di permukaan laut terbuka pada bioma Deep Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, dan Deep Frozen Ocean. Cap global 1 ekor (max-global: 1), radius area 180 blok, cooldown spawn & kalah 2 jam (7.200 detik) + berbagi Global World Boss Cooldown 2 jam, >= 250 blok dari spawn world, bebas klaim GriefPrevention & safezone, serta prevent-boss-despawn: true (kebal despawn & ClearLag).",
         "abilities": "Tidal Pull, Frostbite, Shockwave Slam, dan Soul Drain — dikombinasikan dengan AmorfatiAbyssalMaelstrom & RiptideSurge.",
-        "dropsAndMmr": "Drop Table amorfati_leviathan_drops + BOSS_OVER_500K ($800.000, +50 Lv EXP, Leg Item & Trinket). Hadiah: 500.000 MMR (Party Share 65%/35%).",
+        "dropsAndMmr": "Drop Table amorfati_leviathan_drops + BOSS_OVER_500K ($337.000, +28 Lv EXP, 32K Valhalla EXP, Leg Item & Trinket). Hadiah: 150.000 MMR (Party Share 65%/35%).",
         "strategy": "Pertarungan wajib membawa /party, efek tahan air/mobilitas, dan healing karena kombinasi tarikan Maelstrom + Riptide sangat mematikan di fase Enrage <= 40%.",
-        "knownNotes": "Diselaraskan pada Complete Mob Rework Chronicles // 33 tepat di bawah Ancient Blue Dragon (350k HP)."
+        "knownNotes": "Diselaraskan pada Chronicles // 38 tepat di bawah Ancient Blue Dragon (300k HP) dan di bawah reward Story Mode Endgame ($400K / 160K MMR)."
       },
       "en": {
-        "summary": "Deep-sea MythicMobs Leviathan boss (Tier VI Legendary) at 320,000 HP using 3D model amorfati_deepcoil_leviathan.",
-        "stats": "Max HP 320,000 • Base Damage 145 • Armor 28 • Toughness 18 • Resistance 42% • Incoming hit cap 1,760 • Outgoing cap 240 • Calibrated hit 50%–70% HP (<= 40% Enrage: 60%–80%).",
+        "summary": "Deep-sea MythicMobs Leviathan boss (Tier VI Legendary) at 275,000 HP (Chronicles // 38 mild trim) using 3D model amorfati_deepcoil_leviathan.",
+        "stats": "Max HP 275,000 • Base Damage 145 • Armor 28 • Toughness 18 • Resistance 42% • Incoming hit cap 1,760 • Outgoing cap 240 • Calibrated hit 50%–70% HP (<= 40% Enrage: 60%–80%).",
         "spawnRules": "Controlled natural spawn (2% roll per 30s check) on open water surfaces across Deep Ocean, Deep Cold Ocean, Deep Lukewarm Ocean, and Deep Frozen Ocean. Global cap 1 (max-global: 1), 180-block area cap, 2-hour (7,200s) spawn & defeat cooldown + shared 2-hour Global World Boss cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims and safe zones, and prevent-boss-despawn: true (immune to mid-fight despawn & ClearLag).",
         "abilities": "Tidal Pull, Frostbite, Shockwave Slam, and Soul Drain paired with AmorfatiAbyssalMaelstrom & RiptideSurge.",
-        "dropsAndMmr": "Drop table amorfati_leviathan_drops + BOSS_OVER_500K ($800,000, +50 Lv XP, Leg Item & Trinket). Reward: 500,000 MMR (65%/35% Party Share).",
+        "dropsAndMmr": "Drop table amorfati_leviathan_drops + BOSS_OVER_500K ($337,000, +28 Lv XP, 32K Valhalla XP, Leg Item & Trinket). Reward: 150,000 MMR (65%/35% Party Share).",
         "strategy": "Requires a full /party, strong burst sustain, and crowd-control recovery when Maelstrom pulls players under 40% Enrage.",
-        "knownNotes": "Tuned in Chronicles // 33 Complete Mob Rework right below Ancient Blue Dragon (350k HP)."
+        "knownNotes": "Tuned in Chronicles // 38 right below Ancient Blue Dragon (300k HP) and capped under Story Mode Endgame ($400K / 160K MMR)."
       },
       "previewImage": {
         "src": "/wiki/assets/mobs/tidebreaker-leviathan.webp",
@@ -314,24 +314,24 @@
         "id": "Overworld (Puncak & Badai)",
         "en": "Overworld (Peaks & Storms)"
       },
-      "hpRange": "240.000 HP",
-      "mmr": "425.000 MMR",
+      "hpRange": "205.000 HP",
+      "mmr": "135.000 MMR",
       "verifiedSource": "MythicMobs (amorfati_bosses.yml) + MythicBossModelBridgeModule",
       "id": {
-        "summary": "Boss penyihir badai MythicMobs (Tier VI Legendary) ber-HP 240.000 berbalut model 3D amorfati_tempest_magus.",
-        "stats": "Max HP 240.000 • Base Damage 130 • Armor 24 • Toughness 16 • Resistance 38% • Hit masuk cap 1.320 • Outgoing cap 225 • Hit 48%–68% (Enrage 58%–78%).",
+        "summary": "Boss penyihir badai MythicMobs (Tier VI Legendary) ber-HP 205.000 (mild trim Chronicles // 38) berbalut model 3D amorfati_tempest_magus.",
+        "stats": "Max HP 205.000 • Base Damage 130 • Armor 24 • Toughness 16 • Resistance 38% • Hit masuk cap 1.320 • Outgoing cap 225 • Hit 48%–68% (Enrage 58%–78%).",
         "spawnRules": "Spawn alami terkontrol di Jagged Peaks, Frozen Peaks, Stony Peaks, Windswept Hills/Gravelly Hills/Forest, Snowy Slopes, dan Meadow (cek tiap 30 detik): peluang 3% saat hujan/badai (1% saat malam cerah). Cap global 1 ekor (max-global: 1), radius area 180 blok, cooldown spawn & kalah 2 jam (7.200 detik) + berbagi Global World Boss Cooldown 2 jam, >= 250 blok dari spawn world, bebas klaim GriefPrevention, serta prevent-boss-despawn: true (kebal despawn & ClearLag).",
         "abilities": "Thunderstrike (12–16s CD), Shadow Step (9–14s CD), dan Shockwave Slam (9–14s CD) dengan telegraph petir yang jelas.",
-        "dropsAndMmr": "Drop Table amorfati_archon_drops + BOSS_OVER_500K ($667.000, +50 Lv EXP, Leg Item & Trinket). Hadiah: 425.000 MMR (Party Share 65%/35%).",
+        "dropsAndMmr": "Drop Table amorfati_archon_drops + BOSS_OVER_500K ($272.000, +28 Lv EXP, 32K Valhalla EXP, Leg Item & Trinket). Hadiah: 135.000 MMR (Party Share 65%/35%).",
         "strategy": "Jangan berkerumun terlalu rapat agar Chain Lightning tidak menjatuhkan banyak anggota party sekaligus.",
         "knownNotes": "PreventRandomEquipment dan PreventOtherDrops aktif."
       },
       "en": {
-        "summary": "MythicMobs tempest spellcaster boss (Tier VI Legendary) at 240,000 HP rendered via 3D model amorfati_tempest_magus.",
-        "stats": "Max HP 240,000 • Base Damage 130 • Armor 24 • Toughness 16 • Resistance 38% • Incoming hit cap 1,320 • Outgoing cap 225 • Hit 48%–68% (<= 40% Enrage: 58%–78%).",
+        "summary": "MythicMobs tempest spellcaster boss (Tier VI Legendary) at 205,000 HP (Chronicles // 38 mild trim) rendered via 3D model amorfati_tempest_magus.",
+        "stats": "Max HP 205,000 • Base Damage 130 • Armor 24 • Toughness 16 • Resistance 38% • Incoming hit cap 1,320 • Outgoing cap 225 • Hit 48%–68% (<= 40% Enrage: 58%–78%).",
         "spawnRules": "Controlled natural spawn across Jagged Peaks, Frozen Peaks, Stony Peaks, Windswept Hills/Gravelly Hills/Forest, Snowy Slopes, and Meadow (30s check interval): 3% chance during rain/storms (1% on clear nights). Global cap 1 (max-global: 1), 180-block area cap, 2-hour (7,200s) spawn & defeat cooldown + shared 2-hour Global World Boss cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims, and prevent-boss-despawn: true (immune to mid-fight despawn & ClearLag).",
         "abilities": "Thunderstrike (12–16s CD), Shadow Step (9–14s CD), and Shockwave Slam (9–14s CD) with clear storm telegraphs.",
-        "dropsAndMmr": "Drop table amorfati_archon_drops + BOSS_OVER_500K ($667,000, +50 Lv XP, Leg Item & Trinket). Reward: 425,000 MMR (65%/35% Party Share).",
+        "dropsAndMmr": "Drop table amorfati_archon_drops + BOSS_OVER_500K ($272,000, +28 Lv XP, 32K Valhalla XP, Leg Item & Trinket). Reward: 135,000 MMR (65%/35% Party Share).",
         "strategy": "Spread out between vortex cooldowns so Chain Lightning does not hit stacked party members.",
         "knownNotes": "Runs with PreventRandomEquipment and PreventOtherDrops enabled."
       },
@@ -358,24 +358,24 @@
         "id": "The Nether",
         "en": "The Nether"
       },
-      "hpRange": "200.000 HP",
-      "mmr": "375.000 MMR",
+      "hpRange": "170.000 HP",
+      "mmr": "125.000 MMR",
       "verifiedSource": "MythicMobs (amorfati_bosses.yml) + MythicBossModelBridgeModule",
       "id": {
-        "summary": "Penguasa Nether (Tier VI Legendary) ber-HP 200.000 berwujud Piglin Brute berskala besar dengan armor Netherite-Emas.",
-        "stats": "Max HP 200.000 • Base Damage 120 • Armor 26 • Toughness 16 • Resistance 38% • Hit masuk cap 1.100 • Outgoing cap 210 • Hit 48%–66% (Enrage 58%–76%).",
+        "summary": "Penguasa Nether (Tier VI Legendary) ber-HP 170.000 (mild trim Chronicles // 38) berwujud Piglin Brute berskala besar dengan armor Netherite-Emas.",
+        "stats": "Max HP 170.000 • Base Damage 120 • Armor 26 • Toughness 16 • Resistance 38% • Hit masuk cap 1.100 • Outgoing cap 210 • Hit 48%–66% (Enrage 58%–76%).",
         "spawnRules": "Spawn alami terkontrol (peluang 2,5% per cek 30 detik) di world_nether pada bioma Nether Wastes, Crimson Forest, Basalt Deltas, dan Soul Sand Valley di lantai aman Y 32–119 (bukan lava atau atap bedrock Nether). Cap global 1 ekor (max-global: 1), radius area 180 blok, cooldown spawn & kalah 2 jam (7.200 detik) + berbagi Global World Boss Cooldown 2 jam, >= 250 blok dari spawn, bebas klaim GriefPrevention, serta prevent-boss-despawn: true (kebal despawn & ClearLag).",
         "abilities": "Flame Burst (10–14s CD), Shield Breaker (12–16s CD), War Cry (18–22s CD), dan Executioner (9–12s CD).",
-        "dropsAndMmr": "Drop Table amorfati_sovereign_drops + BOSS_OVER_500K ($600.000, +50 Lv EXP, Leg Item & Trinket). Hadiah: 375.000 MMR (Party Share 65%/35%).",
+        "dropsAndMmr": "Drop Table amorfati_sovereign_drops + BOSS_OVER_500K ($240.000, +28 Lv EXP, 32K Valhalla EXP, Leg Item & Trinket). Hadiah: 125.000 MMR (Party Share 65%/35%).",
         "strategy": "Gunakan potion Fire Resistance penuh untuk meredam burn Inferno Cleave serta jaga jarak saat Roar mengaktifkan Strength.",
         "knownNotes": "Sengaja mempertahankan wujud asli Piglin Brute berzirah (tidak memakai model FMM tambahan)."
       },
       "en": {
-        "summary": "Armored Piglin Brute Nether warlord (Tier VI Legendary) at 200,000 HP wielding a Netherite Axe.",
-        "stats": "Max HP 200,000 • Base Damage 120 • Armor 26 • Toughness 16 • Resistance 38% • Incoming hit cap 1,100 • Outgoing cap 210 • Hit 48%–66% (<= 40% Enrage: 58%–76%).",
+        "summary": "Armored Piglin Brute Nether warlord (Tier VI Legendary) at 170,000 HP (Chronicles // 38 mild trim) wielding a Netherite Axe.",
+        "stats": "Max HP 170,000 • Base Damage 120 • Armor 26 • Toughness 16 • Resistance 38% • Incoming hit cap 1,100 • Outgoing cap 210 • Hit 48%–66% (<= 40% Enrage: 58%–76%).",
         "spawnRules": "Controlled natural spawn (2.5% roll per 30s check) inside world_nether across Nether Wastes, Crimson Forest, Basalt Deltas, and Soul Sand Valley on safe solid floors Y 32–119 (never lava or Nether roof). Global cap 1 (max-global: 1), 180-block area cap, 2-hour (7,200s) spawn & defeat cooldown + shared 2-hour Global World Boss cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims, and prevent-boss-despawn: true (immune to mid-fight despawn & ClearLag).",
         "abilities": "Flame Burst (10–14s CD), Shield Breaker (12–16s CD), War Cry (18–22s CD), and Executioner (9–12s CD).",
-        "dropsAndMmr": "Drop table amorfati_sovereign_drops + BOSS_OVER_500K ($600,000, +50 Lv XP, Leg Item & Trinket). Reward: 375,000 MMR (65%/35% Party Share).",
+        "dropsAndMmr": "Drop table amorfati_sovereign_drops + BOSS_OVER_500K ($240,000, +28 Lv XP, 32K Valhalla XP, Leg Item & Trinket). Reward: 125,000 MMR (65%/35% Party Share).",
         "strategy": "Maintain permanent Fire Resistance and kite during the Strength Roar window.",
         "knownNotes": "Intentionally retains armored vanilla Piglin Brute visuals (no FMM override assigned)."
       },
@@ -402,24 +402,24 @@
         "id": "Overworld (Badlands & Savanna)",
         "en": "Overworld (Badlands & Savanna)"
       },
-      "hpRange": "105.000 HP",
-      "mmr": "300.000 MMR",
+      "hpRange": "90.000 HP",
+      "mmr": "100.000 MMR",
       "verifiedSource": "MythicMobs (amorfati_bosses.yml) + MythicBossModelBridgeModule",
       "id": {
-        "summary": "Golem kolosal amber (Tier V Boss) ber-HP 105.000 dengan model 3D amorfati_molten_colossus dan penghancur penghalang 3×3.",
-        "stats": "Max HP 105.000 • Base Damage 95 • Armor 26 • Toughness 16 • Resistance 38% • Hit masuk cap 580 • Outgoing cap 185 • Hit 46%–64%.",
+        "summary": "Golem kolosal amber (Tier V Boss) ber-HP 90.000 (mild trim Chronicles // 38) dengan model 3D amorfati_molten_colossus dan penghancur penghalang 3×3.",
+        "stats": "Max HP 90.000 • Base Damage 95 • Armor 26 • Toughness 16 • Resistance 38% • Hit masuk cap 580 • Outgoing cap 185 • Hit 46%–64%.",
         "spawnRules": "Spawn alami terkontrol (peluang 3% per cek 30 detik) di Badlands, Eroded Badlands, Wooded Badlands, Desert, Savanna, Savanna Plateau, dan Windswept Savanna. Cap global 1 ekor (max-global: 1), radius area 180 blok, cooldown spawn & kalah 2 jam (7.200 detik) + berbagi Global World Boss Cooldown 2 jam, >= 250 blok dari spawn world, bebas klaim GriefPrevention & safezone, serta prevent-boss-despawn: true (kebal despawn & ClearLag).",
         "abilities": "Shockwave Slam (9–14s CD), Guardian (14–18s CD), Shield Breaker (12–16s CD), serta heavy breach 3×3 aman klaim.",
-        "dropsAndMmr": "Drop Table amorfati_colossus_drops + MAJOR_BOSS ($250k–$450k). Hadiah: 300.000 MMR (Party Share 65%/35%).",
+        "dropsAndMmr": "Drop Table amorfati_colossus_drops + MAJOR_BOSS ($110k–$210k; ~$164k di 90k HP, +18 Lv, 14K Valhalla EXP). Hadiah: 100.000 MMR (Party Share 65%/35%).",
         "strategy": "Hentikan spam melee saat efek Resistance Molten Shield menyala dan manfaatkan jarak aman saat animasi Quake.",
         "knownNotes": "Menggunakan base IRON_GOLEM tersembunyi tanpa equipment vanilla."
       },
       "en": {
-        "summary": "Heavy amber colossus tank (Tier V Boss) at 105,000 HP with 3D model amorfati_molten_colossus and claim-safe 3x3 heavy breach.",
-        "stats": "Max HP 105,000 • Base Damage 95 • Armor 26 • Toughness 16 • Resistance 38% • Incoming hit cap 580 • Outgoing cap 185 • Hit 46%–64%.",
+        "summary": "Heavy amber colossus tank (Tier V Boss) at 90,000 HP (Chronicles // 38 mild trim) with 3D model amorfati_molten_colossus and claim-safe 3x3 heavy breach.",
+        "stats": "Max HP 90,000 • Base Damage 95 • Armor 26 • Toughness 16 • Resistance 38% • Incoming hit cap 580 • Outgoing cap 185 • Hit 46%–64%.",
         "spawnRules": "Controlled natural spawn (3% roll per 30s check) across Badlands, Eroded Badlands, Wooded Badlands, Desert, Savanna, Savanna Plateau, and Windswept Savanna. Global cap 1 (max-global: 1), 180-block area cap, 2-hour (7,200s) spawn & defeat cooldown + shared 2-hour Global World Boss cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims and safe zones, and prevent-boss-despawn: true (immune to mid-fight despawn & ClearLag).",
         "abilities": "Shockwave Slam (9–14s CD), Guardian (14–18s CD), Shield Breaker (12–16s CD), plus claim-safe 3x3 heavy breach.",
-        "dropsAndMmr": "Drop table amorfati_colossus_drops + MAJOR_BOSS ($250k–$450k). Reward: 300,000 MMR (65%/35% Party Share).",
+        "dropsAndMmr": "Drop table amorfati_colossus_drops + MAJOR_BOSS ($110k–$210k; ~$164k at 90k HP, +18 Lv, 14K Valhalla XP). Reward: 100,000 MMR (65%/35% Party Share).",
         "strategy": "Save burst cooldowns until Molten Shield fades and step outside the 8-block Quake shockwave.",
         "knownNotes": "Backed by an invisible Iron Golem carrier with zero vanilla equipment."
       },
@@ -446,24 +446,24 @@
         "id": "Overworld (Deep Dark & Malam)",
         "en": "Overworld (Deep Dark & Night)"
       },
-      "hpRange": "75.000 HP",
-      "mmr": "225.000 MMR",
+      "hpRange": "65.000 HP",
+      "mmr": "115.000 MMR (CD 60m)",
       "verifiedSource": "MythicMobs (amorfati_bosses.yml) + MythicBossModelBridgeModule",
       "id": {
-        "summary": "Sentinel penjaga abyssal (Tier V Boss) ber-HP 75.000 dengan tarikan gravitasi air dan model 3D amorfati_abyssal_sentinel.",
-        "stats": "Max HP 75.000 • Base Damage 85 • Armor 22 • Toughness 14 • Resistance 32% • Hit masuk cap 415 • Outgoing cap 160 • Hit 44%–60% (Enrage <= 40%).",
+        "summary": "Sentinel penjaga abyssal (Tier V Boss) ber-HP 65.000 (mild trim & rebalance 100k-an Chronicles // 38) dengan tarikan gravitasi air dan cooldown reward 60 menit.",
+        "stats": "Max HP 65.000 • Base Damage 85 • Armor 22 • Toughness 14 • Resistance 32% • Hit masuk cap 415 • Outgoing cap 160 • Hit 44%–60% (Enrage <= 40%).",
         "spawnRules": "Spawn alami terkontrol (peluang 3% per cek 30 detik) kapan saja di Deep Dark, atau malam hari (13.000–23.000 ticks) di Swamp, Mangrove Swamp, Ocean, Deep Ocean, Cold Ocean, dan Deep Cold Ocean. Cap global 1 ekor (max-global: 1), radius area 180 blok, cooldown spawn & kalah 2 jam (7.200 detik) + berbagi Global World Boss Cooldown 2 jam, >= 250 blok dari spawn world, bebas klaim GriefPrevention & safezone, serta prevent-boss-despawn: true (kebal despawn & ClearLag).",
         "abilities": "Tidal Pull (12–16s CD), Shockwave Slam (9–14s CD), dan Soul Drain (10–14s CD) di samping counter Brine Nova.",
-        "dropsAndMmr": "Drop Table amorfati_warden_drops + MAJOR_BOSS ($250k–$450k). Hadiah: 225.000 MMR (Party Share 65%/35%).",
+        "dropsAndMmr": "Drop Table amorfati_warden_drops + MAJOR_BOSS (Warden Rebalance: $115.000, cooldown reward & MMR 60 menit per pemain). Hadiah: 115.000 MMR (Party Share 65%/35%).",
         "strategy": "Jangan selalu menyerang terus-menerus di jarak ultra-dekat karena Brine Nova aktif ketika boss menerima damage.",
         "knownNotes": "Menggunakan base WITHER_SKELETON tersembunyi di balik model sentinel."
       },
       "en": {
-        "summary": "Abyssal sentinel boss (Tier V Boss) at 75,000 HP featuring water pulls and 3D model amorfati_abyssal_sentinel.",
-        "stats": "Max HP 75,000 • Base Damage 85 • Armor 22 • Toughness 14 • Resistance 32% • Incoming hit cap 415 • Outgoing cap 160 • Hit 44%–60% (<= 40% Enrage).",
+        "summary": "Abyssal sentinel boss (Tier V Boss) at 65,000 HP (Chronicles // 38 mild trim & 100k-band rebalance) featuring water pulls and a 60-minute reward cooldown.",
+        "stats": "Max HP 65,000 • Base Damage 85 • Armor 22 • Toughness 14 • Resistance 32% • Incoming hit cap 415 • Outgoing cap 160 • Hit 44%–60% (<= 40% Enrage).",
         "spawnRules": "Controlled natural spawn (3% roll per 30s check) anytime in Deep Dark, or at night (13,000–23,000 ticks) across Swamp, Mangrove Swamp, Ocean, Deep Ocean, Cold Ocean, and Deep Cold Ocean. Global cap 1 (max-global: 1), 180-block area cap, 2-hour (7,200s) spawn & defeat cooldown + shared 2-hour Global World Boss cooldown, >= 250 blocks from world spawn, outside GriefPrevention claims and safe zones, and prevent-boss-despawn: true (immune to mid-fight despawn & ClearLag).",
         "abilities": "Tidal Pull (12–16s CD), Shockwave Slam (9–14s CD), and Soul Drain (10–14s CD) alongside Brine Nova counters.",
-        "dropsAndMmr": "Drop table amorfati_warden_drops + MAJOR_BOSS ($250k–$450k). Reward: 225,000 MMR (65%/35% Party Share).",
+        "dropsAndMmr": "Drop table amorfati_warden_drops + MAJOR_BOSS (Warden Rebalance: $115,000, 60m per-player reward & MMR cooldown). Reward: 115,000 MMR (65%/35% Party Share).",
         "strategy": "Expect frequent knockback pulses whenever melee hits trigger Brine Nova counters.",
         "knownNotes": "Invisible Wither Skeleton carrier rendered inside the sentinel FMM model."
       },
@@ -490,24 +490,24 @@
         "id": "Overworld (Event / Summon)",
         "en": "Overworld (Event / Summon)"
       },
-      "hpRange": "35.000 HP",
-      "mmr": "55.000 MMR",
+      "hpRange": "30.000 HP",
+      "mmr": "30.000 MMR",
       "verifiedSource": "ExampleMobs.yml + ExampleRandomSpawns.yml + MythicBossModelBridgeModule",
       "id": {
-        "summary": "Raja Lich tulang berjubah ungu (Tier IV Mini-Boss, 35.000 HP, amorfati_gravecrown_lich) yang muncul alami di permukaan Overworld.",
-        "stats": "Max HP 35.000 • Base Damage 68 • Armor 20 • Toughness 12 • Resistance 30% • Hit masuk cap 300 • Outgoing cap 125 • Hit 42%–58%.",
+        "summary": "Raja Lich tulang berjubah ungu (Tier IV Mini-Boss, 30.000 HP, amorfati_gravecrown_lich) hasil mild trim Chronicles // 38.",
+        "stats": "Max HP 30.000 • Base Damage 68 • Armor 20 • Toughness 12 • Resistance 30% • Hit masuk cap 300 • Outgoing cap 125 • Hit 42%–58%.",
         "spawnRules": "RandomSpawn alami (ExampleRandomSpawns.yml) telah di-throttle ketat (Cooldown: 900s / 15 menit, outside: true, anti-stacking mobsInRadius) dan saat ini berstatus 0 random spawn aktif di server live (Loaded 0 random spawns) untuk mencegah penumpukan di gua atau base pemain. Tersedia melalui event atau summon admin.",
         "abilities": "Summoner (4 Skeleton adds, 22–30s CD), Shadow Step (9–14s CD), dan Soul Drain (10–14s CD).",
-        "dropsAndMmr": "Drop Table SkeletonKingDrops + PACK_BOSS ($60k–$150k). Hadiah: 55.000 MMR (Party Share 65%/35%).",
+        "dropsAndMmr": "Drop Table SkeletonKingDrops + PACK_BOSS ($35k–$85k; ~$47k di 30k HP, +7 Lv, 5K Valhalla EXP). Hadiah: 30.000 MMR (Party Share 65%/35%).",
         "strategy": "Bersihkan SkeletalMinion cepat dengan AoE agar tidak mengganggu fokus, dan waspadai teleport SmashAttack.",
         "knownNotes": "Random spawn alami dinonaktifkan sementara pada server live (0 random spawns aktif); hanya muncul lewat event maupun summon admin."
       },
       "en": {
-        "summary": "Risen Lich king (Tier IV Mini-Boss, 35,000 HP, amorfati_gravecrown_lich) spawning naturally under Overworld skies.",
-        "stats": "Max HP 35,000 • Base Damage 68 • Armor 20 • Toughness 12 • Resistance 30% • Incoming hit cap 300 • Outgoing cap 125 • Hit 42%–58%.",
+        "summary": "Risen Lich king (Tier IV Mini-Boss, 30,000 HP, amorfati_gravecrown_lich) with Chronicles // 38 mild trim.",
+        "stats": "Max HP 30,000 • Base Damage 68 • Armor 20 • Toughness 12 • Resistance 30% • Incoming hit cap 300 • Outgoing cap 125 • Hit 42%–58%.",
         "spawnRules": "Natural RandomSpawn (ExampleRandomSpawns.yml) is strictly throttled (Cooldown: 900s / 15m, outside: true, anti-stacking mobsInRadius) and currently runs with 0 active natural random spawners live (Loaded 0 random spawns) to prevent cave/base overspawning. Encounterable via events or admin summons.",
         "abilities": "Summoner (4 Skeleton adds, 22–30s CD), Shadow Step (9–14s CD), and Soul Drain (10–14s CD).",
-        "dropsAndMmr": "Drop table SkeletonKingDrops + PACK_BOSS ($60k–$150k). Reward: 55,000 MMR (65%/35% Party Share).",
+        "dropsAndMmr": "Drop table SkeletonKingDrops + PACK_BOSS ($35k–$85k; ~$47k at 30k HP, +7 Lv, 5K Valhalla XP). Reward: 30,000 MMR (65%/35% Party Share).",
         "strategy": "Clear SkeletalMinion adds promptly with sweeping AoE and keep healing ready for SmashAttack.",
         "knownNotes": "Natural random spawns are disabled live (0 active random spawns); appears via events or admin summons."
       },
@@ -534,24 +534,24 @@
         "id": "Overworld (Event / Summon)",
         "en": "Overworld (Event / Summon)"
       },
-      "hpRange": "18.000 HP",
-      "mmr": "15.000 MMR",
+      "hpRange": "15.000 HP",
+      "mmr": "9.000 MMR",
       "verifiedSource": "ExampleMobs.yml + ExampleRandomSpawns.yml + MythicBossModelBridgeModule",
       "id": {
-        "summary": "Ksatria makam tangguh (Tier IV Mini-Boss, 18.000 HP, amorfati_cryptbound_revenant) sebagai mini-boss roaming Overworld.",
-        "stats": "Max HP 18.000 • Base Damage 42 • Armor 16 • Toughness 8 • Resistance 24% • Hit masuk cap 250 • Outgoing cap 95 • Hit 34%–46%.",
+        "summary": "Ksatria makam tangguh (Tier IV Mini-Boss, 15.000 HP, amorfati_cryptbound_revenant) hasil mild trim Chronicles // 38.",
+        "stats": "Max HP 15.000 • Base Damage 42 • Armor 16 • Toughness 8 • Resistance 24% • Hit masuk cap 250 • Outgoing cap 95 • Hit 34%–46%.",
         "spawnRules": "RandomSpawn alami (ExampleRandomSpawns.yml) telah di-throttle ketat (Cooldown: 300s / 5 menit, outside: true, anti-stacking mobsInRadius) dan saat ini berstatus 0 random spawn aktif di server live (Loaded 0 random spawns) untuk mencegah penumpukan di gua atau base pemain. Tersedia melalui event atau summon admin.",
         "abilities": "Shield Breaker (12–16s CD) dan Executioner (9–12s CD).",
-        "dropsAndMmr": "Drop Gold Coin + MINI_BOSS ($12k–$40k). Hadiah: 15.000 MMR.",
+        "dropsAndMmr": "Drop Gold Coin + MINI_BOSS ($8k–$22k; ~$13k di 15k HP, +4 Lv, 1.5K Valhalla EXP). Hadiah: 9.000 MMR.",
         "strategy": "Relatif lambat (MovementSpeed 0.1), cocok dilawan memakai senjata ranged atau combo melee dengan perisai.",
         "knownNotes": "Random spawn alami dinonaktifkan sementara pada server live (0 random spawns aktif); hanya muncul lewat event maupun summon admin."
       },
       "en": {
-        "summary": "Cryptbound armored knight (Tier IV Mini-Boss, 18,000 HP, amorfati_cryptbound_revenant) roaming the Overworld.",
-        "stats": "Max HP 18,000 • Base Damage 42 • Armor 16 • Toughness 8 • Resistance 24% • Incoming hit cap 250 • Outgoing cap 95 • Hit 34%–46%.",
+        "summary": "Cryptbound armored knight (Tier IV Mini-Boss, 15,000 HP, amorfati_cryptbound_revenant) with Chronicles // 38 mild trim.",
+        "stats": "Max HP 15,000 • Base Damage 42 • Armor 16 • Toughness 8 • Resistance 24% • Incoming hit cap 250 • Outgoing cap 95 • Hit 34%–46%.",
         "spawnRules": "Natural RandomSpawn (ExampleRandomSpawns.yml) is strictly throttled (Cooldown: 300s / 5m, outside: true, anti-stacking mobsInRadius) and currently runs with 0 active natural random spawners live (Loaded 0 random spawns) to prevent cave/base overspawning. Encounterable via events or admin summons.",
         "abilities": "Shield Breaker (12–16s CD) and Executioner (9–12s CD).",
-        "dropsAndMmr": "Drops Gold Coins + MINI_BOSS ($12k–$40k). Reward: 15,000 MMR.",
+        "dropsAndMmr": "Drops Gold Coins + MINI_BOSS ($8k–$22k; ~$13k at 15k HP, +4 Lv, 1.5K Valhalla XP). Reward: 9,000 MMR.",
         "strategy": "Low base movement speed (0.1) makes kiting with bows or timed shield parries reliable.",
         "knownNotes": "Natural random spawns are disabled live (0 active random spawns); appears via events or admin summons."
       },
@@ -578,26 +578,26 @@
         "id": "Shrine Arena (Overworld)",
         "en": "Shrine Arena (Overworld)"
       },
-      "hpRange": "350.000 HP",
-      "mmr": "500.000 MMR",
+      "hpRange": "300.000 HP",
+      "mmr": "150.000 MMR",
       "verifiedSource": "EliteShrineBossModule + EliteShrinePlacementModule",
       "id": {
-        "summary": "Boss utama tertinggi Free Elite Shrines (Tier VI Legendary, 350.000 HP) yang disetarakan penuh dengan Ancient Blue Dragon.",
-        "stats": "Max HP 350.000 • Base Damage 150 • Armor 26 • Toughness 16 • Resistance 42% • Adaptive 110–210 (cap 240) • Hit masuk cap 1.925 • Maks 3 summon.",
+        "summary": "Boss utama tertinggi Free Elite Shrines (Tier VI Legendary, 300.000 HP) yang disetarakan penuh dengan Ancient Blue Dragon (Chronicles // 38).",
+        "stats": "Max HP 300.000 • Base Damage 150 • Armor 26 • Toughness 16 • Resistance 42% • Adaptive 110–210 (cap 240) • Hit masuk cap 1.925 • Maks 3 summon.",
         "spawnRules": "Terbentuk di arena Flagship Grasslands Shrine dari content pack BetterStructures Free Elite Shrines v12. Penempatan otomatis aman memakai EliteShrinePlacementModule: hanya di chunk ter-generate tanpa klaim (>= 80 blok buffer AABB dari seluruh klaim GriefPrevention), > 250 blok dari Spawn, dan jarak antar-shrine >= 500 blok.",
         "abilities": "Soul Drain (10–14s CD), Thunderstrike (12–16s CD), Summoner (22–30s CD, maks 3), dan Berserker pasif.",
-        "dropsAndMmr": "Loot relik Free Elite Shrines + BOSS_OVER_500K ($850.000, +50 Lv EXP, Leg Item & Trinket). Hadiah: 500.000 MMR (Party Share 65%/35%).",
-        "strategy": "Hadapi bersama /party karena damage dan mekanik summon-nya setara Ancient Blue Dragon 350k HP.",
-        "knownNotes": "Diselaraskan pada Complete Mob Rework Chronicles // 33 dari 700.000 HP ke 350.000 HP (Damage-First)."
+        "dropsAndMmr": "Loot relik Free Elite Shrines + BOSS_OVER_500K ($360.000, +28 Lv EXP, 32K Valhalla EXP, Leg Item & Trinket). Hadiah: 150.000 MMR (Party Share 65%/35%).",
+        "strategy": "Hadapi bersama /party karena damage dan mekanik summon-nya setara Ancient Blue Dragon 300k HP.",
+        "knownNotes": "Diselaraskan pada Chronicles // 38 dari 350.000 HP menjadi 300.000 HP (selaras Ancient Blue Dragon)."
       },
       "en": {
-        "summary": "Top flagship encounter of Free Elite Shrines (Tier VI Legendary, 350,000 HP) matched to Ancient Blue Dragon parity.",
-        "stats": "Max HP 350,000 • Base Damage 150 • Armor 26 • Toughness 16 • Resistance 42% • Adaptive 110–210 (cap 240) • Incoming hit cap 1,925 • Max 3 summons.",
+        "summary": "Top flagship encounter of Free Elite Shrines (Tier VI Legendary, 300,000 HP) matched to Ancient Blue Dragon parity (Chronicles // 38).",
+        "stats": "Max HP 300,000 • Base Damage 150 • Armor 26 • Toughness 16 • Resistance 42% • Adaptive 110–210 (cap 240) • Incoming hit cap 1,925 • Max 3 summons.",
         "spawnRules": "Guards the Flagship Grasslands Shrine in BetterStructures Free Elite Shrines v12. Safe placement via EliteShrinePlacementModule guarantees existing unclaimed chunks (>= 80 blocks from all GriefPrevention claims, > 250 blocks from spawn, >= 500 blocks spacing between shrines) alongside new-chunk generation.",
         "abilities": "Soul Drain (10–14s CD), Thunderstrike (12–16s CD), Summoner (22–30s CD, max 3), and passive Berserker.",
-        "dropsAndMmr": "Free Elite Shrines relic loot + BOSS_OVER_500K ($850,000, +50 Lv XP, Leg Item & Trinket). Reward: 500,000 MMR (65%/35% Party Share).",
-        "strategy": "Coordinate with /party and manage summoned adds against its 350k parity profile.",
-        "knownNotes": "Rebalanced in Chronicles // 33 Complete Mob Rework from 700,000 HP down to 350,000 HP (Damage-First)."
+        "dropsAndMmr": "Free Elite Shrines relic loot + BOSS_OVER_500K ($360,000, +28 Lv XP, 32K Valhalla XP, Leg Item & Trinket). Reward: 150,000 MMR (65%/35% Party Share).",
+        "strategy": "Coordinate with /party and manage summoned adds against its 300k parity profile.",
+        "knownNotes": "Rebalanced in Chronicles // 38 from 350,000 HP down to 300,000 HP (Blue Dragon parity)."
       },
       "previewImage": {
         "src": "/wiki/assets/mobs/shrine-flagship-boss.webp",
@@ -622,26 +622,26 @@
         "id": "Shrine Arenas (OW / Nether / End)",
         "en": "Shrine Arenas (OW / Nether / End)"
       },
-      "hpRange": "90.000 – 135.000 HP",
-      "mmr": "300.000 – 425.000 MMR",
+      "hpRange": "75.000 – 115.000 HP",
+      "mmr": "95.000 – 135.000 MMR",
       "verifiedSource": "EliteShrineBossModule + EliteMobs (56 Shrine YMLs)",
       "id": {
-        "summary": "50 boss arena Shrine (Tier V Boss, 90.000–135.000 HP) lintas 8 bentuk bangunan dan 6 tema elemen.",
-        "stats": "Max HP 90.000–135.000 • Base Damage 90 • Armor 22 • Toughness 14 • Resistance 34% • Hit masuk cap 500–745 • Outgoing cap 175 • Hit 46%–62%.",
+        "summary": "50 boss arena Shrine (Tier V Boss, 75.000–115.000 HP, mild trim Chronicles // 38) lintas 8 bentuk bangunan dan 6 tema elemen.",
+        "stats": "Max HP 75.000–115.000 • Base Damage 90 • Armor 22 • Toughness 14 • Resistance 34% • Hit masuk cap 500–745 • Outgoing cap 175 • Hit 46%–62%.",
         "spawnRules": "Muncul secara regional di arena shrine BetterStructures (CircleTemple, FloatingCave, HiddenChamber, SurfaceDungeon, TeethArena, ThroneRoom, Tower, WaterTubes) varian tema Barren, Desert, End, Grasslands, Nether, dan Tundra (termasuk Flagship Miniboss 1 & 2). 33 file utama telah memiliki model 3D FreeMinecraftModels (Sandstone Sphinx, Frostmaw Yeti, Rimevein/Emberbelly Golem, Fallen Angel, Manygaze Watcher, Hollow Halo, Dunemaw Sandworm, Drowned Constellation).",
         "abilities": "Berserker (pasif), Piercing Strike (7–9s CD), Shockwave Slam (9–14s CD), dan cage-only block break aman klaim.",
-        "dropsAndMmr": "Loot relik khusus Free Elite Shrines (pedang/kapak/armor kelas tier) + 300.000–425.000 MMR AlonsoLeagues.",
+        "dropsAndMmr": "Loot relik khusus Free Elite Shrines + MAJOR_BOSS ($110k–$210k) / BOSS_OVER_500K (>=85k HP) + 95.000–135.000 MMR AlonsoLeagues.",
         "strategy": "Tetap berada di dalam area kuil saat bertarung karena boss mereset HP penuh jika ditinggal keluar jangkauan lebih dari 10 detik.",
-        "knownNotes": "5 unit Reinforcement tetap non-boss. Diselaraskan pada Chronicles // 33 dari 450k–650k menjadi 90k–135k HP."
+        "knownNotes": "5 unit Reinforcement tetap non-boss. Diselaraskan pada Chronicles // 38 dari 90k–135k menjadi 75k–115k HP."
       },
       "en": {
-        "summary": "50 Shrine arena bosses (Tier V Boss, 90,000–135,000 HP) spanning 8 structure archetypes and 6 biome themes.",
-        "stats": "Max HP 90,000–135,000 • Base Damage 90 • Armor 22 • Toughness 14 • Resistance 34% • Incoming hit cap 500–745 • Outgoing cap 175 • Hit 46%–62%.",
+        "summary": "50 Shrine arena bosses (Tier V Boss, 75,000–115,000 HP, Chronicles // 38 mild trim) spanning 8 structure archetypes and 6 biome themes.",
+        "stats": "Max HP 75,000–115,000 • Base Damage 90 • Armor 22 • Toughness 14 • Resistance 34% • Incoming hit cap 500–745 • Outgoing cap 175 • Hit 46%–62%.",
         "spawnRules": "Regional bosses tied to BetterStructures shrines (CircleTemple, FloatingCave, HiddenChamber, SurfaceDungeon, TeethArena, ThroneRoom, Tower, WaterTubes) across Barren, Desert, End, Grasslands, Nether, and Tundra themes plus Flagship Minibosses 1–2. 33 primary bosses carry bespoke 3D FMM models (Sandstone Sphinx, Frostmaw Yeti, Rimevein/Emberbelly Golem, Fallen Angel, Manygaze Watcher, Hollow Halo, Dunemaw Sandworm, Drowned Constellation).",
         "abilities": "Passive Berserker, Piercing Strike (7–9s CD), Shockwave Slam (9–14s CD), plus claim-safe cage-only break.",
-        "dropsAndMmr": "Exclusive Free Elite Shrines relic gear + 300,000–425,000 AlonsoLeagues MMR.",
+        "dropsAndMmr": "Exclusive Free Elite Shrines relic gear + MAJOR_BOSS ($110k–$210k) / BOSS_OVER_500K (>=85k HP) + 95,000–135,000 AlonsoLeagues MMR.",
         "strategy": "Stay inside the shrine arena because bosses regenerate to full HP after 10 seconds out of combat range.",
-        "knownNotes": "The 5 *_Reinforcement.yml spawns stay minion tier. Rebalanced in Chronicles // 33 from 450k–650k to 90k–135k HP."
+        "knownNotes": "The 5 *_Reinforcement.yml spawns stay minion tier. Rebalanced in Chronicles // 38 from 90k–135k down to 75k–115k HP."
       },
       "previewImage": {
         "src": "/wiki/assets/mobs/shrine-50-minibosses.webp",
@@ -666,26 +666,26 @@
         "id": "Modular Dungeons (Overworld)",
         "en": "Modular Dungeons (Overworld)"
       },
-      "hpRange": "65.000 HP",
-      "mmr": "200.000 MMR",
+      "hpRange": "55.000 HP",
+      "mmr": "85.000 MMR",
       "verifiedSource": "EliteShrineBossModule + EliteMobs (bs_modular_dungeons_flesh_egg)",
       "id": {
-        "summary": "Boss dungeon modular bertahap 3 fase (Tier V Boss, 65.000 HP/fase) dengan model FMM khusus.",
-        "stats": "Max HP 65.000 per fase (p1/p2/p3) • Base Damage 76 • Armor 20 • Toughness 12 • Resistance 30% • Hit masuk cap 360 • Outgoing cap 140 • Maks 4 spider adds.",
+        "summary": "Boss dungeon modular bertahap 3 fase (Tier V Boss, 55.000 HP/fase, mild trim Chronicles // 38) dengan model FMM khusus.",
+        "stats": "Max HP 55.000 per fase (p1/p2/p3) • Base Damage 76 • Armor 20 • Toughness 12 • Resistance 30% • Hit masuk cap 360 • Outgoing cap 140 • Maks 4 spider adds.",
         "spawnRules": "Muncul di ruangan inti dungeon bawah tanah dari content pack BetterStructures Dungeoneering Modules v3 / Exploration Pack.",
         "abilities": "Summoner (maks 4 spider adds, 22–30s CD), Venomous (7–9s CD), dan Regeneration (16–22s CD).",
-        "dropsAndMmr": "MAJOR_BOSS ($250k–$450k) + loot dungeon modular + 200.000 MMR AlonsoLeagues.",
+        "dropsAndMmr": "MAJOR_BOSS ($110k–$210k; $110k di 55k HP, +14 Lv, 14K Valhalla EXP) + loot dungeon modular + 85.000 MMR AlonsoLeagues.",
         "strategy": "Bawa senjata AoE/Cleaving untuk membersihkan laba-laba tambahan selama transisi fase p1 ke p3.",
-        "knownNotes": "Diselaraskan pada Chronicles // 33 dari 350.000 HP menjadi 65.000 HP per fase."
+        "knownNotes": "Diselaraskan pada Chronicles // 38 dari 65.000 HP menjadi 55.000 HP per fase."
       },
       "en": {
-        "summary": "Three-phase modular dungeon boss (Tier V Boss, 65,000 HP per phase) featuring bespoke FMM organic models.",
-        "stats": "Max HP 65,000 per phase (p1/p2/p3) • Base Damage 76 • Armor 20 • Toughness 12 • Resistance 30% • Incoming hit cap 360 • Outgoing cap 140 • Max 4 spider adds.",
+        "summary": "Three-phase modular dungeon boss (Tier V Boss, 55,000 HP per phase, Chronicles // 38 mild trim) featuring bespoke FMM organic models.",
+        "stats": "Max HP 55,000 per phase (p1/p2/p3) • Base Damage 76 • Armor 20 • Toughness 12 • Resistance 30% • Incoming hit cap 360 • Outgoing cap 140 • Max 4 spider adds.",
         "spawnRules": "Spawns inside the core chamber of BetterStructures Dungeoneering Modules v3 / Exploration Pack underground dungeons.",
         "abilities": "Summoner (max 4 spider adds, 22–30s CD), Venomous (7–9s CD), and Regeneration (16–22s CD).",
-        "dropsAndMmr": "MAJOR_BOSS ($250k–$450k) + modular dungeon loot + 200,000 AlonsoLeagues MMR.",
+        "dropsAndMmr": "MAJOR_BOSS ($110k–$210k; $110k at 55k HP, +14 Lv, 14K Valhalla XP) + modular dungeon loot + 85,000 AlonsoLeagues MMR.",
         "strategy": "Bring sweeping AoE weapons to manage spider spawns across phase transitions.",
-        "knownNotes": "Rebalanced in Chronicles // 33 from 350,000 HP to 65,000 HP per phase."
+        "knownNotes": "Rebalanced in Chronicles // 38 from 65,000 HP down to 55,000 HP per phase."
       },
       "previewImage": {
         "src": "/wiki/assets/mobs/modular-flesh-egg.webp",
@@ -710,24 +710,24 @@
         "id": "Modular Caves & Overworld",
         "en": "Modular Caves & Overworld"
       },
-      "hpRange": "28.000 – 32.000 HP",
-      "mmr": "50.000 MMR",
+      "hpRange": "24.000 – 27.000 HP",
+      "mmr": "30.000 MMR",
       "verifiedSource": "EliteShrineBossModule + EliteMobs (Tommyknockers / root custombosses)",
       "id": {
-        "summary": "Kelompok boss bernama Tier IV Mini-Boss: trio Tommyknockers (28.000 HP, model 3D FMM) serta Debt Collector & Snoopy (32.000 HP).",
-        "stats": "Tommyknockers: 28.000 HP, Dmg 62, Armor 18/10, Res 26%, cap 110, cage-only break • Debt Collector / Snoopy: 32.000 HP, Dmg 66, Armor 18/10, Res 28%, cap 115.",
+        "summary": "Kelompok boss bernama Tier IV Mini-Boss (mild trim Chronicles // 38): trio Tommyknockers (24.000 HP) serta Debt Collector & Snoopy (27.000 HP).",
+        "stats": "Tommyknockers: 24.000 HP, Dmg 62, Armor 18/10, Res 26%, cap 110, cage-only break • Debt Collector / Snoopy: 27.000 HP, Dmg 66, Armor 18/10, Res 28%, cap 115.",
         "spawnRules": "Trio Tommyknockers (Crooked Tommy, Diggs Tommy, Gloomlight Tommy) muncul regional di modul gua bawah tanah pack Betterstructures Tommyknockers Free Pack v2 (memakai customModel FMM masing-masing). Debt Collector dan Snoopy merupakan custom boss EliteMobs khusus.",
         "abilities": "Tommyknockers: Shadow Step + Venomous / Flame Burst (cage-only break) • Debt Collector & Snoopy: Soul Drain + War Cry.",
-        "dropsAndMmr": "PACK_BOSS ($60k–$150k), set perlengkapan tematik Tommyknockers, dan 50.000 MMR AlonsoLeagues.",
+        "dropsAndMmr": "PACK_BOSS ($35k–$85k, +6–7 Lv, 5K Valhalla EXP), set perlengkapan tematik Tommyknockers, dan 30.000 MMR AlonsoLeagues.",
         "strategy": "Pertempuran di ruang tambang bawah tanah Tommyknockers relatif sempit—siapkan knockback resistance dan air bucket.",
         "knownNotes": "Ambient audio custom Tommyknockers sengaja dinonaktifkan sementara menunggu aset .ogg resmi."
       },
       "en": {
-        "summary": "Named Tier IV Mini-Bosses: Tommyknockers trio (28,000 HP, 3D FMM models) plus Debt Collector & Snoopy (32,000 HP).",
-        "stats": "Tommyknockers: 28,000 HP, Dmg 62, Armor 18/10, Res 26%, cap 110, cage-only break • Debt Collector / Snoopy: 32,000 HP, Dmg 66, Armor 18/10, Res 28%, cap 115.",
+        "summary": "Named Tier IV Mini-Bosses (Chronicles // 38 mild trim): Tommyknockers trio (24,000 HP) plus Debt Collector & Snoopy (27,000 HP).",
+        "stats": "Tommyknockers: 24,000 HP, Dmg 62, Armor 18/10, Res 26%, cap 110, cage-only break • Debt Collector / Snoopy: 27,000 HP, Dmg 66, Armor 18/10, Res 28%, cap 115.",
         "spawnRules": "The Tommyknockers trio (Crooked Tommy, Diggs Tommy, Gloomlight Tommy) spawn regionally inside Betterstructures Tommyknockers Free Pack v2 underground mine modules with bespoke FMM models. Debt Collector and Snoopy are special EliteMobs encounters.",
         "abilities": "Tommyknockers: Shadow Step + Venomous / Flame Burst (cage-only break) • Debt Collector & Snoopy: Soul Drain + War Cry.",
-        "dropsAndMmr": "PACK_BOSS ($60k–$150k), unique Tommyknocker gear, and 50,000 AlonsoLeagues MMR.",
+        "dropsAndMmr": "PACK_BOSS ($35k–$85k, +6–7 Lv, 5K Valhalla XP), unique Tommyknocker gear, and 30,000 AlonsoLeagues MMR.",
         "strategy": "Watch footing inside narrow mine shafts against gravity/push abilities.",
         "knownNotes": "Custom bs_tommyknocker .ogg sound scripts are intentionally commented out until sound assets exist."
       },
@@ -754,24 +754,24 @@
         "id": "OW / Nether / End (Spawn 3,5%)",
         "en": "OW / Nether / End (3.5% Spawn)"
       },
-      "hpRange": "350 – 8.000 HP",
-      "mmr": "250 – 8.000 MMR (Normal)",
+      "hpRange": "150 – 3.200 HP",
+      "mmr": "80 – 1.000 MMR (eff. 25% luar /em)",
       "verifiedSource": "EliteMobs (MobCombatSettings.yml + 8 customspawns/*.yml) + MobEcosystemModule",
       "id": {
-        "summary": "Hostile mob alami yang berevolusi menjadi Elite (Tier III, Lv 1–120, 350–8.000 HP) dengan 8 kondisi spawn.",
-        "stats": "Max HP 350–8.000 (Complete Mob Rework Chronicles // 33) • Base Damage 35 • Armor 14 • Toughness 6 • Resistance 20% • Hit 28%–42% (cap 65).",
+        "summary": "Hostile mob alami yang berevolusi menjadi Elite (Tier III, Lv 1–120, 150–3.200 HP — 1,20× buff nerf Chronicles // 38) dengan 8 kondisi spawn.",
+        "stats": "Max HP 150–3.200 (Chronicles // 38 nerf agar Story Mode jadi pusat grind) • Base Damage 35 • Armor 14 • Toughness 6 • Resistance 20% • Hit 28%–42% (cap 65).",
         "spawnRules": "Peluang konversi spawn alami 3,5% (eliteMobsSpawnPercentage: 0.035; diturunkan dari 10%) dengan partikel visual spawn alami dimatikan. Spawn dari Spawner dinonaktifkan (false), dan mob ber-nametag dilewati. Anti-Numpuk & Jeda live (special-spawn-cooldown): maksimal 1 natural Elite aktif dalam radius 72 blok + jeda 3 menit (180 detik) pasca-spawn & kalah (mengecualikan boss, shrine, dungeon instanced, dan summon/command). Aktif di Overworld, Nether, The End (nonaktif di pvp_arenas & fishing) melalui 8 aturan customspawns aktif. Action Events cooldown min 15 menit & Timed Events 20 menit. Terhubung ke Adventurer's Guild Hub (/ag & NPC Lobby adventurers_guild) bersama 8 paket resmi EliteMobs Opsi A.",
         "abilities": "Piercing Strike (7–9s CD), Berserker (pasif), serta EliteMobPowers tersembunyi hingga aggro.",
-        "dropsAndMmr": "SWARM_ELITE ($2.5k–$6k), item RPG, EXP ValhallaMMO, serta 250–8.000 MMR.",
+        "dropsAndMmr": "SWARM_ELITE ($600–$1.500, +1 Lv, 150 Valhalla EXP) + 80–1.000 MMR dasar (di luar /em terkena 25% MMR & 15 kill/15m CD; di dalam /em unlimited 100%).",
         "strategy": "Pukul sesuai ritme stabil (< 5 klik/detik) agar tidak terkena penalti anti-autoclicker.",
         "knownNotes": "Level Elite alami didasarkan pada tier perlengkapan/skala pemain sekitar (useScaledCombatForNaturalElites: true). Training Dummy di Adventurer's Guild (/ag) memberikan tepat 1 MMR (anti-farm)."
       },
       "en": {
-        "summary": "Natural hostile mobs promoted into levelled Elites (Tier III, Lv 1–120, 350–8,000 HP) across 8 custom spawn rules.",
-        "stats": "Max HP 350–8,000 (Chronicles // 33 Complete Mob Rework) • Base Damage 35 • Armor 14 • Toughness 6 • Resistance 20% • Hit 28%–42% (cap 65).",
+        "summary": "Natural hostile mobs promoted into levelled Elites (Tier III, Lv 1–120, 150–3,200 HP — Chronicles // 38 nerf) across 8 custom spawn rules.",
+        "stats": "Max HP 150–3,200 (Chronicles // 38 nerf to push Story Mode grinding) • Base Damage 35 • Armor 14 • Toughness 6 • Resistance 20% • Hit 28%–42% (cap 65).",
         "spawnRules": "3.5% natural conversion rate (eliteMobsSpawnPercentage: 0.035; lowered from 10%) with natural spawn particle clutter disabled; spawner-born Elites disabled and named mobs exempt. Live Anti-Stacking & Cooldown Guard (special-spawn-cooldown): max 1 natural Elite alive within 72 blocks + 3-minute (180s) spawn and defeat cooldown (exempting bosses, shrines, instanced dungeons, and custom/command spawns). Active in world, world_nether, and world_the_end (off in pvp_arenas & fishing) across all 8 enabled customspawns rules. Action Events enforce a 15m min cooldown and Timed Events 20m. Linked to the Adventurer's Guild Hub (/ag & Lobby NPC adventurers_guild) with 8 Option-A packages.",
         "abilities": "Piercing Strike (7–9s CD), passive Berserker, plus Elite powers hidden until aggro.",
-        "dropsAndMmr": "SWARM_ELITE ($2.5k–$6k), scaled RPG gear, ValhallaMMO XP, and 250–8,000 MMR.",
+        "dropsAndMmr": "SWARM_ELITE ($600–$1,500, +1 Lv, 150 Valhalla XP) + 80–1,000 base MMR (outside /em: 25% MMR & 15 kills/15m CD; inside /em unlimited 100%).",
         "strategy": "Maintain clean timed hits (< 5 clicks/s) to avoid triggering the 5-second autoclicker lockout.",
         "knownNotes": "Natural Elite levels follow scaled player combat rating (useScaledCombatForNaturalElites: true). Training Dummy in Adventurer's Guild (/ag) awards strictly 1 MMR (anti-farm)."
       },
@@ -798,24 +798,24 @@
         "id": "Semua Dimensi Survival",
         "en": "All Survival Dimensions"
       },
-      "hpRange": "2.500 – 25.000 HP",
-      "mmr": "500 – 45.000 MMR",
+      "hpRange": "1.000 – 10.000 HP",
+      "mmr": "200 – 1.600 MMR (eff. 25% luar /em)",
       "verifiedSource": "InfernalMobsPlus/config.yml + MobEcosystemModule",
       "id": {
-        "summary": "Varian monster langka (Tier III Infernal & Super Infernal, 2.500–25.000 HP) dengan ability khusus dan jaminan drop mineral.",
-        "stats": "Tier 1 Infernal: 2.500–12.000 HP (Dmg 48, Armor 16/8, Res 20%, cap 78) • Tier 2 Super Infernal: 12.000–25.000 HP (Dmg 64, Armor 20/10, Res 28%, cap 95).",
+        "summary": "Varian monster langka (Tier III Infernal & Super Infernal, 1.000–10.000 HP — nerf Chronicles // 38) dengan ability khusus dan jaminan drop mineral.",
+        "stats": "Tier 1 Infernal: 1.000–5.000 HP (Dmg 48, Armor 16/8, Res 20%, cap 78) • Tier 2 Super Infernal: 5.000–10.000 HP (Dmg 64, Armor 20/10, Res 28%, cap 95).",
         "spawnRules": "Peluang alami Tier 1 Infernal sebesar 1,5% (spawn-chance: 0.015; diturunkan dari 5%) dan Tier 2 Super Infernal sebesar 0,01% / 1 banding 10.000 (super-infernal-chance: 0.0001). Anti-Numpuk & Jeda live (special-spawn-cooldown): maksimal 1 Infernal aktif dalam radius 80 blok + jeda 3 menit (180 detik) pasca-spawn & kalah. Hanya berlaku pada 7 spesies resmi di config: SPIDER, ZOMBIE, CREEPER, WITHER_SKELETON, SILVERFISH, SLIME, dan WARDEN. Dikecualikan dari mob spawner pindahan.",
         "abilities": "T1: Flame Burst + Venomous • T2 Super: Thunderstrike + Shadow Step + Berserker (windstep 6%).",
-        "dropsAndMmr": "Drop wajib per tier: Emerald 3–9 (100%/tier), Diamond 1–3 (100%/tier), Netherite Scrap 1 (20%/tier khusus kill oleh player), + death broadcast global. MMR: Tier 1 (500–12.000), Tier 2 Super (15.000–45.000).",
+        "dropsAndMmr": "Drop wajib per tier: Emerald 3–9, Diamond 1–3, Netherite Scrap 1 (20%/tier khusus player). Saldo SWARM_ELITE ($600–$1.500, +1 Lv, 150 Valhalla EXP). MMR dasar: T1/T2 200–1.600 (di luar /em terkena 25% MMR = < 800 eff. & 15 kill/15m CD).",
         "strategy": "Jangan meremehkan Wither Skeleton atau Creeper Infernal; bawa perlindungan ledakan dan perisai sebelum mendesak.",
         "knownNotes": "Jika plugin InfernalMobsPlus tidak mendeteksi mob lain, MobEcosystem tetap memiliki fallback trait Infernal bawaan (10% OW / 18% Nether untuk tier Advanced+)."
       },
       "en": {
-        "summary": "Rare empowered monsters (Tier III Infernal & Super Infernal, 2,500–25,000 HP) with multi-power modifiers and mineral drops.",
-        "stats": "Tier 1 Infernal: 2,500–12,000 HP (Dmg 48, Armor 16/8, Res 20%, cap 78) • Tier 2 Super Infernal: 12,000–25,000 HP (Dmg 64, Armor 20/10, Res 28%, cap 95).",
+        "summary": "Rare empowered monsters (Tier III Infernal & Super Infernal, 1,000–10,000 HP — Chronicles // 38 nerf) with multi-power modifiers and mineral drops.",
+        "stats": "Tier 1 Infernal: 1,000–5,000 HP (Dmg 48, Armor 16/8, Res 20%, cap 78) • Tier 2 Super Infernal: 5,000–10,000 HP (Dmg 64, Armor 20/10, Res 28%, cap 95).",
         "spawnRules": "Natural conversion rate is 1.5% for Tier 1 Infernal (spawn-chance: 0.015; lowered from 5%) and 0.01% / 1-in-10,000 for Tier 2 Super Infernal (0.0001). Live Anti-Stacking & Cooldown Guard (special-spawn-cooldown): max 1 Infernal alive within 80 blocks + 3-minute (180s) post-spawn and defeat cooldown. Strictly restricted to 7 allowed types: SPIDER, ZOMBIE, CREEPER, WITHER_SKELETON, SILVERFISH, SLIME, and WARDEN. Relocated spawner mobs never turn Infernal.",
         "abilities": "T1: Flame Burst + Venomous • T2 Super: Thunderstrike + Shadow Step + Berserker (6% windstep).",
-        "dropsAndMmr": "Guaranteed per-tier loot: 3–9 Emeralds (100%/tier), 1–3 Diamonds (100%/tier), 1 Netherite Scrap (20%/tier, player kills only), plus server-wide kill broadcast. MMR: Tier 1 (500–12,000), Tier 2 (15,000–45,000).",
+        "dropsAndMmr": "Guaranteed per-tier loot: 3–9 Emeralds, 1–3 Diamonds, 1 Netherite Scrap (20%/tier, player kills only). SWARM_ELITE balance ($600–$1,500, +1 Lv, 150 Valhalla XP). Base MMR: 200–1,600 (outside /em: 25% MMR = < 800 eff. & 15 kills/15m CD).",
         "strategy": "Respect Medium/Strong Infernals such as Wither Skeletons and Creepers—carry shields and blast protection.",
         "knownNotes": "On non-whitelisted vanilla hostiles in Advanced+ encounters, MobEcosystem may assign native traits (10% OW / 18% Nether)."
       },
@@ -842,24 +842,24 @@
         "id": "Overworld / Nether / End",
         "en": "Overworld / Nether / End"
       },
-      "hpRange": "20 – 10.000 HP (OW)",
-      "mmr": "20 – 100 MMR",
+      "hpRange": "20 – 220 HP (OW) / 36 – 210 (Nether)",
+      "mmr": "20 – 100 MMR (eff. 25% luar /em)",
       "verifiedSource": "LevelledMobs (settings.yml & rules.yml) + MobEcosystemModule",
       "id": {
         "summary": "Sistem label level Lv 1–100 berdasarkan jarak dari Spawn, kedalaman Y, dimensi, dan perkembangan pemain.",
-        "stats": "Rentang Level 1–100 dengan warna tier level (1–9 Hijau, 10–19 Biru, 20–29 Kuning, 30–39 Merah, 40–49 Ungu, 50 Gold). Stat multiplier LevelledMobs disetel 0,0 (challenge-vanilla) agar HP, kecepatan, dan damage mengikuti satu jalur resmi AmorfatiCore MobEcosystem.",
+        "stats": "Rentang Level 1–100 dengan warna tier level (1–9 Hijau, 10–19 Biru, 20–29 Kuning, 30–39 Merah, 40–49 Ungu, 50 Gold). Stat multiplier LevelledMobs disetel 0,0 agar HP (OW 20–220, Nether 1,80× min 36 s/d Brute 210), kecepatan (OW 1,00×, Nether 1,20×), dan damage mengikuti AmorfatiCore MobEcosystem.",
         "spawnRules": "Aktif pada seluruh world (*) dan mengecualikan mythics/elites/infernals, mob bernama/tamed/leashed/villager, serta passive mobs yang memakai nametag minimalis. Rumus Overworld memakai Jarak dari Spawn (buffer 250 blok, kelipatan tiap 750 blok + faktor kedalaman di bawah Y 62), Weighted Random (dominan 1–2 & 2–4), Level Player (cap +25), dan varian acak (-5..+5). Nether memakai skala ketinggian Y 100..60; The End memakai buffer 1000 & ring 200. Monster dari spawner kubus diberi label 'Spawner <Nama>'.",
         "abilities": "Menggunakan Custom Drops tabel armor_and_weapons bagi Zombie/Husk/Piglin/Zombified Piglin dan pengawasan death limiter chunk.",
-        "dropsAndMmr": "Memberikan 20–100 MMR AlonsoLeagues sesuai Max HP mob (passive netral 20, hostile/levelled 20–100, spawner pindahan 0 MMR).",
+        "dropsAndMmr": "Memberikan 20–100 MMR dasar AlonsoLeagues sesuai Max HP mob (passive 20, spawner pindahan 0 MMR). Di luar /em (Story Mode), hostile terkena 25% MMR, 25% Combat XP, 35% Vanilla XP, & batas 15 kill / 15 menit.",
         "strategy": "Semakin jauh menjelajah dari titik Spawn atau semakin dalam menggali di bawah Y 62, level mob di sekitar akan merangkak naik.",
         "knownNotes": "Override VanillaMobs.yml di MythicMobs (Cave Spider, Wither Skeleton, Giant) sengaja dimatikan sejak 2026-12-25 agar sistem LevelledMobs & MobEcosystem berjalan mulus."
       },
       "en": {
         "summary": "Dynamic Lv 1–100 mob level labelling driven by spawn distance, depth, dimension, and nearby player level.",
-        "stats": "Levels 1–100 with color-coded tiers (1–9 Green, 10–19 Blue, 20–29 Yellow, 30–39 Red, 40–49 Purple, 50 Gold). Built-in LevelledMobs stat scaling uses 0.0 (challenge-vanilla) so actual HP, speed, and damage run cleanly through AmorfatiCore MobEcosystem.",
+        "stats": "Levels 1–100 with color-coded tiers (1–9 Green, 10–19 Blue, 20–29 Yellow, 30–39 Red, 40–49 Purple, 50 Gold). Built-in stat scaling stays 0.0 so actual HP (OW 20–220, Nether 1.80x min 36 up to Brute 210), speed (OW 1.00x, Nether 1.20x), and damage follow AmorfatiCore MobEcosystem.",
         "spawnRules": "Applies across all worlds (*) while excluding MythicMobs, EliteMobs, InfernalMobs, named/tamed/leashed/villager entities, and minimized-tag passives. Overworld formula combines Distance from Spawn (250-block buffer, 750-block rings, depth scaling below Y 62), Weighted Random, Player Level Modifier (+25 cap), and random variance (-5..+5). Nether scales by Y height (100..60); The End uses 1,000-block buffer and 200-block rings. Spawner-born mobs show 'Spawner <Name>'.",
         "abilities": "Applies custom drop table armor_and_weapons to Zombie, Husk, Piglin, and Zombified Piglin alongside the 15-kill chunk farm limiter.",
-        "dropsAndMmr": "Grants 20–100 AlonsoLeagues MMR scaled by mob HP (passives 20, relocated spawners 0 MMR).",
+        "dropsAndMmr": "Grants 20–100 base AlonsoLeagues MMR scaled by mob HP (passives 20, relocated spawners 0 MMR). Outside /em (Story Mode), hostiles receive 25% MMR, 25% Combat XP, 35% Vanilla XP, & 15 kills / 15m limit.",
         "strategy": "Exploring deeper caves below Y 62 or farther than 250+ blocks from spawn steadily raises local mob levels.",
         "knownNotes": "MythicMobs VanillaMobs.yml overrides were disabled on 2026-12-25 to prevent double scaling."
       },
@@ -886,32 +886,32 @@
         "id": "The End (TERKUNCI)",
         "en": "The End (LOCKED)"
       },
-      "hpRange": "1.500.000 HP",
+      "hpRange": "3.000.000 HP",
       "mmr": "500.000 MMR",
       "verifiedSource": "AmorfatiCore (config.yml & EnderDragonModule.java)",
       "id": {
-        "summary": "Final Boss tertinggi AMORFATI dengan 1.500.000 HP (5 stage × 300.000 HP), kebal senjata Peerless, dan rekomendasi raid 10+ player Lv.500+.",
-        "stats": "Max HP 1.500.000 (5-Stage HP Bar, 300.000 HP/stage) • min-players: 10 • Max Incoming: 1.275 (<10 player: 640) • Void Regen maks 1.750 HP/s • Stage 1/2 DMG: 120/165 • Stage 3/4/5: 1,40×/1,70×/2,00× • Enrage <= 40% HP (600.000 HP) • Anti-Vanish Persistence Watchdog • custom-model.enabled: false (v4.5.2+ RP Magex's Better Ender Dragon).",
+        "summary": "Final Boss tertinggi AMORFATI dengan 3.000.000 HP (5 stage × 600.000 HP, Chronicles // 38), kebal senjata Peerless, dan rekomendasi raid 10+ player Lv.500+.",
+        "stats": "Max HP 3.000.000 (5-Stage HP Bar, 600.000 HP/stage) • min-players: 10 • Max Incoming: 1.275 (<10 player: 640) • Void Regen maks 1.750 HP/s • Stage 1/2 DMG: 120/165 • Stage 3/4/5: 1,40×/1,70×/2,00× • Enrage <= 40% HP (1.200.000 HP) • Desperation <= 15% HP (450.000 HP) • Anti-Vanish Persistence Watchdog • custom-model.enabled: false (v4.5.2+ RP Magex's Better Ender Dragon).",
         "spawnRules": "Boss resmi dimensi world_the_end (Dragon Fight State telah dipulihkan & dilengkapi Anti-Vanish Watchdog). Dimensi The End tetap TERKUNCI penuh bagi pemain biasa (`EndGuard=LOCKED`) hingga pengumuman pembukaan resmi dari Admin.",
-        "abilities": "peerless-immunity: true (exempt-sword-of-godness: false — Sword of Godness TIDAK dikecualikan, tetap diblokir imunitas Peerless), Void Nova, Dragon Breath, Soul Drain 8K, anti-solo Void Regen (maks 1.750 HP/s jika <10 player), serta Enrage ganas pada <= 600.000 HP.",
-        "dropsAndMmr": "Dragon Egg, $1.500.000, +100 Lv EXP, 2× Legendary Item + 2× Destiny Key + 500.000 MMR AlonsoLeagues (min kontribusi 3% damage; Party Boss MMR Share aktif; Chief V+ -80%).",
+        "abilities": "peerless-immunity: true (exempt-sword-of-godness: false — Sword of Godness TIDAK dikecualikan, tetap diblokir imunitas Peerless), Void Nova, Dragon Breath, Soul Drain 8K, anti-solo Void Regen (maks 1.750 HP/s jika <10 player), Enrage ganas pada <= 1.200.000 HP, serta Desperation pada <= 450.000 HP.",
+        "dropsAndMmr": "Dragon Egg, $1.500.000, +100 Lv EXP, 120.000 Valhalla EXP, 2× Legendary Item + 2× Destiny Key v2 + 500.000 MMR AlonsoLeagues (min kontribusi 3% damage; Party Boss MMR Share aktif; Chief V+ -80%).",
         "strategy": "Wajib membentuk raid 10+ player (min-players: 10) minimal Lv.500 dengan full max-enchant armor/senjata non-Peerless, hancurkan End Crystal terlebih dahulu, dan siapkan banyak Totem.",
         "knownNotes": "The End TIDAK dibuka; akses dibatasi ketat untuk Java & Bedrock (`amorfati.end.bypass` khusus admin)."
       },
       "en": {
-        "summary": "Ultimate AMORFATI Final Boss at 1,500,000 HP (5 stages × 300,000 HP), immune to Peerless weapons, tuned for 10+ Lv.500+ raiders.",
-        "stats": "Max HP 1,500,000 (5-Stage HP Bar, 300,000 HP/stage) • min-players: 10 • Max Incoming: 1,275 (<10 players: 640) • Max Void Regen 1,750 HP/s • Stage 1/2 DMG: 120/165 • Stage 3/4/5: 1.40×/1.70×/2.00× • <= 40% HP Enrage (600,000 HP) • Anti-Vanish Persistence Watchdog • custom-model.enabled: false (v4.5.2+ Magex's Better Ender Dragon RP).",
+        "summary": "Ultimate AMORFATI Final Boss at 3,000,000 HP (5 stages × 600,000 HP, Chronicles // 38), immune to Peerless weapons, tuned for 10+ Lv.500+ raiders.",
+        "stats": "Max HP 3,000,000 (5-Stage HP Bar, 600,000 HP/stage) • min-players: 10 • Max Incoming: 1,275 (<10 players: 640) • Max Void Regen 1,750 HP/s • Stage 1/2 DMG: 120/165 • Stage 3/4/5: 1.40×/1.70×/2.00× • <= 40% HP Enrage (1,200,000 HP) • <= 15% HP Desperation (450,000 HP) • Anti-Vanish Persistence Watchdog • custom-model.enabled: false (v4.5.2+ Magex's Better Ender Dragon RP).",
         "spawnRules": "Native Final Boss of world_the_end (Dragon Fight State restored with Anti-Vanish Watchdog). The End remains STRICTLY LOCKED for all normal Java & Bedrock players (`EndGuard=LOCKED`) until official admin opening.",
-        "abilities": "peerless-immunity: true (exempt-sword-of-godness: false — Sword of Godness is NOT exempt, remains blocked by Peerless immunity), Void Nova, Dragon Breath, 8K Soul Drain, anti-solo Void Regen (max 1,750 HP/s when <10 players), and Enrage below 600,000 HP.",
-        "dropsAndMmr": "Dragon Egg, $1,500,000, +100 Lv EXP, 2x Legendary Items + 2x Destiny Keys + 500,000 AlonsoLeagues MMR (3% contributor threshold; Party Boss MMR Share enabled; Chief V+ -80%).",
+        "abilities": "peerless-immunity: true (exempt-sword-of-godness: false — Sword of Godness is NOT exempt, remains blocked by Peerless immunity), Void Nova, Dragon Breath, 8K Soul Drain, anti-solo Void Regen (max 1,750 HP/s when <10 players), Enrage below 1,200,000 HP, and Desperation below 450,000 HP.",
+        "dropsAndMmr": "Dragon Egg, $1,500,000, +100 Lv XP, 120,000 Valhalla XP, 2x Legendary Items + 2x Destiny Key v2 + 500,000 AlonsoLeagues MMR (3% contributor threshold; Party Boss MMR Share enabled; Chief V+ -80%).",
         "strategy": "Requires 10+ Lv.500+ players (min-players: 10) with maxed non-Peerless gear, coordinated End Crystal clears, and abundant Totems.",
         "knownNotes": "The End stays closed until official admin announcement (`amorfati.end.bypass` staff only)."
       },
       "previewImage": {
         "src": "/wiki/assets/mobs/ender-dragon-apex.webp",
         "caption": {
-          "id": "Render 3D voxel Final Boss Ender Dragon Apex (1.500.000 HP)",
-          "en": "3D voxel render of Ender Dragon Apex Final Boss (1,500,000 HP)"
+          "id": "Render 3D voxel Final Boss Ender Dragon Apex (3.000.000 HP)",
+          "en": "3D voxel render of Ender Dragon Apex Final Boss (3,000,000 HP)"
         },
         "creditName": "AMORFATI 3D Voxel Art"
       }
@@ -930,24 +930,24 @@
         "id": "Summon Pemain (Mana Saja)",
         "en": "Player Summon (Any World)"
       },
-      "hpRange": "250.000 – 320.000 HP",
-      "mmr": "300.000 – 400.000 MMR",
+      "hpRange": "215.000 – 275.000 HP",
+      "mmr": "115.000 – 145.000 MMR",
       "verifiedSource": "AmorfatiCore (config.yml & WardenWitherBossModule.java)",
       "id": {
-        "summary": "Boss Wither hasil overhaul (Tier VI Legendary, 250.000–320.000 HP) dengan Phase 2 ganas, anti-despawn penuh, dan reward cooldown 2 jam (120 menit).",
-        "stats": "Max HP 250.000–320.000 • Base Damage 135 • Armor 28 • Toughness 18 • Resistance 40% (Phase 2 <= 50%: DR 48%) • Hit masuk cap 1.500 • Outgoing cap 220.",
+        "summary": "Boss Wither hasil overhaul (Tier VI Legendary, 215.000–275.000 HP, mild trim Chronicles // 38) dengan Phase 2 ganas, anti-despawn penuh, dan reward cooldown 2 jam (120 menit).",
+        "stats": "Max HP 215.000–275.000 • Base Damage 135 • Armor 28 • Toughness 18 • Resistance 40% (Phase 2 <= 50%: DR 48%) • Hit masuk cap 1.500 • Outgoing cap 220.",
         "spawnRules": "Muncul kapan saja melalui konstruksi ritual Soul Sand + 3 Wither Skeleton Skull milik pemain (seluruh modifier ValhallaMMO yang bertumpuk dibersihkan agar HP tetap akurat). Dilengkapi anti-despawn permanen (setRemoveWhenFarAway(false) + setPersistent(true)) sehingga tidak pernah hilang saat pertarungan maupun ClearLag.",
         "abilities": "Withering Strike (9–11s CD), Soul Drain (10–14s CD), Regeneration (16–22s CD), serta kekebalan cheese lingkungan.",
-        "dropsAndMmr": "Nether Star + BOSS_OVER_500K (reward CD 2 jam / 120 menit: +50 Lv EXP, Leg Item & Trinket) + 300.000–400.000 MMR.",
+        "dropsAndMmr": "Nether Star + BOSS_OVER_500K ($282k–$337k, CD 2 jam / 120 menit, +28 Lv EXP, 32K Valhalla EXP, Leg Item & Trinket) + 115.000–145.000 MMR.",
         "strategy": "Jangan dilawan dekat base/klaim terbuka. Bawa susu, Golden Apple, dan senjata Sharpness + Smite (kini legal bersama!).",
         "knownNotes": "Batas incoming damage cap dirancang agar tidak dapat di-oneshot bahkan oleh senjata endgame. Anti-despawn aktif penuh (persistent & kebal ClearLag)."
       },
       "en": {
-        "summary": "Overhauled Apex Wither (Tier VI Legendary, 250,000–320,000 HP) with fortified Phase 2 mitigation, full anti-despawn persistence, and a 2-hour (120m) reward cooldown.",
-        "stats": "Max HP 250,000–320,000 • Base Damage 135 • Armor 28 • Toughness 18 • Resistance 40% (Phase 2 <= 50%: 48% DR) • Incoming hit cap 1,500 • Outgoing cap 220.",
+        "summary": "Overhauled Apex Wither (Tier VI Legendary, 215,000–275,000 HP, Chronicles // 38 mild trim) with fortified Phase 2 mitigation, full anti-despawn persistence, and a 2-hour (120m) reward cooldown.",
+        "stats": "Max HP 215,000–275,000 • Base Damage 135 • Armor 28 • Toughness 18 • Resistance 40% (Phase 2 <= 50%: 48% DR) • Incoming hit cap 1,500 • Outgoing cap 220.",
         "spawnRules": "Player-constructed Soul Sand and 3 Wither Skeleton Skulls in any valid world; strips conflicting ValhallaMMO HP modifiers to prevent double scaling. Enforces persistent anti-despawn (setRemoveWhenFarAway(false) + setPersistent(true)) so it never vanishes mid-fight or during ClearLag.",
         "abilities": "Withering Strike (9–11s CD), Soul Drain (10–14s CD), Regeneration (16–22s CD), plus environmental cheese immunity.",
-        "dropsAndMmr": "Nether Star + BOSS_OVER_500K (2-hour / 120m reward CD: +50 Lv XP, Leg Item & Trinket) + 300,000–400,000 MMR.",
+        "dropsAndMmr": "Nether Star + BOSS_OVER_500K ($282k–$337k, 2-hour / 120m reward CD, +28 Lv XP, 32K Valhalla XP, Leg Item & Trinket) + 115,000–145,000 MMR.",
         "strategy": "Summon away from player bases and pair Sharpness + Smite weapons (now legally combinable!) with Milk Buckets.",
         "knownNotes": "Incoming damage caps prevent burst cheese kills even with endgame gear. Full anti-despawn persistence enabled (ClearLag-immune)."
       },
@@ -974,26 +974,26 @@
         "id": "Deep Dark / Ancient City",
         "en": "Deep Dark / Ancient City"
       },
-      "hpRange": "100.000 – 140.000 HP",
-      "mmr": "175.000 – 250.000 MMR",
+      "hpRange": "85.000 – 120.000 HP",
+      "mmr": "85.000 – 105.000 MMR (CD 60m)",
       "verifiedSource": "AmorfatiCore (config.yml & WardenWitherBossModule.java)",
       "id": {
-        "summary": "Apex predator Deep Dark (Tier V Boss, 100.000–140.000 HP) dengan Sonic Pressure tembus dinding.",
-        "stats": "Max HP 100.000–140.000 • Base Damage 110 • Armor 24 • Toughness 16 • Resistance 35% (Enrage DR 45%) • Hit masuk cap 770 • Melee cap 190 / Sonic cap 155.",
-        "spawnRules": "Muncul alami ketika Sculk Shrieker mencapai peringatan ke-4 di bioma Deep Dark atau Ancient City. Karena WARDEN juga termasuk daftar allowed-infernal-mobs di InfernalMobsPlus, Warden tetap bisa muncul berstatus Infernal namun HP-nya dijaga minimal 250.000 HP. Dilengkapi anti-despawn permanen (setRemoveWhenFarAway(false) + setPersistent(true)) agar tidak hilang di tengah pertarungan maupun ClearLag.",
+        "summary": "Apex predator Deep Dark (Tier V Boss, 85.000–120.000 HP, rebalance 100k-an Chronicles // 38) dengan Sonic Pressure tembus dinding dan cooldown reward 1 jam (60 menit).",
+        "stats": "Max HP 85.000–120.000 • Base Damage 110 • Armor 24 • Toughness 16 • Resistance 35% (Enrage DR 45%) • Hit masuk cap 770 • Melee cap 190 / Sonic cap 155.",
+        "spawnRules": "Muncul alami ketika Sculk Shrieker mencapai peringatan ke-4 di bioma Deep Dark atau Ancient City. Karena WARDEN masuk allowed-infernal-mobs di InfernalMobsPlus, Warden Infernal dijaga minimal 85.000 HP (+8K T1 / +16K T2). Dilengkapi anti-despawn permanen (setRemoveWhenFarAway(false) + setPersistent(true)) agar kebal ClearLag.",
         "abilities": "Sonic Pressure (10–12s CD), Regeneration (16–22s CD), dan Berserker pasif dengan kekebalan cheese.",
-        "dropsAndMmr": "Sculk Catalyst + MAJOR_BOSS ($250k–$450k) + 175.000–250.000 MMR.",
+        "dropsAndMmr": "Sculk Catalyst + MAJOR_BOSS Warden Rebalance ($85.000–$110.000, cooldown reward & MMR 60 menit / 1 jam per pemain) + 85.000–105.000 MMR.",
         "strategy": "Hancurkan Sculk Shrieker atau gunakan Wool untuk berjalan senyap bila belum siap bertarung; jangan berlindung di balik pilar tipis karena Sonic Boom menembusnya.",
-        "knownNotes": "Diselaraskan pada Complete Mob Rework Chronicles // 33 dari 250k–450k menjadi 100k–140k HP. Anti-despawn aktif penuh (persistent & kebal ClearLag)."
+        "knownNotes": "Diselaraskan pada Chronicles // 38 ke 85k–120k HP, reward $85k–$110k, 85k–105k MMR, dan cooldown 60 menit (normal & boss)."
       },
       "en": {
-        "summary": "Deep Dark apex hunter (Tier V Boss, 100,000–140,000 HP) wielding wall-piercing Sonic Pressure.",
-        "stats": "Max HP 100,000–140,000 • Base Damage 110 • Armor 24 • Toughness 16 • Resistance 35% (Enrage 45% DR) • Incoming hit cap 770 • Melee cap 190 / Sonic cap 155.",
-        "spawnRules": "Spawns naturally at Sculk Shrieker warning level 4 inside Deep Dark biomes and Ancient Cities. WARDEN is also whitelisted in InfernalMobsPlus (retaining >= 250,000 HP floor if promoted to Infernal). Enforces persistent anti-despawn (setRemoveWhenFarAway(false) + setPersistent(true)) so it never despawns mid-fight or during ClearLag.",
+        "summary": "Deep Dark apex hunter (Tier V Boss, 85,000–120,000 HP, Chronicles // 38 100k-band rebalance) wielding wall-piercing Sonic Pressure and a 1-hour (60m) reward cooldown.",
+        "stats": "Max HP 85,000–120,000 • Base Damage 110 • Armor 24 • Toughness 16 • Resistance 35% (Enrage 45% DR) • Incoming hit cap 770 • Melee cap 190 / Sonic cap 155.",
+        "spawnRules": "Spawns naturally at Sculk Shrieker warning level 4 inside Deep Dark biomes and Ancient Cities. WARDEN is whitelisted in InfernalMobsPlus (retaining >= 85,000 HP floor, +8K T1 / +16K T2). Enforces persistent anti-despawn (ClearLag-immune).",
         "abilities": "Sonic Pressure (10–12s CD), Regeneration (16–22s CD), and passive Berserker with cheese immunities.",
-        "dropsAndMmr": "Sculk Catalyst + MAJOR_BOSS ($250k–$450k) + 175,000–250,000 MMR.",
+        "dropsAndMmr": "Sculk Catalyst + MAJOR_BOSS Warden Rebalance ($85,000–$110,000, 60-minute / 1-hour per-player reward & MMR cooldown) + 85,000–105,000 MMR.",
         "strategy": "Sneak over Wool around Shriekers unless geared for a 250k+ boss fight; thin walls do not block Sonic Boom.",
-        "knownNotes": "Rebalanced in Chronicles // 33 Complete Mob Rework from 250k–450k to 100k–140k HP. Full anti-despawn persistence enabled (ClearLag-immune)."
+        "knownNotes": "Rebalanced in Chronicles // 38 to 85k–120k HP, $85k–$110k balance, 85k–105k MMR, and 60m cooldown (normal & boss)."
       },
       "previewImage": {
         "src": "/wiki/assets/mobs/warden-apex.webp",
@@ -1019,23 +1019,23 @@
         "en": "The End — Daytime Chapel (LOCKED)"
       },
       "hpRange": "800.000 HP",
-      "mmr": "450.000 MMR",
+      "mmr": "155.000 MMR",
       "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
       "id": {
-        "summary": "Empress of Light — Radiant (800.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 800.000 (Hard Cap Datapack) • Armor 30 • Toughness 20 • Resistance 50% • Hit masuk cap 1.275 (Party) / 640 (Solo) • Tier VII Final.",
+        "summary": "Empress of Light — Radiant (800.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 800.000 HP • Armor 30 • Toughness 20 • Resistance 50% • Hit masuk cap 1.275 (Party) / 640 (Solo) • Tier VII Final.",
         "spawnRules": "Dipicu siang hari di Stellarity Chapel (tag stellarity.empress_radiant). Dimensi The End masih terkunci (LOCKED PREVIEW) sampai event End Raid dibuka.",
         "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • Rasio fase siang meningkat tajam (72% -> 85% di bawah 33% HP) + proteksi durability armor Stellarity.",
-        "dropsAndMmr": "$1.000.000 + +75 Lv EXP + 2x Legendary Item + 1x Destiny Key (100%) + 1x Legendary Trinket + 450.000 MMR.",
+        "dropsAndMmr": "$380.000 + +35 Lv EXP + 40K Valhalla EXP + 2× Legendary Item + 1× Destiny Key v2 (100%) + 1× Legendary Trinket + 155.000 MMR.",
         "strategy": "Wajib Party 3+ pemain (+30% DMG & -30% DMG masuk). Hindari burst solo; manfaatkan potion heal & koordinasi tank/DPS.",
         "knownNotes": "Boss datapack terkuat dengan batas atas 800.000 HP. Kebal despawn ClearLag dan tersimpan di SQLite BossPersistence."
       },
       "en": {
-        "summary": "Empress of Light — Radiant (800.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 800,000 (Datapack Hard Cap) • Armor 30 • Toughness 20 • Resistance 50% • Incoming hit cap 1,275 (Party) / 640 (Solo) • Tier VII Final.",
+        "summary": "Empress of Light — Radiant (800,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 800,000 HP • Armor 30 • Toughness 20 • Resistance 50% • Incoming hit cap 1,275 (Party) / 640 (Solo) • Tier VII Final.",
         "spawnRules": "Triggered during daytime at the Stellarity Chapel (tag stellarity.empress_radiant). The End dimension remains LOCKED PREVIEW until End Raid opens.",
         "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • Daytime phase ratio escalates steeply (72% -> 85% below 33% HP) plus armor durability guard.",
-        "dropsAndMmr": "$1,000,000 + +75 Lv EXP + 2x Legendary Items + 1x Destiny Key (100%) + 1x Legendary Trinket + 450,000 MMR.",
+        "dropsAndMmr": "$380,000 + +35 Lv XP + 40K Valhalla XP + 2x Legendary Items + 1x Destiny Key v2 (100%) + 1x Legendary Trinket + 155,000 MMR.",
         "strategy": "Requires a 3+ player Party (+30% DMG & -30% incoming DMG). Avoid solo attempts; rotate healing potions and tank/DPS roles.",
         "knownNotes": "Strongest datapack boss capped at 800,000 HP. Immune to ClearLag despawn and backed by BossPersistence SQLite."
       },
@@ -1063,23 +1063,23 @@
         "en": "The End — Night Chapel (LOCKED)"
       },
       "hpRange": "550.000 HP",
-      "mmr": "380.000 MMR",
+      "mmr": "140.000 MMR",
       "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
       "id": {
-        "summary": "Empress of Light (Night) (550.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 550.000 • Armor 28 • Toughness 18 • Resistance 44% • Hit masuk cap 1.400 (Party) / 750 (Solo) • Tier VI Legendary.",
+        "summary": "Empress of Light (Night) (550.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 550.000 HP • Armor 28 • Toughness 18 • Resistance 44% • Hit masuk cap 1.400 (Party) / 750 (Solo) • Tier VI Legendary.",
         "spawnRules": "Spawn di Stellarity Chapel malam hari (tag stellarity.empress_of_light / stellarity.chapel). The End saat ini berstatus LOCKED PREVIEW.",
         "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • Skala 3-fase HP (52% -> 64% -> 76%) + guard durability armor.",
-        "dropsAndMmr": "$850.000 + +55 Lv EXP + 1x Legendary Item + 1x Legendary Trinket + peluang 35% Destiny Key + 380.000 MMR.",
+        "dropsAndMmr": "$340.000 + +30 Lv EXP + 35K Valhalla EXP + 1× Legendary Item + 1× Legendary Trinket + peluang 35% Destiny Key v2 + 140.000 MMR.",
         "strategy": "Bawa minimal 2–3 rekan Party, perhatikan pergantian fase di 66% dan 33% HP, serta siapkan bow/magic untuk fase melayang.",
         "knownNotes": "Terhubung penuh ke BossThreatEngineModule dan PartyBossCombatModule. Kebal ClearLag."
       },
       "en": {
-        "summary": "Empress of Light (Night) (550.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 550,000 • Armor 28 • Toughness 18 • Resistance 44% • Incoming hit cap 1,400 (Party) / 750 (Solo) • Tier VI Legendary.",
+        "summary": "Empress of Light (Night) (550,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 550,000 HP • Armor 28 • Toughness 18 • Resistance 44% • Incoming hit cap 1,400 (Party) / 750 (Solo) • Tier VI Legendary.",
         "spawnRules": "Spawns at the Stellarity Chapel at night (tag stellarity.empress_of_light / stellarity.chapel). The End is currently LOCKED PREVIEW.",
         "abilities": "THUNDERSTRIKE, SHADOW_STEP, FLAME_BURST, EXECUTIONER • 3-phase HP ratio scaling (52% -> 64% -> 76%) plus armor durability guard.",
-        "dropsAndMmr": "$850,000 + +55 Lv EXP + 1x Legendary Item + 1x Legendary Trinket + 35% Destiny Key roll + 380,000 MMR.",
+        "dropsAndMmr": "$340,000 + +30 Lv XP + 35K Valhalla XP + 1x Legendary Item + 1x Legendary Trinket + 35% Destiny Key v2 roll + 140,000 MMR.",
         "strategy": "Bring at least 2–3 Party allies, watch phase transitions at 66% and 33% HP, and pack bow/magic for airborne phases.",
         "knownNotes": "Fully integrated with BossThreatEngineModule and PartyBossCombatModule. ClearLag-protected."
       },
@@ -1107,23 +1107,23 @@
         "en": "The End — Outer Islands (LOCKED)"
       },
       "hpRange": "220.000–260.000 HP",
-      "mmr": "180.000 MMR",
+      "mmr": "95.000 MMR",
       "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
       "id": {
-        "summary": "Void Guardian (Shulking) (220.000–260.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 220.000–260.000 • Armor 24 • Toughness 14 • Resistance 36% • Hit masuk cap 1.700 (Party) / 1.000 (Solo) • Tier V Boss.",
+        "summary": "Void Guardian (Shulking) (220.000–260.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 220.000–260.000 HP • Armor 24 • Toughness 14 • Resistance 36% • Hit masuk cap 1.700 (Party) / 1.000 (Solo) • Tier V Boss.",
         "spawnRules": "Stellarity End City / arena Void (tag stellarity.void_guardian). The End masih LOCKED PREVIEW.",
         "abilities": "GUARDIAN, PIERCING_STRIKE, SHADOW_STEP, SOUL_DRAIN.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($320.000–$450.000, +35 Lv EXP, peluang item/trinket) + 180.000 MMR.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +20 Lv EXP, 14K Valhalla EXP) + 95.000 MMR.",
         "strategy": "Waspadai levitasi shulker dan serangan penembus armor. Bawa pearl atau chorus fruit serta senjata jarak jauh.",
         "knownNotes": "Berbasis entity Shulker yang telah dibuka dari filter MobEcosystemModule."
       },
       "en": {
-        "summary": "Void Guardian (Shulking) (220.000–260.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 220,000–260,000 • Armor 24 • Toughness 14 • Resistance 36% • Incoming hit cap 1,700 (Party) / 1,000 (Solo) • Tier V Boss.",
+        "summary": "Void Guardian (Shulking) (220,000–260,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 220,000–260,000 HP • Armor 24 • Toughness 14 • Resistance 36% • Incoming hit cap 1,700 (Party) / 1,000 (Solo) • Tier V Boss.",
         "spawnRules": "Stellarity End City / Void arenas (tag stellarity.void_guardian). The End is currently LOCKED PREVIEW.",
         "abilities": "GUARDIAN, PIERCING_STRIKE, SHADOW_STEP, SOUL_DRAIN.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($320,000–$450,000, +35 Lv EXP, item/trinket rolls) + 180,000 MMR.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +20 Lv XP, 14K Valhalla XP) + 95,000 MMR.",
         "strategy": "Watch out for shulker levitation and armor-piercing strikes. Bring ender pearls/chorus fruit and ranged weapons.",
         "knownNotes": "Shulker-based boss enabled through the updated MobEcosystemModule datapack promotion filter."
       },
@@ -1151,23 +1151,23 @@
         "en": "The End — Void Biome (LOCKED)"
       },
       "hpRange": "20.000–32.000 HP",
-      "mmr": "15.000 MMR",
+      "mmr": "8.000 MMR",
       "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Stellarity",
       "id": {
-        "summary": "Voided End Elite (20.000–32.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 20.000–32.000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "summary": "Voided End Elite (20.000–32.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 20.000–32.000 HP • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
         "spawnRules": "Varian elite Void Stellarity (tag stellarity.voided_elite). The End masih LOCKED PREVIEW.",
         "abilities": "SHADOW_STEP, PIERCING_STRIKE.",
-        "dropsAndMmr": "Tier MINI_BOSS ($12.000–$28.000) + 15.000 MMR.",
+        "dropsAndMmr": "Tier MINI_BOSS ($8.000–$22.000) + 8.000 MMR.",
         "strategy": "Cegah teleport belakang punggung dengan berdiri dekat dinding dan gunakan sweep melee.",
         "knownNotes": "Berbagi MMR party melalui PartyBossCombatModule (MID_CUSTOM)."
       },
       "en": {
-        "summary": "Voided End Elite (20.000–32.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 20,000–32,000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "summary": "Voided End Elite (20,000–32,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 20,000–32,000 HP • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
         "spawnRules": "Stellarity Void elite variant (tag stellarity.voided_elite). The End is currently LOCKED PREVIEW.",
         "abilities": "SHADOW_STEP, PIERCING_STRIKE.",
-        "dropsAndMmr": "MINI_BOSS tier ($12,000–$28,000) + 15,000 MMR.",
+        "dropsAndMmr": "MINI_BOSS tier ($8,000–$22,000) + 8,000 MMR.",
         "strategy": "Prevent backstab teleports by fighting near cover and using sweeping melee attacks.",
         "knownNotes": "Shares party MMR via PartyBossCombatModule (MID_CUSTOM)."
       },
@@ -1194,24 +1194,24 @@
         "id": "The Nether — Infernal Altar",
         "en": "The Nether — Infernal Altar"
       },
-      "hpRange": "280.000–320.000 HP",
-      "mmr": "250.000 MMR",
+      "hpRange": "240.000–275.000 HP",
+      "mmr": "115.000 MMR",
       "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Incendium",
       "id": {
-        "summary": "Hovering Inferno (280.000–320.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 280.000–320.000 • Armor 26 • Toughness 16 • Resistance 40% • Hit masuk cap 1.850 (Party) / 1.150 (Solo) • Tier VI Legendary.",
+        "summary": "Hovering Inferno (240.000–275.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 240.000–275.000 HP • Armor 26 • Toughness 16 • Resistance 40% • Hit masuk cap 1.850 (Party) / 1.150 (Solo) • Tier VI Legendary.",
         "spawnRules": "Dipanggil di struktur Infernal Altar Incendium (tag incendium.hovering_inferno / incendium.altar).",
         "abilities": "FLAME_BURST, GUARDIAN, SHIELD_BREAKER, EXECUTIONER.",
-        "dropsAndMmr": "Tier BOSS_OVER_500K ($600.000–$750.000, +50 Lv EXP, 1x Legendary Item & Trinket) + 250.000 MMR.",
+        "dropsAndMmr": "Tier BOSS_OVER_500K ($240.000–$360.000, +28 Lv EXP, 32K Valhalla EXP, 1× Leg Item & Trinket) + 115.000 MMR.",
         "strategy": "Wajib Fire Resistance & Party 2–3 pemain. Hancurkan celah pertahanan saat jeda gelombang api.",
         "knownNotes": "Boss datapack aktif di The Nether dan kebal ClearLag."
       },
       "en": {
-        "summary": "Hovering Inferno (280.000–320.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 280,000–320,000 • Armor 26 • Toughness 16 • Resistance 40% • Incoming hit cap 1,850 (Party) / 1,150 (Solo) • Tier VI Legendary.",
+        "summary": "Hovering Inferno (240,000–275,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 240,000–275,000 HP • Armor 26 • Toughness 16 • Resistance 40% • Incoming hit cap 1,850 (Party) / 1,150 (Solo) • Tier VI Legendary.",
         "spawnRules": "Summoned at the Incendium Infernal Altar structure (tag incendium.hovering_inferno / incendium.altar).",
         "abilities": "FLAME_BURST, GUARDIAN, SHIELD_BREAKER, EXECUTIONER.",
-        "dropsAndMmr": "BOSS_OVER_500K tier ($600,000–$750,000, +50 Lv EXP, 1x Legendary Item & Trinket) + 250,000 MMR.",
+        "dropsAndMmr": "BOSS_OVER_500K tier ($240,000–$360,000, +28 Lv XP, 32K Valhalla XP, 1x Leg Item & Trinket) + 115,000 MMR.",
         "strategy": "Fire Resistance and a 2–3 player Party are strongly recommended. Punish openings between flame waves.",
         "knownNotes": "Active Nether datapack boss with ClearLag despawn protection."
       },
@@ -1238,24 +1238,24 @@
         "id": "The Nether — Sanctum & Castle",
         "en": "The Nether — Sanctum & Castle"
       },
-      "hpRange": "70.000–90.000 HP",
-      "mmr": "45.000 MMR",
+      "hpRange": "60.000–75.000 HP",
+      "mmr": "22.000 MMR",
       "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Incendium",
       "id": {
-        "summary": "Sanctum Guard / Castle Knight (70.000–90.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 70.000–90.000 • Armor 20 • Toughness 12 • Resistance 28% • Tier IV Mini-Boss.",
+        "summary": "Sanctum Guard / Castle Knight (60.000–75.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 60.000–75.000 HP • Armor 20 • Toughness 12 • Resistance 28% • Tier IV Mini-Boss.",
         "spawnRules": "Berjaga di Forbidden Castle & Sanctum Incendium (tag incendium.sanctum_guard).",
         "abilities": "SHIELD_BREAKER, PIERCING_STRIKE, FLAME_BURST.",
-        "dropsAndMmr": "Tier PACK_BOSS ($85.000–$150.000, +15 Lv EXP) + 45.000 MMR.",
+        "dropsAndMmr": "Tier PACK_BOSS ($35.000–$85.000, +10 Lv EXP, 5K Valhalla EXP) + 22.000 MMR.",
         "strategy": "Jangan mengandalkan perisai terus-menerus karena memiliki Shield Breaker.",
         "knownNotes": "Auto-restore aktif lewat BossPersistenceRecoveryModule."
       },
       "en": {
-        "summary": "Sanctum Guard / Castle Knight (70.000–90.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 70,000–90,000 • Armor 20 • Toughness 12 • Resistance 28% • Tier IV Mini-Boss.",
+        "summary": "Sanctum Guard / Castle Knight (60,000–75,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 60,000–75,000 HP • Armor 20 • Toughness 12 • Resistance 28% • Tier IV Mini-Boss.",
         "spawnRules": "Guards Forbidden Castle & Sanctum structures in Incendium (tag incendium.sanctum_guard).",
         "abilities": "SHIELD_BREAKER, PIERCING_STRIKE, FLAME_BURST.",
-        "dropsAndMmr": "PACK_BOSS tier ($85,000–$150,000, +15 Lv EXP) + 45,000 MMR.",
+        "dropsAndMmr": "PACK_BOSS tier ($35,000–$85,000, +10 Lv XP, 5K Valhalla XP) + 22,000 MMR.",
         "strategy": "Do not turtle behind a shield — Shield Breaker will crack your guard.",
         "knownNotes": "Auto-restored safely by BossPersistenceRecoveryModule."
       },
@@ -1282,24 +1282,24 @@
         "id": "The Nether — Incendium Biomes",
         "en": "The Nether — Incendium Biomes"
       },
-      "hpRange": "22.000–30.000 HP",
-      "mmr": "10.000 MMR",
+      "hpRange": "12.000–18.000 HP",
+      "mmr": "3.000 MMR",
       "verifiedSource": "AmorfatiCore (MobReworkRegistryModule) + Incendium",
       "id": {
-        "summary": "Restless Spirit (22.000–30.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 22.000–30.000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "summary": "Restless Spirit (12.000–18.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 12.000–18.000 HP • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
         "spawnRules": "Varian arwah Incendium di bioma Nether gelap (tag incendium.spirit).",
         "abilities": "SHADOW_STEP, SOUL_DRAIN, WITHERING_STRIKE.",
-        "dropsAndMmr": "Tier MINI_BOSS ($10.000–$22.000, +4 Lv EXP) + 10.000 MMR.",
+        "dropsAndMmr": "Tier SWARM_ELITE ($600–$1.500, +1 Lv EXP, 150 Valhalla EXP) + 3.000 MMR.",
         "strategy": "Bawa milk bucket / healing untuk membersihkan efek Wither & jaga jarak aman.",
         "knownNotes": "Terdaftar pada MID_CUSTOM party reward tier."
       },
       "en": {
-        "summary": "Restless Spirit (22.000–30.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 22,000–30,000 • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
+        "summary": "Restless Spirit (12,000–18,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 12,000–18,000 HP • Armor 16 • Toughness 8 • Resistance 22% • Tier III Elite.",
         "spawnRules": "Incendium spirit variant haunting dark Nether biomes (tag incendium.spirit).",
         "abilities": "SHADOW_STEP, SOUL_DRAIN, WITHERING_STRIKE.",
-        "dropsAndMmr": "MINI_BOSS tier ($10,000–$22,000, +4 Lv EXP) + 10,000 MMR.",
+        "dropsAndMmr": "SWARM_ELITE tier ($600–$1,500, +1 Lv XP, 150 Valhalla XP) + 3,000 MMR.",
         "strategy": "Carry milk buckets/healing to clear Wither and maintain clean spacing.",
         "knownNotes": "Registered under the MID_CUSTOM party reward tier."
       },
@@ -1326,24 +1326,24 @@
         "id": "Overworld — Sealing Halls (DnT)",
         "en": "Overworld — Sealing Halls (DnT)"
       },
-      "hpRange": "160.000–200.000 HP",
-      "mmr": "120.000 MMR",
+      "hpRange": "135.000–170.000 HP",
+      "mmr": "60.000 MMR",
       "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
       "id": {
-        "summary": "Sealing Sovereign (160.000–200.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 160.000–200.000 • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Sealing Sovereign (135.000–170.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 135.000–170.000 HP • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Struktur Sealing Halls Dungeons and Taverns (tag dnt.sealing_boss / nova_structures.sealing).",
         "abilities": "SOUL_DRAIN, SHIELD_BREAKER, WITHERING_STRIKE, WAR_CRY.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($250.000–$380.000, +30 Lv EXP) + 120.000 MMR + peluang 25% boss_sealing_key.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +22 Lv EXP, 14K Valhalla EXP) + 60.000 MMR + peluang 25% boss_sealing_key.",
         "strategy": "Serang bersama rekan party untuk menghindari Soul Drain berkepanjangan & klaim vault Sealing Halls.",
         "knownNotes": "Boss key ID terhubung langsung ke DungeonKeyVaultModule."
       },
       "en": {
-        "summary": "Sealing Sovereign (160.000–200.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 160,000–200,000 • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Sealing Sovereign (135,000–170,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 135,000–170,000 HP • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Dungeons and Taverns Sealing Halls structure (tag dnt.sealing_boss / nova_structures.sealing).",
         "abilities": "SOUL_DRAIN, SHIELD_BREAKER, WITHERING_STRIKE, WAR_CRY.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($250,000–$380,000, +30 Lv EXP) + 120,000 MMR + 25% boss_sealing_key roll.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +22 Lv XP, 14K Valhalla XP) + 60,000 MMR + 25% boss_sealing_key roll.",
         "strategy": "Coordinate in a party to interrupt sustained Soul Drain and unlock Sealing Halls vaults.",
         "knownNotes": "Boss key ID maps directly to DungeonKeyVaultModule."
       },
@@ -1370,24 +1370,24 @@
         "id": "Overworld — Lone Citadel (DnT)",
         "en": "Overworld — Lone Citadel (DnT)"
       },
-      "hpRange": "120.000–150.000 HP",
-      "mmr": "90.000 MMR",
+      "hpRange": "100.000–130.000 HP",
+      "mmr": "45.000 MMR",
       "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
       "id": {
-        "summary": "Citadel Warden (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 120.000–150.000 • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Citadel Warden (100.000–130.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 100.000–130.000 HP • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Struktur Lone Citadel Dungeons and Taverns (tag dnt.citadel_boss).",
         "abilities": "FROSTBITE, PIERCING_STRIKE, GUARDIAN, SHOCKWAVE_SLAM.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 90.000 MMR + peluang 25% citadel_boss_key.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +18 Lv EXP, 14K Valhalla EXP) + 45.000 MMR + peluang 25% citadel_boss_key.",
         "strategy": "Jaga mobilitas dari efek Frostbite dan serang cepat setelah animasi slam.",
         "knownNotes": "Kebal despawn ClearLag dan terhubung ke katalog vault DnT."
       },
       "en": {
-        "summary": "Citadel Warden (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 120,000–150,000 • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Citadel Warden (100,000–130,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 100,000–130,000 HP • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Dungeons and Taverns Lone Citadel structure (tag dnt.citadel_boss).",
         "abilities": "FROSTBITE, PIERCING_STRIKE, GUARDIAN, SHOCKWAVE_SLAM.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 90,000 MMR + 25% citadel_boss_key roll.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +18 Lv XP, 14K Valhalla XP) + 45,000 MMR + 25% citadel_boss_key roll.",
         "strategy": "Stay mobile against Frostbite and punish recovery frames after Shockwave Slam.",
         "knownNotes": "ClearLag-protected and linked directly to the DnT vault catalog."
       },
@@ -1414,24 +1414,24 @@
         "id": "Overworld — Toxic Lair (DnT)",
         "en": "Overworld — Toxic Lair (DnT)"
       },
-      "hpRange": "110.000–140.000 HP",
-      "mmr": "85.000 MMR",
+      "hpRange": "95.000–120.000 HP",
+      "mmr": "42.000 MMR",
       "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
       "id": {
-        "summary": "Toxic Sovereign (110.000–140.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 110.000–140.000 • Armor 20 • Toughness 12 • Resistance 30% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Toxic Sovereign (95.000–120.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 95.000–120.000 HP • Armor 20 • Toughness 12 • Resistance 30% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Struktur Toxic Lair Dungeons and Taverns (tag dnt.toxic_boss).",
         "abilities": "VENOMOUS, REGENERATION, SOUL_DRAIN, SUMMONER.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($190.000–$300.000, +25 Lv EXP) + 85.000 MMR + peluang 25% toxic_boss_key.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +18 Lv EXP, 14K Valhalla EXP) + 42.000 MMR + peluang 25% toxic_boss_key.",
         "strategy": "Siapkan antidot racun (milk/honey) dan fokus bersihkan summon agar regenerasi boss tidak memanjang.",
         "knownNotes": "Kebal ClearLag dan menyimpan backup template di SQLite."
       },
       "en": {
-        "summary": "Toxic Sovereign (110.000–140.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 110,000–140,000 • Armor 20 • Toughness 12 • Resistance 30% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Toxic Sovereign (95,000–120,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 95,000–120,000 HP • Armor 20 • Toughness 12 • Resistance 30% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Dungeons and Taverns Toxic Lair structure (tag dnt.toxic_boss).",
         "abilities": "VENOMOUS, REGENERATION, SOUL_DRAIN, SUMMONER.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($190,000–$300,000, +25 Lv EXP) + 85,000 MMR + 25% toxic_boss_key roll.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +18 Lv XP, 14K Valhalla XP) + 42,000 MMR + 25% toxic_boss_key roll.",
         "strategy": "Pack poison cleansers (milk/honey) and clear summoned adds promptly to stop prolonged fights.",
         "knownNotes": "ClearLag-protected with SQLite persistence recovery template."
       },
@@ -1458,24 +1458,24 @@
         "id": "Overworld — Ancient/Dungeon Structures (DnT)",
         "en": "Overworld — Ancient/Dungeon Structures (DnT)"
       },
-      "hpRange": "48.000–65.000 HP",
-      "mmr": "30.000 MMR",
+      "hpRange": "40.000–55.000 HP",
+      "mmr": "16.000 MMR",
       "verifiedSource": "AmorfatiCore + Dungeons and Taverns",
       "id": {
-        "summary": "DnT Ancient Guard (48.000–65.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 48.000–65.000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "summary": "DnT Ancient Guard (40.000–55.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 40.000–55.000 HP • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
         "spawnRules": "Penjaga struktur kuno Dungeons and Taverns (tag dnt.ancient_guard).",
         "abilities": "Serangan kapak jarak dekat dengan bonus armor & knockback resistance tinggi.",
-        "dropsAndMmr": "Tier MINI_BOSS ($35.000–$65.000) + 30.000 MMR + peluang 25% sealing_key.",
+        "dropsAndMmr": "Tier PACK_BOSS ($35.000–$85.000, +8 Lv EXP, 5K Valhalla EXP) + 16.000 MMR + peluang 25% sealing_key.",
         "strategy": "Gunakan senjata knockback atau tembakan jarak jauh dari lorong sempit.",
         "knownNotes": "Menjaga pintu masuk ruang vault dungeon DnT."
       },
       "en": {
-        "summary": "DnT Ancient Guard (48.000–65.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 48,000–65,000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "summary": "DnT Ancient Guard (40,000–55,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 40,000–55,000 HP • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
         "spawnRules": "Guardian across Dungeons and Taverns ancient structures (tag dnt.ancient_guard).",
         "abilities": "High-impact melee axe strikes backed by elevated armor and knockback resistance.",
-        "dropsAndMmr": "MINI_BOSS tier ($35,000–$65,000) + 30,000 MMR + 25% sealing_key roll.",
+        "dropsAndMmr": "PACK_BOSS tier ($35,000–$85,000, +8 Lv XP, 5K Valhalla XP) + 16,000 MMR + 25% sealing_key roll.",
         "strategy": "Use knockback weapons or ranged pressure from corridor choke points.",
         "knownNotes": "Guards entrances leading into DnT dungeon vault rooms."
       },
@@ -1502,24 +1502,24 @@
         "id": "Overworld — DDD Tower",
         "en": "Overworld — DDD Tower"
       },
-      "hpRange": "140.000–170.000 HP",
-      "mmr": "100.000 MMR",
+      "hpRange": "120.000–145.000 HP",
+      "mmr": "52.000 MMR",
       "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
       "id": {
-        "summary": "Tower Warden (DDD) (140.000–170.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 140.000–170.000 • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Tower Warden (DDD) (120.000–145.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 120.000–145.000 HP • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Puncak menara Deadly Deadly Dungeon (tag ddd.tower_boss / ddd.boss).",
         "abilities": "SHIELD_BREAKER, SHOCKWAVE_SLAM, WAR_CRY, GUARDIAN.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($220.000–$350.000, +28 Lv EXP) + 100.000 MMR.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +20 Lv EXP, 14K Valhalla EXP) + 52.000 MMR.",
         "strategy": "Hindari area tengah ruangan saat Shockwave Slam dan manfaatkan jarak pilar.",
         "knownNotes": "Masuk kategori MAJOR_BOSS di PartyBossCombatModule."
       },
       "en": {
-        "summary": "Tower Warden (DDD) (140.000–170.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 140,000–170,000 • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Tower Warden (DDD) (120,000–145,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 120,000–145,000 HP • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Top floor of Deadly Deadly Dungeon Tower (tag ddd.tower_boss / ddd.boss).",
         "abilities": "SHIELD_BREAKER, SHOCKWAVE_SLAM, WAR_CRY, GUARDIAN.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($220,000–$350,000, +28 Lv EXP) + 100,000 MMR.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +20 Lv XP, 14K Valhalla XP) + 52,000 MMR.",
         "strategy": "Stay clear of the arena center during Shockwave Slam and play around pillar cover.",
         "knownNotes": "Classified as MAJOR_BOSS inside PartyBossCombatModule."
       },
@@ -1546,24 +1546,24 @@
         "id": "Overworld — DDD Sanctum",
         "en": "Overworld — DDD Sanctum"
       },
-      "hpRange": "120.000–150.000 HP",
-      "mmr": "95.000 MMR",
+      "hpRange": "100.000–130.000 HP",
+      "mmr": "48.000 MMR",
       "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
       "id": {
-        "summary": "Arch Wizard (DDD) (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 120.000–150.000 • Armor 20 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Arch Wizard (DDD) (100.000–130.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 100.000–130.000 HP • Armor 20 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Ruang penyihir Deadly Deadly Dungeon (tag ddd.wizard_boss).",
         "abilities": "THUNDERSTRIKE, SUMMONER, REGENERATION, SHADOW_STEP.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 95.000 MMR.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +18 Lv EXP, 14K Valhalla EXP) + 48.000 MMR.",
         "strategy": "Tekan jarak dekat secepatnya untuk memutus summon vex/pengawal dan hindari sambaran petir.",
         "knownNotes": "Memiliki proteksi penuh anti-despawn ClearLag."
       },
       "en": {
-        "summary": "Arch Wizard (DDD) (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 120,000–150,000 • Armor 20 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Arch Wizard (DDD) (100,000–130,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 100,000–130,000 HP • Armor 20 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Arch Wizard chamber in Deadly Deadly Dungeon (tag ddd.wizard_boss).",
         "abilities": "THUNDERSTRIKE, SUMMONER, REGENERATION, SHADOW_STEP.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 95,000 MMR.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +18 Lv XP, 14K Valhalla XP) + 48,000 MMR.",
         "strategy": "Apply melee pressure early to interrupt summons and strafe away from Thunderstrike.",
         "knownNotes": "Protected from ClearLag despawns."
       },
@@ -1590,24 +1590,24 @@
         "id": "Overworld — DDD Crypt",
         "en": "Overworld — DDD Crypt"
       },
-      "hpRange": "120.000–150.000 HP",
-      "mmr": "95.000 MMR",
+      "hpRange": "100.000–130.000 HP",
+      "mmr": "48.000 MMR",
       "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
       "id": {
-        "summary": "Mater Octavia (DDD) (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 120.000–150.000 • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Mater Octavia (DDD) (100.000–130.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 100.000–130.000 HP • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Sarang laba-laba Deadly Deadly Dungeon (tag ddd.mater_octavia / ddd.spider_boss).",
         "abilities": "VENOMOUS, SUMMONER, SHADOW_STEP, AMBUSHER.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 95.000 MMR.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +18 Lv EXP, 14K Valhalla EXP) + 48.000 MMR.",
         "strategy": "Bawa Bane of Arthropods/bow & antidot racun untuk menahan serangan anak laba-laba.",
         "knownNotes": "Sering bertarung bersama pasangan Pater Fidelis."
       },
       "en": {
-        "summary": "Mater Octavia (DDD) (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 120,000–150,000 • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Mater Octavia (DDD) (100,000–130,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 100,000–130,000 HP • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Spider crypt in Deadly Deadly Dungeon (tag ddd.mater_octavia / ddd.spider_boss).",
         "abilities": "VENOMOUS, SUMMONER, SHADOW_STEP, AMBUSHER.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 95,000 MMR.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +18 Lv XP, 14K Valhalla XP) + 48,000 MMR.",
         "strategy": "Bring Bane of Arthropods/ranged weapons and poison cleansers to handle spider adds.",
         "knownNotes": "Frequently paired alongside Pater Fidelis."
       },
@@ -1634,24 +1634,24 @@
         "id": "Overworld — DDD Crypt",
         "en": "Overworld — DDD Crypt"
       },
-      "hpRange": "120.000–150.000 HP",
-      "mmr": "95.000 MMR",
+      "hpRange": "100.000–130.000 HP",
+      "mmr": "48.000 MMR",
       "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
       "id": {
-        "summary": "Pater Fidelis (DDD) (120.000–150.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 120.000–150.000 • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Pater Fidelis (DDD) (100.000–130.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 100.000–130.000 HP • Armor 22 • Toughness 12 • Resistance 32% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Kamar crypt Deadly Deadly Dungeon (tag ddd.pater_fidelis).",
         "abilities": "VENOMOUS, BERSERKER, AMBUSHER, PIERCING_STRIKE.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($200.000–$320.000, +25 Lv EXP) + 95.000 MMR.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +18 Lv EXP, 14K Valhalla EXP) + 48.000 MMR.",
         "strategy": "Pisahkan dari Mater Octavia agar serangan Berserker + Piercing tidak menumpuk pada satu pemain.",
         "knownNotes": "Dilengkapi backup template SQLite BossPersistence."
       },
       "en": {
-        "summary": "Pater Fidelis (DDD) (120.000–150.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 120,000–150,000 • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Pater Fidelis (DDD) (100,000–130,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 100,000–130,000 HP • Armor 22 • Toughness 12 • Resistance 32% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Crypt chamber in Deadly Deadly Dungeon (tag ddd.pater_fidelis).",
         "abilities": "VENOMOUS, BERSERKER, AMBUSHER, PIERCING_STRIKE.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($200,000–$320,000, +25 Lv EXP) + 95,000 MMR.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +18 Lv XP, 14K Valhalla XP) + 48,000 MMR.",
         "strategy": "Separate from Mater Octavia so Berserker and Piercing strikes do not stack on one target.",
         "knownNotes": "Backed by SQLite BossPersistence recovery templates."
       },
@@ -1678,24 +1678,24 @@
         "id": "Overworld — DDD Rooms",
         "en": "Overworld — DDD Rooms"
       },
-      "hpRange": "45.000–60.000 HP",
-      "mmr": "28.000 MMR",
+      "hpRange": "38.000–50.000 HP",
+      "mmr": "15.000 MMR",
       "verifiedSource": "AmorfatiCore + Deadly Deadly Dungeon",
       "id": {
-        "summary": "DDD Room Guardian (45.000–60.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 45.000–60.000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "summary": "DDD Room Guardian (38.000–50.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 38.000–50.000 HP • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
         "spawnRules": "Penjaga ruangan Deadly Deadly Dungeon (tag ddd.room_guardian).",
         "abilities": "GUARDIAN, WAR_CRY, SHOCKWAVE_SLAM.",
-        "dropsAndMmr": "Tier PACK_BOSS ($40.000–$85.000, +10 Lv EXP) + 28.000 MMR.",
+        "dropsAndMmr": "Tier PACK_BOSS ($35.000–$85.000, +8 Lv EXP, 5K Valhalla EXP) + 15.000 MMR.",
         "strategy": "Tarik satu per satu keluar ruangan agar tidak dikepung Guardian bersamaan.",
         "knownNotes": "Bagian dari 17 boss datapack terverifikasi."
       },
       "en": {
-        "summary": "DDD Room Guardian (45.000–60.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 45,000–60,000 • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
+        "summary": "DDD Room Guardian (38,000–50,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 38,000–50,000 HP • Armor 18 • Toughness 10 • Resistance 24% • Tier IV Mini-Boss.",
         "spawnRules": "Room guardian throughout Deadly Deadly Dungeon (tag ddd.room_guardian).",
         "abilities": "GUARDIAN, WAR_CRY, SHOCKWAVE_SLAM.",
-        "dropsAndMmr": "PACK_BOSS tier ($40,000–$85,000, +10 Lv EXP) + 28,000 MMR.",
+        "dropsAndMmr": "PACK_BOSS tier ($35,000–$85,000, +8 Lv XP, 5K Valhalla XP) + 15,000 MMR.",
         "strategy": "Lure one guardian out at a time to avoid overlapping Shockwave Slams.",
         "knownNotes": "Part of the 17 verified datapack bosses."
       },
@@ -1722,24 +1722,24 @@
         "id": "Overworld — Grim Kingdoms",
         "en": "Overworld — Grim Kingdoms"
       },
-      "hpRange": "145.000–180.000 HP",
-      "mmr": "105.000 MMR",
+      "hpRange": "125.000–155.000 HP",
+      "mmr": "55.000 MMR",
       "verifiedSource": "AmorfatiCore + Grim Kingdoms",
       "id": {
-        "summary": "Grim Sovereign (145.000–180.000 HP) adalah boss datapack resmi yang telah di-buff dengan batas atas 800.000 HP, kebal ClearLag, dan terintegrasi penuh dengan sistem reward & MMR AMORFATI.",
-        "stats": "Max HP 145.000–180.000 • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
+        "summary": "Grim Sovereign (125.000–155.000 HP) adalah boss datapack resmi dengan mild trim Chronicles // 38 (batas atas 800.000 HP khusus End-locked), kebal ClearLag, dan reward disetel di bawah Story Mode Endgame.",
+        "stats": "Max HP 125.000–155.000 HP • Armor 24 • Toughness 14 • Resistance 34% • Hit masuk cap 1.600 / 1.000 • Tier V Boss.",
         "spawnRules": "Kastel / benteng Grim Kingdoms (tag grim_kingdoms.boss / grim.boss).",
         "abilities": "Kombinasi melee berat, ketahanan tinggi, serta aura intimidasi kastel.",
-        "dropsAndMmr": "Tier MAJOR_BOSS ($240.000–$360.000, +30 Lv EXP) + 105.000 MMR.",
+        "dropsAndMmr": "Tier MAJOR_BOSS ($110.000–$210.000, +20 Lv EXP, 14K Valhalla EXP) + 55.000 MMR.",
         "strategy": "Gunakan armor Protection tinggi dan koordinasikan Party untuk menghemat durability.",
         "knownNotes": "Kebal ClearLag dan terintegrasi penuh dengan AlonsoMMR."
       },
       "en": {
-        "summary": "Grim Sovereign (145.000–180.000 HP) is an official buffed datapack boss capped at 800,000 HP, immune to ClearLag despawns, and fully wired into AMORFATI's reward and MMR systems.",
-        "stats": "Max HP 145,000–180,000 • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
+        "summary": "Grim Sovereign (125,000–155,000 HP) is an official datapack boss with Chronicles // 38 mild balance tuning (800,000 HP hard cap for End-locked encounters), ClearLag immunity, and rewards capped below Story Mode Endgame.",
+        "stats": "Max HP 125,000–155,000 HP • Armor 24 • Toughness 14 • Resistance 34% • Incoming hit cap 1,600 / 1,000 • Tier V Boss.",
         "spawnRules": "Fortresses and keeps of Grim Kingdoms (tag grim_kingdoms.boss / grim.boss).",
         "abilities": "Heavy melee combo pressure, high armor resistance, and fortress intimidation aura.",
-        "dropsAndMmr": "MAJOR_BOSS tier ($240,000–$360,000, +30 Lv EXP) + 105,000 MMR.",
+        "dropsAndMmr": "MAJOR_BOSS tier ($110,000–$210,000, +20 Lv XP, 14K Valhalla XP) + 55,000 MMR.",
         "strategy": "Equip high Protection armor and coordinate in a Party to conserve durability.",
         "knownNotes": "ClearLag-protected and fully wired into AlonsoMMR."
       },

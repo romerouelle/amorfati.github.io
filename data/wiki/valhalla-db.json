@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "2.0.0",
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "valhallaVersion": "v1.10.5",
     "trinketsVersion": "v2.9.1",
     "resourcePackLabel": "Java v4.5.8 / Bedrock v4.5.7"
@@ -237,6 +237,21 @@
         "server": {
           "id": "VIP +20% semua skill EXP (valhalla.exp.all.20)",
           "en": "VIP +20% all skill XP (valhalla.exp.all.20)"
+        },
+        "status": "CUSTOM"
+      },
+      {
+        "feature": {
+          "id": "Combat XP & Vanilla XP (Luar vs /em)",
+          "en": "Combat XP & Vanilla XP (Outside vs /em)"
+        },
+        "official": {
+          "id": "100% di semua dimensi tanpa pembedaan dungeon",
+          "en": "100% across all dimensions with no dungeon priority"
+        },
+        "server": {
+          "id": "Chronicles // 38 Push-to-Story-Mode: luar /em 25% Combat Skill XP & 35% Vanilla XP (non-combat 100% utuh); di dalam /em 100% penuh unlimited",
+          "en": "Chronicles // 38 Push-to-Story-Mode: outside /em 25% Combat Skill XP & 35% Vanilla XP (non-combat 100% untouched); inside /em full 100% unlimited"
         },
         "status": "CUSTOM"
       }

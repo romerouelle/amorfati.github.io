@@ -22,7 +22,7 @@
     },
     "updates": {
       "title": "Updates & Patch Notes — AMORFATI",
-      "description": "Official patch notes from Chronicles // 11 through Chronicles // 37: Ultra Hard, Party Raid Buff, World Border 47k/20k, 3D Custom Armor, Smart AH Broadcast & Cross-Play v4.5.3."
+      "description": "Official patch notes from Chronicles // 11 through Chronicles // 38: Economy v4, 3,000,000 HP Final Boss, Warden 60m CD, Story Mode (/em) Priority, OW/Nether Nerf, Party Raid Buff & 47k/20k Borders."
     },
     "about": {
       "title": "About AMORFATI — A Song of Tide and Amber",
@@ -38,7 +38,7 @@
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
-      "description": "Complete reference covering 109 Custom Mob specs, 1,500,000 HP Final Boss (The End locked), Zelvadia/Stormrake 1–3 packs (every 1–2h), 350k HP Blue Dragon, Chief+ -80% MMR, and AMORFATI Spawn Rules."
+      "description": "Complete reference covering 109 Custom Mob specs, 3,000,000 HP Final Boss (The End locked), Zelvadia/Stormrake 1–3 packs (600–750 MMR), 300k HP Blue Dragon (150k MMR), Story Mode /em 100%, and AMORFATI Spawn Rules."
     }
   },
   "nav": {
@@ -116,7 +116,7 @@
     "pillar4DescHtml": "Play seamlessly across PC, Android, and iOS with proximity Voice Chat, compact 9px rank badges, and our in-game AI assistant <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Keys • Ender Dragon",
-    "pillar5Desc": "Delve into Dungeons & Taverns, face Zelvadia/Stormrake swarms (1–3 pack), 3× Nether mobs, and the 1,500,000 HP Final Boss Ender Dragon (The End remains locked).",
+    "pillar5Desc": "Delve into Dungeons & Taverns, face Zelvadia/Stormrake swarms (1–3 pack), Nether mobs (1.80× HP / 3.0× DMG), Story Mode /em, and the 3,000,000 HP Final Boss Ender Dragon (The End remains locked).",
     "learnMore": "Learn More",
     "showcaseAria": "Updates and Feature Overview",
     "featAlt": "Pine forests and fantasy towers of AMORFATI beneath dusk clouds",
@@ -349,7 +349,7 @@
   "updates": {
     "crumb": "Updates & Patch Notes",
     "title": "Updates & Patch Notes",
-    "lead": "Changelog from Chronicles // 11 through Chronicles // 37 reflecting verified live server status.",
+    "lead": "Changelog from Chronicles // 11 through Chronicles // 38 reflecting verified live server status.",
     "filterAria": "Filter update categories",
     "catAll": "All",
     "catEconomy": "Economy",
@@ -737,7 +737,7 @@
     "eyebrow": "Paper 26.3 · Verified Live Server Config Audit · 2027-01-01",
     "titleAccent": "Custom Mobs",
     "titleRest": "Spawn Rules",
-    "heroSub": "Official guide to 109 custom mob & boss specs (1,500,000 HP Final Boss, The End locked), 1–3 packs (1–2h CD), 350k HP Blue Dragon, Chief+ MMR (-80%), and live spawn rules.",
+    "heroSub": "Official guide to 109 custom mob & boss specs (3,000,000 HP Final Boss, The End locked), 1–3 packs (600–750 MMR), 300k HP Blue Dragon (150k MMR), Story Mode /em 100%, and live spawn rules.",
     "backWiki": "Back to Wiki",
     "openDp": "Datapack Encyclopedia",
     "expandAll": "Expand All",
@@ -1187,7 +1187,7 @@
     "crumbCurrent": "Dungeons & Raids",
     "eyebrow": "Structures & Raid Encyclopedia",
     "title": "Dungeons, Vaults & Raids",
-    "heroSub": "Explore 56 dungeon structures spanning the Overworld (47,000 Border), The Nether (20,000 Border, 3x), the /ag Hub & 15 instanced EliteMobs dungeons, and locked End previews — complete with the spoiler-safe Dungeon Finder, 21-key DnT matrix, 99 unique local official WebPs, and the full 5-Stage Apex Ender Dragon Raid guide.",
+    "heroSub": "Explore 56 dungeon structures spanning the Overworld (47,000 Border), The Nether (20,000 Border, 1.80x HP / 3.0x DMG), the /ag Hub & 15 instanced EliteMobs dungeons, and locked End previews — complete with the spoiler-safe Dungeon Finder, 21-key DnT matrix, 99 unique local official WebPs, and the full 5-Stage Apex Ender Dragon Raid guide.",
     "backWiki": "Back to Wiki",
     "jumpFinder": "Dungeon Finder",
     "jumpDragon": "Ender Dragon Raid",
@@ -1201,7 +1201,7 @@
     "kpiPreviews": "Mirrored Official WebPs",
     "kpiPreviewsSub": "Stored locally (zero external hotlinks)",
     "kpiDragonHp": "Apex Ender Dragon HP",
-    "kpiDragonHpSub": "5 sequential stages (300K HP/stage)",
+    "kpiDragonHpSub": "5 sequential stages (600K HP/stage)",
     "statusACTIVE": "ACTIVE",
     "statusLOCKED_PREVIEW": "LOCKED PREVIEW",
     "statusTEMPORARILY_DISABLED": "TEMP DISABLED",
@@ -1224,14 +1224,14 @@
     "dragonHeading": "The End — Ender Dragon 5-Stage Apex Raid",
     "dragonLead": "Authoritative configuration pulled directly from AmorfatiCore (config.yml, EnderDragonModule, UnifiedBossBarModule, and PartyBossCombatModule). The End remains locked under EndDimensionGuardModule.",
     "dragonLockedBanner": "Public access to The End is currently LOCKED (end-dimension-guard.locked: true). Figures below represent the official preview ahead of dimension unlock.",
-    "dragonStageBarHeading": "5-Stage Boss Bar Progression (1,500,000 Total HP)",
+    "dragonStageBarHeading": "5-Stage Boss Bar Progression (3,000,000 Total HP)",
     "dragonStageBarSub": "Exact bright cyan → azure → indigo → void plum gradient ramp from UnifiedBossBarModule.",
     "dragonStageLabel": "Stage {roman}",
     "dragonStageHp": "{hp}",
     "dragonStageMult": "Multiplier: {mult}",
     "dragonStageDmg": "Base DMG: {dmg}",
     "dragonStatHp": "Total HP",
-    "dragonStatHpSub": "5 × 300,000 HP/stage",
+    "dragonStatHpSub": "5 × 600,000 HP/stage",
     "dragonStatMinPlayers": "Min. Raid Players",
     "dragonStatMinPlayersSub": "Full active party threshold",
     "dragonStatMaxHit": "Incoming Hit Cap (10+)",

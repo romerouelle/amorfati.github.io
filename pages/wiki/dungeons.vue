@@ -50,7 +50,7 @@
             <div class="dg-kpi-sub">{{ t('dungeons.kpiPreviewsSub') }}</div>
           </ChronicleFrame>
           <ChronicleFrame ornate padding-class="p-3.5 sm:p-4 min-w-0">
-            <div class="dg-kpi-value is-sea">1.5M</div>
+            <div class="dg-kpi-value is-sea">3.0M</div>
             <div class="dg-kpi-label">{{ t('dungeons.kpiDragonHp') }}</div>
             <div class="dg-kpi-sub">{{ t('dungeons.kpiDragonHpSub') }}</div>
           </ChronicleFrame>

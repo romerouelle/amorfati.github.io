@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "updatedAt": "2027-01-01",
+    "updatedAt": "2027-01-02",
     "hubWorld": "em_adventurers_guild",
     "packVersion": "Nightbreak v32",
     "resourcePackLabel": "Java v4.5.8 / Bedrock v4.5.7"
@@ -111,6 +111,17 @@
         "body": {
           "id": "Spawn natural EliteMobs diatur 3.5% (cap Lv.120, spawner nonaktif, anti-autoclicker 5 hit/dtk) agar ringan di perangkat Bedrock dan stabil di 20 TPS.",
           "en": "Natural EliteMobs spawning runs at 3.5% (Lv.120 cap, spawners disabled, 5 hits/s anti-autoclicker) to stay smooth for Bedrock players and 20 TPS."
+        }
+      },
+      {
+        "title": {
+          "id": "Prioritas Grind Story Mode (/em)",
+          "en": "Story Mode (/em) Grind Priority"
+        },
+        "meta": "UNLIMITED 100% MMR & XP",
+        "body": {
+          "id": "Di dalam dunia /em, grind hostile UNLIMITED (100% MMR, 100% Valhalla Combat XP, 100% Vanilla XP & 1,0× clear bonus). Di luar /em, mob non-boss dibatasi 15 kill / 15 menit (25% MMR, 25% Combat XP, 35% Vanilla XP) dengan HP OW/Nether di-nerf -50% s/d -60%. BossBar & Scoreboard Quest /em dibersihkan otomatis begitu kamu keluar dari dunia /em!",
+          "en": "Inside /em worlds, hostile grinding is UNLIMITED (100% MMR, 100% Valhalla Combat XP, 100% Vanilla XP & 1.0x clear bonuses). Outside /em, non-boss hostiles cap at 15 kills / 15m (25% MMR, 25% Combat XP, 35% Vanilla XP) with OW/Nether HP trimmed -50% to -60%. /em quest BossBars & Scoreboards auto-clear immediately upon leaving /em!"
         }
       }
     ]
@@ -496,8 +507,8 @@
         "valhallaExp": "+2,000–2,500",
         "mmr": "+2,000–3,000",
         "crateKey": {
-          "id": "Wave Key (25%)",
-          "en": "Wave Key (25%)"
+          "id": "Wave Key v2 (25%)",
+          "en": "Wave Key v2 (25%)"
         },
         "bonusItems": {
           "id": "Guild Coins & drop pemula",
@@ -508,8 +519,8 @@
           "en": "15 min"
         },
         "stackNote": {
-          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
-          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-adventurers-guild-hub"
@@ -547,8 +558,8 @@
         "valhallaExp": "+4,800–6,000",
         "mmr": "+7,000–10,000",
         "crateKey": {
-          "id": "Wave Key (40%) • Amber Key (25%)",
-          "en": "Wave Key (40%) • Amber Key (25%)"
+          "id": "Wave Key v2 (40%) • Amber Key v2 (25%)",
+          "en": "Wave Key v2 (40%) • Amber Key v2 (25%)"
         },
         "bonusItems": {
           "id": "Gear & koin boss Story Mode",
@@ -559,8 +570,8 @@
           "en": "15 min"
         },
         "stackNote": {
-          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
-          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-story-mode-chapter-1"
@@ -598,8 +609,8 @@
         "valhallaExp": "+4,500–6,000",
         "mmr": "+6,000–10,000",
         "crateKey": {
-          "id": "Wave Key (40%) • Amber Key (25%)",
-          "en": "Wave Key (40%) • Amber Key (25%)"
+          "id": "Wave Key v2 (40%) • Amber Key v2 (25%)",
+          "en": "Wave Key v2 (40%) • Amber Key v2 (25%)"
         },
         "bonusItems": {
           "id": "Koin event & drop langka",
@@ -610,8 +621,8 @@
           "en": "15 min"
         },
         "stackNote": {
-          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
-          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-goblin-events"
@@ -649,8 +660,8 @@
         "valhallaExp": "+12,000–16,000",
         "mmr": "+24,000–35,000",
         "crateKey": {
-          "id": "Amber Key (45%) • Echo Key (30%)",
-          "en": "Amber Key (45%) • Echo Key (30%)"
+          "id": "Amber Key v2 (45%) • Echo Key v2 (30%)",
+          "en": "Amber Key v2 (45%) • Echo Key v2 (30%)"
         },
         "bonusItems": {
           "id": "CLK-WRx702 & roll gear Epic",
@@ -661,8 +672,8 @@
           "en": "20 min"
         },
         "stackNote": {
-          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
-          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-the-steamworks"
@@ -700,8 +711,8 @@
         "valhallaExp": "+12,500–16,000",
         "mmr": "+25,000–35,000",
         "crateKey": {
-          "id": "Amber Key (45%) • Echo Key (30%)",
-          "en": "Amber Key (45%) • Echo Key (30%)"
+          "id": "Amber Key v2 (45%) • Echo Key v2 (30%)",
+          "en": "Amber Key v2 (45%) • Echo Key v2 (30%)"
         },
         "bonusItems": {
           "id": "Drop Charlemagne & Knight",
@@ -712,8 +723,8 @@
           "en": "20 min"
         },
         "stackNote": {
-          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
-          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-knights-castle"
@@ -751,8 +762,8 @@
         "valhallaExp": "+11,500–15,500",
         "mmr": "+22,000–34,000",
         "crateKey": {
-          "id": "Amber Key (45%) • Echo Key (30%)",
-          "en": "Amber Key (45%) • Echo Key (30%)"
+          "id": "Amber Key v2 (45%) • Echo Key v2 (30%)",
+          "en": "Amber Key v2 (45%) • Echo Key v2 (30%)"
         },
         "bonusItems": {
           "id": "Loot The Drowned King",
@@ -763,8 +774,8 @@
           "en": "20 min"
         },
         "stackNote": {
-          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
-          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-the-sewers"
@@ -802,8 +813,8 @@
         "valhallaExp": "+11,000–15,000",
         "mmr": "+21,000–33,000",
         "crateKey": {
-          "id": "Amber Key (45%) • Echo Key (30%)",
-          "en": "Amber Key (45%) • Echo Key (30%)"
+          "id": "Amber Key v2 (45%) • Echo Key v2 (30%)",
+          "en": "Amber Key v2 (45%) • Echo Key v2 (30%)"
         },
         "bonusItems": {
           "id": "Hadiah eksplosif Sparky",
@@ -814,8 +825,8 @@
           "en": "20 min"
         },
         "stackNote": {
-          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
-          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-the-fireworks"
@@ -853,8 +864,8 @@
         "valhallaExp": "+48,000–60,000",
         "mmr": "+135,000–180,000",
         "crateKey": {
-          "id": "Lumina Key (70%) • Destiny Key (60%)",
-          "en": "Lumina Key (70%) • Destiny Key (60%)"
+          "id": "Lumina Key v2 (70%) • Destiny Key v2 (60%)",
+          "en": "Lumina Key v2 (70%) • Destiny Key v2 (60%)"
         },
         "bonusItems": {
           "id": "Clear endgame AG + roll Epic/Leg",
@@ -865,8 +876,8 @@
           "en": "30 min"
         },
         "stackNote": {
-          "id": "Menumpuk di atas loot Boss Kill & drop eksklusif 25%.",
-          "en": "Stacks on top of Boss Kill loot & 25% exclusive drop."
+          "id": "1,0× Story Mode (/em) Rate Penuh! Grind hostile unlimited 100% MMR & Combat XP.",
+          "en": "1.0x Full Story Mode (/em) Rate! Unlimited hostile grinding at 100% MMR & Combat XP."
         }
       },
       "to": "/wiki/dungeons#dg-elitemobs-binder-of-worlds"
@@ -1082,6 +1093,26 @@
       "a": {
         "id": "Buka halaman Dungeons & Raids bagian #dungeon-rewards untuk melihat ringkasan 5 tier, Buff v2, dan filter seluruh 56 dungeon secara interaktif.",
         "en": "Open Dungeons & Raids at #dungeon-rewards for the 5-tier summary, v2 Buff table, and interactive 56-dungeon reward breakdown."
+      }
+    },
+    {
+      "q": {
+        "id": "Kenapa BossBar atau Scoreboard Quest /em tidak hilang setelah keluar?",
+        "en": "Why would the /em quest BossBar or Scoreboard linger after leaving?"
+      },
+      "a": {
+        "id": "Chronicles // 38 menambahkan pembersihan otomatis (EM Quest BossBar & Scoreboard auto-cleanup) segera setelah pemain keluar dari dunia /em kembali ke Survival atau Lobby, serta fix BUG Mati (Java & Bedrock).",
+        "en": "Chronicles // 38 adds automatic /em Quest BossBar & Scoreboard cleanup the moment a player leaves /em worlds back to Survival or Lobby, alongside the Death-Lock (BUG Mati) fix for Java & Bedrock."
+      }
+    },
+    {
+      "q": {
+        "id": "Apakah semua Gacha Key dari boss sudah versi v2?",
+        "en": "Are all boss Gacha Key drops now v2?"
+      },
+      "a": {
+        "id": "Ya! Seluruh drop kunci crate (Wave, Amber, Echo, Lumina, Destiny) dari boss, dungeon clear, maupun vote sudah menggunakan ID resmi *_v2 (Wave Key v2 s/d Destiny Key v2).",
+        "en": "Yes! Every crate key drop (Wave, Amber, Echo, Lumina, Destiny) from bosses, dungeon clears, and votes strictly uses the official *_v2 IDs (Wave Key v2 through Destiny Key v2)."
       }
     }
   ]

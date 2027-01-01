@@ -97,8 +97,24 @@ interface PatchEntry {
 
 const patches: PatchEntry[] = [
   {
-    id: 'c37',
+    id: 'c38',
     featured: true,
+    cats: ['combat', 'economy', 'bugfix'],
+    rawTitle: 'Chronicles // 38: Economy v4 Parity, 3.0M HP Dragon, Warden 60m CD, Story Mode Priority & OW/Nether Nerf',
+    rawMeta: '2027-01-02 • Paper 26.3 • Economy v4 • AmorfatiCore v2027-01-02 • World Border 47k/20k',
+    rawBadge: 'Staged / Restart Ready',
+    rawItems: [
+      '<strong>Economy v4 Parity Buff:</strong> Rasio dasar <code>/sell</code> tetap <strong>40%</strong>, sedangkan <strong>Farming 3,5×</strong> (1,40), <strong>Mob Drops 4,5×</strong> (1,80), <strong>Fishing 6,0×</strong> (2,40), dan <strong>Ore 40% × 7×</strong> (<code>buy: -1</code>) dengan proteksi anti-exploit <code>buy &gt;= 2,50 × sell</code> tersinkronisasi penuh ke EconomyShopGUI &amp; Essentials <code>worth.yml</code>.',
+      '<strong>Final Boss Ender Dragon 3.000.000 HP (5 Stage):</strong> Total HP kembali ke <strong>3.000.000 HP</strong> (5 stage × <code>600.000 HP</code>; Enrage <code>&lt;=40%</code> = <code>1.200.000 HP</code>, Desperation <code>&lt;=15%</code> = <code>450.000 HP</code>). Cap hit masuk <code>1.275</code> / Solo <code>640</code> &amp; reward (<code>$1,5M</code>, <code>+100 Lv</code>, <code>120K Val</code>, <code>500K MMR</code>, <code>2× Leg + 2× Destiny Key v2</code>) utuh; The End tetap <strong>TERKUNCI</strong>.',
+      '<strong>Warden 60m CD &amp; Rebalance 100k-an:</strong> Normal/Apex Warden <strong>85K–120K HP</strong> (<code>$85K–$110K</code>, <code>85K–105K MMR</code>, <code>+18 Lv</code>, CD <strong>60 menit</strong>), <em>AbyssalWardenBoss</em> <strong>65K HP</strong> (<code>$115K</code>, <code>115K MMR</code>, CD 60m), dan clear <code>ancient-city-overhaul</code> <strong>$20K–$30K</strong> (<code>Lumina Key v2 40%</code> • <code>Destiny Key v2 20%</code>, CD 60m).',
+      '<strong>Push-to-Story-Mode (/em) Priority:</strong> Grind hostile di dalam <code>/em</code> <strong>UNLIMITED</strong> (<code>100%</code> MMR, <code>100%</code> Valhalla Combat XP, <code>100%</code> Vanilla XP &amp; <code>1,0×</code> clear bonus). Di luar <code>/em</code>: batas <strong>15 kill / 15 menit (900d)</strong>, <strong>25% MMR</strong>, <strong>25% Combat Skill XP</strong>, dan <strong>35% Vanilla XP</strong> (skill non-combat tetap <code>100%</code>).',
+      '<strong>Overworld/Nether Nerf &amp; Mild Boss Trim:</strong> Overworld max <strong>220 HP</strong> (Zombie 48, Ravager 220), Nether <strong>1,80× base HP</strong> (min 36, <code>3,0× DMG/Ability</code>, <code>1,20× speed</code>, Brute 210), Enderman End <strong>40–75 HP</strong>, Infernal <strong>1K–10K HP</strong>, Natural Elite <strong>150–3,2K HP</strong>. Boss di-trim ringan <code>-14%</code> s/d <code>-16%</code>; seluruh reward boss non-Dragon <strong>&lt; Story Mode Endgame</strong> (<code>$400K</code> / <code>&lt;= 155K MMR</code>) &amp; 46 dungeon non-Story memakai clear bonus <strong>0,45×</strong>.',
+      '<strong>Bugfix, /em Auto-Cleanup &amp; Gacha Key v2:</strong> Perbaikan BUG Mati (Java &amp; Bedrock), pembersihan otomatis BossBar &amp; Scoreboard Quest <code>/em</code> saat keluar dunia dungeon, serta seluruh drop kunci crate boss/clear/vote wajib ID <code>*_v2</code>.'
+    ]
+  },
+  {
+    id: 'c37',
+    featured: false,
     cats: ['combat', 'economy', 'visual', 'bugfix'],
     rawTitle: 'Chronicles // 37: Ultra Hard, Party Raid Buff, World Border +12K/+5K, Armor 3D & Cross-Play v4.5.3',
     rawMeta: '2026-12-31 • Paper 26.3 • Java v4.5.3 & Bedrock v4.5.2 • Geyser 2.13.0 • World Border 47k/20k',
