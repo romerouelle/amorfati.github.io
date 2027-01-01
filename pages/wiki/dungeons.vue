@@ -17,6 +17,7 @@
         <a href="#dragon-raid" class="btn-slate font-semibold">{{ t('dungeons.jumpDragon') }}</a>
         <a href="#vault-matrix" class="btn-slate font-semibold">{{ t('dungeons.jumpVaults') }}</a>
         <a href="#dungeon-rewards" class="btn-slate font-semibold">{{ t('dungeons.jumpRewards') }}</a>
+        <NuxtLink to="/wiki/adventure-guild" class="btn-slate font-semibold">{{ t('dungeons.openAgGuide') }}</NuxtLink>
         <a href="#creator-credits" class="btn-slate font-semibold">{{ t('dungeons.jumpCredits') }}</a>
         <a href="#dungeon-catalog" class="btn-amber font-semibold">
           <span>{{ t('dungeons.jumpCatalog') }}</span>

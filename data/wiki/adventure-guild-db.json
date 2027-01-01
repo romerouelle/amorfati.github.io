@@ -1,0 +1,1088 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "updatedAt": "2027-01-01",
+    "hubWorld": "em_adventurers_guild",
+    "packVersion": "Nightbreak v32",
+    "resourcePackLabel": "Java v4.5.8 / Bedrock v4.5.7"
+  },
+  "kpis": [
+    {
+      "value": "v32",
+      "label": {
+        "id": "Adventurer's Guild Hub",
+        "en": "Adventurer's Guild Hub"
+      },
+      "sub": {
+        "id": "World aman em_adventurers_guild (Y 88)",
+        "en": "Protected em_adventurers_guild world (Y 88)"
+      }
+    },
+    {
+      "value": "8 / 15",
+      "label": {
+        "id": "Pack Aktif / Blueprint",
+        "en": "Active Packs / Blueprints"
+      },
+      "sub": {
+        "id": "Story Mode, Lair, Sanctum & Event",
+        "en": "Story Mode, Lairs, Sanctums & Events"
+      }
+    },
+    {
+      "value": "4 Tier",
+      "label": {
+        "id": "Buff Anti-One-Shot v2",
+        "en": "v2 Anti-One-Shot Buff"
+      },
+      "sub": {
+        "id": "12k–850k HP • Cap Hit di semua tier",
+        "en": "12k–850k HP • Hit caps on every tier"
+      }
+    },
+    {
+      "value": "+30%",
+      "label": {
+        "id": "Party Buff (3+ Rekan)",
+        "en": "Party Buff (3+ Allies)"
+      },
+      "sub": {
+        "id": "DMG & DEF • Radius 48 blok (/party)",
+        "en": "DMG & DEF • 48-block radius (/party)"
+      }
+    }
+  ],
+  "heroArt": {
+    "src": "/wiki/assets/dungeons/nightbreak/the-adventurers-guild.webp",
+    "title": {
+      "id": "The Adventurer's Guild Hub",
+      "en": "The Adventurer's Guild Hub"
+    },
+    "caption": {
+      "id": "Artwork resmi Nightbreak — Markas Adventurer's Guild (em_adventurers_guild v32), pusat quest, upgrade gear, Training Dummy, dan portal dungeon instanced.",
+      "en": "Official Nightbreak artwork — The Adventurer's Guild Hub (em_adventurers_guild v32), central hub for quests, gear upgrades, Training Dummies, and instanced dungeon portals."
+    }
+  },
+  "accessAndSafety": {
+    "title": {
+      "id": "Akses Hub, Keamanan & Pengaturan Live",
+      "en": "Hub Access, Safety & Live Settings"
+    },
+    "cards": [
+      {
+        "title": {
+          "id": "Cara Masuk ke /ag",
+          "en": "How to Enter /ag"
+        },
+        "meta": "COMMAND & PORTAL",
+        "body": {
+          "id": "Ketik /ag untuk teleport langsung ke hub, buka menu /em, atau masuk lewat portal STORY MODE di Lobby Pelabuhan. Kamu harus berada di luar status combat.",
+          "en": "Type /ag to teleport straight into the hub, open the /em menu, or walk through the STORY MODE portal in the Harbor Lobby. You must be out of combat."
+        }
+      },
+      {
+        "title": {
+          "id": "Zona Aman WorldGuard",
+          "en": "WorldGuard Safe Zone"
+        },
+        "meta": "PROTECTED HUB",
+        "body": {
+          "id": "World em_adventurers_guild terisolasi dari Overworld utama sehingga bangunan, NPC, dan transaksi pemain terlindungi penuh tanpa merusak terrain survival.",
+          "en": "The em_adventurers_guild world is isolated from the main Overworld so structures, NPCs, and player trades stay protected without altering survival terrain."
+        }
+      },
+      {
+        "title": {
+          "id": "Training Dummy 1–5 (3D)",
+          "en": "Training Dummies 1–5 (3D)"
+        },
+        "meta": "RP v4.5.7+ • MMR = 1",
+        "body": {
+          "id": "Tersedia 5 tingkat Training Dummy untuk uji DPS senjata, bow, dan skill sihir dengan model 3D terbaru. Reward MMR dikunci 1 dan bebas exploit loot.",
+          "en": "Five Training Dummy tiers let you test weapon, bow, and magic DPS using updated 3D models. MMR is capped at 1 and loot exploits are blocked."
+        }
+      },
+      {
+        "title": {
+          "id": "Setting EliteMobs Live",
+          "en": "Live EliteMobs Settings"
+        },
+        "meta": "MobCombatSettings.yml",
+        "body": {
+          "id": "Spawn natural EliteMobs diatur 3.5% (cap Lv.120, spawner nonaktif, anti-autoclicker 5 hit/dtk) agar ringan di perangkat Bedrock dan stabil di 20 TPS.",
+          "en": "Natural EliteMobs spawning runs at 3.5% (Lv.120 cap, spawners disabled, 5 hits/s anti-autoclicker) to stay smooth for Bedrock players and 20 TPS."
+        }
+      }
+    ]
+  },
+  "hubNpcs": [
+    {
+      "id": "guild-attendant",
+      "name": {
+        "id": "Guild Attendant",
+        "en": "Guild Attendant"
+      },
+      "role": {
+        "id": "Guild Rank & Prestige",
+        "en": "Guild Rank & Prestige"
+      },
+      "icon": "/wiki/assets/gui-icons/profile_crest.png",
+      "status": "CORE",
+      "desc": {
+        "id": "Menaikkan Guild Rank dan Prestige agar level mob, kualitas gear EliteMobs, serta bonus drop & koin yang kamu temui ikut meningkat.",
+        "en": "Raises your Guild Rank and Prestige so encountered EliteMobs levels, gear quality, drop rolls, and coin rewards scale higher."
+      }
+    },
+    {
+      "id": "quest-giver",
+      "name": {
+        "id": "Quest Giver",
+        "en": "Quest Giver"
+      },
+      "role": {
+        "id": "Kontrak & Misi Harian",
+        "en": "Contracts & Quests"
+      },
+      "icon": "/wiki/assets/gui-icons/bounty_scroll.png",
+      "status": "CORE",
+      "desc": {
+        "id": "Menyediakan quest berburu EliteMobs dan misi Story Mode berhadiah Elite Coins, gear, dan akses progresi lanjutan.",
+        "en": "Offers EliteMobs hunting quests and Story Mode objectives paying Elite Coins, gear, and progression milestones."
+      }
+    },
+    {
+      "id": "blacksmith-shop",
+      "name": {
+        "id": "Blacksmith / Procedural Shop",
+        "en": "Blacksmith / Procedural Shop"
+      },
+      "role": {
+        "id": "Toko Gear Dinamis",
+        "en": "Dynamic Gear Shop"
+      },
+      "icon": "/wiki/assets/valhalla/icons/anvil.png",
+      "status": "CORE",
+      "desc": {
+        "id": "Menjual senjata dan armor EliteMobs yang menyesuaikan Guild Rank saat ini menggunakan Elite Coins.",
+        "en": "Sells procedurally rolled EliteMobs weapons and armor scaled to your current Guild Rank for Elite Coins."
+      }
+    },
+    {
+      "id": "custom-shop",
+      "name": {
+        "id": "Custom Shop",
+        "en": "Custom Shop"
+      },
+      "role": {
+        "id": "Item Spesial & Relik",
+        "en": "Special & Relic Gear"
+      },
+      "icon": "/wiki/assets/gui-icons/bank_coin.png",
+      "status": "CORE",
+      "desc": {
+        "id": "Katalog gear unik buatan desainer pack (stat tetap, efek khusus, serta kosmetik dungeon) yang dapat dibeli dengan koin guild.",
+        "en": "Curated catalog of unique pack-designed gear with fixed stats, special effects, and dungeon collectibles for guild coins."
+      }
+    },
+    {
+      "id": "enchanter-refiner",
+      "name": {
+        "id": "Enchanter & Refiner / Smelter",
+        "en": "Enchanter & Refiner / Smelter"
+      },
+      "role": {
+        "id": "Enchant & Olah Material",
+        "en": "Enchant & Refine"
+      },
+      "icon": "/wiki/assets/valhalla/icons/enchanted_book.png",
+      "status": "CORE",
+      "desc": {
+        "id": "Menambah atau meningkatkan enchantment item EliteMobs dan memproses material mentah menjadi komponen upgrade berkualitas.",
+        "en": "Adds or upgrades EliteMobs enchantments and refines raw drops into higher-grade crafting/upgrade components."
+      }
+    },
+    {
+      "id": "scrapper-repairman",
+      "name": {
+        "id": "Scrapper & Repairman",
+        "en": "Scrapper & Repairman"
+      },
+      "role": {
+        "id": "Daur Ulang & Perbaikan",
+        "en": "Scrap & Repair"
+      },
+      "icon": "/wiki/assets/valhalla/icons/durability.png",
+      "status": "CORE",
+      "desc": {
+        "id": "Repairman memulihkan durability gear yang rusak; Scrapper mendaur ulang gear tidak terpakai menjadi scrap bahan perbaikan.",
+        "en": "Repairman restores worn gear durability; Scrapper salvages unused EliteMobs drops into reusable repair scrap."
+      }
+    },
+    {
+      "id": "unbinder",
+      "name": {
+        "id": "Unbinder",
+        "en": "Unbinder"
+      },
+      "role": {
+        "id": "Hapus Soulbind",
+        "en": "Soulbind Removal"
+      },
+      "icon": "/wiki/assets/gui-icons/keyshop_key.png",
+      "status": "CORE",
+      "desc": {
+        "id": "Menggunakan Unbind Scroll untuk melepas ikatan Soulbind pada item EliteMobs agar bisa diperjualbelikan atau dipinjamkan ke rekan party.",
+        "en": "Applies Unbind Scrolls to remove Soulbind restrictions from EliteMobs gear so it can be traded or shared with party allies."
+      }
+    },
+    {
+      "id": "arena-master",
+      "name": {
+        "id": "Arena Master",
+        "en": "Arena Master"
+      },
+      "role": {
+        "id": "Wood / Iron / Diamond League",
+        "en": "Wood / Iron / Diamond League"
+      },
+      "icon": "/wiki/assets/gui-icons/pvp_swords.png",
+      "status": "LIVE",
+      "desc": {
+        "id": "Membuka akses gelombang bertahan hidup arena (termasuk Wood League 50 wave di hub dan paket Iron/Diamond League).",
+        "en": "Queues survival wave arenas including the 50-wave Wood League hub arena plus Iron and Diamond League packages."
+      }
+    },
+    {
+      "id": "portal-master",
+      "name": {
+        "id": "Portal Master / Teleporter",
+        "en": "Portal Master / Teleporter"
+      },
+      "role": {
+        "id": "Story Mode & Dungeon",
+        "en": "Story Mode & Dungeons"
+      },
+      "icon": "/wiki/assets/gui-icons/lobby_compass.png",
+      "status": "LIVE",
+      "desc": {
+        "id": "Gerbang cepat ke dungeon instanced Story Mode, Lair dinamis (Steamworks, Knight’s Castle, Sewers, Fireworks), dan Sanctum Lv.100 Binder of Worlds.",
+        "en": "Fast portal hub to instanced Story Mode chapters, dynamic Lairs (Steamworks, Knight’s Castle, Sewers, Fireworks), and Lv.100 Binder of Worlds."
+      }
+    }
+  ],
+  "partyRaid": {
+    "steps": [
+      {
+        "num": "01",
+        "title": {
+          "id": "Buat /party Bersama Tim",
+          "en": "Form a /party Together"
+        },
+        "body": {
+          "id": "Bentuk party ValhallaMMO terlebih dahulu (/party). Kapasitas default 5 pemain di Party Lv.0 dan bisa berkembang hingga 90 di Lv.5.",
+          "en": "Create a ValhallaMMO party first (/party). Default capacity is 5 players at Party Lv.0 and scales up to 90 at Lv.5."
+        }
+      },
+      {
+        "num": "02",
+        "title": {
+          "id": "1 Pemain Membuka Instance",
+          "en": "One Player Opens the Instance"
+        },
+        "body": {
+          "id": "Dari hub /ag atau menu /em, satu anggota membuka instance dungeon pilihan dan menunggu di area lobby dungeon.",
+          "en": "From /ag or the /em menu, one member starts the chosen dungeon instance and waits inside the lobby area."
+        }
+      },
+      {
+        "num": "03",
+        "title": {
+          "id": "Rekan Gabung Instance yang Sama",
+          "en": "Allies Join the Open Lobby"
+        },
+        "body": {
+          "id": "Anggota party lain klik NPC/menu dungeon yang sama lalu pilih bergabung ke instance yang sedang dibuka (jangan buat instance baru!).",
+          "en": "Teammates click the same dungeon NPC/menu and join the already-open instance (do not spin up a separate instance!)."
+        }
+      },
+      {
+        "num": "04",
+        "title": {
+          "id": "Klik Ready & Serang Bersama",
+          "en": "Ready Up & Fight Together"
+        },
+        "body": {
+          "id": "Setelah tim lengkap di lobby, konfirmasi Ready. Tetap berada dalam radius 48 blok saat bertarung dan pastikan semua anggota ikut memukul boss!",
+          "en": "Once everyone is inside the lobby, confirm Ready. Stay within 48 blocks during combat and ensure every member hits the boss!"
+        }
+      }
+    ],
+    "combatMatrix": [
+      {
+        "tier": {
+          "id": "Mid / Story Mode Boss (Lv 1–50)",
+          "en": "Mid / Story Mode Boss (Lv 1–50)"
+        },
+        "solo": {
+          "id": "-15% DMG keluar • +10% DMG masuk • Saldo 100%",
+          "en": "-15% DMG dealt • +10% DMG taken • 100% Balance"
+        },
+        "duo": {
+          "id": "+15% DMG • +15% DEF (-15% masuk) • Saldo 100%",
+          "en": "+15% DMG • +15% DEF (-15% taken) • 100% Balance"
+        },
+        "squad": {
+          "id": "+30% DMG • +30% DEF (-30% masuk) • Saldo 100%",
+          "en": "+30% DMG • +30% DEF (-30% taken) • 100% Balance"
+        }
+      },
+      {
+        "tier": {
+          "id": "High & Endgame Boss (Lv 51–100+)",
+          "en": "High & Endgame Boss (Lv 51–100+)"
+        },
+        "solo": {
+          "id": "-35% DMG keluar • +25% DMG masuk • Saldo -25%",
+          "en": "-35% DMG dealt • +25% DMG taken • -25% Balance"
+        },
+        "duo": {
+          "id": "+15% DMG • +15% DEF (-15% masuk) • Saldo 100%",
+          "en": "+15% DMG • +15% DEF (-15% taken) • 100% Balance"
+        },
+        "squad": {
+          "id": "+30% DMG • +30% DEF (-30% masuk) • Saldo 100%",
+          "en": "+30% DMG • +30% DEF (-30% taken) • 100% Balance"
+        }
+      }
+    ],
+    "rewardRules": [
+      {
+        "label": {
+          "id": "Saldo Vault Boss",
+          "en": "Boss Vault Balance"
+        },
+        "value": {
+          "id": "Dibagi proporsional ke seluruh kontributor sesuai total damage (radius party 48 blok).",
+          "en": "Split proportionally among all damage contributors (48-block party radius)."
+        }
+      },
+      {
+        "label": {
+          "id": "Vanilla & ValhallaMMO EXP",
+          "en": "Vanilla & ValhallaMMO EXP"
+        },
+        "value": {
+          "id": "Diberikan ke setiap kontributor hidup yang ikut memberi damage (tanpa penalti bagi).",
+          "en": "Awarded to every online contributor who damaged the boss (no split penalty)."
+        }
+      },
+      {
+        "label": {
+          "id": "Shared Party MMR (AlonsoLeagues)",
+          "en": "Shared Party MMR (AlonsoLeagues)"
+        },
+        "value": {
+          "id": "Radius 48 blok: lantai 65% untuk kontributor aktif & 35% untuk anggota support party di sekitar boss.",
+          "en": "48-block radius: 65% floor for active damagers & 35% support share for nearby party allies."
+        }
+      },
+      {
+        "label": {
+          "id": "Clear Rewards 56 Dungeon + Gacha Key",
+          "en": "56-Dungeon Clear Rewards + Gacha Key"
+        },
+        "value": {
+          "id": "Seluruh kontributor menerima bonus clear (Saldo, EXP, Valhalla EXP, MMR, peluang Key) dengan cooldown pribadi per pemain.",
+          "en": "Every contributor earns the dungeon clear bonus (Balance, EXP, Valhalla EXP, MMR, Key chance) on personal cooldown."
+        }
+      },
+      {
+        "label": {
+          "id": "Roll Item/Trinket Ekstra AmorfatiCore",
+          "en": "Extra AmorfatiCore Item/Trinket Roll"
+        },
+        "value": {
+          "id": "Roll Rare/Epic/Legendary dari katalog AmorfatiCore masuk ke Top Contributor (terpisah dari drop bawaan EliteMobs).",
+          "en": "Bonus Rare/Epic/Legendary rolls from AmorfatiCore go to the Top Contributor (separate from native EliteMobs drops)."
+        }
+      },
+      {
+        "label": {
+          "id": "Party EXP Sharing ValhallaMMO",
+          "en": "ValhallaMMO Party EXP Sharing"
+        },
+        "value": {
+          "id": "Mulai aktif di Party Lv.1 (parties.yml, radius 25 blok, multiplier 0.8× → 1.2× di Lv.4).",
+          "en": "Unlocks at Party Lv.1 (parties.yml, 25-block radius, 0.8× multiplier → 1.2× at Lv.4)."
+        }
+      }
+    ]
+  },
+  "guildRankEconomy": {
+    "cards": [
+      {
+        "title": {
+          "id": "Guild Rank & Prestige",
+          "en": "Guild Rank & Prestige"
+        },
+        "body": {
+          "id": "Selesaikan quest dan tumbangkan elite/boss untuk menaikkan Guild Rank (meningkatkan tier gear toko serta level mob yang terbuka) hingga reset Prestige untuk bonus permanen.",
+          "en": "Complete quests and defeat elites/bosses to advance your Guild Rank (unlocking higher shop tiers and scaled mob encounters) up to Prestige resets for lasting perks."
+        }
+      },
+      {
+        "title": {
+          "id": "Elite Coins vs Saldo Vault ($)",
+          "en": "Elite Coins vs Vault Balance ($)"
+        },
+        "body": {
+          "id": "Elite Coins adalah mata uang khusus di dalam toko /ag (Blacksmith, Custom Shop, Refiner). Saldo Vault ($), MMR, dan Gacha Key diberikan langsung oleh AmorfatiCore.",
+          "en": "Elite Coins fuel shops inside /ag (Blacksmith, Custom Shop, Refiner). Vault Balance ($), MMR, and Gacha Keys are awarded directly by AmorfatiCore."
+        }
+      },
+      {
+        "title": {
+          "id": "Soulbind & Perdagangan Aman",
+          "en": "Soulbind & Safe Trading"
+        },
+        "body": {
+          "id": "Gear dungeon tingkat tinggi sering memiliki tag Soulbind. Kunjungi NPC Unbinder dengan Unbind Scroll sebelum menjualnya di /ah atau memberikan ke rekan tim.",
+          "en": "High-tier dungeon drops often carry Soulbind. Visit the Unbinder NPC with an Unbind Scroll before listing them on /ah or trading to party mates."
+        }
+      },
+      {
+        "title": {
+          "id": "Visual GUI Tide & Amber",
+          "en": "Tide & Amber GUI Visuals"
+        },
+        "body": {
+          "id": "Ketik /packs untuk memakai Java v4.5.8 atau Bedrock v4.5.7: antarmuka /ag, koin guild, 25 NPC/portal, dan 5 Training Dummy 3D tampil seragam bebas kotak ungu-hitam.",
+          "en": "Run /packs for Java v4.5.8 or Bedrock v4.5.7: /ag menus, guild coins, 25 NPCs/portals, and 5 3D Training Dummies render cleanly with zero missing textures."
+        }
+      }
+    ]
+  },
+  "contentPacks": [
+    {
+      "slug": "elitemobs-adventurers-guild-hub",
+      "name": {
+        "id": "The Adventurer's Guild Hub (EliteMobs)",
+        "en": "The Adventurer's Guild Hub (EliteMobs)"
+      },
+      "difficulty": "EARLY",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/the-adventurers-guild.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — The Adventurer's Guild Hub (world em_adventurers_guild v32)",
+        "en": "Official Nightbreak artwork — The Adventurer's Guild Hub (em_adventurers_guild v32)"
+      },
+      "howToFind": {
+        "id": "Ketik /ag untuk langsung teleport ke Adventurer’s Guild Hub, atau buka menu /em.",
+        "en": "Type /ag to teleport straight to the Adventurer’s Guild Hub, or open the /em menu."
+      },
+      "bossNotes": {
+        "id": "Arena & mob Wood League ikut terlindungi Anti-One-Shot v2 (12k–90k HP trash, 95k–260k HP boss mid). NPC & Training Dummy tetap aman.",
+        "en": "Arena & Wood League mobs use v2 Anti-One-Shot scaling (12k–90k HP trash, 95k–260k HP mid bosses). NPCs & Training Dummies stay untouched."
+      },
+      "rewards": {
+        "tier": "EARLY",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$12,000–$15,000",
+        "vanillaExp": "+4–5 Lv",
+        "valhallaExp": "+2,000–2,500",
+        "mmr": "+2,000–3,000",
+        "crateKey": {
+          "id": "Wave Key (25%)",
+          "en": "Wave Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Guild Coins & drop pemula",
+          "en": "Guild Coins & starter drops"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-adventurers-guild-hub"
+    },
+    {
+      "slug": "elitemobs-story-mode-chapter-1",
+      "name": {
+        "id": "Story Mode Dungeons: Chapter 1 (10 Dungeon)",
+        "en": "Story Mode Dungeons: Chapter 1 (10 Dungeons)"
+      },
+      "difficulty": "MEDIUM",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/story-mode-dungeons.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — Story Mode Dungeons: Chapter 1 (10 blueprint instanced v30)",
+        "en": "Official Nightbreak artwork — Story Mode Dungeons: Chapter 1 (10 instanced blueprints v30)"
+      },
+      "howToFind": {
+        "id": "Masuk lewat portal di Adventurer’s Guild (/ag) atau menu /em → Dungeons.",
+        "en": "Enter via the portals in the Adventurer’s Guild (/ag) or /em → Dungeons."
+      },
+      "bossNotes": {
+        "id": "Di-buff parah (v2 Anti-One-Shot): mob trash 12k–90k HP (cap 18%/hit, 4.0× DMG) & boss Story Mode 95k–260k HP (cap 4.0%/hit, 4.5× DMG, 22 Armor, anti-heal 45%). Tidak bisa lagi 1-hit!",
+        "en": "Heavily buffed (v2 Anti-One-Shot): trash mobs 12k–90k HP (18%/hit cap, 4.0× DMG) & Story Mode bosses 95k–260k HP (4.0%/hit cap, 4.5× DMG, 22 Armor, 45% anti-heal). No more 1-shotting!"
+      },
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$28,000–$35,000",
+        "vanillaExp": "+8–10 Lv",
+        "valhallaExp": "+4,800–6,000",
+        "mmr": "+7,000–10,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Gear & koin boss Story Mode",
+          "en": "Story Mode boss gear & coins"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-story-mode-chapter-1"
+    },
+    {
+      "slug": "elitemobs-goblin-events",
+      "name": {
+        "id": "10 Free Goblin Events (EliteMobs)",
+        "en": "10 Free Goblin Events (EliteMobs)"
+      },
+      "difficulty": "MEDIUM",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/10-free-elitemobs-goblin-events.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — 10 Free EliteMobs Goblin Events (v10)",
+        "en": "Official Nightbreak artwork — 10 Free EliteMobs Goblin Events (v10)"
+      },
+      "howToFind": {
+        "id": "Perhatikan notifikasi event Goblin saat menjelajah Overworld lalu kejar dan kalahkan sebelum waktu habis.",
+        "en": "Watch for Goblin event alerts while exploring the Overworld and defeat the boss before it despawns."
+      },
+      "bossNotes": {
+        "id": "10 varian goblin bermodel 3D unik dengan skill dan drop named item tersendiri.",
+        "en": "10 unique custom-modeled goblin bosses with bespoke skills and named item drops."
+      },
+      "rewards": {
+        "tier": "MEDIUM",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$25,000–$35,000",
+        "vanillaExp": "+7–10 Lv",
+        "valhallaExp": "+4,500–6,000",
+        "mmr": "+6,000–10,000",
+        "crateKey": {
+          "id": "Wave Key (40%) • Amber Key (25%)",
+          "en": "Wave Key (40%) • Amber Key (25%)"
+        },
+        "bonusItems": {
+          "id": "Koin event & drop langka",
+          "en": "Event coins & rare drops"
+        },
+        "cooldown": {
+          "id": "15 menit",
+          "en": "15 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-goblin-events"
+    },
+    {
+      "slug": "elitemobs-the-steamworks",
+      "name": {
+        "id": "The Steamworks (Dynamic Lair)",
+        "en": "The Steamworks (Dynamic Lair)"
+      },
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/the-steamworks.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — The Steamworks Dynamic Dungeon (blueprint the_steamworks v12)",
+        "en": "Official Nightbreak artwork — The Steamworks Dynamic Dungeon (the_steamworks v12)"
+      },
+      "howToFind": {
+        "id": "Buka /em atau kunjungi /ag lalu pilih The Steamworks dan tingkat kesulitan yang diinginkan.",
+        "en": "Open /em or visit /ag, then select The Steamworks and your desired difficulty."
+      },
+      "bossNotes": {
+        "id": "Boss multi-fase Lv 51–99 di-buff ke 280k–550k HP (cap 2.2%/hit, 5.0× DMG, 26 Armor, anti-heal 60%, piercing floor 55%–72%).",
+        "en": "Multi-phase Lv 51–99 bosses buffed to 280k–550k HP (2.2%/hit cap, 5.0× DMG, 26 Armor, 60% anti-heal, 55%–72% piercing floor)."
+      },
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$70,000–$95,000",
+        "vanillaExp": "+15–18 Lv",
+        "valhallaExp": "+12,000–16,000",
+        "mmr": "+24,000–35,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "CLK-WRx702 & roll gear Epic",
+          "en": "CLK-WRx702 & Epic gear roll"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-the-steamworks"
+    },
+    {
+      "slug": "elitemobs-knights-castle",
+      "name": {
+        "id": "The Knight's Castle (Dynamic Lair)",
+        "en": "The Knight's Castle (Dynamic Lair)"
+      },
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/the-knights-castle.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — The Knight's Castle (blueprint the_knight_castle v14)",
+        "en": "Official Nightbreak artwork — The Knight's Castle (the_knight_castle v14)"
+      },
+      "howToFind": {
+        "id": "Akses langsung lewat menu /em atau portal di Adventurer’s Guild (/ag).",
+        "en": "Queue directly via /em or the portal in the Adventurer’s Guild (/ag)."
+      },
+      "bossNotes": {
+        "id": "Charlemagne & seluruh Knight Lv 51–99 di-buff ke 280k–550k HP (cap 2.2%/hit, 5.0× DMG, 26 Armor, anti-heal 60%).",
+        "en": "Charlemagne & Lv 51–99 Knights buffed to 280k–550k HP (2.2%/hit cap, 5.0× DMG, 26 Armor, 60% anti-heal)."
+      },
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$72,000–$95,000",
+        "vanillaExp": "+15–18 Lv",
+        "valhallaExp": "+12,500–16,000",
+        "mmr": "+25,000–35,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Drop Charlemagne & Knight",
+          "en": "Charlemagne & Knight drops"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-knights-castle"
+    },
+    {
+      "slug": "elitemobs-the-sewers",
+      "name": {
+        "id": "The Sewers (Dynamic Minidungeon)",
+        "en": "The Sewers (Dynamic Minidungeon)"
+      },
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/the-sewers.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — The Sewers Minidungeon (blueprint the_sewers)",
+        "en": "Official Nightbreak artwork — The Sewers Minidungeon (the_sewers)"
+      },
+      "howToFind": {
+        "id": "Buka /em atau teleport lewat portal di Adventurer’s Guild (/ag).",
+        "en": "Open /em or enter through the Adventurer’s Guild (/ag) portal."
+      },
+      "bossNotes": {
+        "id": "12 mini-boss & The Drowned King di-buff ke tier High (280k–550k HP, cap 2.2%/hit, 5.0× DMG, anti-heal 60%).",
+        "en": "12 mini-bosses & The Drowned King buffed to High tier (280k–550k HP, 2.2%/hit cap, 5.0× DMG, 60% anti-heal)."
+      },
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$68,000–$92,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+11,500–15,500",
+        "mmr": "+22,000–34,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Loot The Drowned King",
+          "en": "The Drowned King loot"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-the-sewers"
+    },
+    {
+      "slug": "elitemobs-the-fireworks",
+      "name": {
+        "id": "The Fireworks (Dynamic Lair)",
+        "en": "The Fireworks (Dynamic Lair)"
+      },
+      "difficulty": "HARD",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/fireworks.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — The Fireworks Lair (blueprint the_fireworks v14)",
+        "en": "Official Nightbreak artwork — The Fireworks Lair (the_fireworks v14)"
+      },
+      "howToFind": {
+        "id": "Masuk lewat /ag atau menu /em → The Fireworks.",
+        "en": "Enter through /ag or /em → The Fireworks."
+      },
+      "bossNotes": {
+        "id": "Sparky & arena ledakan di-buff ke tier High (280k–550k HP, cap 2.2%/hit, 5.0× DMG, piercing floor 55%–72%).",
+        "en": "Sparky & explosive arena buffed to High tier (280k–550k HP, 2.2%/hit cap, 5.0× DMG, 55%–72% piercing floor)."
+      },
+      "rewards": {
+        "tier": "HARD",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$66,000–$90,000",
+        "vanillaExp": "+14–18 Lv",
+        "valhallaExp": "+11,000–15,000",
+        "mmr": "+21,000–33,000",
+        "crateKey": {
+          "id": "Amber Key (45%) • Echo Key (30%)",
+          "en": "Amber Key (45%) • Echo Key (30%)"
+        },
+        "bonusItems": {
+          "id": "Hadiah eksplosif Sparky",
+          "en": "Sparky explosive rewards"
+        },
+        "cooldown": {
+          "id": "20 menit",
+          "en": "20 min"
+        },
+        "stackNote": {
+          "id": "Bonus clear per pemain; dilindungi cooldown anti-farm.",
+          "en": "Per-player clear bonus; guarded by anti-farm cooldown."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-the-fireworks"
+    },
+    {
+      "slug": "elitemobs-binder-of-worlds",
+      "name": {
+        "id": "Binder of Worlds (Lv 100 Endgame Sanctum)",
+        "en": "Binder of Worlds (Lv 100 Endgame Sanctum)"
+      },
+      "difficulty": "APEX",
+      "availabilityStatus": "ACTIVE",
+      "previewSrc": "/wiki/assets/dungeons/nightbreak/binder-of-worlds.webp",
+      "previewCaption": {
+        "id": "Artwork resmi Nightbreak — Binder of Worlds Lv 100 (blueprint the_binder_of_worlds v15)",
+        "en": "Official Nightbreak artwork — Binder of Worlds Lv 100 (the_binder_of_worlds v15)"
+      },
+      "howToFind": {
+        "id": "Kunjungi /ag atau buka /em → Binder of Worlds (pilih Normal / Hard / Mythic).",
+        "en": "Visit /ag or open /em → Binder of Worlds (choose Normal / Hard / Mythic)."
+      },
+      "bossNotes": {
+        "id": "Boss Endgame Lv 100+ di-buff ke 600k–850k HP (cap 1.2%/hit, 5.5× DMG, 30 Armor, 20 Toughness, anti-heal 70%, piercing floor 68%–85%).",
+        "en": "Endgame Lv 100+ boss buffed to 600k–850k HP (1.2%/hit cap, 5.5× DMG, 30 Armor, 20 Toughness, 70% anti-heal, 68%–85% piercing floor)."
+      },
+      "rewards": {
+        "tier": "APEX",
+        "triggerKind": "BOSS",
+        "trigger": {
+          "id": "Kalahkan Boss Dungeon",
+          "en": "Defeat Dungeon Boss"
+        },
+        "balance": "$320,000–$400,000",
+        "vanillaExp": "+38–45 Lv",
+        "valhallaExp": "+48,000–60,000",
+        "mmr": "+135,000–180,000",
+        "crateKey": {
+          "id": "Lumina Key (70%) • Destiny Key (60%)",
+          "en": "Lumina Key (70%) • Destiny Key (60%)"
+        },
+        "bonusItems": {
+          "id": "Clear endgame AG + roll Epic/Leg",
+          "en": "Endgame AG clear + Epic/Leg rolls"
+        },
+        "cooldown": {
+          "id": "30 menit",
+          "en": "30 min"
+        },
+        "stackNote": {
+          "id": "Menumpuk di atas loot Boss Kill & drop eksklusif 25%.",
+          "en": "Stacks on top of Boss Kill loot & 25% exclusive drop."
+        }
+      },
+      "to": "/wiki/dungeons#dg-elitemobs-binder-of-worlds"
+    }
+  ],
+  "extraBlueprints": [
+    "the_binder_of_worlds",
+    "the_sewers",
+    "the_knight_castle",
+    "the_fireworks",
+    "the_steamworks",
+    "em_id_the_mines",
+    "em_id_the_quarry",
+    "em_id_the_cave",
+    "em_id_the_city",
+    "em_id_the_deep_mines",
+    "em_id_the_nether_bell",
+    "em_id_the_palace",
+    "em_id_the_bridge",
+    "em_id_the_climb",
+    "em_id_the_nether_wastes"
+  ],
+  "buffV2Table": [
+    {
+      "id": "DUNGEON_TRASH",
+      "label": {
+        "id": "Mob Dungeon Biasa (Trash)",
+        "en": "Dungeon Trash Mobs"
+      },
+      "hp": "12,000–90,000 HP (8.0×)",
+      "armor": "14 Armor / 6 Toughness",
+      "damageMult": "4.0× DMG",
+      "piercingFloor": "26%–38% Max HP",
+      "antiOneShotCap": {
+        "id": "Maks 18% HP/hit (min 600)",
+        "en": "Max 18% HP/hit (min 600)"
+      },
+      "balance": "$2,000–$9,000",
+      "expLevels": "+0 Lv (EXP Orb)",
+      "valhallaExp": "4.0× (maks 8,000)",
+      "mmr": "800–5,000",
+      "cooldown": {
+        "id": "Tanpa CD",
+        "en": "No CD"
+      }
+    },
+    {
+      "id": "DUNGEON_BOSS_MID",
+      "label": {
+        "id": "Boss Mid / Story Mode (Lv 1–50)",
+        "en": "Mid / Story Mode Boss (Lv 1–50)"
+      },
+      "hp": "95,000–260,000 HP",
+      "armor": "22 Armor / 12 Toughness",
+      "damageMult": "4.5× DMG",
+      "piercingFloor": "42%–58% Max HP (Anti-Heal 45%)",
+      "antiOneShotCap": {
+        "id": "Maks 4.0% HP/hit (min 1,200)",
+        "en": "Max 4.0% HP/hit (min 1,200)"
+      },
+      "balance": "$65,000–$180,000",
+      "expLevels": "+10–20 Lv",
+      "valhallaExp": "+10,000–22,000",
+      "mmr": "18,000–65,000",
+      "cooldown": {
+        "id": "15 menit",
+        "en": "15 min"
+      }
+    },
+    {
+      "id": "DUNGEON_BOSS_HIGH",
+      "label": {
+        "id": "Boss High Dungeon (Lv 51–99)",
+        "en": "High Dungeon Boss (Lv 51–99)"
+      },
+      "hp": "280,000–550,000 HP",
+      "armor": "26 Armor / 16 Toughness",
+      "damageMult": "5.0× DMG",
+      "piercingFloor": "55%–72% Max HP (Anti-Heal 60%)",
+      "antiOneShotCap": {
+        "id": "Maks 2.2% HP/hit (min 1,500)",
+        "en": "Max 2.2% HP/hit (min 1,500)"
+      },
+      "balance": "$180,000–$380,000",
+      "expLevels": "+22–35 Lv",
+      "valhallaExp": "+24,000–42,000",
+      "mmr": "70,000–160,000",
+      "cooldown": {
+        "id": "30 menit",
+        "en": "30 min"
+      }
+    },
+    {
+      "id": "DUNGEON_BOSS_ENDGAME",
+      "label": {
+        "id": "Boss Endgame / Binder (Lv 100+)",
+        "en": "Endgame / Binder Boss (Lv 100+)"
+      },
+      "hp": "600,000–850,000 HP",
+      "armor": "30 Armor / 20 Toughness",
+      "damageMult": "5.5× DMG",
+      "piercingFloor": "68%–85% Max HP (Anti-Heal 70%)",
+      "antiOneShotCap": {
+        "id": "Maks 1.2% HP/hit (min 1,800)",
+        "en": "Max 1.2% HP/hit (min 1,800)"
+      },
+      "balance": "$400,000–$650,000",
+      "expLevels": "+35–50 Lv",
+      "valhallaExp": "+45,000–70,000",
+      "mmr": "160,000–280,000",
+      "cooldown": {
+        "id": "30 menit",
+        "en": "30 min"
+      }
+    }
+  ],
+  "commands": [
+    {
+      "cmd": "/ag",
+      "role": "Player",
+      "desc": {
+        "id": "Teleport langsung ke Adventurer's Guild Hub (em_adventurers_guild).",
+        "en": "Teleports directly to the Adventurer's Guild Hub (em_adventurers_guild)."
+      }
+    },
+    {
+      "cmd": "/em",
+      "role": "Player",
+      "desc": {
+        "id": "Membuka menu utama EliteMobs: quest, arena, teleport dungeon, & info gear.",
+        "en": "Opens the main EliteMobs menu: quests, arenas, dungeon teleports, & gear info."
+      }
+    },
+    {
+      "cmd": "/party",
+      "role": "Player",
+      "desc": {
+        "id": "Membuat atau mengelola party ValhallaMMO untuk buff +30% & Shared MMR.",
+        "en": "Creates or manages a ValhallaMMO party for +30% buffs & Shared MMR."
+      }
+    },
+    {
+      "cmd": "/skills",
+      "role": "Player",
+      "desc": {
+        "id": "Mengecek 14 skill ValhallaMMO & Ascension nodes pendukung raid dungeon.",
+        "en": "Views 14 ValhallaMMO skills & Ascension nodes supporting dungeon raids."
+      }
+    },
+    {
+      "cmd": "/trinkets",
+      "role": "Player",
+      "desc": {
+        "id": "Mengatur 7 slot aksesori Trinkets (termasuk Vault Hunter’s Sigil & Leviathan Crown).",
+        "en": "Manages 7 Trinket slots (including Vault Hunter’s Sigil & Leviathan Crown)."
+      }
+    },
+    {
+      "cmd": "/packs",
+      "role": "Player",
+      "desc": {
+        "id": "Memasang resource pack Tide & Amber (Java v4.5.8 / Bedrock v4.5.7) agar NPC & GUI tampil penuh.",
+        "en": "Installs the Tide & Amber resource pack (Java v4.5.8 / Bedrock v4.5.7) for full NPC & GUI art."
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "id": "Kenapa perintah /ag menolak teleport saya?",
+        "en": "Why does /ag block me from teleporting?"
+      },
+      "a": {
+        "id": "Perintah /ag dinonaktifkan sementara selama status combat atau di arena PvP. Tunggu beberapa detik di tempat aman lalu jalankan ulang.",
+        "en": "/ag is blocked while in combat or inside PvP arenas. Wait a few seconds out of combat and try again."
+      }
+    },
+    {
+      "q": {
+        "id": "Kenapa mob Story Mode tidak bisa 1-hit lagi?",
+        "en": "Why can I no longer one-hit Story Mode mobs?"
+      },
+      "a": {
+        "id": "Buff Anti-One-Shot v2 (mulai aktif penuh setelah restart terjadwal berikutnya dari /plugins/update/) menerapkan cap hit masuk di keempat tier (18% trash, 4.0% mid, 2.2% high, 1.2% endgame) serta armor & piercing floor.",
+        "en": "v2 Anti-One-Shot scaling (activating after the next scheduled restart from /plugins/update/) caps incoming hits across all 4 tiers (18% trash, 4.0% mid, 2.2% high, 1.2% endgame) plus armor & piercing floors."
+      }
+    },
+    {
+      "q": {
+        "id": "Bagaimana agar satu party tidak terpisah ke instance berbeda?",
+        "en": "How do we stop party members entering separate instances?"
+      },
+      "a": {
+        "id": "Biarkan hanya SATU orang membuat instance dungeon. Anggota party lain cukup memilih tombol bergabung pada instance yang sudah terbuka di menu dungeon yang sama.",
+        "en": "Have only ONE player create the dungeon instance. Other teammates simply join that open lobby entry from the same dungeon NPC/menu."
+      }
+    },
+    {
+      "q": {
+        "id": "Apakah anggota party support tetap dapat hadiah?",
+        "en": "Do support party members still earn rewards?"
+      },
+      "a": {
+        "id": "Ya, selama berada dalam radius 48 blok mereka tetap menerima Shared Party MMR (35%). Namun untuk Saldo Vault, EXP, dan bonus Clear Dungeon, usahakan setiap anggota ikut memberi minimal satu pukulan pada boss.",
+        "en": "Yes — within 48 blocks they receive Shared Party MMR (35%). To also claim Vault Balance, EXP, and Dungeon Clear bonuses, every member should land at least one hit on the boss."
+      }
+    },
+    {
+      "q": {
+        "id": "Di mana saya bisa melihat tabel lengkap hadiah 56 dungeon?",
+        "en": "Where can I view the full 56-dungeon reward table?"
+      },
+      "a": {
+        "id": "Buka halaman Dungeons & Raids bagian #dungeon-rewards untuk melihat ringkasan 5 tier, Buff v2, dan filter seluruh 56 dungeon secara interaktif.",
+        "en": "Open Dungeons & Raids at #dungeon-rewards for the 5-tier summary, v2 Buff table, and interactive 56-dungeon reward breakdown."
+      }
+    }
+  ]
+}

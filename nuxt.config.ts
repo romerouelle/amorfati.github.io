@@ -76,7 +76,8 @@ export default defineNuxtConfig({
         '/wiki/armors',
         '/wiki/tool-trims',
         '/wiki/items',
-        '/wiki/dungeons'
+        '/wiki/dungeons',
+        '/wiki/adventure-guild'
       ]
     }
   },

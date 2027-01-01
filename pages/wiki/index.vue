@@ -409,6 +409,29 @@
               </NuxtLink>
             </ChronicleFrame>
 
+            <!-- Dedicated Adventure Guild Hub & Party Raid CTA -->
+            <ChronicleFrame
+              v-if="activeSection.id === '07-dungeon-boss'"
+              ornate
+              padding-class="p-5 flex flex-wrap items-center justify-between gap-4"
+            >
+              <div class="min-w-0 flex-1">
+                <div class="font-mono text-[0.72rem] text-tide-mist uppercase tracking-[0.14em]">
+                  {{ t('wiki.agBannerEyebrow') }}
+                </div>
+                <div class="text-[1.02rem] font-semibold text-ivory mt-1">
+                  {{ t('wiki.agBannerTitle') }}
+                </div>
+                <p class="text-[0.86rem] text-mist mt-1 leading-relaxed">
+                  {{ t('wiki.agBannerBody') }}
+                </p>
+              </div>
+              <NuxtLink to="/wiki/adventure-guild" class="btn-amber font-semibold shrink-0">
+                <span>{{ t('wiki.agBannerCta') }}</span>
+                <NavIcon name="arrow-right" :size="15" />
+              </NuxtLink>
+            </ChronicleFrame>
+
             <!-- Dynamic Block Renderers (adminDetails hidden in UI without modifying synced JSON) -->
             <template v-for="(block, bIdx) in visibleBlocks" :key="`${activeSection.id}-${bIdx}`">
               <!-- 1. Prose -->

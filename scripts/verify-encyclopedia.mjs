@@ -2,7 +2,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs'
 import { resolve, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
-const VALID_SCOPES = new Set(['all', 'tool-trims', 'items', 'dungeons', 'valhalla', 'locales', 'sync'])
+const VALID_SCOPES = new Set(['all', 'tool-trims', 'items', 'dungeons', 'valhalla', 'adventure-guild', 'locales', 'sync'])
 const VALID_AVAILABILITY = new Set(['ACTIVE', 'LOCKED_PREVIEW', 'TEMPORARILY_DISABLED', 'ADMIN_ONLY'])
 const VALID_RECIPE_KINDS = new Set(['crafting_3x3', 'smithing', 'stonecutter', 'altar'])
 const TECHNICAL_MARKER_RE = /(dummy|debug|marker|creative_menu_)/i
@@ -48,6 +48,10 @@ const VUE_FILES_BY_SCOPE = {
     'pages/wiki/valhalla.vue',
     'components/CraftingGrid3x3.vue',
     'components/SmithingRecipeCard.vue',
+    'components/WikiImageLightbox.vue'
+  ],
+  'adventure-guild': [
+    'pages/wiki/adventure-guild.vue',
     'components/WikiImageLightbox.vue'
   ]
 }
@@ -565,6 +569,47 @@ function validateValhalla(rootDir, errors, requirePage) {
   checkVueAssetUrlUsage(rootDir, VUE_FILES_BY_SCOPE.valhalla, errors)
 }
 
+function validateAdventureGuild(rootDir, errors, dgSlugs, requirePage) {
+  const dbPath = resolve(rootDir, 'data/wiki/adventure-guild-db.json')
+  if (!existsSync(dbPath)) {
+    if (requirePage && !existsSync(resolve(rootDir, 'pages/wiki/adventure-guild.vue'))) {
+      return
+    }
+    errors.push('Missing required file: data/wiki/adventure-guild-db.json')
+    return
+  }
+  const db = readJson(dbPath, 'data/wiki/adventure-guild-db.json', errors)
+  if (requirePage && !existsSync(resolve(rootDir, 'pages/wiki/adventure-guild.vue'))) {
+    errors.push('Missing required file: pages/wiki/adventure-guild.vue')
+  }
+  if (db) {
+    const npcs = Array.isArray(db.hubNpcs) ? db.hubNpcs : []
+    if (npcs.length < 9) {
+      errors.push(`adventure-guild-db.json hubNpcs count must be >= 9, got ${npcs.length}`)
+    }
+    checkUniqueKeys(npcs, 'id', 'adventure-guild-db.json.hubNpcs', errors)
+    const packs = Array.isArray(db.contentPacks) ? db.contentPacks : []
+    if (packs.length < 8) {
+      errors.push(`adventure-guild-db.json contentPacks count must be >= 8, got ${packs.length}`)
+    }
+    checkUniqueKeys(packs, 'slug', 'adventure-guild-db.json.contentPacks', errors)
+    if (dgSlugs) {
+      for (const pk of packs) {
+        if (!dgSlugs.has(pk.slug)) {
+          errors.push(`adventure-guild-db.json contentPack slug missing in dungeons-db.json: ${pk.slug}`)
+        }
+      }
+    }
+    const buffRows = Array.isArray(db.buffV2Table) ? db.buffV2Table : []
+    if (buffRows.length !== 4) {
+      errors.push(`adventure-guild-db.json buffV2Table count must be 4, got ${buffRows.length}`)
+    }
+    scanAssetFields(rootDir, db, 'adventure-guild-db.json', errors)
+    checkLocalizedPairs(db, 'adventure-guild-db.json', errors)
+  }
+  checkVueAssetUrlUsage(rootDir, VUE_FILES_BY_SCOPE['adventure-guild'], errors)
+}
+
 /**
  * Validates AMORFATI Wiki Encyclopedia datasets, assets, localization, and sync invariants.
  *
@@ -601,6 +646,9 @@ export function validateEncyclopedia({ rootDir = process.cwd(), scope = 'all' } 
   if (scope === 'all' || scope === 'valhalla') {
     validateValhalla(rootDir, errors, requireAll)
   }
+  if (scope === 'all' || scope === 'adventure-guild') {
+    validateAdventureGuild(rootDir, errors, dgSlugs, requireAll)
+  }
   if (scope === 'all' || scope === 'locales') {
     validateLocales(rootDir, errors, requireAll)
   } else if (scope === 'tool-trims') {
@@ -611,6 +659,8 @@ export function validateEncyclopedia({ rootDir = process.cwd(), scope = 'all' } 
     validateLocales(rootDir, errors, false, ['dungeons'])
   } else if (scope === 'valhalla') {
     validateLocales(rootDir, errors, false, ['valhalla'])
+  } else if (scope === 'adventure-guild') {
+    validateLocales(rootDir, errors, false, ['ag'])
   }
   if (scope === 'all' || scope === 'sync') {
     validateSync(rootDir, errors)

@@ -94,6 +94,14 @@ export const SIDEBAR_CATALOG_LINKS: SidebarCatalogLink[] = [
     toneClass: 'text-tide-mist'
   },
   {
+    id: 'adventure-guild',
+    code: 'AG',
+    icon: 'shield',
+    labelKey: 'wiki.extraAgLabel',
+    to: '/wiki/adventure-guild',
+    toneClass: 'text-amber-light'
+  },
+  {
     id: 'equipment',
     code: 'EQ',
     icon: 'sword',
@@ -146,6 +154,7 @@ export function resolveWikiChapterTarget(rawId?: string | null): string | null {
 export const CATALOG_TAB_GROUPS = {
   'dungeons-datapacks': [
     { to: '/wiki/dungeons', code: 'DG', labelKey: 'wiki.tabDungeons' },
+    { to: '/wiki/adventure-guild', code: 'AG', labelKey: 'wiki.tabAdventureGuild' },
     { to: '/wiki/datapacks', code: 'DP', labelKey: 'wiki.tabDatapacks' }
   ],
   equipment: [
