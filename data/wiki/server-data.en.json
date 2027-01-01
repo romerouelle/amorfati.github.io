@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "4.5.4",
-    "updatedAt": "2026-12-31",
+    "version": "4.5.7",
+    "updatedAt": "2027-01-01",
     "autoUpdateNote": "The server no longer forces Resource Pack downloads on join! Default mode is No Pack (vanilla UI with zero tofu [] boxes). Both Java and Bedrock players can use /pack or /packs after finishing AuthMe /login to select & auto-apply No Pack, Lite, or Full directly from the server (Bedrock uses Geyser 2.13.0 per-player auto-delivery with a brief ~2s reconnect). Manual ZIP/.mcpack downloads on this wiki page (synced 1:1 with Google Drive) or via /packs manual are kept strictly as a fallback if a device fails to load the pack in-game.",
     "packages": [
       {
@@ -73,13 +73,14 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.5.4",
-        "date": "2026-12-31",
-        "sizeBytes": 6605515,
-        "sha1": "98598ac8579f1e5e8a842eb18d3a5a729c89b8f2",
-        "sha256": "e475141c144b693d2eef419a3b3ba583268d9b9ac2b6eab8fe1525cd7fe50ae4",
+        "version": "4.5.7",
+        "date": "2027-01-01",
+        "sizeBytes": 10751055,
+        "sha1": "178b7cc6c8706f83741a71525f98cf882b5d5df9",
+        "sha256": "11fe76ad87c69e1a53a5d90056454940bdc381ef83b7162acf63d50a648db1c4",
         "status": "AVAILABLE",
         "contents": [
+          "v4.5.7: Added Training Dummy 1–5, 25 Adventurer's Guild NPC/portal models, Story Mode/Goblins/Steamworks 3D assets, converted 204 indexed PNGs to 32-bit RGBA, and registered all sprites across MC 1.21.11–26.4 atlases (fixes purple-black textures).",
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
           "Symmetrical 16×16 pixel-art red heart icon for First-Join Achievement Toast (apple CMD 7789001, safe on No Pack)",
           "Incendium fix (56 thresholds restored), clean 26.3 Armor Trims atlas, 192 indexed PNGs → 32-bit RGBA, & sorted ToolTrims",
@@ -102,13 +103,14 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.5.4",
-        "date": "2026-12-31",
-        "sizeBytes": 19513860,
-        "sha1": "a2ffedb85ad90c3873f89f696954c5a5c7091a10",
-        "sha256": "491710b4cbe1e5155e58ea1dfe1186cc27bd3e31e924898a836c3a5fb7e0afcc",
+        "version": "4.5.7",
+        "date": "2027-01-01",
+        "sizeBytes": 25073144,
+        "sha1": "7376b76ce7d82cad3e889f7b7c5d4951d612921c",
+        "sha256": "9e49de3dd4242898c3996f6bef6d91ce8a7ecb1c3fdd66c82324c9e9798c68b7",
         "status": "AVAILABLE",
         "contents": [
+          "v4.5.7: Added Training Dummy 1–5, 25 Adventurer's Guild NPC/portal models, Story Mode/Goblins/Steamworks 3D assets, converted 204 indexed PNGs to 32-bit RGBA, and registered all sprites across MC 1.21.11–26.4 atlases (fixes purple-black textures).",
           "Crimson Partner rank badge (U+E845, 48x9 pixel-art) added to Java font & Bedrock glyph_E8.png",
           "Symmetrical 16×16 pixel-art red heart icon for First-Join Achievement Toast (apple CMD 7789001, safe on No Pack)",
           "Incendium fix (56 thresholds restored), clean 26.3 Armor Trims atlas, 192 indexed PNGs → 32-bit RGBA, & sorted ToolTrims",
@@ -132,9 +134,9 @@
         "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-        "mcpackSizeBytes": 237505,
-        "mcpackSha1": "7017243ebb32af69b7b10f25a269f745fd6136d4",
-        "mcpackSha256": "8aba5d252006723520dcc815ebd942a184fbd90cec9d900c3e1594b8fd916d18",
+        "mcpackSizeBytes": 237897,
+        "mcpackSha1": "be8e55cb2ba6fd827a7a5922b5cc73c1546ea6b9",
+        "mcpackSha256": "20d7e8988608135a97487a4732708623bde6c4b18c713768a5ed2e0e327f9006",
         "version": "4.5.6",
         "date": "2027-01-01",
         "sizeBytes": 237897,
@@ -161,9 +163,9 @@
         "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-        "mcpackSizeBytes": 249569,
-        "mcpackSha1": "d5f2fe5c47b4395495d7dc2c05758eced5049ab9",
-        "mcpackSha256": "4fff1347b35ed626b6615f6a99d8b4f6e51240b8258bf79ce4c9fc7167adb20c",
+        "mcpackSizeBytes": 249963,
+        "mcpackSha1": "5ff29091c6c065b94188e84d55eeb372b1f6f502",
+        "mcpackSha256": "bf117060f6a7111cf010007777c59279eedc2dea120bfb979a88277f79ce70f2",
         "version": "4.5.6",
         "date": "2027-01-01",
         "sizeBytes": 249963,
@@ -186,6 +188,15 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.5.7",
+        "date": "2027-01-01",
+        "notes": [
+          "Merged latest EliteMobs & FreeMinecraftModels assets into Java Full and Lite: Training Dummy 1–5, 25 Adventurer's Guild NPCs/portals, Story Mode Dungeons, Goblin Events, and Steamworks.",
+          "Converted 204 indexed PNGs (colorType=3) to 32-bit RGBA and registered 109 FMM & Primis/Oasis map sprites across MC 1.21.11–26.4 blocks.json and overlay items.json atlases.",
+          "Java Full also adds 27 custom .ogg audio files and dragon_egg.png.mcmeta while preserving AmorfatiArmor and custom amorfati_* v3.1 bosses untouched."
+        ]
+      },
       {
         "version": "4.5.4",
         "date": "2026-12-31",

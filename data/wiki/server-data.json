@@ -64,8 +64,8 @@
     }
   },
   "resourcePacks": {
-    "version": "4.5.4",
-    "updatedAt": "2026-12-31",
+    "version": "4.5.7",
+    "updatedAt": "2027-01-01",
     "autoUpdateNote": "Server tidak lagi memaksa download Resource Pack saat join! Mode default adalah No Pack (GUI teks vanilla bersih tanpa kotak putih tofu []). Baik pemain Java maupun Bedrock cukup ketik /pack atau /packs setelah selesai /login AuthMe untuk memilih & memasang No Pack, Lite, atau Full secara otomatis (Bedrock memakai auto-delivery Geyser 2.13.0 dengan reconnect singkat ±2 detik). Unduhan manual ZIP/.mcpack di halaman ini (tersinkronisasi 1:1 dengan Google Drive) atau lewat /packs manual hanya sebagai opsi cadangan bila perangkat gagal memuat pack dari server.",
     "packages": [
       {
@@ -73,13 +73,14 @@
         "name": "AMORFATI-Java-Lite.zip",
         "platform": "Minecraft Java Edition — LITE (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Lite.zip",
-        "version": "4.5.4",
-        "date": "2026-12-31",
-        "sizeBytes": 6605515,
-        "sha1": "98598ac8579f1e5e8a842eb18d3a5a729c89b8f2",
-        "sha256": "e475141c144b693d2eef419a3b3ba583268d9b9ac2b6eab8fe1525cd7fe50ae4",
+        "version": "4.5.7",
+        "date": "2027-01-01",
+        "sizeBytes": 10751055,
+        "sha1": "178b7cc6c8706f83741a71525f98cf882b5d5df9",
+        "sha256": "11fe76ad87c69e1a53a5d90056454940bdc381ef83b7162acf63d50a648db1c4",
         "status": "AVAILABLE",
         "contents": [
+          "v4.5.7: Model 3D Training Dummy 1–5, 25 NPC/portal Adventurer's Guild, Story Mode/Goblins/Steamworks, konversi 204 PNG indexed ke RGBA 32-bit, serta registrasi penuh ke atlas MC 1.21.11–26.4 (hapus kotak ungu-hitam).",
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
           "Ikon pixel-art hati merah 16×16 untuk First-Join Achievement Toast (apple CMD 7789001, aman di No Pack)",
           "Fix Incendium (56 threshold dipulihkan), 26.3 Armor Trims Atlas bersih, 192 PNG indexed → 32-bit RGBA, & ToolTrims terurut",
@@ -102,13 +103,14 @@
         "name": "AMORFATI-Java-Full.zip",
         "platform": "Minecraft Java Edition — FULL (1.21.11 – 26.4)",
         "file": "downloads/AMORFATI-Java-Full.zip",
-        "version": "4.5.4",
-        "date": "2026-12-31",
-        "sizeBytes": 19513860,
-        "sha1": "a2ffedb85ad90c3873f89f696954c5a5c7091a10",
-        "sha256": "491710b4cbe1e5155e58ea1dfe1186cc27bd3e31e924898a836c3a5fb7e0afcc",
+        "version": "4.5.7",
+        "date": "2027-01-01",
+        "sizeBytes": 25073144,
+        "sha1": "7376b76ce7d82cad3e889f7b7c5d4951d612921c",
+        "sha256": "9e49de3dd4242898c3996f6bef6d91ce8a7ecb1c3fdd66c82324c9e9798c68b7",
         "status": "AVAILABLE",
         "contents": [
+          "v4.5.7: Model 3D Training Dummy 1–5, 25 NPC/portal Adventurer's Guild, Story Mode/Goblins/Steamworks, konversi 204 PNG indexed ke RGBA 32-bit, serta registrasi penuh ke atlas MC 1.21.11–26.4 (hapus kotak ungu-hitam).",
           "Badge pixel-art merah Partner (U+E845, 48x9 px) ditambahkan ke font Java & glyph_E8.png Bedrock",
           "Ikon pixel-art hati merah 16×16 untuk First-Join Achievement Toast (apple CMD 7789001, aman di No Pack)",
           "Fix Incendium (56 threshold dipulihkan), 26.3 Armor Trims Atlas bersih, 192 PNG indexed → 32-bit RGBA, & ToolTrims terurut",
@@ -132,9 +134,9 @@
         "platform": "Minecraft Bedrock Edition — LITE (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Lite.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-        "mcpackSizeBytes": 237505,
-        "mcpackSha1": "7017243ebb32af69b7b10f25a269f745fd6136d4",
-        "mcpackSha256": "8aba5d252006723520dcc815ebd942a184fbd90cec9d900c3e1594b8fd916d18",
+        "mcpackSizeBytes": 237897,
+        "mcpackSha1": "be8e55cb2ba6fd827a7a5922b5cc73c1546ea6b9",
+        "mcpackSha256": "20d7e8988608135a97487a4732708623bde6c4b18c713768a5ed2e0e327f9006",
         "version": "4.5.6",
         "date": "2027-01-01",
         "sizeBytes": 237897,
@@ -161,9 +163,9 @@
         "platform": "Minecraft Bedrock Edition — FULL (Android / iOS / Windows)",
         "file": "downloads/AMORFATI-Bedrock-Full.zip",
         "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-        "mcpackSizeBytes": 249569,
-        "mcpackSha1": "d5f2fe5c47b4395495d7dc2c05758eced5049ab9",
-        "mcpackSha256": "4fff1347b35ed626b6615f6a99d8b4f6e51240b8258bf79ce4c9fc7167adb20c",
+        "mcpackSizeBytes": 249963,
+        "mcpackSha1": "5ff29091c6c065b94188e84d55eeb372b1f6f502",
+        "mcpackSha256": "bf117060f6a7111cf010007777c59279eedc2dea120bfb979a88277f79ce70f2",
         "version": "4.5.6",
         "date": "2027-01-01",
         "sizeBytes": 249963,
@@ -186,6 +188,15 @@
       }
     ],
     "changelog": [
+      {
+        "version": "4.5.7",
+        "date": "2027-01-01",
+        "notes": [
+          "Merge aset terbaru EliteMobs & FreeMinecraftModels ke Java Full dan Lite: Training Dummy 1–5, 25 NPC/portal Adventurer's Guild, Story Mode Dungeons, Goblin Events, dan Steamworks.",
+          "Konversi 204 PNG indexed (colorType=3) ke 32-bit RGBA serta registrasi 109 sprite FMM & peta Primis/Oasis ke atlas blocks.json dan overlay items.json MC 1.21.11–26.4.",
+          "Java Full juga menyertakan 27 file audio .ogg baru dan dragon_egg.png.mcmeta tanpa menyentuh aset AmorfatiArmor atau custom boss amorfati_* v3.1."
+        ]
+      },
       {
         "version": "4.5.4",
         "date": "2026-12-31",
