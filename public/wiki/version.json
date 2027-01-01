@@ -4,51 +4,51 @@
   "lastUpdated": "2027-01-01",
   "guidebookVersion": "2.1.0",
   "guidebookPages": 18,
-  "resourcePackVersion": "4.5.7",
+  "resourcePackVersion": "4.5.8",
   "packages": [
     {
       "id": "java-lite",
       "name": "AMORFATI-Java-Lite.zip",
       "file": "downloads/AMORFATI-Java-Lite.zip",
-      "version": "4.5.7",
-      "sizeBytes": 10751055,
-      "sha1": "178b7cc6c8706f83741a71525f98cf882b5d5df9",
-      "sha256": "11fe76ad87c69e1a53a5d90056454940bdc381ef83b7162acf63d50a648db1c4"
+      "version": "4.5.8",
+      "sizeBytes": 10734300,
+      "sha1": "edc25b78d0f38ecd281aa5d0d1409b9420b7d5ad",
+      "sha256": "eb373ef7b19e519305f6f377da277c1f41ca70be2fdca2fe3ce7918a93a749cb"
     },
     {
       "id": "java-full",
       "name": "AMORFATI-Java-Full.zip",
       "file": "downloads/AMORFATI-Java-Full.zip",
-      "version": "4.5.7",
-      "sizeBytes": 25073144,
-      "sha1": "7376b76ce7d82cad3e889f7b7c5d4951d612921c",
-      "sha256": "9e49de3dd4242898c3996f6bef6d91ce8a7ecb1c3fdd66c82324c9e9798c68b7"
+      "version": "4.5.8",
+      "sizeBytes": 25056371,
+      "sha1": "e2ece1edf11a53753f60d95aadc52c2a200eb408",
+      "sha256": "5b261703b8504117aa064c4e931ce12c00f7e7c99e7ca1e69b060ddad654cc7a"
     },
     {
       "id": "bedrock-lite",
       "name": "AMORFATI-Bedrock-Lite.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Lite.zip",
-      "version": "4.5.6",
-      "sizeBytes": 237897,
-      "sha1": "be8e55cb2ba6fd827a7a5922b5cc73c1546ea6b9",
-      "sha256": "20d7e8988608135a97487a4732708623bde6c4b18c713768a5ed2e0e327f9006",
+      "version": "4.5.7",
+      "sizeBytes": 244909,
+      "sha1": "25b4a025073cf3c943147d940354b6fb8d3664de",
+      "sha256": "5ca38ae6a5feadc086247b292b83cf3a71fcd9353dd0445d54e36fc2d93c8432",
       "mcpackFile": "downloads/AMORFATI-Bedrock-Lite.mcpack",
-      "mcpackSizeBytes": 237897,
-      "mcpackSha1": "be8e55cb2ba6fd827a7a5922b5cc73c1546ea6b9",
-      "mcpackSha256": "20d7e8988608135a97487a4732708623bde6c4b18c713768a5ed2e0e327f9006"
+      "mcpackSizeBytes": 244909,
+      "mcpackSha1": "25b4a025073cf3c943147d940354b6fb8d3664de",
+      "mcpackSha256": "5ca38ae6a5feadc086247b292b83cf3a71fcd9353dd0445d54e36fc2d93c8432"
     },
     {
       "id": "bedrock-full",
       "name": "AMORFATI-Bedrock-Full.mcpack",
       "file": "downloads/AMORFATI-Bedrock-Full.zip",
-      "version": "4.5.6",
-      "sizeBytes": 249963,
-      "sha1": "5ff29091c6c065b94188e84d55eeb372b1f6f502",
-      "sha256": "bf117060f6a7111cf010007777c59279eedc2dea120bfb979a88277f79ce70f2",
+      "version": "4.5.7",
+      "sizeBytes": 329119,
+      "sha1": "c963bfec837acb4e4239f04029903b1cca799cc1",
+      "sha256": "d4a50cb0de28d7d83c8759098126396300ea6440eceacf8dbf8f9f081779c4cd",
       "mcpackFile": "downloads/AMORFATI-Bedrock-Full.mcpack",
-      "mcpackSizeBytes": 249963,
-      "mcpackSha1": "5ff29091c6c065b94188e84d55eeb372b1f6f502",
-      "mcpackSha256": "bf117060f6a7111cf010007777c59279eedc2dea120bfb979a88277f79ce70f2"
+      "mcpackSizeBytes": 329119,
+      "mcpackSha1": "c963bfec837acb4e4239f04029903b1cca799cc1",
+      "mcpackSha256": "d4a50cb0de28d7d83c8759098126396300ea6440eceacf8dbf8f9f081779c4cd"
     }
   ]
 }
