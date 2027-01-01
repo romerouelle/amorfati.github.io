@@ -158,17 +158,25 @@
             class="flex flex-wrap items-center gap-2 p-1.5 rounded-[4px] border border-[rgba(212,175,55,0.22)] bg-[rgba(7,13,23,0.78)]"
             :aria-label="t(activeChapter.labelKey)"
           >
-            <button
-              v-for="memberId in activeChapter.members"
-              :key="memberId"
-              type="button"
-              class="wiki-tab-btn"
-              :class="{ active: activeId === memberId }"
-              :aria-current="activeId === memberId ? 'page' : undefined"
-              @click="selectSection(memberId)"
-            >
-              {{ getSubtabLabel(memberId) }}
-            </button>
+            <template v-for="memberId in activeChapter.members" :key="memberId">
+              <NuxtLink
+                v-if="memberId === 'guidebook-v2'"
+                to="/guide"
+                class="wiki-tab-btn"
+              >
+                {{ getSubtabLabel(memberId) }}
+              </NuxtLink>
+              <button
+                v-else
+                type="button"
+                class="wiki-tab-btn"
+                :class="{ active: activeId === memberId }"
+                :aria-current="activeId === memberId ? 'page' : undefined"
+                @click="selectSection(memberId)"
+              >
+                {{ getSubtabLabel(memberId) }}
+              </button>
+            </template>
           </nav>
 
           <!-- ===== RESOURCE PACK DOWNLOADS ===== -->
@@ -272,10 +280,10 @@
                 <NavIcon name="chevron-left" :size="16" />
                 <span>{{ sections[sections.length - 1]?.num }} {{ sections[sections.length - 1]?.title }}</span>
               </button>
-              <button type="button" class="btn-amber font-semibold" @click="selectSection('guidebook-v2')">
+              <NuxtLink to="/guide" class="btn-amber font-semibold">
                 <span>{{ t('wiki.extraBookLabel') }}</span>
                 <NavIcon name="arrow-right" :size="16" />
-              </button>
+              </NuxtLink>
             </nav>
           </template>
 
@@ -2242,25 +2250,63 @@ onBeforeUnmount(() => {
 }
 
 .wiki-tab-btn {
-  min-height: 40px;
-  padding: 6px 13px;
-  border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.24);
-  background: rgba(10, 18, 30, 0.8);
-  color: var(--text-secondary);
-  font-size: 0.82rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border-radius: 6px;
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 26%, rgba(5, 8, 15, 0.92));
+  background: var(--bg-raised);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.46),
+    0 4px 12px rgba(2, 6, 14, 0.42);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
   font-weight: 600;
+  text-decoration: none;
   cursor: pointer;
-  transition: background-color 140ms var(--ease-tide), border-color 140ms var(--ease-tide), color 140ms var(--ease-tide);
+  transition: filter 150ms var(--ease-tide), border-color 150ms var(--ease-tide), background-color 150ms var(--ease-tide), color 150ms var(--ease-tide), transform 90ms var(--ease-tide), box-shadow 120ms var(--ease-tide);
 }
 .wiki-tab-btn:hover {
-  border-color: var(--gold-light);
-  color: var(--text-primary);
+  filter: brightness(1.08);
+  border-color: color-mix(in srgb, var(--gold-light) 55%, rgba(5, 8, 15, 0.9));
+  color: var(--gold-bright);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.48),
+    0 6px 18px rgba(2, 6, 14, 0.5);
+}
+.wiki-tab-btn:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.48),
+    0 1px 4px rgba(2, 6, 14, 0.4);
+}
+.wiki-tab-btn:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
 }
 .wiki-tab-btn.active {
-  background: rgba(212, 175, 55, 0.18);
-  border-color: var(--gold-primary);
-  color: var(--gold-light);
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.1)), var(--bg-raised);
+  border-color: var(--gold-light);
+  color: var(--gold-bright);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 243, 196, 0.24),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.48),
+    0 5px 16px rgba(2, 6, 14, 0.48);
+}
+@media (prefers-reduced-motion: reduce) {
+  .wiki-tab-btn {
+    transition: none;
+  }
+  .wiki-tab-btn:active {
+    transform: none;
+  }
 }
 
 .am-input {

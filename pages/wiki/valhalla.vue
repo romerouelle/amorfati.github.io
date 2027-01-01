@@ -935,22 +935,49 @@ async function copyText(text: string) {
   font-size: 0.82rem;
 }
 .vh-filter-pill {
-  min-height: 34px;
-  padding: 5px 12px;
-  border-radius: 4px;
-  border: 1px solid rgba(236, 232, 223, 0.14);
-  background: #0d1118;
-  color: #a3acba;
-  font-size: 0.78rem;
-  font-weight: 500;
+  min-height: 36px;
+  padding: 6px 13px;
+  border-radius: 6px;
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 26%, rgba(5, 8, 15, 0.92));
+  background: var(--bg-raised);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.44),
+    0 3px 10px rgba(2, 6, 14, 0.38);
+  color: var(--text-primary);
+  font-size: 0.79rem;
+  font-weight: 600;
   cursor: pointer;
-  transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+  transition: filter 150ms var(--ease-tide), border-color 150ms var(--ease-tide), color 150ms var(--ease-tide), transform 90ms var(--ease-tide), box-shadow 120ms var(--ease-tide);
 }
-.vh-filter-pill.is-active,
 .vh-filter-pill:hover {
-  border-color: #c9a24b;
-  color: #d8b460;
-  background: rgba(201, 162, 75, 0.12);
+  filter: brightness(1.08);
+  border-color: color-mix(in srgb, var(--gold-light) 55%, rgba(5, 8, 15, 0.9));
+  color: var(--gold-bright);
+}
+.vh-filter-pill:active {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.48),
+    0 1px 3px rgba(2, 6, 14, 0.38);
+}
+.vh-filter-pill:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+.vh-filter-pill.is-active {
+  border-color: var(--gold-light);
+  color: var(--gold-bright);
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.1)), var(--bg-raised);
+}
+@media (prefers-reduced-motion: reduce) {
+  .vh-filter-pill {
+    transition: none;
+  }
+  .vh-filter-pill:active {
+    transform: none;
+  }
 }
 .vh-skill-card,
 .vh-weapon-card,

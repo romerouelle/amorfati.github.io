@@ -539,20 +539,57 @@ function resetFilters() {
   border-left: 3px solid var(--gold-primary);
 }
 .enc-tab-btn {
-  min-height: 40px;
-  padding: 6px 13px;
-  border-radius: 3px;
-  border: 1px solid rgba(212, 175, 55, 0.24);
-  background: rgba(10, 18, 30, 0.8);
-  color: var(--text-secondary);
-  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 26%, rgba(5, 8, 15, 0.92));
+  background: var(--bg-raised);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.46),
+    0 4px 12px rgba(2, 6, 14, 0.42);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
+  transition: filter 150ms var(--ease-tide), border-color 150ms var(--ease-tide), color 150ms var(--ease-tide), transform 90ms var(--ease-tide), box-shadow 120ms var(--ease-tide);
+}
+.enc-tab-btn:hover {
+  filter: brightness(1.08);
+  border-color: color-mix(in srgb, var(--gold-light) 55%, rgba(5, 8, 15, 0.9));
+  color: var(--gold-bright);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.48),
+    0 6px 18px rgba(2, 6, 14, 0.5);
+}
+.enc-tab-btn:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.48),
+    0 1px 4px rgba(2, 6, 14, 0.4);
+}
+.enc-tab-btn:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
 }
 .enc-tab-btn.active {
-  background: rgba(212, 175, 55, 0.18);
-  border-color: var(--gold-primary);
-  color: var(--gold-light);
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.1)), var(--bg-raised);
+  border-color: var(--gold-light);
+  color: var(--gold-bright);
+}
+@media (prefers-reduced-motion: reduce) {
+  .enc-tab-btn {
+    transition: none;
+  }
+  .enc-tab-btn:active {
+    transform: none;
+  }
 }
 .enc-badge {
   display: inline-flex;

@@ -711,24 +711,48 @@ function onToggle(id: string, ev: Event) {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 5px 9px;
-  border-radius: 3px;
-  font-size: 0.74rem;
+  padding: 6px 11px;
+  border-radius: 6px;
+  font-size: 0.76rem;
   font-weight: 600;
   cursor: pointer;
-  color: var(--text-secondary);
-  background: rgba(10, 18, 30, 0.85);
-  border: 1px solid rgba(212, 175, 55, 0.2);
-  transition: border-color 140ms var(--ease-tide), color 140ms var(--ease-tide), background-color 140ms var(--ease-tide);
+  color: var(--text-primary);
+  background: var(--bg-raised);
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 26%, rgba(5, 8, 15, 0.92));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.44),
+    0 3px 10px rgba(2, 6, 14, 0.38);
+  transition: filter 150ms var(--ease-tide), border-color 150ms var(--ease-tide), color 150ms var(--ease-tide), transform 90ms var(--ease-tide), box-shadow 120ms var(--ease-tide);
 }
 .sel-pill:hover {
-  border-color: var(--gold-light);
-  color: var(--text-primary);
+  filter: brightness(1.08);
+  border-color: color-mix(in srgb, var(--gold-light) 55%, rgba(5, 8, 15, 0.9));
+  color: var(--gold-bright);
+}
+.sel-pill:active {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.48),
+    0 1px 3px rgba(2, 6, 14, 0.38);
+}
+.sel-pill:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
 }
 .sel-pill.active {
-  background: rgba(212, 175, 55, 0.2);
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.1)), var(--bg-raised);
   border-color: var(--gold-light);
-  color: var(--gold-light);
+  color: var(--gold-bright);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sel-pill {
+    transition: none;
+  }
+  .sel-pill:active {
+    transform: none;
+  }
 }
 .sel-pill.is-shard.active {
   background: rgba(146, 116, 200, 0.24);

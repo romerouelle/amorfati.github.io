@@ -1120,20 +1120,30 @@ onBeforeUnmount(() => {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 10px;
-  border-radius: 3px;
-  border: 1px solid rgba(201, 162, 75, 0.45);
-  background: #181f2c;
-  color: #d8b460;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 30%, rgba(5, 8, 15, 0.92));
+  background: var(--bg-raised);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.44),
+    0 2px 8px rgba(2, 6, 14, 0.36);
+  color: var(--text-primary);
   font-family: var(--font-mono);
   font-size: 0.72rem;
+  font-weight: 600;
   cursor: pointer;
-  transition: background-color 140ms ease, border-color 140ms ease;
+  transition: filter 150ms var(--ease-tide), border-color 150ms var(--ease-tide), color 150ms var(--ease-tide), transform 90ms var(--ease-tide);
 }
 
 .tt-copy-btn:hover {
-  background: rgba(201, 162, 75, 0.14);
-  border-color: #d8b460;
+  filter: brightness(1.08);
+  border-color: var(--gold-light);
+  color: var(--gold-bright);
+}
+
+.tt-copy-btn:active {
+  transform: translateY(1px);
 }
 
 .tt-gallery-card {

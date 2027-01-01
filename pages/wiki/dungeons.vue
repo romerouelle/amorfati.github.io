@@ -1708,19 +1708,29 @@ onBeforeUnmount(() => {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 3px 8px;
-  border-radius: 3px;
-  font-size: 0.7rem;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 0.72rem;
   font-weight: 600;
-  color: #d8b460;
-  background: #090c11;
-  border: 1px solid rgba(201, 162, 75, 0.34);
+  color: var(--text-primary);
+  background: var(--bg-raised);
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 30%, rgba(5, 8, 15, 0.92));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.44),
+    0 2px 8px rgba(2, 6, 14, 0.36);
   cursor: pointer;
+  transition: filter 150ms var(--ease-tide), border-color 150ms var(--ease-tide), color 150ms var(--ease-tide), transform 90ms var(--ease-tide);
 }
 
 .dg-mini-link-btn:hover {
-  border-color: #d8b460;
-  background: rgba(201, 162, 75, 0.14);
+  filter: brightness(1.08);
+  border-color: var(--gold-light);
+  color: var(--gold-bright);
+}
+
+.dg-mini-link-btn:active {
+  transform: translateY(1px);
 }
 
 .dg-mini-link-btn.is-sea {
@@ -1766,21 +1776,29 @@ onBeforeUnmount(() => {
 }
 
 .dg-jump-chip {
-  padding: 3px 9px;
-  border-radius: 999px;
-  font-size: 0.72rem;
-  font-weight: 500;
-  color: #a3acba;
-  background: #090c11;
-  border: 1px solid rgba(236, 232, 223, 0.12);
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--bg-raised);
+  border: 1.5px solid color-mix(in srgb, var(--gold-primary) 26%, rgba(5, 8, 15, 0.92));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.44),
+    0 2px 8px rgba(2, 6, 14, 0.36);
   cursor: pointer;
-  transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease;
+  transition: filter 150ms var(--ease-tide), color 150ms var(--ease-tide), border-color 150ms var(--ease-tide), transform 90ms var(--ease-tide);
 }
 
 .dg-jump-chip:hover {
-  color: #d8b460;
-  border-color: rgba(201, 162, 75, 0.5);
-  background: #181f2c;
+  filter: brightness(1.08);
+  color: var(--gold-bright);
+  border-color: color-mix(in srgb, var(--gold-light) 55%, rgba(5, 8, 15, 0.9));
+}
+
+.dg-jump-chip:active {
+  transform: translateY(1px);
 }
 
 /* Dungeon Cards */
