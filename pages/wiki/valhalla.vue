@@ -70,7 +70,7 @@
             :aria-label="loc(db.gallery[0].title)"
             @click="openGallery(0)"
           >
-            <img
+            <img decoding="async"
               :src="assetUrl(db.gallery[0].src)"
               :alt="loc(db.gallery[0].title)"
               loading="lazy"
@@ -86,10 +86,10 @@
             <table class="vh-table">
               <thead>
                 <tr>
-                  <th>{{ t('valhalla.colFeature') }}</th>
-                  <th>{{ t('valhalla.colOfficial') }}</th>
-                  <th>{{ t('valhalla.colServer') }}</th>
-                  <th>{{ t('valhalla.colStatus') }}</th>
+                  <th scope="col">{{ t('valhalla.colFeature') }}</th>
+                  <th scope="col">{{ t('valhalla.colOfficial') }}</th>
+                  <th scope="col">{{ t('valhalla.colServer') }}</th>
+                  <th scope="col">{{ t('valhalla.colStatus') }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -159,7 +159,7 @@
           >
             <div class="flex items-start gap-3">
               <div class="vh-skill-icon">
-                <img
+                <img decoding="async"
                   :src="assetUrl(sk.icon)"
                   :alt="loc(sk.name)"
                   width="32"
@@ -219,10 +219,10 @@
                 <table class="vh-table is-compact">
                   <thead>
                     <tr>
-                      <th>Node</th>
-                      <th>Lv</th>
-                      <th>SP</th>
-                      <th>{{ t('valhalla.colReward') }}</th>
+                      <th scope="col">Node</th>
+                      <th scope="col">Lv</th>
+                      <th scope="col">SP</th>
+                      <th scope="col">{{ t('valhalla.colReward') }}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -249,11 +249,11 @@
 
         <div class="grid lg:grid-cols-2 gap-4">
           <button type="button" class="vh-art-btn" @click="openGallery(1)">
-            <img :src="assetUrl(db.gallery[1].src)" :alt="loc(db.gallery[1].title)" loading="lazy" class="vh-art-img" />
+            <img decoding="async" :src="assetUrl(db.gallery[1].src)" :alt="loc(db.gallery[1].title)" loading="lazy" class="vh-art-img" />
             <span class="vh-art-cap">{{ loc(db.gallery[1].caption) }}</span>
           </button>
           <button type="button" class="vh-art-btn" @click="openGallery(2)">
-            <img :src="assetUrl(db.gallery[2].src)" :alt="loc(db.gallery[2].title)" loading="lazy" class="vh-art-img" />
+            <img decoding="async" :src="assetUrl(db.gallery[2].src)" :alt="loc(db.gallery[2].title)" loading="lazy" class="vh-art-img" />
             <span class="vh-art-cap">{{ loc(db.gallery[2].caption) }}</span>
           </button>
         </div>
@@ -265,10 +265,10 @@
               <table class="vh-table is-compact">
                 <thead>
                   <tr>
-                    <th>Tier</th>
-                    <th>Rating</th>
-                    <th>Multiplier</th>
-                    <th>Status</th>
+                    <th scope="col">Tier</th>
+                    <th scope="col">Rating</th>
+                    <th scope="col">Multiplier</th>
+                    <th scope="col">Status</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -331,7 +331,7 @@
             <article v-for="wp in db.craftingSystems.customWeapons" :key="wp.id" class="vh-weapon-card">
               <div class="flex items-center gap-3">
                 <div class="vh-skill-icon">
-                  <img :src="assetUrl(wp.icon)" :alt="loc(wp.name)" width="32" height="32" loading="lazy" class="pixelated" />
+                  <img decoding="async" :src="assetUrl(wp.icon)" :alt="loc(wp.name)" width="32" height="32" loading="lazy" class="pixelated" />
                 </div>
                 <div class="grid gap-0.5 min-w-0">
                   <strong class="text-ivory text-[0.94rem]">{{ loc(wp.name) }}</strong>
@@ -361,11 +361,11 @@
 
         <div class="grid lg:grid-cols-2 gap-4">
           <button type="button" class="vh-art-btn" @click="openGallery(3)">
-            <img :src="assetUrl(db.gallery[3].src)" :alt="loc(db.gallery[3].title)" loading="lazy" class="vh-art-img" />
+            <img decoding="async" :src="assetUrl(db.gallery[3].src)" :alt="loc(db.gallery[3].title)" loading="lazy" class="vh-art-img" />
             <span class="vh-art-cap">{{ loc(db.gallery[3].caption) }}</span>
           </button>
           <button type="button" class="vh-art-btn" @click="openGallery(4)">
-            <img :src="assetUrl(db.gallery[4].src)" :alt="loc(db.gallery[4].title)" loading="lazy" class="vh-art-img" />
+            <img decoding="async" :src="assetUrl(db.gallery[4].src)" :alt="loc(db.gallery[4].title)" loading="lazy" class="vh-art-img" />
             <span class="vh-art-cap">{{ loc(db.gallery[4].caption) }}</span>
           </button>
         </div>
@@ -426,7 +426,7 @@
         <div class="grid md:grid-cols-3 gap-4">
           <ChronicleFrame v-for="r in db.racesAndClasses.races" :key="r.name" ornate padding-class="p-4 grid gap-2">
             <div class="flex items-center gap-3">
-              <img :src="assetUrl(r.icon)" :alt="r.name" width="28" height="28" loading="lazy" class="pixelated shrink-0" />
+              <img decoding="async" :src="assetUrl(r.icon)" :alt="r.name" width="28" height="28" loading="lazy" class="pixelated shrink-0" />
               <div>
                 <strong class="text-ivory text-[0.95rem] block">{{ r.name }}</strong>
                 <span class="text-[0.72rem] text-tide-mist">{{ loc(r.focus) }}</span>
@@ -470,7 +470,7 @@
             <p class="vh-lead">{{ t('valhalla.trinketsLead') }}</p>
           </div>
           <button type="button" class="vh-art-btn" @click="openGallery(5)">
-            <img :src="assetUrl(db.gallery[5].src)" :alt="loc(db.gallery[5].title)" loading="lazy" class="vh-art-img" />
+            <img decoding="async" :src="assetUrl(db.gallery[5].src)" :alt="loc(db.gallery[5].title)" loading="lazy" class="vh-art-img" />
             <span class="vh-art-cap">{{ loc(db.gallery[5].caption) }}</span>
           </button>
         </div>
@@ -485,7 +485,7 @@
                 <span class="vh-pill is-gold !text-[0.62rem]">{{ sl.permission }}</span>
               </div>
               <div class="flex items-center gap-2">
-                <img :src="assetUrl(sl.icon)" :alt="sl.material" width="24" height="24" loading="lazy" class="pixelated shrink-0" />
+                <img decoding="async" :src="assetUrl(sl.icon)" :alt="sl.material" width="24" height="24" loading="lazy" class="pixelated shrink-0" />
                 <span class="text-[0.78rem] text-ivory font-medium">{{ sl.material }}</span>
               </div>
               <div class="grid gap-0.5 text-[0.73rem] text-mist font-mono tabular-nums">
@@ -548,7 +548,7 @@
           >
             <div class="flex items-start gap-3">
               <div class="vh-trinket-icon">
-                <img :src="assetUrl(tk.icon)" :alt="loc(tk.name)" width="40" height="40" loading="lazy" class="pixelated" />
+                <img decoding="async" :src="assetUrl(tk.icon)" :alt="loc(tk.name)" width="40" height="40" loading="lazy" class="pixelated" />
               </div>
               <div class="grid gap-1 min-w-0 flex-1">
                 <div class="flex flex-wrap items-center justify-between gap-1.5">
@@ -583,10 +583,10 @@
               <table class="vh-table is-compact">
                 <thead>
                   <tr>
-                    <th>Base</th>
-                    <th>Upgraded</th>
-                    <th>Scaling</th>
-                    <th>Status</th>
+                    <th scope="col">Base</th>
+                    <th scope="col">Upgraded</th>
+                    <th scope="col">Scaling</th>
+                    <th scope="col">Status</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -661,7 +661,7 @@
               class="vh-art-btn"
               @click="openGallery(gIdx)"
             >
-              <img :src="assetUrl(img.src)" :alt="loc(img.title)" loading="lazy" class="vh-art-img" />
+              <img decoding="async" :src="assetUrl(img.src)" :alt="loc(img.title)" loading="lazy" class="vh-art-img" />
               <span class="vh-art-cap">{{ loc(img.title) }}</span>
             </button>
           </div>

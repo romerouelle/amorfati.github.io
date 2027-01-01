@@ -57,11 +57,19 @@ function isActive(targetPath: string) {
   font-size: 0.83rem;
   font-weight: 600;
   text-decoration: none;
-  transition: background-color 140ms var(--ease-tide), border-color 140ms var(--ease-tide), color 140ms var(--ease-tide);
+  transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms cubic-bezier(0.22, 1, 0.36, 1), transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 .wct-pill:hover {
   border-color: var(--gold-light);
   color: var(--text-primary);
+  transform: translateY(-1px);
+}
+.wct-pill:active {
+  transform: scale(0.985);
+}
+.wct-pill:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
 }
 .wct-pill.is-active {
   background: rgba(212, 175, 55, 0.18);
@@ -73,5 +81,14 @@ function isActive(targetPath: string) {
   font-size: 0.69rem;
   letter-spacing: 0.08em;
   opacity: 0.9;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wct-pill {
+    transition: none;
+  }
+  .wct-pill:hover,
+  .wct-pill:active {
+    transform: none;
+  }
 }
 </style>

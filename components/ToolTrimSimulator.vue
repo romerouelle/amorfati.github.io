@@ -85,7 +85,7 @@
               :aria-pressed="selectedTemplateId === tpl.id"
               @click="selectTemplate(tpl.id)"
             >
-              <img :src="assetUrl(tpl.icon)" :alt="loc(tpl.name)" width="28" height="28" class="pixelated shrink-0" />
+              <img decoding="async" :src="assetUrl(tpl.icon)" :alt="loc(tpl.name)" width="28" height="28" class="pixelated shrink-0" />
               <span class="tts-tpl-name">{{ shortTemplateName(tpl) }}</span>
             </button>
           </div>
@@ -109,7 +109,7 @@
               @click="selectMaterial(mat.id)"
             >
               <span class="tts-swatch" :style="{ backgroundColor: mat.hex }" aria-hidden="true" />
-              <img :src="assetUrl(mat.icon)" :alt="loc(mat.name)" width="22" height="22" class="pixelated shrink-0" />
+              <img decoding="async" :src="assetUrl(mat.icon)" :alt="loc(mat.name)" width="22" height="22" class="pixelated shrink-0" />
               <span class="tts-mat-label">{{ shortMatName(mat.id) }}</span>
             </button>
           </div>
@@ -154,7 +154,7 @@
           :title="loc(tool.name)"
           @click="selectTool(tool.id)"
         >
-          <img :src="assetUrl(tool.icon)" :alt="loc(tool.name)" width="28" height="28" class="pixelated" />
+          <img decoding="async" :src="assetUrl(tool.icon)" :alt="loc(tool.name)" width="28" height="28" class="pixelated" />
         </button>
       </div>
     </div>

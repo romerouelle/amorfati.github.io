@@ -77,7 +77,7 @@
                   :class="{ active: featuredId === e.id }"
                   @click="featuredId = e.id"
                 >
-                  <img
+                  <img decoding="async"
                     v-if="e.textures?.helmIcon"
                     :src="assetUrl(e.textures.helmIcon)"
                     :alt="e.displayName"
@@ -249,7 +249,7 @@
           <summary class="cursor-pointer list-none flex flex-wrap items-start justify-between gap-4">
             <div class="flex items-start gap-3.5 min-w-0 flex-1">
               <div class="piece-icon-strip shrink-0">
-                <img
+                <img decoding="async"
                   v-for="p in e.pieces"
                   :key="p.id"
                   :src="assetUrl(p.icon)"
@@ -317,7 +317,7 @@
                     :key="r.material"
                     class="inline-flex items-center gap-1"
                   >
-                    <img
+                    <img decoding="async"
                       v-if="r.icon"
                       :src="assetUrl(r.icon)"
                       :alt="r.label"
@@ -336,21 +336,21 @@
               <table class="spec-table">
                 <thead>
                   <tr>
-                    <th>{{ isEn ? 'Piece' : 'Bagian' }}</th>
-                    <th>Slot</th>
-                    <th>Armor</th>
-                    <th>Toughness</th>
-                    <th>KB Res</th>
-                    <th>{{ isEn ? 'Mobility' : 'Mobilitas' }}</th>
-                    <th>{{ isEn ? 'Durability' : 'Durabilitas' }}</th>
-                    <th>ID</th>
+                    <th scope="col">{{ isEn ? 'Piece' : 'Bagian' }}</th>
+                    <th scope="col">Slot</th>
+                    <th scope="col">Armor</th>
+                    <th scope="col">Toughness</th>
+                    <th scope="col">KB Res</th>
+                    <th scope="col">{{ isEn ? 'Mobility' : 'Mobilitas' }}</th>
+                    <th scope="col">{{ isEn ? 'Durability' : 'Durabilitas' }}</th>
+                    <th scope="col">ID</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr v-for="p in e.pieces" :key="p.id">
                     <td>
                       <div class="flex items-center gap-2">
-                        <img v-if="p.icon" :src="assetUrl(p.icon)" :alt="p.displayName" width="24" height="24" class="pixelated shrink-0" />
+                        <img decoding="async" v-if="p.icon" :src="assetUrl(p.icon)" :alt="p.displayName" width="24" height="24" class="pixelated shrink-0" />
                         <span class="font-semibold text-ivory">{{ p.displayName }}</span>
                       </div>
                     </td>
@@ -390,7 +390,7 @@
                   :class="{ active: getActiveRecipeTab(e) === p.id }"
                   @click="setRecipeTab(e.id, p.id)"
                 >
-                  <img v-if="p.icon" :src="assetUrl(p.icon)" :alt="p.displayName" width="16" height="16" class="pixelated" />
+                  <img decoding="async" v-if="p.icon" :src="assetUrl(p.icon)" :alt="p.displayName" width="16" height="16" class="pixelated" />
                   <span>{{ p.slot }}</span>
                 </button>
                 <button
@@ -400,7 +400,7 @@
                   :class="{ active: getActiveRecipeTab(e) === e.shard.id }"
                   @click="setRecipeTab(e.id, e.shard.id)"
                 >
-                  <img v-if="e.shard.icon" :src="assetUrl(e.shard.icon)" :alt="e.shard.displayName" width="16" height="16" class="pixelated" />
+                  <img decoding="async" v-if="e.shard.icon" :src="assetUrl(e.shard.icon)" :alt="e.shard.displayName" width="16" height="16" class="pixelated" />
                   <span>{{ isEn ? 'Adv. Shard' : 'Adv. Shard' }}</span>
                 </button>
               </div>
@@ -432,14 +432,14 @@
           <table class="spec-table">
             <thead>
               <tr>
-                <th>Level</th>
-                <th>Delta / {{ isEn ? 'Piece' : 'Bagian' }}</th>
-                <th>{{ isEn ? 'Success' : 'Peluang' }}</th>
-                <th>Pity</th>
-                <th>{{ isEn ? 'Materials' : 'Material Wajib' }}</th>
-                <th>MASTERWORK</th>
-                <th>RARE</th>
-                <th>UNCOMMON</th>
+                <th scope="col">Level</th>
+                <th scope="col">Delta / {{ isEn ? 'Piece' : 'Bagian' }}</th>
+                <th scope="col">{{ isEn ? 'Success' : 'Peluang' }}</th>
+                <th scope="col">Pity</th>
+                <th scope="col">{{ isEn ? 'Materials' : 'Material Wajib' }}</th>
+                <th scope="col">MASTERWORK</th>
+                <th scope="col">RARE</th>
+                <th scope="col">UNCOMMON</th>
               </tr>
             </thead>
             <tbody>
@@ -453,7 +453,7 @@
                 <td class="text-[0.78rem]">
                   <span class="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1">
                     <span v-for="m in lv.materials" :key="m.id" class="inline-flex items-center gap-1">
-                      <img
+                      <img decoding="async"
                         v-if="m.icon"
                         :src="assetUrl(m.icon)"
                         :alt="m.label"
@@ -535,7 +535,7 @@
               class="preview-img-btn"
               @click="lightboxSrc = assetUrl(pv.src); lightboxTitle = locText(pv.title)"
             >
-              <img :src="assetUrl(pv.src)" :alt="locText(pv.title)" loading="lazy" class="w-full h-48 object-cover rounded-[3px] pixelated" />
+              <img decoding="async" :src="assetUrl(pv.src)" :alt="locText(pv.title)" loading="lazy" class="w-full h-48 object-cover rounded-[3px] pixelated" />
             </button>
             <div class="text-[0.8rem] font-semibold text-ivory text-center">{{ locText(pv.title) }}</div>
           </ChronicleFrame>
@@ -557,7 +557,7 @@
               {{ isEn ? 'Close' : 'Tutup' }}
             </button>
           </div>
-          <img :src="lightboxSrc" :alt="lightboxTitle" class="w-full max-h-[78vh] object-contain rounded-[3px] bg-[#070d17]" />
+          <img decoding="async" :src="lightboxSrc" :alt="lightboxTitle" class="w-full max-h-[78vh] object-contain rounded-[3px] bg-[#070d17]" />
         </div>
       </div>
     </Transition>

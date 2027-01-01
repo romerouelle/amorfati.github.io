@@ -43,7 +43,7 @@
             <NavIcon name="chevron-left" :size="20" />
           </button>
 
-          <img
+          <img decoding="async"
             :src="assetUrl(activeImage.src)"
             :alt="resolvedCaption || activeImage.title || 'Preview'"
             class="wlb-img"

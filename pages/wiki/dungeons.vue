@@ -81,14 +81,14 @@
             <table class="dg-table">
               <thead>
                 <tr>
-                  <th>{{ t('dungeons.rewardColTier') }}</th>
-                  <th>{{ t('dungeons.rewardColCount') }}</th>
-                  <th>{{ t('dungeons.rewardColBalance') }}</th>
-                  <th>{{ t('dungeons.rewardColVanillaExp') }}</th>
-                  <th>{{ t('dungeons.rewardColValhallaExp') }}</th>
-                  <th>{{ t('dungeons.rewardColMmr') }}</th>
-                  <th>{{ t('dungeons.rewardColKeys') }}</th>
-                  <th>{{ t('dungeons.rewardColCooldown') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColTier') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColCount') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColBalance') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColVanillaExp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColValhallaExp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColMmr') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColKeys') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColCooldown') }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -119,16 +119,16 @@
             <table class="dg-table is-compact">
               <thead>
                 <tr>
-                  <th>{{ t('dungeons.rewardAgColTier') }}</th>
-                  <th>{{ t('dungeons.rewardAgColHp') }}</th>
-                  <th>{{ t('dungeons.rewardAgColArmor') }}</th>
-                  <th>{{ t('dungeons.rewardAgColDmg') }}</th>
-                  <th>{{ t('dungeons.rewardAgColCap') }}</th>
-                  <th>{{ t('dungeons.rewardColBalance') }}</th>
-                  <th>{{ t('dungeons.rewardColVanillaExp') }}</th>
-                  <th>{{ t('dungeons.rewardColValhallaExp') }}</th>
-                  <th>{{ t('dungeons.rewardColMmr') }}</th>
-                  <th>{{ t('dungeons.rewardColCooldown') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColTier') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColHp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColArmor') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColDmg') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColCap') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColBalance') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColVanillaExp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColValhallaExp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColMmr') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColCooldown') }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -174,16 +174,16 @@
             <table class="dg-table is-compact">
               <thead class="sticky top-0 z-10 bg-[#0d1118]">
                 <tr>
-                  <th>{{ t('dungeons.rewardColDungeon') }}</th>
-                  <th>{{ t('dungeons.rewardColTier') }}</th>
-                  <th>{{ t('dungeons.rewardColTrigger') }}</th>
-                  <th>{{ t('dungeons.rewardColBalance') }}</th>
-                  <th>{{ t('dungeons.rewardColVanillaExp') }}</th>
-                  <th>{{ t('dungeons.rewardColValhallaExp') }}</th>
-                  <th>{{ t('dungeons.rewardColMmr') }}</th>
-                  <th>{{ t('dungeons.rewardColKeys') }}</th>
-                  <th>{{ t('dungeons.rewardColBonus') }}</th>
-                  <th>{{ t('dungeons.rewardColCooldown') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColDungeon') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColTier') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColTrigger') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColBalance') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColVanillaExp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColValhallaExp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColMmr') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColKeys') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColBonus') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColCooldown') }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -327,11 +327,11 @@
                 <table class="dg-table">
                   <thead>
                     <tr>
-                      <th>{{ t('dungeons.dragonColStage') }}</th>
-                      <th>{{ t('dungeons.dragonColHpRange') }}</th>
-                      <th>{{ t('dungeons.dragonColBaseDmg') }}</th>
-                      <th>{{ t('dungeons.dragonColMult') }}</th>
-                      <th>{{ t('dungeons.dragonColNotes') }}</th>
+                      <th scope="col">{{ t('dungeons.dragonColStage') }}</th>
+                      <th scope="col">{{ t('dungeons.dragonColHpRange') }}</th>
+                      <th scope="col">{{ t('dungeons.dragonColBaseDmg') }}</th>
+                      <th scope="col">{{ t('dungeons.dragonColMult') }}</th>
+                      <th scope="col">{{ t('dungeons.dragonColNotes') }}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -361,10 +361,10 @@
                   <table class="dg-table is-compact">
                     <thead>
                       <tr>
-                        <th>{{ t('dungeons.dragonColAbility') }}</th>
-                        <th>{{ t('dungeons.dragonColMult') }}</th>
-                        <th>{{ t('dungeons.dragonColCooldown') }}</th>
-                        <th>{{ t('dungeons.dragonColNotes') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColAbility') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColMult') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColCooldown') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColNotes') }}</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -396,10 +396,10 @@
                   <table class="dg-table is-compact">
                     <thead>
                       <tr>
-                        <th>{{ t('dungeons.dragonColPartySize') }}</th>
-                        <th>{{ t('dungeons.dragonColDmgOut') }}</th>
-                        <th>{{ t('dungeons.dragonColDefMod') }}</th>
-                        <th>{{ t('dungeons.dragonColReward') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColPartySize') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColDmgOut') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColDefMod') }}</th>
+                        <th scope="col">{{ t('dungeons.dragonColReward') }}</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -465,7 +465,7 @@
                   @click="openLightboxForEntry(dragonEntry, idx)"
                 >
                   <span class="dg-hero-thumb-frame">
-                    <img
+                    <img decoding="async"
                       :src="assetUrl(preview.src)"
                       :alt="loc(preview.caption)"
                       loading="lazy"
@@ -504,7 +504,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 min-w-0">
             <div class="dg-key-guard-box">
               <div class="flex items-center gap-1.5 shrink-0">
-                <img
+                <img decoding="async"
                   :src="assetUrl('/wiki/assets/items/vanilla/trial_key.png')"
                   alt="Vanilla Trial Key"
                   width="28"
@@ -512,7 +512,7 @@
                   loading="lazy"
                   class="pixelated"
                 />
-                <img
+                <img decoding="async"
                   :src="assetUrl('/wiki/assets/items/vanilla/ominous_trial_key.png')"
                   alt="Vanilla Ominous Trial Key"
                   width="28"
@@ -528,7 +528,7 @@
             </div>
 
             <div class="dg-key-guard-box is-custom">
-              <img
+              <img decoding="async"
                 :src="assetUrl('/wiki/assets/items/keys/shrine_key.png')"
                 alt="AMORFATI Shrine Key"
                 width="28"
@@ -553,7 +553,7 @@
             :class="{ 'is-locked': entry.availabilityStatus === 'LOCKED_PREVIEW' }"
           >
             <div class="dg-matrix-icon">
-              <img
+              <img decoding="async"
                 :src="assetUrl(entry.icon)"
                 :alt="entry.name"
                 width="28"
@@ -749,7 +749,7 @@
                 @click="openLightboxForEntry(dg, 0)"
               >
                 <span class="dg-card-hero-aspect">
-                  <img
+                  <img decoding="async"
                     :src="assetUrl(dg.previewImages[0].src)"
                     :alt="loc(dg.previewImages[0].caption) || loc(dg.name)"
                     loading="lazy"
@@ -782,7 +782,7 @@
                 @click="openLightboxForEntry(dg, idx)"
               >
                 <span class="dg-mini-thumb-frame">
-                  <img
+                  <img decoding="async"
                     :src="assetUrl(pImg.src)"
                     :alt="loc(pImg.caption) || loc(dg.name)"
                     loading="lazy"
@@ -885,7 +885,7 @@
                       class="dg-key-pill"
                       :title="loc(k.howToObtain)"
                     >
-                      <img
+                      <img decoding="async"
                         v-if="k.icon"
                         :src="assetUrl(k.icon)"
                         :alt="k.name"
@@ -901,7 +901,7 @@
                       class="dg-key-pill is-vanilla"
                       :title="loc(k.howToObtain)"
                     >
-                      <img
+                      <img decoding="async"
                         v-if="k.icon"
                         :src="assetUrl(k.icon)"
                         :alt="k.name"

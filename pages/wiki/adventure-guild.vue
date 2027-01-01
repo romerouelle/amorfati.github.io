@@ -69,7 +69,7 @@
             :aria-label="loc(db.heroArt.title)"
             @click="openLightbox(0)"
           >
-            <img
+            <img decoding="async"
               :src="assetUrl(db.heroArt.src)"
               :alt="loc(db.heroArt.title)"
               loading="lazy"
@@ -103,7 +103,7 @@
           <article v-for="npc in db.hubNpcs" :key="npc.id" class="ag-npc-card">
             <div class="flex items-start gap-3">
               <div class="ag-npc-icon">
-                <img :src="assetUrl(npc.icon)" :alt="loc(npc.name)" width="28" height="28" loading="lazy" class="pixelated" />
+                <img decoding="async" :src="assetUrl(npc.icon)" :alt="loc(npc.name)" width="28" height="28" loading="lazy" class="pixelated" />
               </div>
               <div class="grid gap-0.5 min-w-0 flex-1">
                 <div class="flex flex-wrap items-center justify-between gap-2">
@@ -147,10 +147,10 @@
               <table class="ag-table">
                 <thead>
                   <tr>
-                    <th>{{ t('ag.colTier') }}</th>
-                    <th>{{ t('ag.colSolo') }}</th>
-                    <th>{{ t('ag.colDuo') }}</th>
-                    <th>{{ t('ag.colSquad') }}</th>
+                    <th scope="col">{{ t('ag.colTier') }}</th>
+                    <th scope="col">{{ t('ag.colSolo') }}</th>
+                    <th scope="col">{{ t('ag.colDuo') }}</th>
+                    <th scope="col">{{ t('ag.colSquad') }}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -214,7 +214,7 @@
               :aria-label="loc(pk.name)"
               @click="openLightbox(idx + 1)"
             >
-              <img :src="assetUrl(pk.previewSrc)" :alt="loc(pk.name)" loading="lazy" class="w-full h-full object-cover" />
+              <img decoding="async" :src="assetUrl(pk.previewSrc)" :alt="loc(pk.name)" loading="lazy" class="w-full h-full object-cover" />
               <span class="ag-pack-tier" :class="difficultyClass(pk.difficulty)">{{ pk.difficulty }}</span>
             </button>
             <div class="p-4 flex flex-col gap-2 flex-1 min-w-0">
@@ -251,15 +251,15 @@
             <table class="ag-table">
               <thead>
                 <tr>
-                  <th>{{ t('dungeons.rewardAgColTier') }}</th>
-                  <th>{{ t('dungeons.rewardAgColHp') }}</th>
-                  <th>{{ t('dungeons.rewardAgColArmor') }}</th>
-                  <th>{{ t('dungeons.rewardAgColDmg') }}</th>
-                  <th>{{ t('dungeons.rewardAgColCap') }}</th>
-                  <th>{{ t('dungeons.rewardColBalance') }}</th>
-                  <th>{{ t('dungeons.rewardColValhallaExp') }}</th>
-                  <th>{{ t('dungeons.rewardColMmr') }}</th>
-                  <th>{{ t('dungeons.rewardColCooldown') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColTier') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColHp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColArmor') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColDmg') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardAgColCap') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColBalance') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColValhallaExp') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColMmr') }}</th>
+                  <th scope="col">{{ t('dungeons.rewardColCooldown') }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -289,9 +289,9 @@
             <table class="ag-table">
               <thead>
                 <tr>
-                  <th>Command</th>
-                  <th>Role</th>
-                  <th>{{ t('ag.colDesc') }}</th>
+                  <th scope="col">Command</th>
+                  <th scope="col">Role</th>
+                  <th scope="col">{{ t('ag.colDesc') }}</th>
                 </tr>
               </thead>
               <tbody>

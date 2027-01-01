@@ -103,7 +103,7 @@
               <div class="tt-meta-cell">
                 <span class="tt-meta-label">{{ t('tt.simMetaTemplate') }}</span>
                 <div class="tt-meta-val">
-                  <img
+                  <img decoding="async"
                     :src="assetUrl(activeTemplate.icon)"
                     :alt="loc(activeTemplate.name)"
                     width="20"
@@ -117,7 +117,7 @@
               <div class="tt-meta-cell">
                 <span class="tt-meta-label">{{ t('tt.simMetaBlock') }}</span>
                 <div class="tt-meta-val">
-                  <img
+                  <img decoding="async"
                     :src="assetUrl(activeTemplate.themeBlockIcon)"
                     :alt="loc(activeTemplate.themeBlockLabel)"
                     width="20"
@@ -190,7 +190,7 @@
             />
             <div class="tt-dup-foot">
               <div class="flex items-center gap-2 min-w-0">
-                <img
+                <img decoding="async"
                   v-if="dup.themeBlockIcon"
                   :src="assetUrl(dup.themeBlockIcon)"
                   :alt="dup.themeBlockName"
@@ -236,17 +236,17 @@
             <table class="tt-table">
               <thead>
                 <tr>
-                  <th>{{ t('tt.dropsChestsTemplate') }}</th>
-                  <th>{{ t('tt.dropsChestsVanilla') }}</th>
-                  <th>{{ t('tt.dropsChestsServer') }}</th>
-                  <th>{{ t('tt.dropsChestsKeywords') }}</th>
+                  <th scope="col">{{ t('tt.dropsChestsTemplate') }}</th>
+                  <th scope="col">{{ t('tt.dropsChestsVanilla') }}</th>
+                  <th scope="col">{{ t('tt.dropsChestsServer') }}</th>
+                  <th scope="col">{{ t('tt.dropsChestsKeywords') }}</th>
                 </tr>
               </thead>
               <tbody>
                 <tr v-for="row in chestDropRows" :key="row.templateId">
                   <td>
                     <div class="flex items-center gap-2.5">
-                      <img
+                      <img decoding="async"
                         :src="assetUrl(row.icon)"
                         :alt="row.name"
                         width="24"
@@ -309,15 +309,15 @@
               <table class="tt-table">
                 <thead>
                   <tr>
-                    <th>{{ t('tt.dropsMobsTemplate') }}</th>
-                    <th>{{ t('tt.dropsMobsRule') }}</th>
+                    <th scope="col">{{ t('tt.dropsMobsTemplate') }}</th>
+                    <th scope="col">{{ t('tt.dropsMobsRule') }}</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr v-for="entry in mobDropRows" :key="entry.templateId">
                     <td class="align-top">
                       <div class="flex items-center gap-2 whitespace-nowrap">
-                        <img
+                        <img decoding="async"
                           :src="assetUrl(entry.icon)"
                           :alt="entry.name"
                           width="22"
@@ -377,8 +377,8 @@
                 <table class="tt-table is-compact">
                   <thead>
                     <tr>
-                      <th>{{ t('tt.dropsFishLuckCol') }}</th>
-                      <th v-for="row in dropTables.amorfatiFishing.luckTable" :key="row.level" class="text-center font-mono">
+                      <th scope="col">{{ t('tt.dropsFishLuckCol') }}</th>
+                      <th scope="col" v-for="row in dropTables.amorfatiFishing.luckTable" :key="row.level" class="text-center font-mono">
                         {{ row.level }}
                       </th>
                     </tr>
@@ -412,7 +412,7 @@
                     <span class="tt-mono-pill is-sea shrink-0">{{ t('tt.dropsFishPriority', { n: route.priority }) }}</span>
                     <div class="grid gap-1 min-w-0">
                       <div class="flex items-center gap-1.5">
-                        <img
+                        <img decoding="async"
                           :src="assetUrl(route.icon)"
                           :alt="route.name"
                           width="16"
@@ -439,7 +439,7 @@
                   >
                     <div class="flex items-center justify-between gap-2 text-[0.78rem]">
                       <span class="flex items-center gap-1.5 text-ivory">
-                        <img
+                        <img decoding="async"
                           :src="assetUrl(fw.icon)"
                           :alt="fw.name"
                           width="16"
@@ -492,8 +492,8 @@
             <table class="tt-table">
               <thead>
                 <tr>
-                  <th>{{ t('tt.guardColCategory') }}</th>
-                  <th>{{ t('tt.guardColExamples') }}</th>
+                  <th scope="col">{{ t('tt.guardColCategory') }}</th>
+                  <th scope="col">{{ t('tt.guardColExamples') }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -546,7 +546,7 @@
             >
               <div class="flex items-start gap-3.5">
                 <div class="tt-adv-icon-box shrink-0">
-                  <img
+                  <img decoding="async"
                     :src="assetUrl(adv.icon)"
                     :alt="loc(adv.title)"
                     width="32"
@@ -636,7 +636,7 @@
             @click="lightboxIndex = idx"
           >
             <span class="tt-gallery-thumb">
-              <img
+              <img decoding="async"
                 :src="assetUrl(img.src)"
                 :alt="loc(img.caption) || img.title"
                 loading="lazy"

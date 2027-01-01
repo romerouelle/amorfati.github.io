@@ -110,7 +110,7 @@
 
               <div class="it-slot-mat">
                 <div class="it-slot-icon">
-                  <img
+                  <img decoding="async"
                     :src="assetUrl(slot.requiredMaterialIcon)"
                     :alt="slot.requiredMaterialLabel"
                     width="28"
@@ -173,7 +173,7 @@
         <ChronicleFrame id="armor-bridge" ornate accent-left padding-class="scroll-anchor p-5 flex flex-col justify-between gap-4">
           <div class="flex flex-wrap sm:flex-nowrap items-start gap-4">
             <div class="it-bridge-icon shrink-0">
-              <img
+              <img decoding="async"
                 :src="assetUrl(armorsBridge.previewIcon)"
                 :alt="loc(armorsBridge.title)"
                 width="56"
@@ -248,7 +248,7 @@
           <div class="grid sm:grid-cols-2 gap-2.5">
             <div class="it-key-box">
               <div class="flex items-center gap-2 shrink-0">
-                <img
+                <img decoding="async"
                   :src="assetUrl(trialKeyCallout.vanillaIcon)"
                   alt="Vanilla Trial Key"
                   width="28"
@@ -256,7 +256,7 @@
                   loading="lazy"
                   class="pixelated"
                 />
-                <img
+                <img decoding="async"
                   :src="assetUrl(trialKeyCallout.ominousVanillaIcon)"
                   alt="Vanilla Ominous Trial Key"
                   width="28"
@@ -272,7 +272,7 @@
             </div>
 
             <div class="it-key-box is-custom">
-              <img
+              <img decoding="async"
                 :src="assetUrl(trialKeyCallout.customSampleIcon)"
                 alt="AMORFATI DnT Key"
                 width="28"
@@ -475,7 +475,7 @@
             >
               <span class="it-card-top">
                 <span class="it-sprite-frame">
-                  <img
+                  <img decoding="async"
                     :src="assetUrl(item.icon)"
                     :alt="loc(item.name)"
                     width="44"
@@ -648,7 +648,7 @@
           <header class="it-modal-head">
             <div class="flex items-center gap-3.5 min-w-0">
               <div class="it-modal-sprite shrink-0">
-                <img
+                <img decoding="async"
                   :src="assetUrl(selectedItem.icon)"
                   :alt="loc(selectedItem.name)"
                   width="52"
@@ -812,7 +812,7 @@
                   <div class="it-recipe-slot-wrap">
                     <span class="it-slot-cap">{{ t('items.recipeStonecutterInput') }}</span>
                     <div class="it-recipe-slot">
-                      <img
+                      <img decoding="async"
                         v-if="selectedItem.recipe.input?.icon"
                         :src="assetUrl(selectedItem.recipe.input.icon)"
                         :alt="selectedItem.recipe.input.label || ''"
@@ -838,7 +838,7 @@
                   <div class="it-recipe-slot-wrap">
                     <span class="it-slot-cap">{{ t('items.recipeStonecutterOutput') }}</span>
                     <div class="it-recipe-slot is-result">
-                      <img
+                      <img decoding="async"
                         :src="assetUrl(selectedItem.recipe.resultIcon || selectedItem.icon)"
                         :alt="selectedItem.recipe.resultLabel || loc(selectedItem.name)"
                         width="42"
@@ -876,7 +876,7 @@
                       class="it-recipe-slot"
                       :title="`${ing.amount || 1}× ${ing.label || ing.rawId || ''}`"
                     >
-                      <img
+                      <img decoding="async"
                         v-if="ing.icon"
                         :src="assetUrl(ing.icon)"
                         :alt="ing.label || ing.rawId || ''"
@@ -897,7 +897,7 @@
                   </div>
 
                   <div class="it-recipe-slot is-result" :title="selectedItem.recipe.resultLabel || loc(selectedItem.name)">
-                    <img
+                    <img decoding="async"
                       :src="assetUrl(selectedItem.recipe.resultIcon || selectedItem.icon)"
                       :alt="selectedItem.recipe.resultLabel || loc(selectedItem.name)"
                       width="42"
@@ -920,7 +920,7 @@
                       :key="`chip-${ing.id || idx}-${idx}`"
                       class="it-ing-chip"
                     >
-                      <img
+                      <img decoding="async"
                         v-if="ing.icon"
                         :src="assetUrl(ing.icon)"
                         :alt="ing.label || ''"
@@ -949,7 +949,7 @@
                 <table class="it-stats-table">
                   <tbody>
                     <tr v-for="row in selectedItemStats" :key="row.key">
-                      <th>{{ row.label }}</th>
+                      <th scope="row">{{ row.label }}</th>
                       <td>
                         <a
                           v-if="row.isUrl"

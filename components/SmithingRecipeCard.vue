@@ -9,7 +9,7 @@
       <div class="smith-inputs">
         <template v-if="hasTemplate">
           <div class="smith-slot" :title="templateLabel || ''">
-            <img
+            <img decoding="async"
               v-if="templateIcon"
               :src="assetUrl(templateIcon)"
               :alt="templateLabel || ''"
@@ -25,7 +25,7 @@
         </template>
 
         <div class="smith-slot" :title="baseLabel">
-          <img
+          <img decoding="async"
             v-if="baseIcon"
             :src="assetUrl(baseIcon)"
             :alt="baseLabel"
@@ -40,7 +40,7 @@
         <span class="smith-op" aria-hidden="true">+</span>
 
         <div class="smith-slot is-material" :title="materialLabel">
-          <img
+          <img decoding="async"
             v-if="materialIcon"
             :src="assetUrl(materialIcon)"
             :alt="materialLabel"
@@ -62,7 +62,7 @@
 
       <div class="smith-result" :title="resultLabel || baseLabel">
         <slot name="result">
-          <img
+          <img decoding="async"
             v-if="resultIcon"
             :src="assetUrl(resultIcon)"
             :alt="resultLabel || baseLabel"

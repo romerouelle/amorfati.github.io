@@ -21,7 +21,7 @@
           :title="slot ? `${slot.amount}× ${slot.label}${slot.isCustom ? ' (Custom)' : ''}` : (isEn ? 'Empty' : 'Kosong')"
         >
           <template v-if="slot">
-            <img
+            <img decoding="async"
               v-if="slot.icon"
               :src="assetUrl(slot.icon)"
               :alt="slot.label"
@@ -46,7 +46,7 @@
 
       <!-- Result -->
       <div class="craft-result" :title="resultLabel || recipe.resultId">
-        <img
+        <img decoding="async"
           v-if="resultIcon"
           :src="assetUrl(resultIcon)"
           :alt="resultLabel || recipe.resultId"
@@ -71,7 +71,7 @@
           class="craft-chip"
           :class="{ 'is-custom': ing.isCustom }"
         >
-          <img
+          <img decoding="async"
             v-if="ing.icon"
             :src="assetUrl(ing.icon)"
             :alt="ing.label"

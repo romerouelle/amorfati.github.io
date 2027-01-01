@@ -521,7 +521,7 @@
                         <td class="text-ivory/90 text-[0.82rem]">{{ r.trinketUnlock || '-' }}</td>
                         <td class="whitespace-nowrap">
                           <span v-if="glyphUrl(r.icon)" class="glyph-badge-wrap" :title="t('wiki.glyphTooltip', { code: normalizeGlyphKey(r.icon) })">
-                            <img :src="glyphUrl(r.icon)" :alt="`Icon ${r.tier}`" class="glyph-badge-img" loading="lazy" />
+                            <img decoding="async" :src="glyphUrl(r.icon)" :alt="`Icon ${r.tier}`" class="glyph-badge-img" loading="lazy" />
                           </span>
                           <code v-else class="text-[0.72rem]">{{ r.icon }}</code>
                         </td>
@@ -546,7 +546,7 @@
                         <td class="whitespace-nowrap">
                           <div class="font-semibold text-ivory mb-1.5">{{ r.name }}</div>
                           <span v-if="glyphUrl(r.iconCode)" class="glyph-badge-wrap" :title="t('wiki.glyphTooltip', { code: normalizeGlyphKey(r.iconCode) })">
-                            <img :src="glyphUrl(r.iconCode)" :alt="`Icon ${r.name}`" class="glyph-badge-img" loading="lazy" />
+                            <img decoding="async" :src="glyphUrl(r.iconCode)" :alt="`Icon ${r.name}`" class="glyph-badge-img" loading="lazy" />
                           </span>
                         </td>
                         <td class="text-ivory/90 text-[0.86rem]">
@@ -581,7 +581,7 @@
                         <td class="whitespace-nowrap">
                           <div class="font-semibold text-ivory mb-1.5">{{ c.name }}</div>
                           <span v-if="glyphUrl(c.icon)" class="glyph-badge-wrap" :title="t('wiki.glyphTooltip', { code: normalizeGlyphKey(c.icon) })">
-                            <img :src="glyphUrl(c.icon)" :alt="`Icon ${c.name}`" class="glyph-badge-img" loading="lazy" />
+                            <img decoding="async" :src="glyphUrl(c.icon)" :alt="`Icon ${c.name}`" class="glyph-badge-img" loading="lazy" />
                           </span>
                         </td>
                         <td class="whitespace-nowrap"><code>{{ c.color }}</code></td>
@@ -1090,7 +1090,7 @@
                     :aria-label="`${t('mobs.zoomPreview')}: ${boss.name}`"
                     @click="bossLightboxIndex = idx"
                   >
-                    <img
+                    <img decoding="async"
                       :src="assetUrl(boss.previewImage.src)"
                       :alt="boss.name"
                       class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
