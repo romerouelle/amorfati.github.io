@@ -38,7 +38,7 @@
     },
     "mobs": {
       "title": "Custom Mobs & Spawn Rules — AMORFATI Wiki",
-      "description": "Panduan lengkap Custom Mobs (109 spec), Final Boss 1.500.000 HP (The End terkunci), Swarm Zelvadia/Stormrake 5–7 ekor, Blue Dragon 350k HP, MMR Chief+ -80%, dan Spawn Rules resmi AMORFATI."
+      "description": "Panduan lengkap Custom Mobs (109 spec), Final Boss 1.500.000 HP (The End terkunci), Swarm Zelvadia/Stormrake 1–3 ekor (tiap 1–2 jam), Blue Dragon 350k HP, MMR Chief+ -80%, dan Spawn Rules resmi AMORFATI."
     }
   },
   "nav": {
@@ -116,7 +116,7 @@
     "pillar4DescHtml": "Main bersama antara PC, Android, dan iOS lengkap dengan Voice Chat jarak dekat, ikon Rank 9px kompak, serta asisten AI <code>@sophy</code>.",
     "pillar5Title": "Dungeon & Nether 3×",
     "pillar5Tag": "21 Vault Key • Ender Dragon",
-    "pillar5Desc": "Jelajahi Dungeons & Taverns, hadapi swarm Zelvadia/Stormrake (5–7 ekor), mob Nether 3×, dan Final Boss Ender Dragon 1.500.000 HP (The End masih terkunci).",
+    "pillar5Desc": "Jelajahi Dungeons & Taverns, hadapi swarm Zelvadia/Stormrake (1–3 ekor), mob Nether 3×, dan Final Boss Ender Dragon 1.500.000 HP (The End masih terkunci).",
     "learnMore": "Pelajari",
     "showcaseAria": "Ringkasan Pembaruan dan Fitur",
     "featAlt": "Pemandangan hutan pinus dan menara fantasi AMORFATI di bawah awan senja",
@@ -719,10 +719,10 @@
     "crumbHome": "Home",
     "crumbWiki": "Wiki",
     "crumbCurrent": "Mobs & Spawn Rules",
-    "eyebrow": "Paper 26.3 · Audit Live Config Terverifikasi · 2026-12-28",
+    "eyebrow": "Paper 26.3 · Audit Live Config Terverifikasi · 2027-01-01",
     "titleAccent": "Custom Mobs",
     "titleRest": "Spawn Rules",
-    "heroSub": "Panduan resmi 109 spec mob kustom & boss (Final Boss 1.500.000 HP, The End terkunci), swarm Wyvern 5–7 ekor, Blue Dragon 350k HP, MMR Chief+ (-80%), dan spawn rules live.",
+    "heroSub": "Panduan resmi 109 spec mob kustom & boss (Final Boss 1.500.000 HP, The End terkunci), swarm Wyvern 1–3 ekor (CD 1–2 jam), Blue Dragon 350k HP, MMR Chief+ (-80%), dan spawn rules live.",
     "backWiki": "Kembali ke Wiki",
     "openDp": "Datapack Encyclopedia",
     "expandAll": "Buka Semua",
